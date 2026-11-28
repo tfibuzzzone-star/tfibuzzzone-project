@@ -1,0 +1,127 @@
+{
+  "environment": "sandbox",
+  "production_enabled": false,
+  "workflow_count": 15,
+  "workflows": [
+    {
+      "id": "WF-01",
+      "file": "workflows/WF-01-dispatch.json",
+      "title": "Task dispatch",
+      "operation": "claim_demo",
+      "kind": "sandbox",
+      "description": "Creates and claims one isolated demonstration task; no actual project register mutation."
+    },
+    {
+      "id": "WF-02",
+      "file": "workflows/WF-02-messaging.json",
+      "title": "Agent messaging",
+      "operation": "message_demo",
+      "kind": "sandbox",
+      "description": "Appends a synthetic message and verifies replay deduplication."
+    },
+    {
+      "id": "WF-03",
+      "file": "workflows/WF-03-heartbeat.json",
+      "title": "Health and monitoring",
+      "operation": "status",
+      "kind": "sandbox",
+      "description": "Reports task leases, expired counts and service capabilities."
+    },
+    {
+      "id": "WF-04",
+      "file": "workflows/WF-04-failover.json",
+      "title": "Cross-platform failover",
+      "operation": "failover_demo",
+      "kind": "sandbox",
+      "description": "Simulates expired worker lease, transfers epoch and rejects stale worker."
+    },
+    {
+      "id": "WF-05",
+      "file": "workflows/WF-05-development.json",
+      "title": "Development routing",
+      "operation": "provider_draft",
+      "kind": "adapter",
+      "description": "Optional model-only synthetic drafting; no code execution or WordPress permissions."
+    },
+    {
+      "id": "WF-06",
+      "file": "workflows/WF-06-functional-qa.json",
+      "title": "Functional QA",
+      "operation": "qa_fixture",
+      "kind": "sandbox",
+      "description": "Checks synthetic dependency graph and expected threshold transitions."
+    },
+    {
+      "id": "WF-07",
+      "file": "workflows/WF-07-design-qa.json",
+      "title": "Visual QA",
+      "operation": "visual_review",
+      "kind": "blocked",
+      "description": "Requires actual browser screenshots and accessibility audit adapter."
+    },
+    {
+      "id": "WF-08",
+      "file": "workflows/WF-08-independent-review.json",
+      "title": "Independent review",
+      "operation": "review_gate",
+      "kind": "sandbox",
+      "description": "Evaluates synthetic approval evidence rules; not a reviewer signature."
+    },
+    {
+      "id": "WF-09",
+      "file": "workflows/WF-09-owner-approval.json",
+      "title": "Owner approval",
+      "operation": "owner_gate",
+      "kind": "sandbox",
+      "description": "Evaluates exception eligibility; never grants actual owner approval."
+    },
+    {
+      "id": "WF-10",
+      "file": "workflows/WF-10-deployment.json",
+      "title": "Deployment and rollback",
+      "operation": "release_gate",
+      "kind": "blocked",
+      "description": "Fail closed until separate authorized external write gateway and tested rollback."
+    },
+    {
+      "id": "WF-11",
+      "file": "workflows/WF-11-box-office.json",
+      "title": "Box office validation",
+      "operation": "box_office",
+      "kind": "sandbox",
+      "description": "Checks synthetic gross/net and cutoff comparability; no external collection acquisition."
+    },
+    {
+      "id": "WF-12",
+      "file": "workflows/WF-12-ratings.json",
+      "title": "Ratings validation",
+      "operation": "ratings",
+      "kind": "sandbox",
+      "description": "Tests synthetic numeric eligibility thresholds and deduplication."
+    },
+    {
+      "id": "WF-13",
+      "file": "workflows/WF-13-catalog.json",
+      "title": "Movie and people catalog",
+      "operation": "catalog",
+      "kind": "sandbox",
+      "description": "Checks synthetic canonical IDs and rights state; no real catalog writes."
+    },
+    {
+      "id": "WF-14",
+      "file": "workflows/WF-14-editorial.json",
+      "title": "Newsroom and marketing",
+      "operation": "editorial_gate",
+      "kind": "blocked",
+      "description": "Requires approved article and brand/media clearance; no publication adapter."
+    },
+    {
+      "id": "WF-15",
+      "file": "workflows/WF-15-maintenance.json",
+      "title": "Maintenance and audit",
+      "operation": "maintenance",
+      "kind": "sandbox",
+      "description": "Reports expired leases and audit event counts, no automatic production mutation."
+    }
+  ]
+}
