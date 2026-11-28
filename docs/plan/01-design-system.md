@@ -155,7 +155,7 @@ Every element in a mockup or template carries a `data-token` attribute naming it
 **It fails the page on:**
 - a font family outside Anton, Inter or Noto Sans Telugu
 - a colour outside the token table
-- a font size, font family or weight that doesn't match the element's role at that width
+- a font size, font family, weight or line height that doesn't match the element's role at that width
 - a padding, margin or gap outside the spacing scale
 - a radius not in {12, 16, 999}
 - horizontal overflow

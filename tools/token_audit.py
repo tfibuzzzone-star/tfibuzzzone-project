@@ -6,7 +6,7 @@ Checks against docs/plan/01-design-system.md:
 - spacing (padding / margin / gap) is on the spacing scale
 - colours are tokens; radius is 12, 16 or 999
 - font family and weight match the role (bold/strong emphasis allowed inside text roles)
-- every role used has a line-height rule in the helmet
+- line height matches the role (set inline on the role element); every role used also has a helmet rule
 - interactive elements (a, button, input) that are not inline-in-sentence carry a 44 px target
   (class "tap", a nav ancestor, min-height >= 44, or height >= 44)
 
@@ -29,7 +29,9 @@ FACE = {'display': ('Anton', {400}), 'h1': ('Anton', {400}), 'h2': ('Anton', {40
         'nav': ('Inter', {500, 600, 700}), 'badge': ('Inter', {700}),
         'te-display': ('Noto Sans Telugu', {800}), 'te-h2': ('Noto Sans Telugu', {600}),
         'te-body': ('Noto Sans Telugu', {400}), 'te-nav': ('Noto Sans Telugu', {600})}
-LINE_HEIGHT_ROLES = set(ROLES)
+LINE_HEIGHT = {'display': 0.95, 'h1': 1.0, 'h2': 1.1, 'h3': 1.3, 'lead': 1.5, 'eyebrow': 1.2, 'body': 1.6, 'small': 1.5,
+               'figure-xl': 1.0, 'figure': 1.4, 'nav': 1.2, 'badge': 1.2, 'poster-title': 1.1, 'wordmark': 1.0,
+               'te-display': 1.3, 'te-h2': 1.4, 'te-body': 1.7, 'te-nav': 1.2, 'table-head': 1.2}
 BOLD_TAGS = {'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'b', 'strong', 'th'}
 EMPHASIS = {'b', 'strong'}
 SPACING = {0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 96}
@@ -83,13 +85,19 @@ class Audit(HTMLParser):
         wm = re.search(r'font-weight:\s*(\d+)', st)
         if wm:
             weight = int(wm.group(1))
+        lh = p.get('lh')
+        lm = re.search(r'line-height:\s*([0-9.]+)', st)
+        if a.get('data-token') and not lm:
+            lh = None
+        if lm:
+            lh = float(lm.group(1))
         nav = p['nav'] or tag == 'nav'
         cls = a.get('class') or ''
         big = re.search(r'(min-height|height):\s*(\d+)px', st)
         tap = 'tap' in cls.split() or 'card' in cls.split() or nav or (big and int(big.group(2)) >= 44)
         if tag in ('a', 'button', 'input') and not tap and 'data-inline' not in a and 'skip' not in cls:
             self.issues.append((line, tag, 'interactive element without a 44 px target: ' + (self.get_starttag_text() or '')[:90]))
-        node = {'role': role, 'nav': nav, 'tap': tap, 'family': fam, 'weight': weight, 'tag': tag}
+        node = {'role': role, 'nav': nav, 'tap': tap, 'family': fam, 'weight': weight, 'tag': tag, 'lh': lh}
         if tag not in VOID:
             self.stack.append(node)
         elif tag == 'input' and role is None and a.get('type') != 'hidden':
@@ -116,6 +124,9 @@ class Audit(HTMLParser):
             ok_weight = c['weight'] in weights or (c.get('tag') in EMPHASIS and c['weight'] >= 600)
             if c['family'] != fam:
                 self.issues.append((self.getpos()[0], 'text', f"role {c['role']} expects {fam}, got {c['family']}: {data.strip()[:30]!r}"))
+            exp_lh = LINE_HEIGHT.get(c['role'])
+            if exp_lh is not None and (c.get('lh') is None or abs(c['lh'] - exp_lh) > 0.001):
+                self.issues.append((self.getpos()[0], 'text', f"role {c['role']} expects line-height {exp_lh}, got {c.get('lh')}: {data.strip()[:30]!r}"))
             if not ok_weight:
                 self.issues.append((self.getpos()[0], 'text', f"role {c['role']} expects weight {sorted(weights)}, got {c['weight']}: {data.strip()[:30]!r}"))
 
