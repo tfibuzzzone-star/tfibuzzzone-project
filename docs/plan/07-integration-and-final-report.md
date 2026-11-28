@@ -2,7 +2,7 @@
 
 ## Phase 9: cross-page integration review (hours 18–22)
 
-**Runs after** every page team has submitted its work.
+**Starts** when every P0 and P1 task is COMPLETED or BLOCKED, or at hour 18, whichever comes first. P2 and P3 work still running is included in a second pass if it finishes by hour 22.
 **Owners:**
 - Int-19 runs the checks.
 - QA-11, QA-12 and QA-13 execute them.

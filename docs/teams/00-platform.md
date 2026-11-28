@@ -29,4 +29,4 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | X-03 | Rollback baselines: templates, global styles, plugin settings | P1 | X-02 | Every item has a backup reference in the register |
 | X-04 | Capture one complete Hourly Source Sync run (8 evidence fields) | P1 | — | All 8 fields captured or BLOCKED with reason |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

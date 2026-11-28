@@ -9,7 +9,7 @@
 
 | Field | Definition | Unit and format |
 |---|---|---|
-| `worldwide_gross` | Total gross ticket sales, all territories, before tax | Rs crore, 2 decimals |
+| `worldwide_gross` | `india_gross` + `overseas_gross`, both on the same gross basis (ticket sales as reported, including tax where the territory's gross includes it). If a source reports only a worldwide total, store it with its stated basis and do not derive the parts | Rs crore, 2 decimals |
 | `india_gross` | Gross ticket sales in India, including GST | Rs crore |
 | `india_net` | India gross minus GST and entertainment tax | Rs crore |
 | `overseas_gross` | Gross ticket sales outside India, converted at the source's stated rate (or RBI reference rate on the reporting date if the source gives none, with the rate recorded) | Rs crore; original currency kept in the record |

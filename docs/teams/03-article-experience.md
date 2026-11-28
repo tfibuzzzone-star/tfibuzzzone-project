@@ -31,4 +31,4 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | A-05 | Image placement and ratio rules in articles | P2 | A-01 | 16:9 card images; alt text rule followed |
 | A-06 | Mobile readability pass (320/375 px) | P1 | A-01 | No overflow; body 16 px / 1.6; tap targets ≥ 44 px |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

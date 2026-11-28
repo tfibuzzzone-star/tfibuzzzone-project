@@ -35,7 +35,7 @@ The score is a structured internal evaluation against this plan, not a global ra
 
 - **Coming Soon stays ON** until the owner says yes. Never publish experimental features or expose internal pages.
 - **Never invent** film data, scores, collections or test results. Unknown = **Pending**, with the reason shown.
-- **Every figure** shows its **source link** and a **"Last verified"** date and time. Conflicting sources are shown side by side, never averaged.
+- **Every figure** shows its **source link** and a **"Last verified"** date and time. When sources disagree, the primary figure is shown with the other attributed figures listed beside it (expandable), never averaged (`05-data-rules.md`).
 - **Ratings thresholds:**
   - Critic Meter needs **at least 5 verified numeric critic reviews**.
   - Audience Meter needs **at least 100 eligible ratings**.

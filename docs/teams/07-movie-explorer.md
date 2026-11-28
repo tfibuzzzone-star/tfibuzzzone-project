@@ -26,11 +26,11 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 |---|---|---|---|---|
 | E-01 | Server-side actor/director filter terms (replace 935/445 snapshot) | P1 | X-02 | Filters list all terms dynamically; 30 known queries correct |
 | E-02 | Backend pagination for 1,686 films | P1 | E-01 | Pages load ≤ 48 cards; keyboard-accessible pager |
-| E-03 | Movie card component on tokens, 2:3 poster or no-art fallback | P1 | H-02 | Token audit passes; ratio correct |
+| E-03 | Movie card component per the component spec (used by Home, directory, search, upcoming) | P1 | H-02 | Token audit by role passes; 2:3 poster or fallback; whole card one link |
 | E-04 | Filter combinations correctness (year, language, genre, actor, director) | P1 | E-01 | 30/30 scripted combinations correct |
 | E-05 | Loading and empty states for directory and search | P2 | E-03 | Empty copy and reset button shown |
 | E-06 | Search 1071: films and people results, relevance | P1 | E-01 | Top result correct for 20 known queries |
 | E-07 | Compare Films page polish | P2 | E-03 | Token audit passes; figures from shared component |
 | E-08 | Mobile filter UI (sheet, 44 px controls) | P1 | E-03 | Usable at 320 px; no overflow |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

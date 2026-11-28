@@ -7,7 +7,7 @@ The site stays in Coming Soon and every change goes through a draft first. So a 
 | Failure | How it's detected | Worst-case delay |
 |---|---|---|
 | Agent errors or crashes | The agent returns an error to the Orchestrator | Immediate |
-| Agent stops making progress | No checkpoint for 15 minutes (each step is 10 minutes or less) | 15 min |
+| Agent stops making progress | Its checkpoint file (`register/checkpoints/{task}.json`) is older than 15 minutes; the Orchestrator polls every 10 minutes while active | 15–25 min |
 | Agent runs too long | Hard time box of 45 minutes per task (1.5 × the 30-minute target) | 45 min |
 | Lock lease expires | Lease not renewed within 60 minutes | 60 min (backstop only) |
 | Orchestrator session ends | Hourly scheduled check-in finds the lease older than 45 minutes | about 60–105 min |
@@ -30,7 +30,7 @@ There is no live 15-second heartbeat in this environment, and the plan does not 
    It ACKs, the Orchestrator moves the lock to it after retiring the original in the register, and it resumes from the checkpoint.
 5. **Recovered work** goes through QA and review like any other.
 
-**Expected delay:** restart about 1–3 minutes after detection; backup about 2–5 minutes after the restart fails.
+**Expected delay (estimates, measured in Wave 0 and reported):** restart about 1–3 minutes after detection; backup about 2–5 minutes after the restart fails.
 **Work lost:** at most one step (10 minutes or less). Site changes are never lost, because they sit in the draft.
 
 ## Role-specific backups
@@ -52,7 +52,7 @@ There is no live 15-second heartbeat in this environment, and the plan does not 
 | Templates (film, post, person, header, footer) | Private backup page with the template markup | Int-19 before each release |
 | Global styles | JSON snapshot saved to the register and a private page | Int-19 before each release |
 | Plugin settings | Settings export saved to the register | Int-19 before each release |
-| Records (film, person, box office, critic) | Previous field values stored in the task's checkpoint | Developer before editing |
+| Records (film, person, box office, critic) | The change-set's old values (`changesets/{task}.json`) restore every changed field | Int-19 applies the change-set and keeps it |
 
 ## Stuck tasks: Plan A, Plan B, never
 

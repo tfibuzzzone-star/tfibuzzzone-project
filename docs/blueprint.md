@@ -48,7 +48,7 @@ Primary at launch: NRI diaspora and global viewers, served Telugu-first content 
 
 ## Information architecture
 
-Main navigation (canonical labels, `plan/01-design-system.md`): **Movies** (directory, Search, Compare, Upcoming) · **People** · **Box Office** (Telugu Box Office, This Week, Trade Explorer, film hubs) · **Reviews** · **News** (Telugu, Bollywood, Hollywood, OTT, Analysis) · **Arcade** (Games, FRAMEBREAK). Footer: About, Editorial Standards, Corrections, legal pages, Contact. Page ownership: `plan/02-ownership-map.md`.
+Main navigation (canonical labels, `plan/01-design-system.md`): **Movies** (directory, Search, Compare, Upcoming) · **People** · **Box Office** (Telugu Box Office, This Week, Trade Explorer, film hubs) · **Reviews** · **News** (Telugu Cinema posts, Bollywood, Hollywood, OTT, Analysis; the Telugu-language page 8 is reached by the language switch) · **Arcade** (Games, FRAMEBREAK). Footer: About, Editorial Standards, Corrections, legal pages, Contact. Page ownership: `plan/02-ownership-map.md`.
 
 ## Product pillars and features
 

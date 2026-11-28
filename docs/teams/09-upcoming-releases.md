@@ -29,4 +29,4 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | U-03 | Release calendar view | P2 | U-01 | Keyboard and mobile usable |
 | U-04 | Countdowns only for confirmed dates | P3 | U-01 | No countdown on unconfirmed dates |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

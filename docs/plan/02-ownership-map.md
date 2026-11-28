@@ -24,7 +24,7 @@
 | 136 | People | 08 Cast & Crew | Dev-08 |
 | 938 | Upcoming Releases | 09 Upcoming | Dev-09 |
 | 568 | Varanasi (2027) | 09 Upcoming | Dev-09 |
-| 8 | Telugu | 10 Telugu & Social | Dev-10 |
+| 8 | Telugu-language landing page (Telugu script; not a news category; Telugu Cinema news posts stay in the Newsroom feed) | 10 Telugu & Social | Dev-10 |
 | 160 | Games (Cinema Arcade) | 10 Telugu & Social | Dev-10 |
 | 164 | FRAMEBREAK | 10 Telugu & Social | Dev-10 (no gameplay activation; early access stays as is) |
 | 1 | About | 10 Telugu & Social | Dev-10 |
@@ -57,10 +57,11 @@
 | Person records (`tfbz_person`, 1,415), single person template | 08 Cast & Crew | Dev-08 |
 | Arcade and FRAMEBREAK plugin settings (read-only except copy) | 10 Telugu & Social | Dev-10 |
 | Private ops and log pages (40+) | Orchestrator (16) | Visibility only; no content edits |
+| Platform: staging site, rollback baselines, visibility crawl, sync evidence (tasks X-01 to X-04) | 00 Platform | Int-19 authors; **Orch-16** does the integration check and release for this work, never Int-19 itself |
 
 Components are placed on other teams' pages by those teams (for example, Dev-04 places Dev-05's box-office panel on the film template). The component's code and data stay with its owner.
 
-## Shared roles (no page ownership; they verify, never author)
+## Shared roles (no page ownership; they verify, never author, except Int-19 on the Platform tasks above)
 
 | Agent | Role | Verifies |
 |---|---|---|

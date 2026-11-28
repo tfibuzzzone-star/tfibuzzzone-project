@@ -18,7 +18,7 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 | Data-18 | Verify every record change against the Source Register |
 | Int-19 | Integration-check, take rollback copy, release the approved revision, verify live hash |
 
-## Tasks (12: P0 1, P1 9, P2 2)
+## Tasks (13: P0 3, P1 8, P2 2)
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
@@ -26,7 +26,7 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 |---|---|---|---|---|
 | M-01 | Baseline audit of film template on 10 sample films | P1 | X-02 | Defects logged as tasks |
 | M-02 | Remove duplicate plugin output (fix at source, not CSS hiding) | P1 | M-01 | Server HTML has each section once on 10 sample films |
-| M-03 | Hero with no-art fallback; facts block (language, release, runtime, director) | P1 | H-02 | Facts sourced or 'Not yet verified'; h1 64/40 px |
+| M-03 | Hero with no-art fallback; facts block (language, release, runtime, director) | P0 | H-02 | Facts sourced or 'Not yet verified'; film title uses the display token 96/52 px |
 | M-04 | Cast and crew section with two-way profile links | P1 | C-02 | 100% of credited people in sample link correctly |
 | M-05 | Place Box Office panel component (owned by Team 05) | P1 | B-04 | Panel identical to hub figure for sample films |
 | M-06 | Place Critic/Audience Meter component (owned by Team 06) | P1 | R-02 | Thresholds respected; no false zeros |
@@ -36,5 +36,6 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | M-10 | Enrich empty film records from approved sources | P2 | M-08 | Every new fact has a source; Data-18 verifies |
 | M-11 | 'Not yet verified' display for unknown fields | P1 | M-03 | No blank or guessed fields on sample |
 | M-12 | Source attribution block on every film page | P0 | M-03 | Every figure and fact links to its source with Last verified |
+| M-13 | Replace hardcoded figures found by B-02 in film bodies with the shared component (change-set) | P0 | B-02,B-04 | 0 hardcoded figures in film bodies; change-set verified by Data-18 |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

@@ -14,7 +14,7 @@ Planning and design repository for [tfibuzzzone.com](https://tfibuzzzone.com), a
 | `docs/plan/05-data-rules.md` | Box-office dictionary, conflicting sources, rating rules and formulas, sync evidence |
 | `docs/plan/06-recovery-and-contingency.md` | Detection, restart, backups per role, rollback coverage, stuck-task plans |
 | `docs/plan/07-integration-and-final-report.md` | Phase 9 cross-page review and Phase 11 final report template |
-| `docs/teams/00`–`10` | 11 team plans with 82 tasks (P0 13 · P1 37 · P2 26 · P3 6) |
+| `docs/teams/00`–`10` | 11 team plans with 82 tasks (P0 15 · P1 36 · P2 25 · P3 6) |
 | `docs/reviews/` | Independent review reports of this plan |
 
 ## Other material

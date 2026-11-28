@@ -33,4 +33,4 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | C-07 | Deduplicate person records (non-destructive) | P2 | C-02 | Duplicates become private redirects |
 | C-08 | Biography sourcing check | P2 | C-03 | Every biography sentence traceable to a source |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

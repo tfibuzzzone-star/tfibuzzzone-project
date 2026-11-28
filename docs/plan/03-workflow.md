@@ -4,22 +4,27 @@
 
 | State | Next state on success | On failure |
 |---|---|---|
-| BACKLOG | ASSIGNED | n/a |
+| BACKLOG | READY (all dependencies COMPLETED) | n/a |
+| READY | ASSIGNED (Orchestrator dispatches by priority into a free slot) | n/a |
 | ASSIGNED (task card sent) | DEVELOPMENT (after ACK) | ASSIGNED again with a new agent if there's no ACK |
-| DEVELOPMENT | DEV COMPLETE | INTERRUPTED (agent failure) · WAITING-EXTERNAL (API or source down) |
+| DEVELOPMENT | DEV COMPLETE | INTERRUPTED (agent failure or 45-minute time box hit) · WAITING-EXTERNAL (API or source down) · SPLIT (Orchestrator splits an oversized task into new BACKLOG tasks; the original closes as SPLIT) |
 | DEV COMPLETE | QA TESTING (after ACK) | n/a |
-| QA TESTING | QA PASSED | QA FAILED → DEVELOPMENT · QA PARTIAL (browser offline; visual part re-queued) |
+| QA TESTING | QA PASSED | QA FAILED → DEVELOPMENT · QA PARTIAL |
+| QA PARTIAL (functional checks passed, visual checks waiting for the browser) | QA TESTING again when the browser returns | BLOCKED if the browser is unavailable until hour 22 |
 | QA PASSED | INDEPENDENT REVIEW | n/a |
-| INDEPENDENT REVIEW | REVIEW APPROVED (both 10/10) | REVIEW REJECTED → DEVELOPMENT |
+| INDEPENDENT REVIEW | REVIEW APPROVED (both 10/10) | REVIEW REJECTED → DEVELOPMENT; on the 3rd rejection → SPLIT or BLOCKED (Orchestrator decides) |
 | REVIEW APPROVED | RELEASE READY (Int-19 integration check + rollback confirmed) | INTEGRATION FAILED → DEVELOPMENT |
 | RELEASE READY | PUBLISHED (to the live page ID, still inside Coming Soon) | DEPLOYMENT FAILED → ROLLBACK → DEVELOPMENT |
 | PUBLISHED | POST-PUBLISH VERIFIED | DEPLOYMENT FAILED → ROLLBACK → DEVELOPMENT |
+| ROLLBACK (Int-19 restores the rollback copy and verifies its hash) | DEVELOPMENT | BLOCKED if the restore cannot be verified (owner alerted at once) |
 | POST-PUBLISH VERIFIED | COMPLETED | Reopened if Phase 9 finds a regression |
 | INTERRUPTED | DEVELOPMENT (restart or backup) | BLOCKED |
 | WAITING-EXTERNAL | Back to the state it left once the dependency returns | BLOCKED after 3 hourly retries |
 | BLOCKED | Reported in the final report with evidence | n/a |
 
 No state may be skipped. No agent approves its own work.
+
+**Team status** (per page team): IN PROGRESS → COMPLETE (all nine Phase 8 conditions below) → reopened to IN PROGRESS if Phase 9 finds a regression.
 
 ## Drafts: how "tested = released" is proven
 
@@ -35,7 +40,9 @@ No state may be skipped. No agent approves its own work.
    - the live page returns an error
    - any post-publish smoke check fails at 375 or 1440 px: page renders, no console errors, token audit passes, links resolve
    - Then roll back to the rollback copy at once and send the task to DEVELOPMENT.
-6. **Created records** (new film, person or box-office records) carry the task ID in a meta field (`tfbz_task_id`). Before creating, the agent searches for that task ID. If found, it updates rather than duplicates, which makes creation idempotent.
+6. **Record changes** (films, people, box office, critic reviews, dedupe redirects) are never typed straight into live records. The developer writes a **change-set file** `changesets/{task}.json` listing each record ID, field, old value, new value and source. QA-11 and Data-18 verify the change-set; reviewers score it; Int-19 applies exactly that file at Release (its SHA-256 is recorded at approval and checked before applying) and reads every changed field back.
+7. **Templates and global styles** move from staging to production **only** by copying the approved template markup or global-styles JSON through the template / global-styles update, then comparing hashes. A full staging → production sync is **forbidden**, because it would overwrite production records and other teams' drafts.
+8. **Created records** (new film, person or box-office records) carry the task ID in a meta field (`tfbz_task_id`). Before creating, the agent searches for that task ID. If found, it updates rather than duplicates, which makes creation idempotent.
 
 ## Handoff packet (every handoff, no exceptions)
 
@@ -56,6 +63,10 @@ The receiver's first reply is an **ACK** that restates the goal (`00-goal-card.m
 
 **ACK timing:** agents reply in their first action. If no ACK comes, the packet is re-sent at 5 and 10 minutes, then Rel-17 treats the receiver as failed at 15 minutes.
 
+## Checkpoints (how the Orchestrator sees progress while an agent runs)
+
+A running agent cannot message the Orchestrator until it finishes. So each worker writes its own checkpoint file, `register/checkpoints/{task}.json`, after every step (step done, draft revision ID, hash, next step, time). The Orchestrator polls these files every 10 minutes while it is active. A checkpoint file older than 15 minutes means the agent is stalled (`06-recovery-and-contingency.md`). The Orchestrator copies checkpoint data into the register; workers never write the register itself.
+
 ## The task register (single source of truth)
 
 - **Where:** `register/tasks.json` in the private GitHub repository. Each task is its own entry with a `version` number. There's a human-readable mirror at `register/REGISTER.md`.
@@ -66,16 +77,17 @@ The receiver's first reply is an **ACK** that restates the goal (`00-goal-card.m
 ## Locks with leases
 
 - **The Orchestrator grants one lock per page ID or component** (from `02-ownership-map.md`). It's recorded in the register with an expiry 60 minutes ahead.
-- **Renewal:** each checkpoint renews the lease.
+- **Renewal:** each new checkpoint file renews the lease (the Orchestrator records the renewal when it polls).
 - **Expiry:** an expired lease is treated as INTERRUPTED (`06-recovery-and-contingency.md`).
 - **Transfer:** a backup gets the lock only after the original agent is retired in the register.
 
 ## Orchestrator lease (prevents two Orchestrators)
 
-- `register/orchestrator-lease.json` holds `{session, heartbeat_at}`. The active Orchestrator updates it at least every 15 minutes.
-- The hourly scheduled Orchestrator first reads the lease:
-  - **Under 45 minutes old:** another Orchestrator is alive, so it writes nothing and exits.
-  - **Older:** it takes the lease and resumes from the register.
+- `register/orchestrator-lease.json` holds `{token, session, heartbeat_at}`. The active Orchestrator updates and **pushes it to GitHub every 15 minutes** and with every register commit.
+- The hourly scheduled Orchestrator first pulls and reads the lease:
+  - **Under 75 minutes old** (longest 45-minute time box + 30 minutes): another Orchestrator is alive, so it writes nothing and exits.
+  - **Older:** it writes a **new token**, pushes it, and resumes from the register.
+- **Fencing:** before every register write or release, an Orchestrator pulls the lease and checks the token is still its own. If not, it stops at once and writes nothing more. Git rejects a push based on a stale lease commit, which is a second guard.
 - **Standby:** Int-19's duties (release) and Orch-16's duties (dispatch) can each be done by the other if one is down. The register records who acted.
 
 ## Gates per task

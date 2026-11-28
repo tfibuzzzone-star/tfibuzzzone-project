@@ -25,12 +25,12 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
 | B-01 | Data dictionary fields in box-office records (scope, currency, cutoff, source type, last verified) | P0 | — | All fields present; Data-18 verifies schema |
-| B-02 | Scan all film bodies, meta and home tiles for hardcoded figures; replace with shared component | P0 | B-01 | Scan report: 0 hardcoded figures |
+| B-02 | Scan all film bodies, meta and home tiles for hardcoded figures (report only; opens fix tasks for the owning teams: M-13, H-05) | P0 | B-01 | Scan report lists every hardcoded figure with page ID and field |
 | B-03 | Fix AOT page 120 injected figure | P0 | B-02 | Server and rendered HTML show only record-driven or Pending values |
-| B-04 | One shared component on hubs 11, 119, 1070 and film pages | P0 | B-01 | Hub = film page = tile for every film with records |
+| B-04 | Build the shared box-office component (source badge, summary card, trade table) and place it on Dev-05's own hubs 11, 119, 1070 | P0 | B-01 | Component matches the spec; hub figures equal the records for every film |
 | B-05 | Conflicting-source display ('Other reported figures') | P0 | B-04 | Primary chosen by rule; others listed with source and cutoff |
 | B-06 | Source link and 'Last verified' on every figure | P0 | B-04 | 100% of displayed figures carry both |
 | B-07 | Trade Explorer uses only eligible records | P1 | B-04 | No ineligible rows; no-data state when empty |
 | B-08 | Pending states on all hubs | P1 | B-04 | Pending badge + reason; no zeros |
 
-Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.

@@ -17,7 +17,7 @@ The master prompt asks for 19 core agents and up to 10 backups. This environment
 | Final | 22–24 | 5 | Rev-14, Rev-15, Int-19, QA-13, Data-18 (final report evidence) |
 | **Floor** (any time) | | **5** | 1 developer, 1 QA, Rev-14, Rev-15, Int-19. Two reviewers are always required, because 10/10 needs both |
 
-**Which 4 developers run:** the Orchestrator picks the 4 teams with the highest-priority READY tasks, P0 first. A developer is released when its team has no READY task, and its slot goes to the next team.
+**Which 4 developers run:** the Orchestrator picks the 4 teams with the highest-priority READY tasks, P0 first. **Priority inheritance:** a task is dispatched at the highest priority of any task that depends on it (so H-02 and E-03, which P0 tasks depend on, are dispatched as P0). A developer is released when its team has no READY task, and its slot goes to the next team.
 
 ## Scaling rules
 
@@ -34,32 +34,41 @@ The master prompt asks for 19 core agents and up to 10 backups. This environment
 
 ## Throughput model (one model, used everywhere)
 
-| Step | Time per task | Capacity |
+All times are estimates. Wave 0 measures the real ones and the Orchestrator re-forecasts hourly.
+
+| Step | Minutes per task | Who | Capacity |
+|---|---|---|---|
+| Build | 30 target (45 hard time box) | 4 developer slots | about 6 tasks/h |
+| QA-11 functional | 10 | QA slot A | |
+| QA-12 token audit + accessibility (scripted, 5 widths) | 12 | QA slot B | |
+| QA-13 regression + lab speed (about half of tasks: those touching shared components or templates) | 8 × 0.5 = 4 average | rotates into slot A or B | |
+| **QA total** | **26 slot-minutes per task** | 2 QA slots = 120 slot-minutes/h | **about 4.6 tasks/h** |
+| Review | 10 per reviewer, both reviewers | Rev-14 + Rev-15 | about 6 tasks/h |
+| Integration + release | 8 | Int-19 | about 7 tasks/h |
+
+- **Bottleneck:** QA, at about 4.6 tasks per hour.
+- **Rework:** an assumed 30% of tasks go round one extra QA + review loop, so the effective rate is **about 3.5 completed tasks per hour**.
+- **Ramp-up:** hours 2–4 run below full speed while the critical path clears (below).
+- **Expected completed by hour 18:** about **45–55 of the 82 tasks**. Hours 18–22 add fixes from Phase 9.
+
+**Expected outcome against the register** (82 tasks: P0 15, P1 36, P2 25, P3 6):
+- All 15 P0 tasks completed or honestly BLOCKED.
+- Most of the 36 P1 tasks completed. Any left are reported as PARTIALLY COMPLETE with their status.
+- P2 only as capacity allows; P3 deferred.
+- If the owner wants more done in 24 hours, the lever is QA capacity (a third QA slot instead of a fourth developer), which the Orchestrator applies automatically when more than 4 tasks wait for QA.
+
+## Critical path
+
+Most visual tasks depend on the design tokens, so this chain is fast-tracked:
+
+| Order | Task | When |
 |---|---|---|
-| Build (one developer) | 30 min target, 45 min hard time box | 4 developers × ~1.5/h ≈ **6 tasks/h** |
-| QA (functional + token/a11y) | ~20 min | 2 QA slots × 3/h ≈ **6 tasks/h** |
-| Review (both reviewers, ~10 min each) | ~10 min per reviewer | **6 tasks/h** |
-| Integration + release (Int-19) | ~8 min | ~7 tasks/h |
+| 1 | X-02 create staging site · H-01 baseline (both run inside Wave 0 by auditors) | Hours 0–2 |
+| 2 | H-02 apply design tokens on staging | First task dispatched at hour 2; QA and both reviewers take it before anything else |
+| 3 | X-03 rollback baselines | In parallel with H-02 |
+| 4 | About 17 tasks that depend on H-02 become READY | About hour 3 |
 
-- **Bottleneck:** about 6 tasks per hour.
-- **First-pass rejection:** an assumed 30% of tasks go round one extra loop. That makes the effective rate **about 3.5–4.5 tasks completed per hour**.
-- **Productive hours:** about 16 (hours 2–18).
-- **Expected completed:** about **55–70 tasks**.
-
-**The register holds 82 tasks** (listed in `docs/teams/00`–`10`):
-
-| Priority | Tasks |
-|---|---|
-| P0 | 13 |
-| P1 | 37 |
-| P2 | 26 |
-| P3 | 6 |
-
-**Expected outcome:**
-- All P0 and P1 tasks (50) completed or honestly BLOCKED.
-- Most P2 tasks done.
-- P3 deferred.
-- Wave 0 measures real times. The Orchestrator re-forecasts every hour and states the expected end state in the hourly log.
+Until H-02 is COMPLETED, the other 3 developer slots work on tasks with no H-02 dependency: the P0 data tasks (B-01, B-02, R-01, T-05, M-12 chain), E-01 and E-02.
 
 ## WordPress write approvals (a real bottleneck)
 
