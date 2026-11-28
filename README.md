@@ -40,3 +40,6 @@ Read [execution charter](docs/plan/08-master-execution-charter.md), [data/source
 
 ## Round 6 — corrected pre-production candidate
 [Pre-production gates and scope reconciliation](docs/plan/13-preproduction-gates.md) · [Validation cases](docs/plan/14-validation-cases.md) · [82-task baseline manifest](docs/tasks/baseline-82.json) · [Round 6 ChatGPT desk review](docs/reviews/round-6-chatgpt-desk-review.md). These are documentation corrections; independent Rev-14/15 approval and design/environment evidence remain pending. No new development authorized.
+
+## Claude + ChatGPT dual-team coordination (proposed)
+[Cross-platform orchestration and takeover](docs/plan/15-cross-platform-orchestration.md) · [Failover drill](docs/plan/16-cross-platform-drill.md) · [Message example](docs/templates/agent-message.example.json). Planning only; no independent sign-off or runtime activation yet. Existing operations charter remains active until approved migration.

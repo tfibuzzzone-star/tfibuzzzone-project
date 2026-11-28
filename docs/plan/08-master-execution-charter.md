@@ -33,3 +33,6 @@ Existing docs/plan/00–07 and docs/teams/00–10 remain binding. This file, 09-
 3. Each assignment must include task ID, owner, scope, dependency, requirements, source/clearance, acceptance, rollback, draft revision/hash, checkpoint, evidence and next receiver. ACK repeats goal/criteria; QA fails return to developer; both independent reviewers must pass before release. Retest changed revisions and dependent pages.
 4. Follow 03/06 for timeboxes, ACK retries and leases; hourly is maximum scheduled check here, not one-minute restart guarantee. Backups are role substitutions, not extra concurrent capacity. No completion deadline promise.
 5. Phase integration: 14 cross-page checks in 07 plus editorial benchmark criteria in 10. Owner explicitly authorizes public launch; no posts/spend before approval.
+
+## Proposed dual-platform coordination extension
+See [15-cross-platform-orchestration.md](15-cross-platform-orchestration.md) and [16-cross-platform-drill.md](16-cross-platform-drill.md). Role ownership becomes transferable between Claude and ChatGPT only after independent pre-production review, owner authorization and successful isolated failover drills. Until that activation, the existing single-writer/operations rules remain binding. No automatic production takeover on lease expiry; external write fencing or confirmed manual serialization is required.

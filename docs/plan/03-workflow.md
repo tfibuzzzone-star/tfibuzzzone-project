@@ -130,3 +130,6 @@ A page team is COMPLETE only when all nine hold:
 7. Int-19 confirms rollback readiness.
 8. The release is published within Coming Soon.
 9. Post-publish verification passes.
+
+## Proposed dual-platform coordination extension
+See [15-cross-platform-orchestration.md](15-cross-platform-orchestration.md) and [16-cross-platform-drill.md](16-cross-platform-drill.md). Role ownership becomes transferable between Claude and ChatGPT only after independent pre-production review, owner authorization and successful isolated failover drills. Until that activation, the existing single-writer/operations rules remain binding. No automatic production takeover on lease expiry; external write fencing or confirmed manual serialization is required.

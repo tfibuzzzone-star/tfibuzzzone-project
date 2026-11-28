@@ -67,3 +67,6 @@ There is no live 15-second heartbeat in this environment, and the plan does not 
 | Claude usage limit reached | Work pauses; the register and drafts keep all state | Resumes when the limit resets; the hourly check-in restarts the Orchestrator | Losing work |
 
 Every BLOCKED item appears in the final report with its evidence and what would unblock it.
+
+## Proposed dual-platform coordination extension
+See [15-cross-platform-orchestration.md](15-cross-platform-orchestration.md) and [16-cross-platform-drill.md](16-cross-platform-drill.md). Role ownership becomes transferable between Claude and ChatGPT only after independent pre-production review, owner authorization and successful isolated failover drills. Until that activation, the existing single-writer/operations rules remain binding. No automatic production takeover on lease expiry; external write fencing or confirmed manual serialization is required.

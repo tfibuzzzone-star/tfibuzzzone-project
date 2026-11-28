@@ -33,3 +33,6 @@ Round 5 original plan: 10/10 both reviewers; extension: author review only, inde
 
 ## Artwork / goal extension (review required)
 Pre-development extension: reconcile artwork scope and assess [12-artwork-and-media](12-artwork-and-media.md) before independent review. Track actual film poster and person portrait coverage separately; fallbacks never count as real assets. Root [GOAL.md](../../GOAL.md) is the strategic entry point.
+
+## Proposed dual-platform coordination extension
+See [15-cross-platform-orchestration.md](15-cross-platform-orchestration.md) and [16-cross-platform-drill.md](16-cross-platform-drill.md). Role ownership becomes transferable between Claude and ChatGPT only after independent pre-production review, owner authorization and successful isolated failover drills. Until that activation, the existing single-writer/operations rules remain binding. No automatic production takeover on lease expiry; external write fencing or confirmed manual serialization is required.

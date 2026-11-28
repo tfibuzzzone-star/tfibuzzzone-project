@@ -1,0 +1,30 @@
+{
+  "example_only": true,
+  "message_id": "example-unique-id",
+  "task_id": "B-04",
+  "from": {
+    "platform": "claude",
+    "role": "Dev-05",
+    "session": "example-session-A"
+  },
+  "to": {
+    "platform": "chatgpt",
+    "role": "QA-11"
+  },
+  "type": "DEV_COMPLETE",
+  "timestamp_utc": "2026-11-28T00:00:00Z",
+  "task_version": 1,
+  "lease_epoch": 1,
+  "correlation_id": "example-offer",
+  "goal_ref": "GOAL.md",
+  "criteria_ref": "docs/teams/05-box-office-intelligence.md#tasks",
+  "artifact": {
+    "commit": "EXAMPLE_NOT_REAL",
+    "draft_id": null,
+    "sha256": null
+  },
+  "summary": "Synthetic example only; no actual work claimed",
+  "evidence": [],
+  "next_action": "Read task and ACK; do not treat as executable",
+  "idempotency_key": "example-only"
+}
