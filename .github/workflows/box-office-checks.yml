@@ -1,0 +1,36 @@
+name: Box office candidate tests
+on:
+  pull_request:
+    paths:
+      - 'development/box-office/**'
+      - '.github/workflows/box-office-checks.yml'
+  push:
+    branches: [master, 'fix/b01-canonical-box-office-resolver']
+    paths:
+      - 'development/box-office/**'
+      - '.github/workflows/box-office-checks.yml'
+permissions:
+  contents: read
+jobs:
+  php-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: development/box-office/b01
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Report PHP runtime
+        run: php --version
+      - name: Check syntax
+        run: |
+          php -l box-office.php
+          php -l adapter.php
+          php -l test.php
+          php -l test-adapter.php
+      - name: Run resolver tests
+        run: php test.php
+      - name: Run adapter tests
+        run: php test-adapter.php
