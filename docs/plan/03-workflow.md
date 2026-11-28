@@ -81,7 +81,7 @@ A running agent cannot message the Orchestrator until it finishes. So each worke
 - **The Orchestrator grants one lock per page ID or component** (from `02-ownership-map.md`). It's recorded in the register with an expiry 60 minutes ahead.
 - **Renewal:** each new checkpoint file renews the lease (the Orchestrator records the renewal when it polls).
 - **Expiry:** an expired lease is treated as INTERRUPTED (`06-recovery-and-contingency.md`).
-- **Transfer:** a backup gets the lock only after the original agent is retired in the register.
+- **Transfer:** a backup gets the lock only after the original agent is retired in the register. For shared resources and external writes, retirement in GitHub alone is insufficient: apply the external-write restriction below.
 
 ## Orchestrator lease (prevents two Orchestrators)
 
@@ -90,7 +90,9 @@ A running agent cannot message the Orchestrator until it finishes. So each worke
   - **Under 75 minutes old** (longest 45-minute time box + 30 minutes): another Orchestrator is alive, so it writes nothing and exits.
   - **Older:** it writes a **new token**, pushes it, and resumes from the register.
 - **Fencing:** before every register write or release, an Orchestrator pulls the lease and checks the token is still its own. If not, it stops at once and writes nothing more. Git rejects a push based on a stale lease commit, which is a second guard.
-- **Standby:** Int-19's duties (release) and Orch-16's duties (dispatch) can each be done by the other if one is down. The register records who acted.
+- **Standby:** Int-19's duties (release) and Orch-16's duties (dispatch) can each be done by the other if one is down, subject to role independence and the external-write restriction. The register records who acted.
+
+**External-write restriction (applies to the original scope too):** A GitHub lease or CAS protects Git state, not WordPress requests. Lease expiry alone never authorizes another writer to touch a shared resource. Before each external mutation, record intent, target, expected old state, approved revision/hash, attempt ID and in-flight status in the release journal. Require an enforced external fencing/idempotency gateway, or a serialized handoff with positive confirmation that the old writer has stopped and every outstanding request is reconciled. If a response is lost, read back and compare the expected old/new state and available logs; a matching old state alone does not prove an in-flight request cannot later land. Freeze the resource if uncertainty remains. Never blindly retry, transfer shared writes or roll back while a prior request may still land. A backup may prepare an isolated new draft or changeset without touching the old attempt. Only the authorized release owner closes the journal after verified readback. These restrictions do not claim a gateway is implemented; until evidence exists, shared writes remain single-writer and automatic takeover is prohibited.
 
 ## Gates per task
 
