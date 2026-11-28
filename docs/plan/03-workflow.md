@@ -96,7 +96,7 @@ A running agent cannot message the Orchestrator until it finishes. So each worke
 
 | Gate | Who | What |
 |---|---|---|
-| A · Self-test | Owner developer | `python3 tools/token_audit.py` reports 0 issues for any changed template or mockup markup; acceptance criteria checked at 375 and 1440 px; evidence attached |
+| A · Self-test | Owner developer | (Wave 0 first checks that a test `data-token` attribute survives a save on staging; if WordPress strips it, roles move to class names `t-{role}` and the audit reads those.) `python3 tools/token_audit.py` reports 0 issues for any changed template or mockup markup; acceptance criteria checked at 375 and 1440 px; evidence attached |
 | B · QA | QA-11, QA-12, QA-13 (each where applicable) | Functional, token audit + a11y, regression + lab performance; any critical failure means QA FAILED |
 | C · Review | Rev-14 **and** Rev-15 | Each scores all 7 dimensions (weights below); 10/10 needs both at 10 |
 | Integration | Int-19 (or Orch-16 if the change is Int-19's own) | Shared components still work on every page that uses them; rollback copy exists |

@@ -17,6 +17,8 @@ The master prompt asks for 19 core agents and up to 10 backups. This environment
 | Final | 22–24 | 5 | Rev-14, Rev-15, Int-19, QA-13, Data-18 (final report evidence) |
 | **Floor** (any time) | | **5** | 1 developer, 1 QA, Rev-14, Rev-15, Int-19. Two reviewers are always required, because 10/10 needs both |
 
+**Support agents:** Archivist-30 (site export) and Scribe-31 (status reports) take a worker slot only when they run: before Wave 0 (now) or in a slot freed by a released developer, never displacing QA or a reviewer. During the sprint Scribe-31 runs for about 5 minutes each hour, in the slot of whichever developer was last released.
+
 **Which 4 developers run:** the Orchestrator picks the 4 teams with the highest-priority READY tasks, P0 first. **Priority inheritance:** a task is dispatched at the highest priority of any task that depends on it, directly or indirectly. The team files show this as "P1 → P0". A developer is released when its team has no READY task, and its slot goes to the next team.
 
 ## Scaling rules
