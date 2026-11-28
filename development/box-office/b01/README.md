@@ -1,0 +1,3 @@
+# B-01 resolver candidate
+
+Isolated author-side implementation; no WordPress writes or hooks. PHP syntax and 19 synthetic tests passed locally. Run `php -l box-office.php` and `php test.php`. Scope: cumulative all-language INR crore observations, exact independently cleared source URLs, primary source precedence, conflict preservation, Pending for no eligible record. Existing private records cannot be published by this library. Missing explicit schema timestamps, source identity, production clearance adapter, full regional/daily/opening metrics and actual cross-page rendering remain open. Non-author review and staging/rollback required; no live changes. DEV-001 remains incomplete. Discard isolated branch to roll back.
