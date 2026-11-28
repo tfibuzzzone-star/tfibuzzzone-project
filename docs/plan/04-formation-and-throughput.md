@@ -61,7 +61,7 @@ All times are estimates. Wave 0 measures the real ones and the Orchestrator re-f
 
 ## If staging can't be created (X-02 BLOCKED)
 
-About 17 tasks wait on H-02, which needs staging. If X-02 is BLOCKED (the staging feature is unavailable, or the owner declines), only the H-02-independent chains run (about 20 tasks). At hour 1 the Orchestrator asks the owner one question: may H-02 be released straight to production global styles, inside Coming Soon, protected by the X-03 snapshot? If yes, H-02 proceeds with the same gates and its rollback is the X-03 snapshot. If no, the forecast drops to those 20 tasks plus content-only work, and the final report says so.
+About 17 tasks wait on H-02, which needs staging. If X-02 is BLOCKED (the staging feature is unavailable, or the owner declines), only the H-02-independent chains run (about 20 tasks). X-03 depends on X-02; a blocked X-02 therefore leaves X-03 and H-02 blocked. Do not substitute a live-site write for staging or count an untested snapshot as a rollback baseline. Private offline prototypes, read-only evidence tasks and independent content-only chains may continue subject to their own gates. If an alternate environment becomes available, Int-19 must propose an explicit dependency revision and verified backup/restore path for independent review and owner authorization before H-02 is dispatched. Until then report the reduced forecast and keep the affected chain blocked.
 
 ## Critical path
 
