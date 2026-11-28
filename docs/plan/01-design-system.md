@@ -55,6 +55,7 @@ Contrast ratios below are calculated against WCAG 2.1.
 | `figure-xl` (the single headline number in a box-office summary card or a meter; never in tables) | 44 px | 32 px | Anton | 1.0 |
 | `figure` (tables, cards) | 16 px | 15 px | Inter 600 tabular | 1.4 |
 | `te-display` / `te-h2` / `te-body` | 56 / 32 / 18 px | 36 / 24 / 17 px | Noto Sans Telugu 800 / 600 / 400 | 1.3 / 1.4 / **1.7** |
+| `te-nav` (Telugu text in buttons, links, the language switch) | 16 px | 15 px | Noto Sans Telugu 600 | 1.2, inside a 44 px-tall target |
 
 Telugu display is never set uppercase; Telugu has no case. Any page showing Telugu loads Noto Sans Telugu.
 
@@ -72,7 +73,8 @@ Telugu display is never set uppercase; Telugu has no case. Any page showing Telu
 
 | Image | Ratio | Minimum source size | Crop / focal point |
 |---|---|---|---|
-| Frame Hero stage | 1.43 : 1 (IMAX) | 2400 × 1678 | Centre; key subject inside the middle 60% |
+| Frame Hero stage (Home, at 768 px and wider) | 1.43 : 1 (IMAX), the whole hero box | 2400 × 1678 | Centre; key subject inside the middle 60% |
+| Hero below 768 px, and the film dossier hero at every width | Content height (no fixed ratio); cleared art is cropped from the 1.43 : 1 master | same master | Centre |
 | Film poster | 2 : 3 | 600 × 900 | Top-centre (keep the title block) |
 | Trailer / still | 16 : 9 | 1280 × 720 | Centre |
 | Person photo | 4 : 5 | 480 × 600 | Face in the upper third |
@@ -80,7 +82,7 @@ Telugu display is never set uppercase; Telugu has no case. Any page showing Telu
 
 **No-art fallback** (artwork not cleared, or missing). This is never a grey placeholder or stock photo:
 - A token gradient: `radial-gradient(120% 90% at 70% 30%, #2A2210, #14141A 55%, #08090D)`.
-- The film or person name set in `h2` Anton, ivory.
+- The film or person name in Anton, ivory, sized by context: `display` in a hero, `poster-title` on a card. On person tiles and cast cards the gradient carries no text, because the name sits beside it.
 - The eyebrow line "Artwork pending clearance".
 
 The hero always uses this when no cleared art exists. Debug labels (such as an aspect-ratio readout) never appear on pages.
@@ -108,6 +110,12 @@ The hero always uses this when no cleared art exists. Debug labels (such as an a
 - **Empty filter:** "No films for this combination." A button resets the last filter.
 - **Pending figure:** a `pending` badge with "Pending verification · awaiting official figure", the last-checked time, and a link to "How we report".
 - **Meter below threshold:** "Critic score appears at 5 verified reviews ({n} so far)." Or: "Audience score appears at 100 ratings." Never a 0.
+
+## Shared page frame
+
+- **Every page** uses the same header (wordmark, 6-item nav, search, language switch) and the same footer. On mobile the header is the wordmark plus the language, search and menu buttons, with 16 px side padding and 4 px gaps, so it fits at 320 px.
+- **The breaking ticker appears on Home only.**
+- **Every figure, on every page and width,** shows the full source badge ("✓ Verified · {source}" or "Pending · …") and the last-verified line. The badge and the line together form one link, at least 44 px tall.
 
 ## Navigation (canonical labels)
 
@@ -158,4 +166,4 @@ It outputs a pass/fail table that is attached to the task as evidence.
 
 ## Mockups
 
-`design/*.dc.html` use these tokens exactly and are the colour and layout reference. Mobile mockups are 375 px wide.
+`design/*.dc.html` (Home desktop, Home mobile, film dossier desktop, film dossier mobile) use these tokens and are the colour and layout reference. Mobile mockups are 375 px wide. Before any review, `python3 tools/token_audit.py design/*.dc.html` must report 0 issues. That static check covers roles, sizes, spacing, colours, radius and 44 px targets. In-sentence links are marked `data-inline` (WCAG 2.5.8 exemption).
