@@ -32,3 +32,6 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | A-06 | Mobile readability pass (320/375 px) | P1 | A-01 | No overflow; body 16 px / 1.6; tap targets ≥ 44 px |
 
 Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+
+## Expanded acceptance (pre-development review required)
+Apply [global newsroom/editorial design](../plan/10-newsroom-editorial-design.md) to A-01–A-06: benchmark evidence, visual rhythm, article format mockups, accessible responsive poster/still/graphic components, rights, social previews and measured performance. Dev-03 owns templates only, Dev-02 owns copy, Dev-01 owns tokens. No new work before 08/11 go/no-go.

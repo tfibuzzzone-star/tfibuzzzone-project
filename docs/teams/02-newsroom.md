@@ -32,3 +32,6 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | N-06 | Private editorial calendar page for scheduling | P3 | N-03 | Private; lists scheduled and pending-approval posts |
 
 Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+
+## Expanded acceptance (pre-development review required)
+Apply [global newsroom/editorial design](../plan/10-newsroom-editorial-design.md) to N-01–N-06, especially ten-publication benchmarking, visual-first content briefs, three private sample stories, clearance, attribution and human approval. Dev-02 owns post bodies and hub; Dev-03 owns article templates, Dev-01 global tokens. No new work before 08/11 go/no-go.
