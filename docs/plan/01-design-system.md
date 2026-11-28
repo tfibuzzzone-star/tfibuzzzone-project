@@ -1,0 +1,142 @@
+# 01 · Design system (tokens every page must use)
+
+**Owner:** Dev-01 (Homepage team), because the master prompt gives navigation and visual hierarchy to the Homepage team. Dev-01 is the **only** agent that edits global styles, the theme's font settings, and the shared header, footer and navigation.
+**Integration check:** Agent 19, never Dev-01 itself.
+Page developers use the tokens and may not override them in page CSS.
+
+## Colour tokens
+
+Contrast ratios below are calculated against WCAG 2.1.
+
+| Token | Hex | Use | Contrast |
+|---|---|---|---|
+| `obsidian` | #08090D | Page background | n/a |
+| `surface` | #14141A | Cards, panels | n/a |
+| `surface-2` | #1C1C24 | Hover, skeletons | n/a |
+| `ivory` | #F5F5F0 | Primary text | 18.2:1 on obsidian |
+| `silver` | #B8BBC4 | Secondary text, captions, metadata | 10.4:1 on obsidian, 9.6:1 on surface |
+| `muted` | #8A8D96 | Disabled text, placeholders only | 6.0:1 |
+| `gold` | #D4AF37 | Primary accent, active nav, primary button, key figure | 9.5:1; Obsidian text on gold 9.5:1 |
+| `gold-hover` | #E5C35A | Hover on gold elements | n/a |
+| `crimson` | #FF304F | Live, breaking, "Now in theatres" badges | 5.5:1 as text on obsidian |
+| `line` | #26262E | Decorative card borders and dividers only | n/a |
+| `line-strong` | #5A5D66 | Input borders and any border that is the only visual cue | 3.0:1 |
+| `verified` | #2FBF71 on #0F2E1E | "Verified" badge | 6.2:1 |
+| `pending` | #E8A33D on #3A2A12 | "Pending" badge | 6.4:1 |
+
+**Rules:**
+- **Text on crimson is obsidian, never white.** White on crimson is 3.6:1, which fails AA.
+- Crimson is never used for body text.
+- No colour outside this table may appear on an accepted page.
+
+## Typography
+
+**Fonts:**
+- **Latin:** Anton (display headings, uppercase) and Inter (everything else).
+- **Telugu:** Noto Sans Telugu (weights 400, 600 and 800) for all Telugu text, display and body, with `lang="te"` set on the element.
+- **Numbers:** Inter with `font-variant-numeric: tabular-nums` for all figures in tables and cards. Anton is used for big hero figures only (not for tables, because Anton lacks tabular figures).
+
+| Token | Desktop 1440 | Mobile 375 | Font | Line height |
+|---|---|---|---|---|
+| `display` (hero title only) | 96 px | 52 px | Anton, uppercase | 0.95 |
+| `h1` page title | 64 px | 40 px | Anton, uppercase | 1.0 |
+| `h2` section heading | 40 px | 28 px | Anton, uppercase | 1.1 |
+| `h3` card / sub heading | 22 px | 18 px | Inter 600 | 1.3 |
+| `lead` (intro paragraph under a hero title) | 22 px | 18 px | Inter 400 | 1.5 |
+| `wordmark` (TFIBUZZZONE logo text) | 28 px | 24 px | Anton, uppercase | 1.0 |
+| `nav` (navigation links, footer links) | 16 px | 15 px | Inter 500 | 1.2, inside a 44 px-tall target |
+| `eyebrow` ("03 / TRADE DESK") | 12 px, 3 px tracking | 11 px | Inter 700 | 1.2 |
+| `body` | 17 px | 16 px | Inter 400 | 1.6 |
+| `small` | 14 px | 13 px | Inter 400 | 1.5 |
+| `figure-xl` (hero box-office number) | 44 px | 32 px | Anton | 1.0 |
+| `figure` (tables, cards) | 16 px | 15 px | Inter 600 tabular | 1.4 |
+| `te-display` / `te-h2` / `te-body` | 56 / 32 / 18 px | 36 / 24 / 17 px | Noto Sans Telugu 800 / 600 / 400 | 1.3 / 1.4 / **1.7** |
+
+Telugu display is never set uppercase; Telugu has no case.
+
+## Spacing, shape, layout
+
+- **Spacing:** 8 px grid: 4, 8, 16, 24, 32, 48, 64, 96.
+- **Section padding:** 56 px desktop, 32 px mobile.
+- **Radius:** cards and panels 16 px; buttons, chips and badges are pills (999 px); images 12 px.
+- **Content width:** max 1280 px with 32 px side padding (20 px on mobile).
+- **Breakpoints tested:** 320, 375, 768, 1024, 1440 px, plus reflow at 400% zoom with no horizontal scroll.
+- **Touch targets:** at least 44 × 44 px everywhere, including nav chips and pagination.
+- **Buttons:** 48 px tall on desktop, 44 px on mobile. Primary is obsidian text on gold. Secondary is ivory text with a 1 px line-strong border.
+
+## Image standards
+
+| Image | Ratio | Minimum source size | Crop / focal point |
+|---|---|---|---|
+| Frame Hero stage | 1.43 : 1 (IMAX) | 2400 × 1678 | Centre; key subject inside the middle 60% |
+| Film poster | 2 : 3 | 600 × 900 | Top-centre (keep the title block) |
+| Trailer / still | 16 : 9 | 1280 × 720 | Centre |
+| Person photo | 4 : 5 | 480 × 600 | Face in the upper third |
+| News card | 16 : 9 | 960 × 540 | Centre |
+
+**No-art fallback** (artwork not cleared, or missing). This is never a grey placeholder or stock photo:
+- A token gradient: `radial-gradient(120% 90% at 70% 30%, #2A2210, #14141A 55%, #08090D)`.
+- The film or person name set in `h2` Anton, ivory.
+- The eyebrow line "Artwork pending clearance".
+
+The hero always uses this when no cleared art exists. Debug labels (such as an aspect-ratio readout) never appear on pages.
+
+## Loading, empty and pending states
+
+- **Loading:** skeleton blocks in `surface-2`, shaped like the final content.
+  - The shimmer runs left to right over 1.2 s.
+  - It is turned off under `prefers-reduced-motion`.
+  - It shows after 300 ms, never instantly.
+- **Empty search:** "No films match "{query}"." Two suggestion links: clear filters, browse by year.
+- **Empty filter:** "No films for this combination." A button resets the last filter.
+- **Pending figure:** a `pending` badge with "Pending verification · awaiting official figure", the last-checked time, and a link to "How we report".
+- **Meter below threshold:** "Critic score appears at 5 verified reviews ({n} so far)." Or: "Audience score appears at 100 ratings." Never a 0.
+
+## Navigation (canonical labels)
+
+| Order | English | Telugu | Destination |
+|---|---|---|---|
+| 1 | Movies | సినిమాలు | Movies 135 |
+| 2 | People | నటీనటులు | People 136 |
+| 3 | Box Office | బాక్సాఫీస్ | Box Office 11 |
+| 4 | Reviews | రివ్యూలు | Reviews 13 |
+| 5 | News | వార్తలు | Newsroom 15 |
+| 6 | Arcade | ఆర్కేడ్ | Games 160 |
+
+- **Footer:** About, Editorial Standards, Corrections, Privacy, Cookies, Terms, Copyright, Disclosure, Contact.
+- **Mobile:** a 44 px menu button opens a full-screen menu with all 6 items plus Search.
+
+The Telugu labels are proposals for the owner to confirm. Editorial approval is needed before they go live.
+
+## Accessibility (testable)
+
+- **Skip link:** "Skip to content" is the first focusable element.
+- **Focus:** a 2 px gold outline with 2 px offset on every interactive element.
+- **Keyboard:** every control works by keyboard in a logical order. QA-12 runs a tab-through script.
+- **Ticker:** has a visible Pause/Play button and stops on hover or focus (WCAG 2.2.2).
+- **Alt text:** posters use "{Film} ({year}) poster"; person photos use "{Name}"; decorative images use `alt=""`.
+- **Automated:** axe-core reports zero serious or critical issues at 375 and 1440 px.
+- **Lab performance:** Lighthouse mobile, on a staging/preview URL.
+  - LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, Performance score ≥ 90.
+  - These are labelled "lab results". Real-user Core Web Vitals don't exist while Coming Soon is on.
+
+## Token audit (QA-12)
+
+A script in a real browser at each tested width reads the computed style of every text element, button, card and image.
+
+**It fails the page on:**
+- a font family outside Anton, Inter or Noto Sans Telugu
+- a colour outside the token table
+- a font size not in the scale for that width
+- a radius not in {12, 16, 999}
+- horizontal overflow
+- a target under 44 px
+- contrast under 4.5:1 (3:1 for text 24 px and up)
+- overlapping elements
+- an image ratio off its standard
+
+It outputs a pass/fail table that is attached to the task as evidence.
+
+## Mockups
+
+`design/*.dc.html` use these tokens exactly and are the colour and layout reference. Mobile mockups are 375 px wide.

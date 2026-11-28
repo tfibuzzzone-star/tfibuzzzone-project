@@ -2,7 +2,7 @@
 
 28 Nov 2026 · Live, editable version: https://claude.ai/artifact/TGkDYFWn1T2BYGGP57aBcj (diagrams are in the live doc)
 
-TFIBuzzZone becomes the most trusted English-language home for Telugu cinema: a sourced film database, honest box-office reporting and critic coverage, with a newsroom and games around it. The engine is already built; this project takes it from coming-soon to launch, then to scale.
+TFIBuzzZone becomes the most trusted Telugu-first global home for cinema (Telugu cinema as the primary subject, English as the launch UI language, Telugu pages and labels in Telugu script; see `plan/00-goal-card.md`): a sourced film database, honest box-office reporting and critic coverage, with a newsroom and games around it. The engine is already built; this project takes it from coming-soon to launch, then to scale.
 
 ## Where the site stands today
 
@@ -44,11 +44,11 @@ The moat is **trust**: the editorial standards page, source register and "never 
 | Pan-India & global viewers | Discovered Telugu via RRR, Pushpa, Kalki | "What to watch next", explainers | Filmographies, curated lists |
 | Trade & press | Journalists, analysts, researchers | Sourced numbers they can cite | Source register, data exports |
 
-Primary at launch: NRI diaspora and global viewers. Core fans follow through games and fast news.
+Primary at launch: NRI diaspora and global viewers, served Telugu-first content in English with Telugu-language pages. Core fans follow through games, fast news and the Telugu page.
 
 ## Information architecture
 
-Home → six sections: **Film Universe** (Movies, People, Search, Compare, Upcoming) · **Trade Desk** (Telugu Box Office, This Week, Trade Explorer, AOT and Varanasi hubs) · **Reviews** (meters, reviews, critic directory) · **Newsroom** (Telugu, Bollywood, Hollywood, OTT, Analysis) · **Cinema Arcade** (trivia, daily quiz, FRAMEBREAK) · **Trust & About** (About, Editorial Standards, legal pages, Contact; in the footer).
+Main navigation (canonical labels, `plan/01-design-system.md`): **Movies** (directory, Search, Compare, Upcoming) · **People** · **Box Office** (Telugu Box Office, This Week, Trade Explorer, film hubs) · **Reviews** · **News** (Telugu, Bollywood, Hollywood, OTT, Analysis) · **Arcade** (Games, FRAMEBREAK). Footer: About, Editorial Standards, Corrections, legal pages, Contact. Page ownership: `plan/02-ownership-map.md`.
 
 ## Product pillars and features
 
@@ -56,7 +56,7 @@ Home → six sections: **Film Universe** (Movies, People, Search, Compare, Upcom
 | --- | --- | --- | --- |
 | **Film Universe** | Movies, People, Search, Compare, Upcoming, Cinema Dossier template | Dedupe records, enrich empty profiles, server-side actor/director filters and paging | Watch-where (OTT by country), curated lists |
 | **Trade Desk** | Box Office hub, This Week, Trade Explorer V2, per-film collections shortcode | First verified records; honest Pending states site-wide | Licensed data feed, overseas-by-country, weekend charts |
-| **Critics Meter** | Critic Coverage registry, Linked Critic Reviews, RSS discovery | Link-only critic sources; reader rating with consent + moderation | Critic profiles, consensus line per film |
+| **Critics Meter** | Critic Coverage registry, Linked Critic Reviews, RSS discovery | Link-only critic sources (so the Critic Meter stays Pending until numeric scores are cleared); reader rating with consent + moderation | Critic profiles, consensus line per film |
 | **Newsroom** | 13 posts, social drafts, AOT package | Editorial calendar, 2 originals/day, social accounts connected | Newsletter, explainers, interviews |
 | **Cinema Arcade** | Trivia, emoji puzzles, daily quiz, FRAMEBREAK | Shareable result cards | Leaderboards, festival events |
 | **Trust layer** | Editorial Standards, source register, corrections | Legal pages live, consent banner, public corrections log | Quarterly transparency report |
@@ -84,6 +84,8 @@ Home → six sections: **Film Universe** (Movies, People, Search, Compare, Upcom
 
 ## Design direction
 
+Full, binding token set: `plan/01-design-system.md` (this table is a summary).
+
 | Token | Value | Use |
 | --- | --- | --- |
 | Obsidian | #08090D | Page background |
@@ -93,9 +95,10 @@ Home → six sections: **Film Universe** (Movies, People, Search, Compare, Upcom
 | Verified Green | #2FBF71 | "Sourced" badges |
 | Pending Amber | #E8A33D | "Pending verification" badges |
 | Display font | Anton (uppercase) | Titles, wordmark, big numbers |
-| Body font | Inter | Text and tables |
+| Body font | Inter | Text and tables (tabular figures) |
+| Telugu font | Noto Sans Telugu | All Telugu text, `lang="te"`, line height 1.7 |
 
-Signature components: Frame Hero (1.43:1), Source Badge, Meter Pair (critics vs readers, never merged), Trade Table. Accessibility: WCAG AA, 44 px targets, reduced motion, tested at 375 and 1440 px.
+Signature components: Frame Hero (1.43:1), Source Badge, Meter Pair (critics vs readers, never merged), Trade Table. Accessibility: WCAG AA, 44 px targets, reduced motion, tested at 320, 375, 768, 1024 and 1440 px.
 
 ## Launch gates
 
@@ -110,7 +113,7 @@ Signature components: Frame Hero (1.43:1), Source Badge, Meter Pair (critics vs 
 | P1-01/02 | Filters, search, paging | Server-side terms, backend pagination | Dev |
 | P1-03 | Clean catalog | Non-destructive dedupe, enriched profiles | Data editor |
 | P1-04 | Cleared artwork | Clearance per file or removed | Editor |
-| P1-05 | Mobile UX | 375/1440 acceptance, CWV green | Design + QA |
+| P1-05 | Mobile UX | 320–1440 px acceptance; Lighthouse lab LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms | Design + QA |
 | P1-06 | Social & newsroom | Accounts connected, previews verified | Social lead |
 
 ## Roadmap (proposed dates)
@@ -154,4 +157,4 @@ Growth loops: search on 3,100 film/people pages with schema · release-week hubs
 | Fan-war comments and spam | Moderation, Akismet, no open comments on numbers |
 | Thin team | Automate imports; keep editorial approval human |
 
-See `agent-operating-model.md` for the 24-hour multi-agent sprint.
+The 24-hour multi-agent sprint plan is in `plan/` (00–07) and `teams/` (00–10).
