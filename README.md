@@ -1,5 +1,7 @@
 # TFIBuzzZone project
 
+**Start here: [GOAL.md — Ultimate project goal and success criteria](GOAL.md).** Every agent must read and acknowledge it alongside the original goal card.
+
 Planning and design repository for [tfibuzzzone.com](https://tfibuzzzone.com), a Telugu-first global cinema platform (WordPress.com, site ID 258869191). Coming Soon stays ON until the owner approves launch.
 
 ## The 24-hour sprint plan (read in this order)
@@ -32,3 +34,6 @@ WordPress plugin and theme code live on the WordPress.com site, not here.
 
 ## Expanded master project (28 Nov 2026 — review required)
 Read [execution charter](docs/plan/08-master-execution-charter.md), [data/source runbook](docs/plan/09-data-source-runbook.md), [global newsroom and article design](docs/plan/10-newsroom-editorial-design.md), [operations and acceptance](docs/plan/11-operations-acceptance.md), and [ChatGPT desk review](docs/reviews/chatgpt-predevelopment-review.md). These supplement the original Round 5 plan; fresh independent review and owner approval required before new development. See [operations charter issue #1](https://github.com/tfibuzzzone-star/tfibuzzzone-project/issues/1). No changes to production or Coming Soon.
+
+## Visual content requirements
+[Movie posters, cast & crew portraits and media operations](docs/plan/12-artwork-and-media.md) — rights clearance, image standards, ownership, acquisition, testing and coverage metrics.

@@ -41,3 +41,6 @@ A-01 Dev-03 owns article template, visual components and 3 sample formats; A-02 
 
 ## Acceptance (all required before 10/10)
 Ten-publication benchmark matrix with evidence or explicit blocked rows; design decisions and independent reviewer sign-off. Three private article samples plus hub mockups at 375/1440 with screenshot review (before/after); test 320/375/768/1024/1440 and no overflow, keyboard, >=44px targets where applicable, axe zero serious/critical, contrast AA, Lighthouse mobile >=90/LCP <=2.5s/CLS <=0.1/TBT <=200ms in lab. No uncleared artwork or misleading thumbnail; 100% captions/rights where applicable; correct byline/dates/source labels, no duplicate cards/controls, no broken links, accurate share previews on 10 posts. Visual/text rhythm reviewed by both reviewers; any exception documented. Post-launch measure engaged time, completion scroll, return readers, organic CTR and shares; set baseline first, test variants with consented aggregate analytics, no invented lift. No actual Gen Z preference claim before audience testing.
+
+## Artwork / goal extension (review required)
+All article poster/still/cast portrait usage and social crops must follow [12-artwork-and-media](12-artwork-and-media.md); reuse canonical cleared movie/person assets where editorially appropriate, with credits and relevant imagery.

@@ -34,3 +34,6 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | C-08 | Biography sourcing check | P2 | C-03 | Every biography sentence traceable to a source |
 
 Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+
+## Artwork / goal extension (review required)
+C-01/C-05/C-06 must incorporate genuine rights-cleared star cast and crew portraits, canonical person ID, source/credit and responsive 4:5 crops per [12-artwork-and-media](../plan/12-artwork-and-media.md). Dev-08 owns person asset references; film credits consume them.

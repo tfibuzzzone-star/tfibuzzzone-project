@@ -33,3 +33,6 @@ First-party consented verified-email ratings only under current register; one el
 
 ## Automation and monitoring
 Hourly Source Sync and scheduled jobs: record trigger, source, discovered count, validation, changed IDs, cache action, frontend before/after and log status (all eight from 05). Distinguish SUCCESS_CHANGED, SUCCESS_NO_CHANGE, BLOCKED_SOURCE, FAILED, QA_PARTIAL; successful poll is not successful import. Report last actual numeric change and source cutoff separately from last check. Preserve last verified record if stale and label freshness; never replace with fabricated zero. Retry only safe idempotent work, backoff and escalate after 3 hourly retries. Five-minute refresh requires a separately proven site scheduler/feed; not promised by ChatGPT. Reporting page 627 on 28 Nov showed 30 seen/0 staged and no numerical writes, no cleared feed; not evidence of automated collections.
+
+## Artwork / goal extension (review required)
+Film and person asset metadata, per-file licence proof, canonical media references and coverage audit must follow [12-artwork-and-media](12-artwork-and-media.md). Fact-source clearance is not image clearance.

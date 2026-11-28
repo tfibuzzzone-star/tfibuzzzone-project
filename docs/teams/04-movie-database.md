@@ -39,3 +39,6 @@ Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3
 | M-13 | Replace hardcoded figures found by B-02 in film bodies with the shared component (change-set) | P0 | B-02,B-04 | 0 hardcoded figures in film bodies; change-set verified by Data-18 |
 
 Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
+
+## Artwork / goal extension (review required)
+M-01/M-03/M-10/M-12 must incorporate canonical movie poster/backdrop inventory, rights clearance, responsive media, coverage and approved fallback per [12-artwork-and-media](../plan/12-artwork-and-media.md). Dev-04 owns film asset references; Dev-08 owns people portraits.

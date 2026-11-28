@@ -30,3 +30,6 @@ Original 82 task weighted readiness = completed weight / total weight ×100 (P0=
 
 ## Current baseline 28 Nov 2026
 Round 5 original plan: 10/10 both reviewers; extension: author review only, independent sign-off pending. At inspected master head 07b6c0f5 no register/tasks.json or execution reports; overall implementation percentage NOT VERIFIED. Blueprint reports 1,686 movies / 1,415 people / 13 posts / 13 custom plugins, not independently reconciled. WordPress page 627 shows blocked numeric ingestion, 30 seen/0 staged, no cleared feed, no browser check. Page 939 restricts third-party scores and box office trackers; only permitted data can be ingested. No actual deployment, source licensing or social publication performed by this documentation update.
+
+## Artwork / goal extension (review required)
+Pre-development extension: reconcile artwork scope and assess [12-artwork-and-media](12-artwork-and-media.md) before independent review. Track actual film poster and person portrait coverage separately; fallbacks never count as real assets. Root [GOAL.md](../../GOAL.md) is the strategic entry point.
