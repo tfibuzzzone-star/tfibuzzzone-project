@@ -37,7 +37,7 @@ function tfbz_dev08_portrait($id, $asset = null) {
     $url = is_array($asset) ? tfbz_dev08_source($asset['url'] ?? '') : '';
     if ($url && ($asset['status'] ?? '') === 'cleared' && (string)($asset['person_id'] ?? '') === (string)$id
         && is_string($asset['credit'] ?? null) && trim($asset['credit']) !== '' && tfbz_dev08_source($asset['permission_source'] ?? '')) {
-        return '<div class="d08-portrait"><img loading="lazy" decoding="async" width="480" height="600" src="'.esc_url($url).'" alt="'.esc_attr(get_the_title($id)).'"></div><p class="d08-muted">'.esc_html($asset['credit']).'</p>';
+        return '<div class="d08-portrait" style="padding:0"><img loading="lazy" decoding="async" width="480" height="600" src="'.esc_url($url).'" alt="'.esc_attr(get_the_title($id)).'"></div><p class="d08-muted">'.esc_html($asset['credit']).'</p>';
     }
     return '<div class="d08-portrait"><span>Artwork pending clearance</span></div>';
 }
@@ -46,12 +46,16 @@ function tfbz_dev08_directory($asset_resolver = null) {
     $role = isset($_GET['d08_role']) && is_string($_GET['d08_role']) ? sanitize_text_field(wp_unslash($_GET['d08_role'])) : '';
     $page = isset($_GET['d08_page']) && is_scalar($_GET['d08_page']) ? max(1, min(10000, absint($_GET['d08_page']))) : 1;
     $args = ['post_type'=>'tfbz_person','post_status'=>'publish','posts_per_page'=>24,'paged'=>$page,'orderby'=>['title'=>'ASC','ID'=>'ASC'],'s'=>$name,'search_columns'=>['post_title'],'ignore_sticky_posts'=>true];
+    $name = wp_html_excerpt($name, 120, '');
+    $role = wp_html_excerpt($role, 80, '');
+    $args['s'] = $name;
     if ($role !== '') {
         // Exact profession or token boundary, including multi-profession records.
         $escaped = preg_quote($role, '~');
         $args['meta_query'] = [['key'=>'tfbz_profession','value'=>'(^|[,;/|])[[:space:]]*'.$escaped.'[[:space:]]*($|[,;/|])','compare'=>'REGEXP']];
     }
     $q = new WP_Query($args);
+    if ($page > 1 && !$q->max_num_pages) { $page=1; $args['paged']=1; $q=new WP_Query($args); }
     if ($q->max_num_pages && $page > $q->max_num_pages) {
         $page = (int)$q->max_num_pages; $args['paged']=$page; $q=new WP_Query($args);
     }
@@ -95,7 +99,7 @@ function tfbz_dev08_profile($id, $asset = null) {
     $source=tfbz_dev08_source(get_post_meta($id,'tfbz_bio_source_url',true));
     ob_start(); echo tfbz_dev08_styles(); ?>
     <article class="tfbz-d08"><nav aria-label="Breadcrumb"><a href="<?php echo esc_url(get_permalink(136)); ?>">People</a> / <?php echo esc_html(get_the_title($id)); ?></nav>
-    <div class="d08-hero"><?php echo tfbz_dev08_portrait($id,$asset); ?><div>
+    <div class="d08-hero"><div><?php echo tfbz_dev08_portrait($id,$asset); ?></div><div>
     <p class="d08-eyebrow" data-token="eyebrow">TFIBUZZZONE / PEOPLE PROFILE</p><h1 data-token="h1"><?php echo esc_html(get_the_title($id)); ?></h1><p><?php echo esc_html(get_post_meta($id,'tfbz_profession',true) ?: 'Profession pending'); ?></p>
     <p class="d08-muted"><?php echo esc_html(count($films)); ?> linked catalog film<?php echo count($films)===1?'':'s'; ?> · Coverage may be incomplete</p></div></div>
     <nav class="d08-nav" aria-label="Profile sections"><?php foreach (['bio'=>'Biography','career'=>'Career &amp; filmography','upcoming'=>'Upcoming','recognition'=>'Awards &amp; news'] as $key=>$label) echo '<a class="d08-link" href="#d08-'.esc_attr($key).'">'.$label.'</a>'; ?></nav>
