@@ -52,10 +52,14 @@ All times are estimates. Wave 0 measures the real ones and the Orchestrator re-f
 - **Expected completed by hour 18:** about **45–55 of the 82 tasks**. Hours 18–22 add fixes from Phase 9.
 
 **Expected outcome against the register** (82 tasks: P0 15, P1 36, P2 25, P3 6):
-- All 15 P0 tasks completed or honestly BLOCKED.
+- All 20 effective-P0 tasks (15 P0 plus 5 inherited: H-01, H-02, X-02, X-03, E-03) completed or honestly BLOCKED.
 - Most of the 36 P1 tasks completed. Any left are reported as PARTIALLY COMPLETE with their status.
 - P2 only as capacity allows; P3 deferred.
 - If the owner wants more done in 24 hours, the lever is QA capacity (a third QA slot instead of a fourth developer), which the Orchestrator applies automatically when more than 4 tasks wait for QA.
+
+## If staging can't be created (X-02 BLOCKED)
+
+About 17 tasks wait on H-02, which needs staging. If X-02 is BLOCKED (the staging feature is unavailable, or the owner declines), only the H-02-independent chains run (about 20 tasks). At hour 1 the Orchestrator asks the owner one question: may H-02 be released straight to production global styles, inside Coming Soon, protected by the X-03 snapshot? If yes, H-02 proceeds with the same gates and its rollback is the X-03 snapshot. If no, the forecast drops to those 20 tasks plus content-only work, and the final report says so.
 
 ## Critical path
 

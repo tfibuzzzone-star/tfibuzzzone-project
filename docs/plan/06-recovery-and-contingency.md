@@ -62,7 +62,7 @@ There is no live 15-second heartbeat in this environment, and the plan does not 
 | A write needs owner approval and the owner is away | The change waits in its draft; the agent takes its next task | Approved changes are released in a batch later | Bypassing approval |
 | A source is down or not cleared (Wikidata, producer page, RSS) | The next approved source in the Source Register | The field shows Pending with the reason; the rest of the task is finished | Inventing or estimating |
 | Browser offline (desktop app closed) | QA runs server-HTML checks and the token audit on the staging/preview HTML | QA PARTIAL; the visual check is re-queued for when the browser returns; no 10/10 without screenshots | Scoring visuals without screenshots |
-| Staging site unavailable | Template and style work waits; page-content tasks continue in drafts | WAITING-EXTERNAL | Editing live templates directly |
+| Staging site unavailable | Template and style work waits; page-content tasks continue in drafts | Ask the owner (once, at hour 1) whether H-02 may release to production under Coming Soon with the X-03 snapshot (`04`); otherwise WAITING-EXTERNAL | Editing live templates without the owner's yes |
 | Agent loops or can't solve it | Time box → the Orchestrator splits the task or reassigns it with notes | After 3 rejected review loops: BLOCKED with evidence, move on | Retesting with no change |
 | Claude usage limit reached | Work pauses; the register and drafts keep all state | Resumes when the limit resets; the hourly check-in restarts the Orchestrator | Losing work |
 

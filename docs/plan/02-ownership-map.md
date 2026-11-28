@@ -72,6 +72,9 @@ Components are placed on other teams' pages by those teams (for example, Dev-04 
 | Rev-15 | Independent functional and data reviewer | Scores all 7 rubric dimensions, lead on function, data, performance, integration |
 | Orch-16 | Chief Orchestrator | Register, locks, dispatch, evidence completeness, final report |
 | Rel-17 | Reliability, recovery, backup | Failure detection, restarts, backup handoff, lock leases |
+| Auditor-A1…A5 (Wave 0 only) | Read-only auditors | Author only evidence-only tasks (H-01 baseline, audit reports); never write to the site |
+| Archivist-30 | Site content export (read-only) | Writes only `site/` in the repository |
+| Scribe-31 | Status reporting | Writes only `reports/` and `docs/decisions/` |
 | Data-18 | Verified data and source integrity | Checks every record change against the Source Register; never authors records |
 | Int-19 | Integration, deployment and release | Shared-component integration checks, release execution, rollback readiness, post-publish verification |
 

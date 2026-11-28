@@ -56,11 +56,11 @@ The score is a structured internal evaluation against this plan, not a global ra
 
 | Field | Example |
 |---|---|
-| Task ID | H-04 |
+| Task ID | H-05 |
 | Team / owner | Team 01 · Dev-01 |
-| Priority · dependencies | P1 · after H-02, needs D-03 (box-office records) |
-| Page / component IDs (scope) | page 7, block "movie-tiles" |
-| Requirements | Tiles read the shared collections records |
+| Priority · dependencies | P0 · after B-04 (box-office component) and E-03 (movie card) |
+| Page / component IDs (scope) | page 7, trending row |
+| Requirements | Trending row of Dev-07 movie cards; figures from the shared box-office component |
 | Acceptance criteria | Tile figure = film page figure = hub figure, or Pending with reason; 375/1440 no overflow; contrast AA |
 | Time box | 30 min (hard stop at 45 min) |
 | Draft reference | private draft page ID / staging URL |

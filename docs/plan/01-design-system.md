@@ -47,6 +47,7 @@ Contrast ratios below are calculated against WCAG 2.1.
 | `lead` (intro paragraph under a hero title) | 22 px | 18 px | Inter 400 | 1.5 |
 | `wordmark` (TFIBUZZZONE logo text) | 28 px | 24 px | Anton, uppercase | 1.0 |
 | `nav` (navigation links, footer links, standalone links, buttons) | 16 px | 15 px | Inter 500–700 | 1.2, inside a 44 px-tall target |
+| `table-head` (table header cells) | 14 px | 13 px | Inter 600 | 1.2 |
 | `badge` (status pills: Verified, Pending, Now in theatres, Upcoming, Breaking) | 12 px | 11 px | Inter 700 | 1.2 |
 | `poster-title` (film name on a no-art poster) | 22 px | 18 px | Anton, uppercase | 1.1 |
 | `eyebrow` ("03 / TRADE DESK") | 12 px, 3 px tracking | 11 px | Inter 700 | 1.2 |
@@ -64,7 +65,7 @@ Telugu display is never set uppercase; Telugu has no case. Any page showing Telu
 - **Spacing scale (4 px base):** 4, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 96. Every padding, margin and gap uses one of these.
 - **Section padding:** 56 px top on desktop, 32 px on mobile; side padding 32 px desktop, 20 px mobile.
 - **Radius:** cards and panels 16 px; buttons, chips and badges are pills (999 px); images 12 px.
-- **Content width:** max 1280 px with 32 px side padding (20 px on mobile).
+- **Content width:** max 1280 px with 32 px side padding (20 px on mobile; the mobile header alone uses 16 px so it fits at 320 px).
 - **Breakpoints tested:** 320, 375, 768, 1024, 1440 px, plus reflow at 400% zoom with no horizontal scroll.
 - **Touch targets:** at least 44 × 44 px for every button, input, chip, menu item, standalone link and pagination control. Links inside a sentence or a breadcrumb trail are exempt (WCAG 2.5.8 inline exception); breadcrumbs sit in a `<nav aria-label="Breadcrumb">`.
 - **Buttons:** 48 px tall on desktop, 44 px on mobile. Primary is obsidian text on gold. Secondary is ivory text with a 1 px line-strong border.
@@ -113,6 +114,7 @@ The hero always uses this when no cleared art exists. Debug labels (such as an a
 
 ## Shared page frame
 
+- **Mobile pages show the same sections and fields as desktop**, stacked or scrolled sideways, never dropped.
 - **Every page** uses the same header (wordmark, 6-item nav, search, language switch) and the same footer. On mobile the header is the wordmark plus the language, search and menu buttons, with 16 px side padding and 4 px gaps, so it fits at 320 px.
 - **The breaking ticker appears on Home only.**
 - **Every figure, on every page and width,** shows the full source badge ("✓ Verified · {source}" or "Pending · …") and the last-verified line. The badge and the line together form one link, at least 44 px tall.
@@ -148,7 +150,7 @@ The Telugu labels are proposals for the owner to confirm. Editorial approval is 
 
 ## Token audit (QA-12)
 
-Every element in a mockup or template carries a `data-token` attribute naming its role (for example `h2`, `body`, `badge`). A script in a real browser at each tested width reads the computed style of every element and checks it **against its own role**, not just against the scale. An element without a role fails.
+Every element in a mockup or template carries a `data-token` attribute naming its role (for example `h2`, `body`, `badge`), with its size, line height and weight set explicitly. Telugu text in the language switch and Telugu buttons uses `te-nav`. A script in a real browser at each tested width reads the computed style of every element and checks it **against its own role**, not just against the scale. An element without a role fails.
 
 **It fails the page on:**
 - a font family outside Anton, Inter or Noto Sans Telugu
