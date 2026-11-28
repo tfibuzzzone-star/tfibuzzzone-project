@@ -30,7 +30,12 @@ jobs:
           php -l adapter.php
           php -l test.php
           php -l test-adapter.php
+          php -l schema.php
+          php -l test-schema.php
       - name: Run resolver tests
         run: php test.php
       - name: Run adapter tests
         run: php test-adapter.php
+
+      - name: Run schema registration tests
+        run: php test-schema.php
