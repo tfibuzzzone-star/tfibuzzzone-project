@@ -10,7 +10,7 @@ The site stays in Coming Soon and every change goes through a draft first. So a 
 | Agent stops making progress | Its checkpoint file (`register/checkpoints/{task}.json`) is older than 15 minutes; the Orchestrator polls every 10 minutes while active | 15–25 min |
 | Agent runs too long | Hard time box of 45 minutes per task (1.5 × the 30-minute target) | 45 min |
 | Lock lease expires | Lease not renewed within 60 minutes | 60 min (backstop only) |
-| Orchestrator session ends | Hourly scheduled check-in finds the lease older than 45 minutes | about 60–105 min |
+| Orchestrator session ends | Hourly scheduled check-in finds the lease older than 75 minutes, writes a new token and resumes | about 75–135 min |
 
 There is no live 15-second heartbeat in this environment, and the plan does not claim one.
 

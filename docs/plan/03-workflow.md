@@ -24,6 +24,8 @@
 
 No state may be skipped. No agent approves its own work.
 
+**Evidence-only track.** Tasks that produce a report or set something up but publish nothing (H-01, M-01, X-01, X-02, X-04, B-02, R-01) follow DEV COMPLETE → QA TESTING → QA PASSED → INDEPENDENT REVIEW → REVIEW APPROVED → COMPLETED. The release states don't apply to them. X-03 is also evidence-only: its rollback snapshots are checked by Orch-16 and QA-12 rather than released.
+
 **Team status** (per page team): IN PROGRESS → COMPLETE (all nine Phase 8 conditions below) → reopened to IN PROGRESS if Phase 9 finds a regression.
 
 ## Drafts: how "tested = released" is proven
@@ -40,7 +42,7 @@ No state may be skipped. No agent approves its own work.
    - the live page returns an error
    - any post-publish smoke check fails at 375 or 1440 px: page renders, no console errors, token audit passes, links resolve
    - Then roll back to the rollback copy at once and send the task to DEVELOPMENT.
-6. **Record changes** (films, people, box office, critic reviews, dedupe redirects) are never typed straight into live records. The developer writes a **change-set file** `changesets/{task}.json` listing each record ID, field, old value, new value and source. QA-11 and Data-18 verify the change-set; reviewers score it; Int-19 applies exactly that file at Release (its SHA-256 is recorded at approval and checked before applying) and reads every changed field back.
+6. **Record changes** (films, people, box office, critic reviews, dedupe redirects) are never typed straight into live records. The developer writes a **change-set file** `changesets/{task}.json` listing each record ID, field, old value, new value and source. QA-11 and Data-18 verify the change-set; reviewers score it; Int-19 applies exactly that file at Release (its SHA-256 is recorded at approval and checked before applying). **Before applying, Int-19 reads every target field and compares it with the change-set's recorded old value.** Any mismatch (for example, the Hourly Source Sync or another task changed the record since) aborts the release as DEPLOYMENT FAILED, and the change-set goes back to the developer and Data-18 to be rebased on the current values. After applying, Int-19 reads every changed field back.
 7. **Templates and global styles** move from staging to production **only** by copying the approved template markup or global-styles JSON through the template / global-styles update, then comparing hashes. A full staging → production sync is **forbidden**, because it would overwrite production records and other teams' drafts.
 8. **Created records** (new film, person or box-office records) carry the task ID in a meta field (`tfbz_task_id`). Before creating, the agent searches for that task ID. If found, it updates rather than duplicates, which makes creation idempotent.
 

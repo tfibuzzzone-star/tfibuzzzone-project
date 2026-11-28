@@ -11,13 +11,13 @@ The master prompt asks for 19 core agents and up to 10 backups. This environment
 
 | Phase | Hours | Slots used (max 10) | Who |
 |---|---|---|---|
-| Wave 0: audit | 0–2 | 8 | 5 read-only auditors (pages and templates; plugins and sync logs; data and Source Register; catalog duplicates; browser baseline screenshots), Data-18, Int-19 (creates the staging site, takes rollback copies), QA-12 (baseline token audit) |
+| Wave 0: audit | 0–2 | 10 | 5 read-only auditors (pages and templates; plugins and sync logs; data and Source Register; catalog duplicates; browser baseline screenshots, which produce H-01), Data-18, Int-19 (X-02 staging site, X-03 rollback baselines), QA-12 (QA for H-01, X-02, X-03), Rev-14 + Rev-15 (review those three, so they can reach COMPLETED by about hour 2) |
 | Build | 2–18 | 10 | 4 developers + QA-11 + QA-12 (QA-13 rotates into a QA slot for regression and lab-speed runs) + Rev-14 + Rev-15 + Data-18 + Int-19 |
 | Integration | 18–22 | 8–10 | QA-11, QA-12, QA-13, Rev-14, Rev-15, Int-19, plus 2–4 developers fixing regressions |
 | Final | 22–24 | 5 | Rev-14, Rev-15, Int-19, QA-13, Data-18 (final report evidence) |
 | **Floor** (any time) | | **5** | 1 developer, 1 QA, Rev-14, Rev-15, Int-19. Two reviewers are always required, because 10/10 needs both |
 
-**Which 4 developers run:** the Orchestrator picks the 4 teams with the highest-priority READY tasks, P0 first. **Priority inheritance:** a task is dispatched at the highest priority of any task that depends on it (so H-02 and E-03, which P0 tasks depend on, are dispatched as P0). A developer is released when its team has no READY task, and its slot goes to the next team.
+**Which 4 developers run:** the Orchestrator picks the 4 teams with the highest-priority READY tasks, P0 first. **Priority inheritance:** a task is dispatched at the highest priority of any task that depends on it, directly or indirectly. The team files show this as "P1 → P0". A developer is released when its team has no READY task, and its slot goes to the next team.
 
 ## Scaling rules
 
@@ -63,12 +63,11 @@ Most visual tasks depend on the design tokens, so this chain is fast-tracked:
 
 | Order | Task | When |
 |---|---|---|
-| 1 | X-02 create staging site · H-01 baseline (both run inside Wave 0 by auditors) | Hours 0–2 |
-| 2 | H-02 apply design tokens on staging | First task dispatched at hour 2; QA and both reviewers take it before anything else |
-| 3 | X-03 rollback baselines | In parallel with H-02 |
-| 4 | About 17 tasks that depend on H-02 become READY | About hour 3 |
+| 1 | H-01 baseline (Wave 0 auditors) · X-02 staging site and X-03 rollback baselines (Int-19, checked by Orch-16) | Hours 0–2, reviewed in Wave 0 |
+| 2 | H-02 apply design tokens on staging (depends on H-01, X-02 and X-03, so a style rollback snapshot always exists first) | Dispatched at about hour 2 (hour 3 if Wave 0 runs late); QA and both reviewers take it first |
+| 3 | About 17 tasks that depend on H-02 become READY | About hour 3–4 |
 
-Until H-02 is COMPLETED, the other 3 developer slots work on tasks with no H-02 dependency: the P0 data tasks (B-01, B-02, R-01, T-05, M-12 chain), E-01 and E-02.
+Until H-02 is COMPLETED, the other 3 developer slots work only on tasks that don't need it: X-01, X-04, N-03, B-01 → B-02 / B-04, R-01 → R-02, T-05 → R-03, E-01 → E-02, M-01 → M-02, M-08.
 
 ## WordPress write approvals (a real bottleneck)
 
@@ -91,5 +90,5 @@ Coming Soon, the drafts and the rollback copies keep the public site unaffected 
 
 | Task | Schedule | Purpose |
 |---|---|---|
-| Orchestrator check-in | Hourly (24 runs) | Read `register/orchestrator-lease.json`. If the lease is stale (over 45 minutes), resume from the register; otherwise exit |
+| Orchestrator check-in | Hourly (24 runs) | Read `register/orchestrator-lease.json`. If the lease is over 75 minutes old, write a new token, push it and resume from the register; otherwise exit |
 | Data-sync evidence check | Hourly (24 runs) | Capture the 8 evidence fields of the Hourly Source Sync plugin's latest run (`05-data-rules.md`) |

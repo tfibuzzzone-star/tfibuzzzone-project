@@ -22,7 +22,7 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
-| ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
+| ID | Task | Priority (→ dispatched as) | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
 | A-01 | Single post template on tokens (h1/h2/body/small, 68-character measure) | P1 | H-02 | Token audit passes on 3 sample posts |
 | A-02 | Breadcrumbs consistent on posts and pages | P2 | A-01 | Home › Section › Title on all sampled pages |

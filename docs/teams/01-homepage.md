@@ -22,10 +22,10 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
-| ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
+| ID | Task | Priority (→ dispatched as) | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
-| H-01 | Baseline (run inside Wave 0 by the auditors): screenshots at 5 widths, token audit, list of external/uncleared images | P1 | — | Baseline evidence stored; defects logged as tasks |
-| H-02 | Apply design tokens in global styles (colours, Anton/Inter/Noto Sans Telugu, type scale, radius, focus ring) | P1 | H-01 | Token audit passes on Home draft at 320/375/768/1024/1440; snapshot of previous styles saved |
+| H-01 | Baseline (run inside Wave 0 by the auditors): screenshots at 5 widths, token audit, list of external/uncleared images | P1 → P0 | — | Baseline evidence stored; defects logged as tasks |
+| H-02 | Apply design tokens in global styles on staging (colours, Anton/Inter/Noto Sans Telugu, type scale, spacing, radius, focus ring) | P1 → P0 | H-01,X-02,X-03 | Role-based token audit passes on the staging Home at 320/375/768/1024/1440; previous styles snapshot (X-03) exists |
 | H-03 | Shared header, 6-item nav, language switch, 44 px full-screen mobile menu, footer links, skip link | P1 | H-02 | Keyboard tab-through passes; all links resolve (unpublished pages hidden); menu and language switch work at 320 px |
 | H-04 | Frame Hero with no-art fallback; CTAs; no debug labels | P1 | H-02 | Hero uses cleared art or fallback; display 96/52 px; no overflow |
 | H-05 | Trending row of movie cards using Dev-07's card component; figures from the shared box-office component (fix hardcoded tiles found by B-02) | P0 | B-04,E-03 | For every tile: tile = film page = hub figure, or Pending with reason; source + Last verified shown |

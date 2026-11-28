@@ -22,11 +22,11 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
-| ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
+| ID | Task | Priority (→ dispatched as) | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
 | E-01 | Server-side actor/director filter terms (replace 935/445 snapshot) | P1 | X-02 | Filters list all terms dynamically; 30 known queries correct |
 | E-02 | Backend pagination for 1,686 films | P1 | E-01 | Pages load ≤ 48 cards; keyboard-accessible pager |
-| E-03 | Movie card component per the component spec (used by Home, directory, search, upcoming) | P1 | H-02 | Token audit by role passes; 2:3 poster or fallback; whole card one link |
+| E-03 | Movie card component per the component spec (used by Home, directory, search, upcoming) | P1 → P0 | H-02 | Token audit by role passes; 2:3 poster or fallback; whole card one link |
 | E-04 | Filter combinations correctness (year, language, genre, actor, director) | P1 | E-01 | 30/30 scripted combinations correct |
 | E-05 | Loading and empty states for directory and search | P2 | E-03 | Empty copy and reset button shown |
 | E-06 | Search 1071: films and people results, relevance | P1 | E-01 | Top result correct for 20 known queries |

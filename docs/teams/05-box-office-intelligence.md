@@ -22,7 +22,7 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
-| ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
+| ID | Task | Priority (→ dispatched as) | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
 | B-01 | Data dictionary fields in box-office records (scope, currency, cutoff, source type, last verified) | P0 | — | All fields present; Data-18 verifies schema |
 | B-02 | Scan all film bodies, meta and home tiles for hardcoded figures (report only; opens fix tasks for the owning teams: M-13, H-05) | P0 | B-01 | Scan report lists every hardcoded figure with page ID and field |

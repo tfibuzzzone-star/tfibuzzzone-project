@@ -22,11 +22,11 @@ Every agent on this team also carries the shared goal card (`../plan/00-goal-car
 
 Scheduling: the Orchestrator dispatches READY tasks in priority order (P0 → P3) into the 4 developer slots (`../plan/04-formation-and-throughput.md`). A task is READY when its dependencies are COMPLETED. Each task: 30-minute target, 45-minute hard time box.
 
-| ID | Task | Priority | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
+| ID | Task | Priority (→ dispatched as) | Depends on | Acceptance criteria (plus every applicable goal-card rule) |
 |---|---|---|---|---|
 | X-01 | Logged-out crawl: only Coming Soon reachable; all 40+ internal pages private (backlog P0-01) | P0 | — | Crawl report: 0 exposed pages |
-| X-02 | Create WordPress.com staging site from production | P1 | — | Staging reachable; matches production |
-| X-03 | Rollback baselines: templates, global styles, plugin settings | P1 | X-02 | Every item has a backup reference in the register |
+| X-02 | Create WordPress.com staging site from production | P1 → P0 | — | Staging reachable; matches production |
+| X-03 | Rollback baselines: templates, global styles, plugin settings | P1 → P0 | X-02 | Every item has a backup reference in the register |
 | X-04 | Capture one complete Hourly Source Sync run (8 evidence fields) | P1 | — | All 8 fields captured or BLOCKED with reason |
 
 Record changes (films, people, box office, critic reviews, redirects) are always made through a change-set file, never directly on live records (`../plan/03-workflow.md`). Workflow, drafts, handoffs and gates: `../plan/03-workflow.md`. Failures and stuck tasks: `../plan/06-recovery-and-contingency.md`.
