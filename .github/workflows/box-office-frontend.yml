@@ -1,0 +1,26 @@
+name: Box office frontend checks
+on:
+  pull_request:
+    paths:
+      - 'development/box-office/**'
+      - '.github/workflows/box-office-frontend.yml'
+  push:
+    branches: ['feature/dev05-box-office-dashboard']
+    paths:
+      - 'development/box-office/**'
+      - '.github/workflows/box-office-frontend.yml'
+permissions:
+  contents: read
+jobs:
+  frontend-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: PHP lint and canonical frontend tests
+        run: |
+          php -l development/box-office/frontend/dashboard.php
+          php -l development/box-office/frontend/test-dashboard.php
+          php development/box-office/frontend/test-dashboard.php
