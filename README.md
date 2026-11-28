@@ -37,3 +37,6 @@ Read [execution charter](docs/plan/08-master-execution-charter.md), [data/source
 
 ## Visual content requirements
 [Movie posters, cast & crew portraits and media operations](docs/plan/12-artwork-and-media.md) — rights clearance, image standards, ownership, acquisition, testing and coverage metrics.
+
+## Round 6 — corrected pre-production candidate
+[Pre-production gates and scope reconciliation](docs/plan/13-preproduction-gates.md) · [Validation cases](docs/plan/14-validation-cases.md) · [82-task baseline manifest](docs/tasks/baseline-82.json) · [Round 6 ChatGPT desk review](docs/reviews/round-6-chatgpt-desk-review.md). These are documentation corrections; independent Rev-14/15 approval and design/environment evidence remain pending. No new development authorized.

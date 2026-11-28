@@ -1,0 +1,1005 @@
+{
+  "status": "PROPOSED_DOCUMENTATION_BASELINE_NOT_EXECUTION_REGISTER",
+  "source_commit": "5bde6737368502ad9d836ad1b4af3c6dabef7fd3",
+  "task_count": 82,
+  "priority_counts": {
+    "P0": 15,
+    "P1": 36,
+    "P2": 25,
+    "P3": 6
+  },
+  "effective_dispatch_priority_counts": {
+    "P0": 20,
+    "P1": 31,
+    "P2": 25,
+    "P3": 6
+  },
+  "baseline_weight": 224,
+  "validation": {
+    "unique_ids": 82,
+    "missing_dependencies": [],
+    "cycle": false
+  },
+  "notes": [
+    "H-05 adds B-02 dependency for scan findings, proposed correction; all other dependencies transcribed from team cards.",
+    "Owner and task requirements remain in source team docs; H-01 audit role and Int-19 integration exception follow existing plan.",
+    "No completion status inferred; Orch-16 alone maintains runtime register."
+  ],
+  "tasks": [
+    {
+      "id": "X-01",
+      "owner": "Int-19",
+      "team": "00-platform",
+      "priority": "P0",
+      "dependencies": [],
+      "source": "docs/teams/00-platform.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "X-02",
+      "owner": "Int-19",
+      "team": "00-platform",
+      "priority": "P1",
+      "dependencies": [],
+      "source": "docs/teams/00-platform.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "X-03",
+      "owner": "Int-19",
+      "team": "00-platform",
+      "priority": "P1",
+      "dependencies": [
+        "X-02"
+      ],
+      "source": "docs/teams/00-platform.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "X-04",
+      "owner": "Int-19",
+      "team": "00-platform",
+      "priority": "P1",
+      "dependencies": [],
+      "source": "docs/teams/00-platform.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "H-01",
+      "owner": "Auditor-A1–A5",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "H-02",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [
+        "H-01",
+        "X-02",
+        "X-03"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "H-03",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "H-04",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "H-05",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P0",
+      "dependencies": [
+        "B-04",
+        "E-03",
+        "B-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "H-06",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [
+        "N-03"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "H-07",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P2",
+      "dependencies": [
+        "U-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "H-08",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P2",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "H-09",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P1",
+      "dependencies": [
+        "H-03",
+        "H-04",
+        "H-05"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "H-10",
+      "owner": "Dev-01",
+      "team": "01-homepage",
+      "priority": "P2",
+      "dependencies": [
+        "T-02"
+      ],
+      "source": "docs/teams/01-homepage.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "N-01",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "N-02",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P2",
+      "dependencies": [
+        "N-01"
+      ],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "N-03",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P1",
+      "dependencies": [],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "N-04",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P2",
+      "dependencies": [
+        "N-03"
+      ],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "N-05",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P2",
+      "dependencies": [
+        "N-01"
+      ],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "N-06",
+      "owner": "Dev-02",
+      "team": "02-newsroom",
+      "priority": "P3",
+      "dependencies": [
+        "N-03"
+      ],
+      "source": "docs/teams/02-newsroom.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "A-01",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "A-02",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P2",
+      "dependencies": [
+        "A-01"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "A-03",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P2",
+      "dependencies": [
+        "A-01"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "A-04",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P2",
+      "dependencies": [
+        "A-01"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "A-05",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P2",
+      "dependencies": [
+        "A-01"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "A-06",
+      "owner": "Dev-03",
+      "team": "03-article-experience",
+      "priority": "P1",
+      "dependencies": [
+        "A-01"
+      ],
+      "source": "docs/teams/03-article-experience.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-01",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "X-02"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-02",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "M-01"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-03",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P0",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "M-04",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "C-02"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-05",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "B-04"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-06",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "R-02"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-07",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "M-03"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-08",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "X-02"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-09",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P2",
+      "dependencies": [
+        "M-08"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "M-10",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P2",
+      "dependencies": [
+        "M-08"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "M-11",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P1",
+      "dependencies": [
+        "M-03"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "M-12",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P0",
+      "dependencies": [
+        "M-03"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "M-13",
+      "owner": "Dev-04",
+      "team": "04-movie-database",
+      "priority": "P0",
+      "dependencies": [
+        "B-02",
+        "B-04"
+      ],
+      "source": "docs/teams/04-movie-database.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-01",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-02",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [
+        "B-01"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-03",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [
+        "B-02"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-04",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [
+        "B-01"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-05",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [
+        "B-04"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-06",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P0",
+      "dependencies": [
+        "B-04"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "B-07",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P1",
+      "dependencies": [
+        "B-04"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "B-08",
+      "owner": "Dev-05",
+      "team": "05-box-office-intelligence",
+      "priority": "P1",
+      "dependencies": [
+        "B-04"
+      ],
+      "source": "docs/teams/05-box-office-intelligence.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "R-01",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P0",
+      "dependencies": [],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "R-02",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P0",
+      "dependencies": [
+        "R-01"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "R-03",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P0",
+      "dependencies": [
+        "T-05"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "R-04",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P1",
+      "dependencies": [
+        "R-01"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "R-05",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P1",
+      "dependencies": [
+        "R-02"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "R-06",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P2",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "R-07",
+      "owner": "Dev-06",
+      "team": "06-ratings-reviews",
+      "priority": "P3",
+      "dependencies": [
+        "R-04"
+      ],
+      "source": "docs/teams/06-ratings-reviews.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "E-01",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "X-02"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "E-02",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "E-01"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "E-03",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "E-04",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "E-01"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "E-05",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P2",
+      "dependencies": [
+        "E-03"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "E-06",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "E-01"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "E-07",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P2",
+      "dependencies": [
+        "E-03"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "E-08",
+      "owner": "Dev-07",
+      "team": "07-movie-explorer",
+      "priority": "P1",
+      "dependencies": [
+        "E-03"
+      ],
+      "source": "docs/teams/07-movie-explorer.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "C-01",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "C-02",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P1",
+      "dependencies": [
+        "C-01"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "C-03",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P2",
+      "dependencies": [
+        "C-01"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "C-04",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P2",
+      "dependencies": [
+        "C-03"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "C-05",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P1",
+      "dependencies": [
+        "C-01"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "C-06",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P2",
+      "dependencies": [
+        "C-01"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "C-07",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P2",
+      "dependencies": [
+        "C-02"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "C-08",
+      "owner": "Dev-08",
+      "team": "08-cast-crew",
+      "priority": "P2",
+      "dependencies": [
+        "C-03"
+      ],
+      "source": "docs/teams/08-cast-crew.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "U-01",
+      "owner": "Dev-09",
+      "team": "09-upcoming-releases",
+      "priority": "P1",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/09-upcoming-releases.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "U-02",
+      "owner": "Dev-09",
+      "team": "09-upcoming-releases",
+      "priority": "P1",
+      "dependencies": [
+        "U-01"
+      ],
+      "source": "docs/teams/09-upcoming-releases.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P1"
+    },
+    {
+      "id": "U-03",
+      "owner": "Dev-09",
+      "team": "09-upcoming-releases",
+      "priority": "P2",
+      "dependencies": [
+        "U-01"
+      ],
+      "source": "docs/teams/09-upcoming-releases.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "U-04",
+      "owner": "Dev-09",
+      "team": "09-upcoming-releases",
+      "priority": "P3",
+      "dependencies": [
+        "U-01"
+      ],
+      "source": "docs/teams/09-upcoming-releases.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "T-01",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P2",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "T-02",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P2",
+      "dependencies": [
+        "T-01"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "T-04",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P3",
+      "dependencies": [
+        "A-04"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "T-05",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P0",
+      "dependencies": [],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P0"
+    },
+    {
+      "id": "T-06",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P2",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    },
+    {
+      "id": "T-07",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P3",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "T-08",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P3",
+      "dependencies": [
+        "H-02"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P3"
+    },
+    {
+      "id": "T-09",
+      "owner": "Dev-10",
+      "team": "10-telugu-social",
+      "priority": "P2",
+      "dependencies": [
+        "T-06"
+      ],
+      "source": "docs/teams/10-telugu-social.md",
+      "state": "UNVERIFIED_BASELINE",
+      "effective_dispatch_priority": "P2"
+    }
+  ]
+}
