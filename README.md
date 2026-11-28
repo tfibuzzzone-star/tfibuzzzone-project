@@ -43,3 +43,6 @@ Read [execution charter](docs/plan/08-master-execution-charter.md), [data/source
 
 ## Claude + ChatGPT dual-team coordination (proposed)
 [Cross-platform orchestration and takeover](docs/plan/15-cross-platform-orchestration.md) · [Failover drill](docs/plan/16-cross-platform-drill.md) · [Message example](docs/templates/agent-message.example.json). Planning only; no independent sign-off or runtime activation yet. Existing operations charter remains active until approved migration.
+
+## Round 6 design candidates (private, review required)
+[Responsive design source index](design/round6/README.md) · [Benchmark access evidence](docs/reviews/round-6-benchmark-evidence.md) · [Design candidate status](docs/reviews/round-6-design-candidate-status.md). These are 10 responsive prototype sources targeting 20 additional views, not validated screenshots or approvals. Existing four mockups retained.
