@@ -30,3 +30,11 @@ Source Register 939 marks publisher critic scores "Not cleared: hide until agree
 - Anumana Pakshi theatrical date.
 - 418 cast credits, which conflict between sources.
 - Upcoming films (Vrushakarma, Alias Rukmini, January 12 Vidudala, Kaaka, King100) have thin cast data.
+
+## Update 16:00: star tiles v10b
+- Owner asked for recent photos with no names or text.
+- Web and social-media photos are not used: they are copyrighted, and Register 939 requires written permission.
+- Tiles now:
+  - show a text-free top crop of the latest poster on file;
+  - automatically use the star's own profile photo (featured image on the `tfbz_person` record) when the owner adds a rights-cleared one.
+- No star profile has a photo yet (checked via REST).
