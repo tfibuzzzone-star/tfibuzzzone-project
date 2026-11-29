@@ -1,0 +1,140 @@
+<!-- wp:html -->
+<style id="tfbz-mv2-tpl-css">
+/* mv2: movie page v2 rollout (29 Nov). Remove this block to roll back. */
+.dz-film .dz-h{display:flex!important;align-items:center;gap:10px}
+.dz-film .dz-h::before{content:"";flex:0 0 4px;width:4px;height:1.05em;border-radius:2px;background:#f0d78a}
+.dz-tabs{gap:6px!important;padding:10px 16px!important;background:#0f1118f2!important;backdrop-filter:blur(8px)}
+.dz-tabs a{min-height:40px!important;padding:0 16px;border-radius:999px;letter-spacing:0!important;text-transform:none!important;font:600 14px Inter,sans-serif!important;box-shadow:none!important;color:#cfd0d8!important}
+.dz-tabs a:first-child,.dz-tabs a:hover{box-shadow:none!important}
+.dz-tabs a{flex:0 0 auto!important;white-space:nowrap!important;display:inline-flex!important;align-items:center}
+.mv-rc[hidden]{display:none!important}
+.dz-tabs a.mv-on{background:#F9F9F9;color:#0f1118!important}
+.dz-tabs a:focus-visible{outline:2px solid #f0d78a}
+@media(min-width:601px){.admin-bar .dz-tabs{top:var(--wp-admin--admin-bar--height,32px)}}
+.dz-film .dz-acts{flex-direction:column;align-items:stretch;max-width:640px}
+.dz-film .dz-acts .wp-block-button{max-width:none!important;flex:1 1 auto}
+.dz-film .dz-acts .wp-block-button__link{height:48px!important;border-radius:12px!important;letter-spacing:0!important;text-transform:none!important;font:700 15px Inter,sans-serif!important}
+.dz-film .dz-acts .dz-trailer{display:none!important}
+.mv-wlb{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;border-radius:12px;background:#f0d78a;color:#0f1118;font:700 15px Inter,sans-serif}
+.dz-film .dz-acts .wp-block-button__link{width:100%!important}
+.mv-wlb[aria-pressed=true]{background:#2f3a2c;color:#d8f0c4;box-shadow:inset 0 0 0 1px #6b8f55}
+.mv-wlb:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+@media(min-width:900px){.dz-film .dz-acts{flex-direction:row}.dz-film .dz-acts>*{flex:1 1 0}}
+.mv-tr{position:relative;width:100%;max-width:640px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;cursor:pointer;box-shadow:0 20px 30px -14px #000c}
+.mv-tr img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
+.mv-tr button{all:unset;cursor:pointer;position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:10px;font:600 15px Inter,sans-serif;color:#fff;text-shadow:0 1px 4px #000}
+.mv-tr button span{width:52px;height:52px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;background:#0006;font-size:20px;text-shadow:none}
+.mv-tr button:focus-visible span{outline:2px solid #f0d78a;outline-offset:3px}
+.mv-tr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mv-score{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:640px;text-align:left}
+.mv-sc{background:#252833;border-radius:14px;padding:14px;border:1px solid #ffffff12}
+.mv-sc b{display:block;font:800 40px/1 Inter,sans-serif;color:#f0d78a}
+.mv-sc b small{font:600 15px Inter,sans-serif;color:#cfd0d8}
+.mv-sc .l{font:700 13px Inter,sans-serif;margin-top:6px;color:#F9F9F9}
+.mv-sc .s{font:400 13px/1.4 Inter,sans-serif;color:#cfd0d8}
+.mv-sc .bar{height:6px;border-radius:3px;background:#ffffff1a;margin-top:10px;overflow:hidden}
+.mv-sc .bar i{display:block;height:100%;background:#f0d78a}
+.mv-sc.pend b{color:#cfd0d8;font-size:28px}
+.mv-sc a{color:#f0d78a!important;font:600 13px Inter,sans-serif;display:inline-block;margin-top:8px}
+.mv-revs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mv-rc{background:#252833;border:1px solid #ffffff12;border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.mv-rc .o{font:700 15px Inter,sans-serif;color:#F9F9F9}
+.mv-rc .o a:hover{text-decoration:underline!important}
+.mv-rc .c{font:400 14px Inter,sans-serif;color:#cfd0d8;grid-column:1}
+.mv-rc .d{font:400 13px Inter,sans-serif;color:#a9acbb;grid-column:1}
+.mv-rc .sc{grid-column:2;grid-row:1/span 3;min-width:56px;height:44px;border-radius:10px;background:#0f1118;border:1px solid #f0d78a55;display:grid;place-items:center;font:800 16px Inter,sans-serif;color:#f0d78a}
+.mv-rc .sc small{font:600 11px Inter,sans-serif;color:#a9acbb}
+.mv-more{all:unset;cursor:pointer;margin-top:10px;display:inline-flex;min-height:44px;align-items:center;padding:0 16px;border-radius:999px;border:1px solid #ffffff40;color:#F9F9F9;font:600 14px Inter,sans-serif}
+.mv-more:focus-visible{outline:2px solid #f0d78a}
+.mv-bo{font:400 15px/1.6 Inter,sans-serif;color:#E5E6EA}
+.mv-bo a{color:#f0d78a!important}
+.mv-pendnote{font:400 14px/1.5 Inter,sans-serif;color:#cfd0d8;padding:14px 16px;border-radius:12px;background:#252833;border:1px solid #ffffff12}
+.mv-bar{position:fixed;left:0;right:0;bottom:0;z-index:100001;display:flex;align-items:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#161a24f5;backdrop-filter:blur(10px);border-top:1px solid #ffffff1a;transform:translateY(110%);transition:transform .25s}
+.mv-bar.on{transform:none}
+.mv-bar img{width:34px;height:51px;object-fit:cover;border-radius:4px}
+.mv-bar .bt{flex:1;min-width:0;font:700 15px Inter,sans-serif;color:#F9F9F9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mv-bar a,.mv-bar button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 14px;border-radius:999px;display:flex;align-items:center;font:700 14px Inter,sans-serif;white-space:nowrap}
+.mv-bar .p{background:#f0d78a;color:#0f1118}
+.mv-bar .s{border:1px solid #ffffff40;color:#F9F9F9}
+.mv-bar a:focus-visible,.mv-bar button:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+@media(min-width:900px){.mv-bar{left:50%;right:auto;bottom:16px;transform:translate(-50%,140%);border-radius:999px;border:1px solid #ffffff1a;min-width:560px}.mv-bar.on{transform:translate(-50%,0)}.mv-revs{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.mv-bar{transition:none}}
+.dz-film{padding-bottom:96px!important}
+</style>
+<script id="tfbz-mv2-tpl-js">
+(function(){
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+function ytId(u){var m=(u||'').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/);return m?m[1]:null}
+function init(){
+ var film=document.querySelector('.dz-film');if(!film||film.dataset.mv2)return;film.dataset.mv2='1';
+ var info=film.querySelector('.dz-info'),meta=film.querySelector('.dz-meta'),acts=film.querySelector('.dz-acts');
+ var h1=film.querySelector('.dz-title'),title=(h1?h1.textContent.trim():document.title).replace(/\s*\((19|20)\d\d\)\s*$/,'');
+ var pimg=film.querySelector('.dz-poster img'),poster=pimg?(pimg.currentSrc||pimg.src):'';
+ var sm=location.pathname.match(/\/movies\/([^\/]+)\/?/),slug=sm?sm[1]:'';
+ var idm=document.body.className.match(/postid-(\d+)/),pid=idm?idm[1]:null;
+ /* trailer facade */
+ var ta=film.querySelector('.dz-trailer a'),yid=ta&&ytId(ta.getAttribute('href'));
+ var tr=null;
+ if(yid&&meta){tr=el('div','mv-tr');tr.id='mv-tr';var ti=el('img');ti.src='https://i.ytimg.com/vi/'+yid+'/hqdefault.jpg';ti.alt=title+' trailer preview';ti.loading='eager';var tb=el('button');tb.type='button';tb.setAttribute('aria-label','Play '+title+' trailer');var sp=el('span',null,'▶');sp.setAttribute('aria-hidden','true');tb.appendChild(sp);tb.appendChild(document.createTextNode('Play trailer'));tr.appendChild(ti);tr.appendChild(tb);
+  tr.addEventListener('click',function(){if(tr.querySelector('iframe'))return;var f=el('iframe');f.title=title+' trailer';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.src='https://www.youtube-nocookie.com/embed/'+yid+'?autoplay=1&rel=0';tr.appendChild(f)});
+  meta.after(tr)}
+ /* score cards */
+ var score=el('div','mv-score');
+ var crit=el('div','mv-sc pend');crit.innerHTML='<b>–</b><div class="l">Critic Meter</div><div class="s">Loading verified reviews…</div>';
+ var fans=el('div','mv-sc pend');fans.innerHTML='<b>–</b><div class="l">Fans score</div><div class="s">Opens after 100 moderated votes</div>';
+ score.appendChild(crit);score.appendChild(fans);
+ (tr||meta||info.firstChild).after(score);
+ /* watchlist button */
+ var KEY='tfbz-watchlist';function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}function save(l){try{localStorage.setItem(KEY,JSON.stringify(l))}catch(e){}}
+ var wl=el('button','mv-wlb');wl.type='button';
+ if(acts)acts.insertBefore(wl,acts.firstChild);
+ /* sections: reviews + box office */
+ var more=document.getElementById('dz-more');
+ var rev=el('section','dz-sec');rev.id='dz-rev';rev.innerHTML='<h2 class="dz-h">Critic reviews</h2>';var rbody=el('div');rbody.appendChild(el('p','mv-pendnote','Loading verified reviews…'));rev.appendChild(rbody);
+ var bo=el('section','dz-sec');bo.id='dz-bo';bo.innerHTML='<h2 class="dz-h">Box office</h2>';var bbody=el('div','mv-bo');bbody.appendChild(el('p','mv-pendnote','Collections pending a sourced report.'));bo.appendChild(bbody);
+ if(more){more.before(rev);more.before(bo)}else{film.appendChild(rev);film.appendChild(bo)}
+ film.querySelectorAll('.dz-row').forEach(function(r){var k=r.querySelector('.dz-k');if(k&&/^Box office$/i.test(k.textContent.trim()))r.style.display='none'});
+ /* tabs */
+ var tabs=film.querySelector('.dz-tabs');
+ if(tabs){var add=function(h,t,after){if(tabs.querySelector('a[href="'+h+'"]'))return;var a=el('a',null,t);a.href=h;var ref=after&&tabs.querySelector('a[href="'+after+'"]');if(ref)ref.after(a);else tabs.appendChild(a)};add('#dz-rev','Reviews','#dz-watch');add('#dz-bo','Box office','#dz-rev')}
+ /* sticky bar */
+ var bar=el('div','mv-bar');bar.setAttribute('aria-hidden','true');
+ if(poster){var bi=el('img');bi.src=poster;bi.alt='';bar.appendChild(bi)}
+ bar.appendChild(el('div','bt',title));
+ var bp=el('a','p',yid?'▶ Trailer':'Where to watch');bp.href=yid?'#':'#dz-watch';bp.tabIndex=-1;
+ if(yid)bp.addEventListener('click',function(e){e.preventDefault();tr.scrollIntoView({behavior:'smooth',block:'center'});tr.click()});
+ var bs=el('button','s');bs.type='button';bs.tabIndex=-1;bar.appendChild(bp);bar.appendChild(bs);film.appendChild(bar);
+ function sync(){var on=load().some(function(o){return o.slug===slug});wl.setAttribute('aria-pressed',on);wl.textContent=on?'✓ In My list':'+ Add to My list';bs.setAttribute('aria-pressed',on);bs.textContent=on?'✓ Listed':'+ My list'}
+ function tog(){var l=load(),i=l.findIndex(function(o){return o.slug===slug});if(i<0)l.unshift({slug:slug,title:title,img:poster});else l.splice(i,1);save(l.slice(0,40));sync()}
+ wl.addEventListener('click',tog);bs.addEventListener('click',tog);sync();
+ var tlinks=tabs?[].slice.call(tabs.querySelectorAll('a')):[];
+ function onS(){var r=acts?acts.getBoundingClientRect():null;var show=!!r&&r.bottom<0;bar.classList.toggle('on',show);bar.setAttribute('aria-hidden',!show);bp.tabIndex=bs.tabIndex=show?0:-1;
+  var cur=null;tlinks.forEach(function(t){var s=document.querySelector(t.getAttribute('href'));if(s&&s.getBoundingClientRect().top<140)cur=t});tlinks.forEach(function(t){t.classList.toggle('mv-on',t===cur)})}
+ addEventListener('scroll',onS,{passive:true});onS();
+ /* data: verified critic meter + collections from the film record */
+ if(!pid){crit.querySelector('.s').textContent='Score appears after 5 verified reviews';rbody.firstChild.textContent='No verified reviews yet.';return}
+ fetch('/wp-json/wp/v2/tfbz-movies/'+pid+'?_fields=content',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+  var doc=new DOMParser().parseFromString(j&&j.content&&j.content.rendered||'','text/html');
+  var m=doc.querySelector('.tfbz-meter-critic');var st=m&&m.querySelector(':scope > p strong');
+  var mm=st&&st.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*(10|5)$/);var n=null;
+  if(m)[].forEach.call(m.querySelectorAll(':scope > p'),function(p){var x=p.textContent.match(/^\s*(\d+)\s+verified reviews?/i);if(x&&n===null)n=+x[1]});
+  if(mm&&n>=5){var v=+mm[1]*(mm[2]==='5'?2:1);crit.classList.remove('pend');crit.innerHTML='';var b=el('b',null,v.toFixed(1)+' ');b.appendChild(el('small',null,'/10'));crit.appendChild(b);crit.appendChild(el('div','l','Critic Meter'));crit.appendChild(el('div','s',n+' verified reviews'));var bar2=el('div','bar'),bi2=el('i');bi2.style.width=(v*10)+'%';bar2.appendChild(bi2);crit.appendChild(bar2);var ra=el('a',null,'Read reviews →');ra.href='#dz-rev';crit.appendChild(ra)}
+  else{crit.querySelector('.s').textContent='Score appears after 5 verified reviews'}
+  var lis=m?[].slice.call(m.querySelectorAll('li')):[];rbody.textContent='';
+  if(!lis.length){rbody.appendChild(el('p','mv-pendnote','No verified reviews yet. A score appears after 5.'))}
+  else{var ul=el('ul','mv-revs');lis.forEach(function(li,i){var a=li.querySelector('a');var parts=li.textContent.split(' · ').map(function(x){return x.trim()});
+   var sc=parts.filter(function(x){return /^\d+(\.\d+)?\/(5|10)$/.test(x)})[0]||'';var dt=parts.filter(function(x){return /^\d{4}-\d{2}-\d{2}$/.test(x)})[0]||'';
+   var c=el('li','mv-rc');if(i>=6)c.hidden=true;var o=el('div','o');if(a&&/^https?:/.test(a.getAttribute('href'))){var l=el('a',null,parts[0]+' ↗');l.href=a.getAttribute('href');l.target='_blank';l.rel='noopener noreferrer';o.appendChild(l)}else o.textContent=parts[0];c.appendChild(o);
+   if(parts[1]&&parts[1]!==sc)c.appendChild(el('div','c',parts[1]));
+   if(dt){var d=new Date(dt+'T00:00:00');c.appendChild(el('div','d',d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})))}
+   if(sc){var sp2=sc.split('/'),s=el('div','sc',sp2[0]);s.setAttribute('aria-label','Score '+sc);s.appendChild(el('small',null,'/'+sp2[1]));c.appendChild(s)}
+   ul.appendChild(c)});rbody.appendChild(ul);
+   if(lis.length>6){var mb=el('button','mv-more','Show all '+lis.length+' reviews');mb.type='button';mb.addEventListener('click',function(){[].forEach.call(ul.children,function(x){x.hidden=false});mb.remove()});rbody.appendChild(mb)}}
+  var bs2=doc.querySelector('#tfbz-v3-boxoffice');
+  if(bs2){var kids=[].slice.call(bs2.children).filter(function(k){return !/^H2$/.test(k.tagName)&&!k.classList.contains('tfbz-dossier-kicker')});if(kids.length){bbody.textContent='';kids.forEach(function(k){bbody.appendChild(document.importNode(k,true))})}}
+ }).catch(function(){crit.querySelector('.s').textContent='Score appears after 5 verified reviews';rbody.textContent='';rbody.appendChild(el('p','mv-pendnote','Reviews could not be loaded.'))});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+<!-- /wp:html -->
