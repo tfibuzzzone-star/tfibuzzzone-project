@@ -48,9 +48,8 @@ html.tfbz-lock,html.tfbz-lock body{overflow:hidden!important}
 <script id="tfbz-nav2-js">
 (function(){
 var d=document,H=d.documentElement;H.classList.add('tfbz-nav2');
-/* Browse-page links: switch to the new pages once they are published (see implementation/browse/README.md). */
-var L={cinemas:'/#dh-tabs',streaming:'/ott/',upcoming:'/upcoming-releases/'};
-var PUB=window.TFBZ_BROWSE_LIVE||false;if(PUB)L={cinemas:'/in-cinemas/',streaming:'/streaming-now/',upcoming:'/coming-soon/'};
+/* Browse pages (published 29 Nov): 5190 /in-cinemas/, 5191 /streaming-now/, 5192 /coming-soon/ */
+var L={cinemas:'/in-cinemas/',streaming:'/streaming-now/',upcoming:'/coming-soon/'};
 var MENU=[
  ['Movies','🎬',[['In cinemas now',L.cinemas],['Coming soon',L.upcoming],['All films','/movies/'],['Browse by year','/#dh-sy'],['Action','/movie-genre/action/'],['Romance','/movie-genre/romance/'],['Telugu','/movie-language/telugu/'],['Tamil','/movie-language/tamil/'],['Hindi','/movie-language/hindi/'],['Kannada','/movie-language/kannada/'],['Malayalam','/movie-language/malayalam/']]],
  ['Streaming','📺',[['New on streaming',L.streaming],['All OTT news','/ott/']]],

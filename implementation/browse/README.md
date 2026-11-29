@@ -10,7 +10,7 @@
 
 The film template (`single-tfbz_movie`) and the header template part were **not** edited.
 
-## Drafts for owner approval
+## Browse pages: published 29 Nov 16:45 (owner approved)
 | Draft | Slug on publish | Mode |
 |---|---|---|
 | 5190 In cinemas now | /in-cinemas/ | cinemas |
@@ -21,8 +21,8 @@ All three use synced pattern **5189**. Data comes from the homepage rows (single
 
 Features: 3 tabs (switch in place), streaming service circles, sticky Filters/Sort bar with count, bottom-sheet filters (Sort, Service, Genre multi-select, Critic Meter) with Clear all / "Show N films", removable filter chips, 2-column grid on phones (3 tablet, 5 desktop), card score badge, service badge, trailer modal, + My list (same `tfbz-watchlist` storage as film pages), Tickets / Watch links.
 
-## After publishing the drafts
-Menu and pill links still point at `/#dh-tabs`, `/ott/`, `/upcoming-releases/`. To switch them to the new pages, change the `L={...}` line in pattern 5183 to `/in-cinemas/`, `/streaming-now/`, `/coming-soon/` (or set `window.TFBZ_BROWSE_LIVE=true` before it).
+## Menu links
+Pattern 5183 now points In cinemas / Streaming / Coming soon at /in-cinemas/, /streaming-now/, /coming-soon/. Rollback: set pages 5190–5192 back to draft and restore the old `L=` line (`/#dh-tabs`, `/ott/`, `/upcoming-releases/`).
 
 ## Known gaps
 - New-release film records 5136–5145 are drafts, so their browse cards show no genre or poster and link to the ticket/OTT page until they are published.
