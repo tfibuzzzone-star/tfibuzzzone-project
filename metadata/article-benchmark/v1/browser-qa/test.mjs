@@ -1,0 +1,43 @@
+import { chromium } from 'playwright';
+import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+const dir=dirname(fileURLToPath(import.meta.url));
+const out=join(dir,'results');
+await mkdir(out,{recursive:true});
+const browser=await chromium.launch({headless:true});
+const results=[];
+const widths=[320,375,390,414,768,1024,1440,1920];
+const root='#tfbz-article-excellence';
+async function check(label,fn){try{await fn();results.push({label,pass:true})}catch(e){results.push({label,pass:false,error:String(e)})}}
+for(const id of [5105,5122]){
+ const html=await readFile(join(dir,id+'.html'),'utf8');
+ for(const width of widths){
+  const context=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',deviceScaleFactor:1});
+  const page=await context.newPage();
+  const errors=[];
+  page.on('pageerror',e=>errors.push(String(e)));
+  await page.route('**/*',async route=>{
+    if(route.request().url()==='http://fixture.local/'+id) return route.fulfill({contentType:'text/html; charset=utf-8',body:html});
+    // Third-party resources deliberately blocked: not an asset, network or live-site performance test.
+    return route.abort();
+  });
+  await page.goto('http://fixture.local/'+id);
+  const prefix=id+' / '+width+'px / ';
+  const noOverflow=async()=>{const m=await page.evaluate(()=>({sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth}));assert.ok(m.sw<=m.cw+1,JSON.stringify(m))};
+  await check(prefix+'initial horizontal overflow',noOverflow);
+  await check(prefix+'one H1 and article landmark',async()=>{assert.equal(await page.locator(root+' h1').count(),1);assert.equal(await page.locator(root+' article').count(),1)});
+  await check(prefix+'menu opens and Escape restores focus',async()=>{const button=page.locator('.az-open');await button.click();assert.equal(await page.locator('#az-menu').evaluate(e=>e.open),true);await page.keyboard.press('Escape');assert.equal(await page.locator('#az-menu').evaluate(e=>e.open),false);assert.equal(await button.evaluate(e=>e===document.activeElement),true)});
+  await check(prefix+'search stays within viewport',async()=>{await page.locator('.az-search summary').click();const box=await page.locator('.az-search form').boundingBox();assert.ok(box&&box.x>=-1&&box.x+box.width<=width+1,JSON.stringify(box));await page.keyboard.press('Escape')});
+  await check(prefix+'dark reading mode',async()=>{await page.locator('.az-theme').click();assert.equal(await page.locator(root).getAttribute('data-reading-theme'),'dark');const bg=await page.locator(root).evaluate(e=>getComputedStyle(e).backgroundColor);assert.equal(bg,'rgb(17, 18, 24)');await noOverflow();await page.locator('.az-theme').click()});
+  await check(prefix+'200% reading size and horizontal reflow',async()=>{const read=page.locator('.az-reading');const base=await read.evaluate(e=>parseFloat(getComputedStyle(e).fontSize));const plus=page.locator('[data-az-size="1"]');for(let i=0;i<10;i++) await plus.click();const enlarged=await read.evaluate(e=>parseFloat(getComputedStyle(e).fontSize));assert.ok(enlarged>=base*1.95,{base,enlarged});await noOverflow()});
+  await check(prefix+'no uncaught script errors',async()=>assert.deepEqual(errors,[]));
+  await context.close();
+ }
+}
+await browser.close();
+await writeFile(join(out,'report.json'),JSON.stringify({scope:'Isolated saved WordPress draft markup; synthetic wrapper; external resources blocked; not live website or independent review',results},null,2));
+const failed=results.filter(r=>!r.pass);
+console.log(JSON.stringify({total:results.length,passed:results.length-failed.length,failed},null,2));
+if(failed.length)process.exitCode=1;
