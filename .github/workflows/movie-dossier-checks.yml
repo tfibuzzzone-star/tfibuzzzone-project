@@ -1,0 +1,16 @@
+name: Movie dossier contract checks
+on:
+  pull_request:
+    paths:
+      - 'development/movie-dossier/**'
+      - '.github/workflows/movie-dossier-checks.yml'
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: php -l development/movie-dossier/cinema-dossier.php
+      - run: php development/movie-dossier/test.php
+      - run: node --check development/movie-dossier/dossier.js

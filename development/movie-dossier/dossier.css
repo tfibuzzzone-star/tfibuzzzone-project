@@ -1,0 +1,46 @@
+/* Dev-04 scoped presentation. No global theme mutations. */
+.cd{background:#08090D;color:#F5F5F0;font:400 16px/1.6 Inter,sans-serif;max-width:none;margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.cd *{box-sizing:border-box;min-width:0}
+.cd a{color:inherit;text-underline-offset:4px}
+.cd :is(a,button,summary):focus-visible{outline:2px solid #D4AF37;outline-offset:2px}
+.cd .cd-button:focus-visible{outline-color:#08090D}
+.cd-hero{position:relative;isolation:isolate;background:#14141A;overflow:hidden}
+.cd-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.35}
+.cd-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#08090D,transparent);z-index:-1}
+.cd-hero-inner,.cd-section{max-width:1280px;margin:auto;padding:32px 20px}
+.cd-hero-inner{display:grid;gap:24px;align-items:end}
+.cd-poster{aspect-ratio:2/3;object-fit:cover;width:min(100%,240px);height:auto;border-radius:12px;display:block}
+.cd-art{background:radial-gradient(120% 90% at 70% 30%,#2A2210,#14141A 55%,#08090D);display:grid;align-content:end;gap:8px;padding:16px}
+.cd-art strong{font:400 18px/1.1 Anton,Inter,sans-serif;text-transform:uppercase}
+.cd-art small,.cd-note,.cd-kicker,.cd dt{color:#B8BBC4}
+.cd h1{font:400 52px/.95 Anton,Inter,sans-serif;text-transform:uppercase;margin:8px 0 24px}
+.cd h2{font:400 28px/1.1 Anton,Inter,sans-serif;text-transform:uppercase;margin:0 0 24px}
+.cd h3{font:600 18px/1.3 Inter,sans-serif;margin:0 0 16px}
+.cd :lang(te){font-family:"Noto Sans Telugu",sans-serif;text-transform:none;line-height:1.7}
+.cd p{margin:0 0 16px}
+.cd-kicker{font:700 11px/1.2 Inter,sans-serif;letter-spacing:3px}
+.cd-note,.cd-art small{font-size:13px;line-height:1.5}
+.cd-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 24px}
+.cd dt{font-size:13px}.cd dd{margin:4px 0 0}
+.cd-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;border-radius:999px;padding:12px 20px;background:#D4AF37;color:#08090D!important;border:1px solid #D4AF37;font:700 15px/1.2 Inter,sans-serif;text-decoration:none;cursor:pointer;margin:0 8px 8px 0;white-space:normal}
+.cd-secondary{background:#14141A;border-color:#6A6D76;color:#F5F5F0!important}
+.cd .cd-secondary:focus-visible{outline-color:#D4AF37}
+.cd-nav{display:flex;overflow-x:auto;gap:20px;background:#14141A;padding:0 20px;border-bottom:1px solid #26262E}
+.cd-nav a{white-space:nowrap;display:flex;align-items:center;min-height:44px;padding:0 4px;text-decoration:none;font:600 15px/1.2 Inter,sans-serif}
+.cd-nav a:hover{color:#D4AF37}
+.cd-section{scroll-margin-top:64px;border-bottom:1px solid #26262E}
+.cd-meters{display:grid;gap:16px}
+.cd-meters article,.cd-related-card,.cd-person,.cd details{border-radius:16px;background:#14141A;border:1px solid #26262E;padding:16px}
+.cd-meters article:first-child h3{color:#D4AF37}
+.cd-pending{display:inline-block;color:#E8A33D;background:#3A2A12;border-radius:999px;padding:4px 12px;font:700 12px/1.2 Inter,sans-serif;margin-bottom:12px}
+.cd-people,.cd-related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cd-person{display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.cd-person img,.cd-portrait{width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center 25%;border-radius:12px}
+.cd-person span:not(.cd-art){color:#B8BBC4;font-size:13px}
+.cd-related-card{display:flex;align-items:center;min-height:44px}
+.cd summary{min-height:44px;cursor:pointer;padding:12px 0}
+.cd-report{overflow-x:auto;max-width:100%}
+.cd-player iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;display:block}
+@media(min-width:768px){.cd-hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:48px}.cd-poster{width:min(100%,320px)}.cd-meters{grid-template-columns:repeat(3,minmax(0,1fr))}.cd-people,.cd-related{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1024px){.cd{font-size:17px}.cd-hero-inner,.cd-section{padding:56px 32px}.cd h1{font-size:96px}.cd h2{font-size:40px}.cd h3{font-size:22px}.cd-nav{padding:0 32px}.cd-button{min-height:48px;font-size:16px}.cd-people,.cd-related{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.cd *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
