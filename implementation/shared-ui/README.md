@@ -5,3 +5,6 @@ Activate only after review and staging/rollback gate. Each movie-card renderer p
 Player starts on click subject to browser autoplay and YouTube embeddability; native controls, sound and fullscreen remain unmodified. Drag header by touch/mouse, close via button or Escape. Test iOS Safari/Chrome and desktop; fallback manual play if autoplay blocked. 
 ## Review gates
 No staging on current WordPress plan (connector rejection); no authenticated browser test or independent approval in this commit. Not deployed. Test PHP parser/approval, cards on all routes, actual official channel/embeddability, 320/375/768/1440 widths, keyboard, focus, drag and audio. Existing PRs #9 #10 #13 retain ownership; integrate with owners rather than replacing their branches.
+
+## Homepage integration
+The candidate automatically adapts existing `dh-t` and proposed `hp-film` homepage cards on the main front-page content only. Labels use sentence case; controls appear only for cleared canonical IDs. Other page owners can use the shortcode; those integrations are not yet complete. Contract workflow covers the PHP parser, approval, known HTML card forms and JS syntax. Browser and independent QA remain required.
