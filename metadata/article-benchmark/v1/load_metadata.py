@@ -62,10 +62,11 @@ def load(db_path, root=ROOT):
                 db.execute("INSERT INTO uiux_parameter_master VALUES (?,?,?,?,?,?)",(snapshot,pid,r["Category"],r["Parameter"],target,r["Verification method"]))
                 selected=r["Selected reference"]
                 n=rating(r["Example suitability /10"])
-                require(n is None or selected in IDS,"Rated selection must identify a known publisher")
+                canonical = {"Variety Australia":"Variety", "Rolling Stone Australia":"Rolling Stone"}.get(selected, selected)
+                require(n is None or canonical in IDS, "Rated selection must identify a known publisher: "+pid+" "+selected)
                 require(r["Draft code evidence flag"] in ("0","1"),"Invalid implementation flag")
                 require(r["Final acceptance"] != "Accepted","This initial snapshot is not independently certified; require a reviewed QA workflow for acceptance")
-                db.execute("INSERT INTO uiux_design_decision VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",(snapshot,pid,IDS.get(selected),selected,n,r["Source selection status"],r["Selection basis"],r["Why this choice"],target,r["Evidence URL"] or None,r["Evidence limits"],10))
+                db.execute("INSERT INTO uiux_design_decision VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",(snapshot,pid,IDS.get(canonical),selected,n,r["Source selection status"],r["Selection basis"],r["Why this choice"],target,r["Evidence URL"] or None,r["Evidence limits"],10))
                 db.execute("INSERT INTO uiux_implementation_status VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",(snapshot,pid,r["Original audit status"],r["Original TFIBuzzZone finding"],r["Implementation status"],int(r["Draft code evidence flag"]),r["Implementation evidence (5105 / 5122)"],r["Testing status"],rating(r["Independent reviewer rating /10"]),r["Final acceptance"],r["Remarks"],r["Last updated (SGT)"]))
                 for name in SOURCES:
                     observation=indexed[pid][name]
