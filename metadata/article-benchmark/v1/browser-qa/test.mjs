@@ -11,7 +11,7 @@ const results=[];
 const widths=[320,375,390,414,768,1024,1440,1920];
 const root='#tfbz-article-excellence';
 async function check(label,fn){try{await fn();results.push({label,pass:true})}catch(e){results.push({label,pass:false,error:String(e)})}}
-for(const id of [5105,5122,5283]){
+for(const id of [5105,5122,5283,5279]){
  const html=await readFile(join(dir,id+'.html'),'utf8');
  for(const width of widths){
   const context=await browser.newContext({viewport:{width,height:844},reducedMotion:'reduce',deviceScaleFactor:1});
@@ -51,6 +51,8 @@ for(const id of [5105,5122,5283]){
   await check(prefix+'A273 local narration explicit consent and controls (mock voice)',async()=>{const play=page.locator('.az-audio-play'),pause=page.locator('.az-audio-pause'),stop=page.locator('.az-audio-stop');assert.deepEqual(await page.evaluate(()=>window.__qaAudioLog),[]);assert.ok(await play.isVisible());await play.click();assert.ok((await page.evaluate(()=>window.__qaAudioLog))[0].text.length>0);await pause.click();await pause.click();await stop.click();assert.deepEqual(await page.evaluate(()=>window.__qaAudioLog.map(x=>x.event)),['speak','pause','resume','cancel']);assert.ok(await play.isEnabled());assert.ok(await stop.isDisabled())});
   if(id===5283)await check(prefix+'A272 quote copy fallback preserves attribution and source',async()=>{await page.locator('.az-quote-copy').click();const field=page.locator('.az-quote-manual');assert.ok(await field.isVisible());const value=await field.inputValue();assert.match(value,/Chiranjeevi/);assert.match(value,/not independently rechecked/);assert.match(value,/https:\/\/tfibuzzzone\.com\//)});
   if(id===5105)await check(prefix+'A271 source note links are reciprocal',async()=>{const links=await page.locator('.az-notes a.az-note-back').all();assert.ok(links.length>0);for(const a of links){const href=await a.getAttribute('href');assert.ok(href&&href.startsWith('#'));const ref=page.locator(href);assert.equal(await ref.count(),1);const li=await a.evaluate(e=>e.closest('li').id);assert.ok(await ref.evaluate((e,id)=>e.getAttribute('href')==='#'+id||!!e.querySelector('a[href="#'+id+'"]'),li))}});
+  if(id===5279)await check(prefix+'A224 feature gallery controls, captions, bounds and keyboard focus',async()=>{const g=page.locator('.az-gallery'),prev=g.locator('.az-gallery-prev'),next=g.locator('.az-gallery-next'),slides=g.locator('.az-gallery-slide');assert.equal(await slides.count(),2);assert.ok(await slides.nth(0).isVisible());assert.equal(await slides.nth(1).isVisible(),false);assert.ok(await prev.isDisabled());await next.focus();await page.keyboard.press('Enter');assert.ok(await slides.nth(1).isVisible());assert.equal(await slides.nth(0).isVisible(),false);assert.ok(await next.isDisabled());assert.ok(await prev.evaluate(e=>e===document.activeElement));await page.keyboard.press('Enter');assert.ok(await slides.nth(0).isVisible());assert.ok(await prev.isDisabled());assert.ok(await g.locator('figcaption').count()>0)});
+  if(id===5279)await check(prefix+'A247 long feature chapter map',async()=>{const map=page.locator('.az-reading-map');assert.ok(await map.isVisible());const links=await map.locator('a[href^="#"]').all();assert.equal(links.length,4);for(const l of links){const target=await l.getAttribute('href');assert.equal(await page.locator(target).count(),1);assert.ok(await page.locator(target).isVisible())}});
   await check(prefix+'no uncaught script errors',async()=>assert.deepEqual(errors,[]));
   await context.close();
  }
