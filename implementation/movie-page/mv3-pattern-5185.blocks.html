@@ -1,0 +1,41 @@
+<!-- wp:html -->
+<script id="tfbz-mv3-js">
+/* mv3 (29 Nov): clean H1 (no "(YYYY)"), "More like this" from shared stars/director/genre. Remove this block to roll back. */
+(function(){
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function clean(s){return s.replace(/\s*\((19|20)\d\d\)\s*$/,'')}
+function init(){
+ var film=document.querySelector('.dz-film');if(!film||film.dataset.mv3)return;film.dataset.mv3='1';
+ var h1=film.querySelector('.dz-title');if(h1&&h1.children.length===0)h1.textContent=clean(h1.textContent);else if(h1){var tl=h1.querySelector('a');if(tl)tl.textContent=clean(tl.textContent)}
+ var more=document.getElementById('dz-more');if(!more)return;var row=more.querySelector('.dz-rowp'),hd=more.querySelector('.dz-h');if(!row)return;
+ var m=document.body.className.match(/postid-(\d+)/),pid=m?+m[1]:0;
+ var here=location.pathname.replace(/\/$/,'');
+ [].slice.call(row.querySelectorAll('a.dz-t')).forEach(function(a){if(a.getAttribute('href').replace(/\/$/,'')===here)a.remove()});
+ if(hd)hd.textContent='Popular Telugu films';
+ if(!pid)return;
+ var B='/wp-json/wp/v2/tfbz-movies';
+ fetch(B+'/'+pid+'?_fields=id,film_genres,film_actors,film_directors',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():null}).then(function(me){
+  if(!me)return;var A=me.film_actors||[],D=me.film_directors||[],G=me.film_genres||[];
+  var F='&exclude='+pid+'&per_page=30&_fields=id,slug,link,title,date,film_genres,film_actors,film_directors,featured_media,_links,_embedded&_embed=wp:featuredmedia';
+  var qs=[];if(A.length)qs.push(B+'?film_actors='+A.slice(0,8).join(',')+F);if(D.length)qs.push(B+'?film_directors='+D.join(',')+F);if(G.length)qs.push(B+'?film_genres='+G.join(',')+F);
+  if(!qs.length)return;
+  return Promise.all(qs.map(function(u){return fetch(u,{credentials:'same-origin'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})})).then(function(lists){
+   var seen={},out=[];lists.forEach(function(l){(l||[]).forEach(function(f){if(seen[f.id])return;seen[f.id]=1;
+    var sc=0;(f.film_actors||[]).forEach(function(x){if(A.indexOf(x)>=0)sc+=3});(f.film_directors||[]).forEach(function(x){if(D.indexOf(x)>=0)sc+=2});(f.film_genres||[]).forEach(function(x){if(G.indexOf(x)>=0)sc+=1});
+    var md=f._embedded&&f._embedded['wp:featuredmedia']&&f._embedded['wp:featuredmedia'][0];var src=md&&(md.media_details&&md.media_details.sizes&&(md.media_details.sizes.medium_large||md.media_details.sizes.medium||{}).source_url||md.source_url);
+    if(!src)return;try{if(new URL(src,location.href).origin!==location.origin)return}catch(e){return}
+    var t=document.createElement('textarea');t.innerHTML=f.title&&f.title.rendered||'';
+    out.push({sc:sc,date:f.date,src:src,title:clean(t.value),link:f.link})})});
+   out.sort(function(a,b){return b.sc-a.sc||(b.date>a.date?1:-1)});
+   if(out.length<3)return;
+   row.textContent='';out.slice(0,12).forEach(function(o){var a=el('a','dz-t');try{a.href=new URL(o.link,location.href).pathname}catch(e){a.href=o.link}var sp=el('span');var im=el('img');im.src=o.src;im.alt=o.title+' poster';im.loading='lazy';sp.appendChild(im);a.appendChild(sp);a.appendChild(el('b',null,o.title));row.appendChild(a)});
+   if(hd)hd.textContent='More like this';
+   var tab=document.querySelector('.dz-tabs a[href="#dz-more"]');if(tab)tab.textContent='More like this';
+   if(window.tfbzPopScan)window.tfbzPopScan();
+  });
+ }).catch(function(){});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+<!-- /wp:html -->
