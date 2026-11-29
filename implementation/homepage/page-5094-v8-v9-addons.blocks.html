@@ -1,0 +1,141 @@
+<!-- wp:html -->
+<style id="dh-v8-style">
+/* v8 — benchmark pass (IMDb/RT/JustWatch/Netflix) */
+/* 1. Section headings: gold accent bar (scan anchor, IMDb-style) */
+.dh-sh{display:flex;align-items:center;gap:10px}
+.dh-sh::before{content:"";flex:0 0 4px;width:4px;height:1.05em;border-radius:2px;background:#f0d78a}
+/* 2. Larger posters on phones: 2.7 visible instead of 3.3 (IMDb 2.5, Netflix 3) */
+@media (max-width:600px){
+ .dh-row.po .dh-review-card,.dh-row.po>.dh-t{flex:0 0 128px!important;width:128px!important}
+ .dh-row.po .dh-t{width:128px!important}
+ .dh-row.po .dh-f,.dh-row.po img{width:128px!important;height:192px!important;object-fit:cover}
+ .dh-row.po .dh-cap{font-size:15px;line-height:1.3}
+}
+/* 3. Readable meta text: nothing under 13px (was 11px) */
+.dh-watchnote,.dh-shortmeta,#tfbzdh p.dh-watchnote{font-size:13px!important;line-height:1.45;color:#cfd0d8!important}
+.dh-row.po .dh-score{font-size:13px}
+.dh-score.dh-noscore{color:#8d90a0;font-weight:600}
+.dh-score.dh-noscore i{font-style:normal}
+/* 4. Watchlist +: 44px touch target, same visual size */
+.dh-wl::after{content:"";position:absolute;inset:-7px;border-radius:50%}
+/* 5. Section header row with "See all" link (RT/IMDb pattern) */
+.dh-v8-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dh-v8-head .dh-v8-all{font-size:14px;font-weight:600;color:#f0d78a;text-decoration:none;white-space:nowrap;padding:10px 0}
+.dh-v8-head .dh-v8-all:hover{text-decoration:underline}
+</style>
+<script id="dh-v8-js">
+(function(){
+function run(){
+ /* consistent score line on every poster card: honest placeholder when <5 verified reviews */
+ document.querySelectorAll('.dh-row.po a.dh-t').forEach(function(a){
+  if(a.querySelector('.dh-score'))return;
+  var s=document.createElement('span');s.className='dh-score dh-noscore';
+  s.setAttribute('title','Critic score appears after 5 verified reviews');
+  s.innerHTML='★ – <i>Reviews soon</i>';a.appendChild(s);
+ });
+ /* "See all" links where the section had none */
+ var links={"Telugu blockbusters":"/movies/","Modern Telugu favourites":"/movies/","Critics' picks":"/reviews/"};
+ document.querySelectorAll('h2.dh-sh').forEach(function(h){
+  var t=h.textContent.trim(),u=links[t];
+  if(!u||h.parentElement.classList.contains('dh-v8-head'))return;
+  if(h.nextElementSibling&&h.nextElementSibling.tagName==='A')return;
+  var w=document.createElement('div');w.className='dh-v8-head';
+  h.parentNode.insertBefore(w,h);w.appendChild(h);
+  var l=document.createElement('a');l.className='dh-v8-all';l.href=u;l.textContent='See all →';
+  l.setAttribute('aria-label','See all: '+t);w.appendChild(l);
+ });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,600)});else setTimeout(run,600);
+window.addEventListener('load',function(){setTimeout(run,1200)});
+})();
+</script>
+<!-- \/wp:html -->
+
+<!-- wp:html -->
+<style id="dh-v9-style">
+/* v9 — benchmark gaps: search, service tiles, count+sort, back-to-top, hero list, hover preview */
+#dh-msearch{display:none;margin:2px 16px 10px;position:relative}
+#dh-msearch input{all:unset;box-sizing:border-box;width:100%;height:44px;padding:0 14px 0 40px;border-radius:12px;background:#252833;border:1px solid #ffffff1f;color:#F9F9F9;font:400 15px Inter,system-ui,sans-serif}
+#dh-msearch input::placeholder{color:#a9acbb}
+#dh-msearch input:focus-visible{outline:2px solid #f0d78a;outline-offset:1px}
+#dh-msearch svg{position:absolute;left:13px;top:13px;width:18px;height:18px;stroke:#a9acbb;fill:none;stroke-width:2;pointer-events:none}
+@media(max-width:781px){#dh-msearch{display:block}}
+/* JustWatch-style service tiles */
+#dh-tabs .dh-plat{gap:8px;padding:6px 0 2px;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}
+#dh-tabs .dh-plat .dh-chip{min-height:44px;min-width:64px;padding:0 14px;border-radius:12px;background:#252833;border:1px solid #ffffff1f;font:700 13px/44px Inter,sans-serif;color:#F9F9F9;justify-content:center;flex:0 0 auto}
+#dh-tabs .dh-plat .dh-chip[aria-pressed=true]{background:#f0d78a;color:#0F1118;border-color:#f0d78a}
+#dh-tabs .dh-count{font:500 13px/1.4 Inter,sans-serif;color:#cfd0d8;margin:6px 0 0}
+/* back to top */
+#dh-top{position:fixed;right:16px;bottom:max(20px,env(safe-area-inset-bottom));z-index:100002;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff2a;background:#252833ee;color:#F9F9F9;font:700 18px/44px Inter,sans-serif;text-align:center;cursor:pointer;opacity:0;transform:translateY(10px);transition:opacity .2s,transform .2s;pointer-events:none;box-shadow:0 8px 20px #0008}
+#dh-top.on{opacity:1;transform:none;pointer-events:auto}
+#dh-top:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+/* hero My list button */
+.dh-acts .dh-hwl{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #ffffff55;color:#F9F9F9;font:600 14px Inter,sans-serif}
+.dh-acts .dh-hwl[aria-pressed=true]{background:#f0d78a;color:#0F1118;border-color:#f0d78a}
+.dh-acts .dh-hwl:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+/* desktop hover preview (muted) */
+.dh-pv{position:absolute;inset:0;border-radius:inherit;overflow:hidden;z-index:3;background:#000;pointer-events:none;opacity:0;transition:opacity .35s}
+.dh-pv.on{opacity:1}
+.dh-pv iframe{width:100%;height:100%;border:0;transform:scale(1.18)}
+@media (prefers-reduced-motion:reduce){.dh-pv{display:none}}
+</style>
+<script id="dh-v9-js">
+(function(){
+var KEY='tfbz-watchlist';
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}
+function save(l){try{localStorage.setItem(KEY,JSON.stringify(l))}catch(e){}}
+function run(){
+ /* 1. phone search */
+ var mega=document.getElementById('dh-mega');
+ if(mega&&!document.getElementById('dh-msearch')){
+  var f=document.createElement('form');f.id='dh-msearch';f.setAttribute('role','search');f.action='/';f.method='get';
+  f.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" name="s" placeholder="Search Telugu films, stars, news" aria-label="Search TFIBuzzZone">';
+  mega.after(f);
+ }
+ /* 2. critic-score sort + "sorted by" in count */
+ var sel=document.querySelector('#dh-tabs select[aria-label="Sort titles"]');
+ if(sel&&!sel.querySelector('option[value=score]')){
+  var o=document.createElement('option');o.value='score';o.textContent='Sort: Critic score';sel.appendChild(o);
+  sel.addEventListener('change',function(){if(sel.value==='score')sortScore();label()});
+ }
+ function sc(c){var s=c.querySelector('.dh-score:not(.dh-noscore)');if(!s)return -1;var m=s.textContent.match(/(\d+(?:\.\d+)?)/);return m?+m[1]:-1}
+ function sortScore(){var p=[].slice.call(document.querySelectorAll('#tfbzdh [role=tabpanel],.dh-tabbed')).filter(function(x){return !x.hidden})[0];if(!p)return;var row=p.querySelector('.dh-row');if(!row)return;var cs=[].slice.call(row.children);cs.sort(function(a,b){return sc(b)-sc(a)});cs.forEach(function(c){row.appendChild(c)})}
+ function label(){var c=document.querySelector('#dh-tabs .dh-count');if(!c||!sel)return;var base=c.textContent.replace(/ · sorted by .*/,'');var map={date:'release date',az:'A–Z',score:'critic score'};var t=base+' · sorted by '+(map[sel.value]||'release date');if(c.textContent!==t)c.textContent=t}
+ var cnt=document.querySelector('#dh-tabs .dh-count');
+ if(cnt&&!cnt.dataset.v9){cnt.dataset.v9='1';new MutationObserver(function(){if(!/sorted by/.test(cnt.textContent))label()}).observe(cnt,{childList:true,characterData:true,subtree:true});label()}
+ /* 3. back to top */
+ if(!document.getElementById('dh-top')){
+  var t=document.createElement('button');t.id='dh-top';t.type='button';t.setAttribute('aria-label','Back to top');t.textContent='↑';
+  t.addEventListener('click',function(){window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+  document.body.appendChild(t);
+  var onS=function(){t.classList.toggle('on',scrollY>innerHeight*3)};addEventListener('scroll',onS,{passive:true});onS();
+ }
+ /* 4. My list on hero */
+ document.querySelectorAll('.dh-imax-info .dh-acts').forEach(function(acts){
+  if(acts.querySelector('.dh-hwl'))return;
+  var v=acts.querySelector('a.dh-b:not(.dh-b2)'),h=acts.closest('.dh-imax-info'),ttl=h&&h.querySelector('.dh-h');if(!v||!ttl)return;
+  var slug=(v.getAttribute('href')||'').replace(/\/$/,'').split('/').pop();if(!slug)return;
+  var img=h.parentElement.querySelector('img');
+  var b=document.createElement('button');b.type='button';b.className='dh-hwl';
+  var st=function(){var on=load().some(function(o){return o.slug===slug||o.slug.indexOf(slug+'-')===0});b.setAttribute('aria-pressed',String(on));b.textContent=on?'✓ In My list':'+ My list'};
+  b.addEventListener('click',function(e){e.preventDefault();var twin=document.querySelector('.dh-wl[data-slug="'+slug+'"]')||document.querySelector('.dh-wl[data-slug^="'+slug+'-"]');if(twin){twin.click()}else{var l=load(),i=l.findIndex(function(o){return o.slug===slug});if(i<0)l.unshift({slug:slug,title:ttl.textContent.trim(),img:img?img.getAttribute('src'):''});else l.splice(i,1);save(l.slice(0,40))}setTimeout(st,50)});
+  st();acts.appendChild(b);
+ });
+ /* 5. desktop hover: muted 10s trailer preview on landscape cards */
+ if(matchMedia('(hover:hover) and (pointer:fine) and (min-width:900px)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  document.querySelectorAll('.dh-watchcard .dh-watchart').forEach(function(art){
+   if(art.dataset.v9)return;art.dataset.v9='1';var p=art.querySelector('[data-dh-video]');if(!p)return;var id=p.getAttribute('data-dh-video');var tm,pv;
+   if(getComputedStyle(art).position==='static')art.style.position='relative';
+   art.addEventListener('mouseenter',function(){tm=setTimeout(function(){pv=document.createElement('div');pv.className='dh-pv';pv.innerHTML='<iframe title="Muted preview" allow="autoplay" src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&start=5&end=15&modestbranding=1"></iframe>';art.appendChild(pv);setTimeout(function(){pv&&pv.classList.add('on')},500)},900)});
+   art.addEventListener('mouseleave',function(){clearTimeout(tm);if(pv){pv.remove();pv=null}});
+  });
+ }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,700)});else setTimeout(run,700);
+addEventListener('load',function(){setTimeout(run,1400)});
+})();
+</script>
+<!-- /wp:html -->
+<!-- wp:html -->
+<style id="dh-v9b-style">.dh-watchheading>.dh-v8-head{flex:1 1 auto;min-width:0}</style>
+<!-- /wp:html -->
