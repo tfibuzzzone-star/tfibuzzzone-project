@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # pinned: Playwright 1.57 cannot install Chromium on ubuntu-26.04 (ubuntu-latest since Nov 2026)
     timeout-minutes: 12
     defaults:
       run:
