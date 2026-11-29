@@ -38,3 +38,14 @@ Source Register 939 marks publisher critic scores "Not cleared: hide until agree
   - show a text-free top crop of the latest poster on file;
   - automatically use the star's own profile photo (featured image on the `tfbz_person` record) when the owner adds a rights-cleared one.
 - No star profile has a photo yet (checked via REST).
+
+## Update 16:06: v12 pop-out 3D + circular rows
+- Homepage block 11 (`dh-v12`):
+  - **Scroll effect:** poster rows behave like a coverflow. The centre poster moves toward the viewer (translateZ up to 75px, scale 1.10) and side posters angle away (rotateY ±32°).
+  - **Vertical tilt:** posters tilt with scroll position (rotateX ±12°).
+  - **Moving glare** across each poster.
+  - **Touch/hover:** the poster tilts toward the finger or cursor and lifts out (translateZ 95px, scale 1.16).
+  - **Reduced motion:** the effect is off.
+- Browse by year and Telugu stars are now circles with gold rings.
+- Collections is unchanged (owner clarified).
+- Rollback: remove block 11.
