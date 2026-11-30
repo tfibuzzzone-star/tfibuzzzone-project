@@ -1,0 +1,11 @@
+.tfbz-audience{color:#f5f5f0;background:#14161f;border-radius:10px;padding:16px;font:400 14px/1.5 Inter,system-ui,sans-serif}
+.tfbz-audience h3{margin:0 0 8px;font:650 16px/1.35 Inter,system-ui,sans-serif}
+.tfbz-audience .tfbz-audience-score{color:#79bdff;font:650 27px/1.2 Inter,system-ui,sans-serif;margin:0}
+.tfbz-audience fieldset{border:0;padding:0;margin:12px 0}
+.tfbz-audience-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:4px}
+.tfbz-audience-choices label,.tfbz-audience-consent{display:flex;align-items:center;gap:6px;min-height:44px}
+.tfbz-audience input{accent-color:#79bdff}
+.tfbz-audience button{min-height:44px;padding:0 16px;background:#79bdff;color:#08090d;border:0;border-radius:8px;font:650 14px system-ui;cursor:pointer}
+.tfbz-audience :is(input,button,a):focus-visible{outline:2px solid #79bdff;outline-offset:3px}
+.tfbz-audience a{color:#79bdff;text-decoration:underline}
+.tfbz-audience-status{color:#b7bbc8}
