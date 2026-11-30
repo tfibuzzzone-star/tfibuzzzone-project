@@ -1,0 +1,120 @@
+{
+  "observedAt": "2026-11-30",
+  "auditBaseCommit": "fd290963463e20f84a183536c252ce36bf724571",
+  "production": {
+    "url": "https://tfibuzzzone.com",
+    "wordpressSiteId": 258869191,
+    "hosting": "WordPress.com Atomic",
+    "php": "8.4",
+    "timezone": "Asia/Kolkata",
+    "activeTheme": "179a477a-813d-4255-8c88-1838549fff48",
+    "frontPageId": 5094,
+    "postsPageId": 15,
+    "formerFrontPage": {
+      "id": 7,
+      "status": "draft"
+    },
+    "wordpressComGitHubDeployments": 0,
+    "customPlugins": [
+      {
+        "entrypoint": "tfibz-breadcrumb-navigation/tfibz-breadcrumb-navigation.php",
+        "version": "1.1.1",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-catalog-foundation/tfbz-catalog-foundation.php",
+        "version": "1.0.3",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-cinema-arcade/tfbz-cinema-arcade.php",
+        "version": "1.0.1",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-cinema-studio/tfbz-cinema-studio.php",
+        "version": "1.0.4",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-critic-bridge/tfbz-critic-bridge.php",
+        "version": "1.0.0",
+        "status": "inactive"
+      },
+      {
+        "entrypoint": "tfibz-critic-coverage/tfibz-critic-coverage.php",
+        "version": "0.3.1",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-film-reporting/tfbz-film-reporting.php",
+        "version": "1.7.0",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-film-universe/tfbz-film-universe.php",
+        "version": "1.1.2",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-framebreak/tfbz-framebreak.php",
+        "version": "0.1.0",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-hourly-source-sync/tfbz-hourly-source-sync.php",
+        "version": "0.5.1",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-linked-critics/tfbz-linked-critics.php",
+        "version": "1.0.0",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-live-records/tfbz-live-records.php",
+        "version": "1.1.0",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-movie-grid-standard/tfbz-movie-grid-standard.php",
+        "version": "1.0.0",
+        "status": "active"
+      },
+      {
+        "entrypoint": "tfbz-reporting-records/tfbz-reporting-records.php",
+        "version": "1.0.6",
+        "status": "active"
+      },
+      {
+        "entrypoint": "179a477a-813d-4255-8c88-1838549fff48-content/site-content.php",
+        "version": "1.0.0",
+        "status": "active"
+      }
+    ]
+  },
+  "content": {
+    "includedStatuses": [
+      "publish",
+      "private",
+      "draft",
+      "pending",
+      "future"
+    ],
+    "customPostTypeCounts": {
+      "tfbz_movie": 1698,
+      "tfbz_person": 1434,
+      "tfbz_critic_review": 173,
+      "tfbz_bo_report": 18,
+      "tfbz_source_batch": 9,
+      "tfbz_critic_batch": 1
+    }
+  },
+  "recovery": {
+    "backgroundBackupsReported": true,
+    "selfServiceBackupDownloadOrRestore": false,
+    "wordpressExport": "Use Atomic wp-admin export; connector status call returned INVALID_ARGUMENT",
+    "staging": "Connector returned INVALID_ARGUMENT; existence unverified",
+    "restoreTest": "pending"
+  }
+}

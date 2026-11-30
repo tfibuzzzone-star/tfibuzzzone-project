@@ -30,7 +30,7 @@ Planning and design repository for [tfibuzzzone.com](https://tfibuzzzone.com), a
 
 Live versions: [blueprint doc](https://claude.ai/artifact/TGkDYFWn1T2BYGGP57aBcj) · [screen designs](https://claude.ai/artifact/CKyCjXNyNhANThL9C47geq) · [mind map](https://claude.ai/artifact/Ho8cV5VYeZbRmARfTFd4XB). The repository is the source of truth for the sprint plan.
 
-WordPress plugin and theme code live on the WordPress.com site, not here.
+The exact production theme and plugin packages are maintained on WordPress.com. GitHub tracks selected component source and implementation snapshots. See the [site handoff](site/README.md) for the verified inventory, recovery gaps, and 100-step runbook.
 
 ## Expanded master project (28 Nov 2026 — review required)
 Read [execution charter](docs/plan/08-master-execution-charter.md), [data/source runbook](docs/plan/09-data-source-runbook.md), [global newsroom and article design](docs/plan/10-newsroom-editorial-design.md), [operations and acceptance](docs/plan/11-operations-acceptance.md), and [ChatGPT desk review](docs/reviews/chatgpt-predevelopment-review.md). These supplement the original Round 5 plan; fresh independent review and owner approval required before new development. See [operations charter issue #1](https://github.com/tfibuzzzone-star/tfibuzzzone-project/issues/1). No changes to production or Coming Soon.
