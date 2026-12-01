@@ -1,0 +1,138 @@
+<!-- wp:html -->
+<style id="tfbz-nav2-css">
+/* nav2 (29 Nov): one menu on every page: menu button + slide-out accordion + quick pills. Remove this block to roll back to the old nav strip. */
+html.tfbz-nav2 .tfbz-site-header nav.tfbz-main-nav,html.tfbz-nav2 .tfbz-site-header .tfbz-mobile-rail,html.tfbz-nav2 #dh-mega{display:none!important}
+.tfbz-burger{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;border-radius:999px;color:#F9F9F9;font:700 14px Inter,sans-serif;border:1px solid #ffffff26;background:#ffffff0d}
+.tfbz-burger svg{width:20px;height:20px}
+html.tfbz-nav2 .tfbz-brand-band>div:first-child{flex-wrap:nowrap!important;gap:12px!important}
+@media(max-width:600px){html.tfbz-nav2 .tfbz-brand-band .tfbz-brandline{display:none!important}html.tfbz-nav2 .tfbz-brand-band{align-items:center!important}}
+.tfbz-burger:focus-visible,.tfbz-drawer a:focus-visible,.tfbz-drawer summary:focus-visible,.tfbz-drawer button:focus-visible,.tfbz-pills a:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+@media(max-width:600px){.tfbz-burger b{display:none}.tfbz-burger{padding:0;width:44px;justify-content:center}}
+.tfbz-pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:8px 16px 12px;background:#0f1118;scroll-snap-type:x proximity}
+.tfbz-pills::-webkit-scrollbar{display:none}
+.tfbz-pills a{flex:0 0 auto;scroll-snap-align:start;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #ffffff22;color:#e5e6ea!important;text-decoration:none!important;font:600 14px Inter,sans-serif;white-space:nowrap;background:#1a1d29}
+.tfbz-pills a[aria-current=page]{background:#F9F9F9;color:#0f1118!important;border-color:#F9F9F9}
+@media(min-width:900px){.tfbz-pills{padding:8px max(60px,calc((100% - 1120px)/2)) 12px}}
+.tfbz-scrim{position:fixed;inset:0;z-index:100050;background:#000a;opacity:0;transition:opacity .25s;pointer-events:none}
+.tfbz-scrim.on{opacity:1;pointer-events:auto}
+.tfbz-drawer{position:fixed;top:0;left:0;bottom:0;z-index:100051;width:min(75vw,300px);background:#0f1118;color:#F9F9F9;box-shadow:20px 0 40px #000c;transform:translateX(-104%);transition:transform .28s cubic-bezier(.25,.46,.45,.94);display:flex;flex-direction:column;font-family:Inter,sans-serif;visibility:hidden}
+.tfbz-drawer.on{transform:none;visibility:visible}
+.tfbz-drawer .dr-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 12px 12px 18px;border-bottom:1px solid #ffffff14}
+.tfbz-drawer .dr-brand{font:900 20px Inter,sans-serif;letter-spacing:.02em;color:#F9F9F9!important;text-decoration:none!important}
+.tfbz-drawer .dr-brand span{color:#f0d78a}
+.tfbz-drawer .dr-x{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:26px;line-height:1;color:#F9F9F9;background:#ffffff12}
+.tfbz-drawer .dr-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:8px 0 24px}
+.tfbz-drawer .dr-quick{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 16px 14px}
+.tfbz-drawer .dr-quick a{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:12px;background:#1a1d29;border:1px solid #ffffff14;color:#F9F9F9!important;text-decoration:none!important;font:700 14px Inter,sans-serif}
+.tfbz-drawer .dr-quick a small{font:500 12px Inter,sans-serif;color:#a9acbb}
+.tfbz-drawer details{border-top:1px solid #ffffff10}
+.tfbz-drawer summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 18px;font:700 16px Inter,sans-serif;color:#F9F9F9}
+.tfbz-drawer summary::-webkit-details-marker{display:none}
+.tfbz-drawer summary i{width:26px;height:26px;display:grid;place-items:center;border-radius:8px;background:#f0d78a1f;color:#f0d78a;font-style:normal;font-size:14px}
+.tfbz-drawer summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid #cfd0d8;border-bottom:2px solid #cfd0d8;transform:rotate(45deg);transition:transform .2s}
+.tfbz-drawer details[open] summary::after{transform:rotate(-135deg)}
+.tfbz-drawer details[open] summary{color:#f0d78a}
+.tfbz-drawer .dr-links{display:flex;flex-direction:column;padding:0 0 10px 56px}
+.tfbz-drawer .dr-links a{display:flex;align-items:center;min-height:44px;color:#e5e6ea!important;text-decoration:none!important;font:500 15px Inter,sans-serif}
+.tfbz-drawer .dr-links a:hover{color:#f0d78a!important}
+.tfbz-drawer .dr-foot{padding:14px 18px;border-top:1px solid #ffffff14;font:400 12px/1.5 Inter,sans-serif;color:#a9acbb}
+html.tfbz-lock,html.tfbz-lock body{overflow:hidden!important}
+@media(prefers-reduced-motion:reduce){.tfbz-drawer,.tfbz-scrim{transition:none}}
+/* shared 3D pop (film pages + browse pages; the homepage has its own v12 engine) */
+.tfbz-pop{will-change:transform;transition:transform .18s ease-out,box-shadow .18s ease-out!important;backface-visibility:hidden;position:relative}
+.tfbz-pop.tfbz-touch{transition:transform .08s linear!important;z-index:9}
+.tfbz-pop::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;background:radial-gradient(120% 80% at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.28) 0%,rgba(255,255,255,.07) 28%,rgba(255,255,255,0) 55%);mix-blend-mode:screen;opacity:var(--go,.5)}
+.dz-rowp{padding-top:26px!important;padding-bottom:40px!important}
+@media(prefers-reduced-motion:reduce){.tfbz-pop{transform:none!important;transition:none!important}.tfbz-pop::before{display:none}}
+
+/* Compact drawer v3: no redundant dashboard cards. */
+html body .tfbz-drawer{width:min(75vw,300px)!important;max-width:100vw!important;box-sizing:border-box}
+html body .tfbz-drawer .dr-top{padding:8px 10px 8px 14px;min-height:60px;box-sizing:border-box;gap:6px}
+html body .tfbz-drawer .dr-brand{font:800 clamp(13px,4.1vw,20px)/1.15 Inter,system-ui,sans-serif;letter-spacing:0;white-space:nowrap;min-width:0}
+html body .tfbz-drawer .dr-x{flex:0 0 44px;width:44px;height:44px;font-size:23px;background:transparent}
+html body .tfbz-drawer .dr-body{padding:2px 0 16px}
+html body .tfbz-drawer summary,html body .tfbz-drawer .dr-direct{box-sizing:border-box;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 14px;font:600 14px/1.35 Inter,system-ui,sans-serif;color:#F9F9F9!important;text-decoration:none!important}
+html body .tfbz-drawer summary i,html body .tfbz-drawer .dr-direct i{flex:0 0 24px;width:24px;height:24px;display:grid;place-items:center;background:#f0d78a16;color:#f0d78a;border-radius:6px;font:600 14px Inter,system-ui,sans-serif;font-style:normal}
+html body .tfbz-drawer .dr-direct{border-top:1px solid #ffffff10}
+html body .tfbz-drawer .dr-saved-count{margin-left:auto;font:500 12px Inter,system-ui,sans-serif;color:#f0d78a}
+html body .tfbz-drawer .dr-links{padding:0 10px 6px 48px}
+html body .tfbz-drawer .dr-links a{min-height:44px;font-size:13px;overflow-wrap:anywhere}
+html body .tfbz-drawer .dr-foot{padding:10px 14px max(10px,env(safe-area-inset-bottom));font-size:11px;line-height:1.4}
+@media(max-width:340px){html body .tfbz-drawer .dr-brand{font-size:13px}html body .tfbz-drawer summary,html body .tfbz-drawer .dr-direct{padding-inline:10px;gap:7px}}
+</style>
+<script id="tfbz-nav2-js">
+(function(){
+var d=document,H=d.documentElement;H.classList.add('tfbz-nav2');
+/* Browse pages (published 29 Nov): 5190 /in-cinemas/, 5191 /streaming-now/, 5192 /coming-soon/ */
+var L={cinemas:'/in-cinemas/',streaming:'/streaming-now/',upcoming:'/coming-soon/'};
+var MENU=[
+ ['Movies','🎬',[['In cinemas now',L.cinemas],['Coming soon',L.upcoming],['All films','/movies/'],['Browse by year','/#dh-sy'],['Action','/movie-genre/action/'],['Romance','/movie-genre/romance/'],['Telugu','/movie-language/telugu/'],['Tamil','/movie-language/tamil/'],['Hindi','/movie-language/hindi/'],['Kannada','/movie-language/kannada/'],['Malayalam','/movie-language/malayalam/']]],
+ ['Streaming','📺',[['New on streaming',L.streaming],['All OTT news','/ott/']]],
+ ['Upcoming','📅',[['Release calendar','/upcoming-releases/'],['Coming soon',L.upcoming]]],
+ ['Ratings','★',[['Critic Meter & reviews','/reviews/'],['Editorial standards','/editorial-standards/']]],
+ ['Box office','₹',[['This week','/box-office-this-week/'],['Worldwide snapshots','/box-office/'],['Telugu collections','/telugu/telugu-box-office/']]],
+ ['Stars','✦',[['Mahesh Babu','/film-actor/mahesh-babu/'],['Prabhas','/film-actor/prabhas/'],['Allu Arjun','/film-actor/allu-arjun/'],['Nani','/film-actor/nani/'],['Samantha Ruth Prabhu','/film-actor/samantha-ruth-prabhu/'],['Ravi Teja','/film-actor/ravi-teja/'],['S. S. Rajamouli','/film-director/s-s-rajamouli/'],['All cast & crew','/people/']]],
+ ['News','📰',[['Newsroom','/blog/'],['Telugu cinema','/telugu/'],['Bollywood','/bollywood/'],['Hollywood','/hollywood/'],['Analysis','/analysis/']]],
+ ['More','⋯',[['Free movie games','/games/'],['About TFIBuzzZone','/about/']]]
+];
+var PILLS=[['In cinemas',L.cinemas],['Streaming',L.streaming],['Coming soon',L.upcoming],['Ratings','/reviews/'],['Box office','/box-office/'],['Stars','/people/'],['News','/blog/']];
+function el(t,c,x){var e=d.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function a(t,h,c){var e=el('a',c,t);e.href=h;return e}
+function init(){
+ var band=d.querySelector('.tfbz-site-header .tfbz-brand-band');if(!band||band.dataset.nav2)return;band.dataset.nav2='1';
+ var btn=el('button','tfbz-burger');btn.type='button';btn.setAttribute('aria-label','Open menu');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-controls','tfbz-drawer');
+ btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><b>Menu</b>';
+ var first=band.firstElementChild;if(first){first.insertBefore(btn,first.firstChild)}else band.insertBefore(btn,band.firstChild);
+ /* pills */
+ var pills=el('nav','tfbz-pills');pills.setAttribute('aria-label','Quick links');
+ var here=location.pathname+location.hash;
+ PILLS.forEach(function(p){var x=a(p[0],p[1]);var u=new URL(p[1],location.href);if(u.pathname!=='/'&&location.pathname.indexOf(u.pathname)===0)x.setAttribute('aria-current','page');pills.appendChild(x)});
+ band.after(pills);
+ var cur=pills.querySelector('[aria-current]');if(cur)pills.scrollLeft=Math.max(0,cur.offsetLeft-16);
+ /* drawer */
+ var scrim=el('div','tfbz-scrim');var dr=el('div','tfbz-drawer');dr.id='tfbz-drawer';dr.setAttribute('role','dialog');dr.setAttribute('aria-modal','true');dr.setAttribute('aria-label','Site menu');dr.inert=true;
+ var top=el('div','dr-top');var br=el('a','dr-brand');br.href='/';br.innerHTML='TFIBUZZ<span>ZONE</span>';var x=el('button','dr-x','×');x.type='button';x.setAttribute('aria-label','Close menu');top.appendChild(br);top.appendChild(x);dr.appendChild(top);
+ var body=el('div','dr-body');
+ var savedLink=null;MENU.forEach(function(g,i){if(g[0]==='More'){savedLink=a('','/#dh-mywl','dr-direct');var mark=el('i',null,'＋');mark.setAttribute('aria-hidden','true');var label=el('span',null,'My list');var count=el('small','dr-saved-count');savedLink.append(mark,label,count);body.appendChild(savedLink)}var de=el('details');var s=el('summary');var ic=el('i',null,g[1]);ic.setAttribute('aria-hidden','true');s.appendChild(ic);s.appendChild(d.createTextNode(g[0]));de.appendChild(s);var w=el('div','dr-links');g[2].forEach(function(l){w.appendChild(a(l[0],l[1]))});de.appendChild(w);
+  de.addEventListener('toggle',function(){if(de.open)body.querySelectorAll('details[open]').forEach(function(o){if(o!==de)o.open=false})});body.appendChild(de)});
+ dr.appendChild(body);
+ var f=el('div','dr-foot','Telugu cinema first. Scores come from verified critic reviews only.');dr.appendChild(f);
+ d.body.appendChild(scrim);d.body.appendChild(dr);
+ function open(){if(savedLink){var count=0;try{var list=JSON.parse(localStorage.getItem('tfbz-watchlist')||'[]');if(Array.isArray(list))count=list.length}catch(e){}savedLink.querySelector('.dr-saved-count').textContent=count?String(count):''}dr.inert=false;dr.classList.add('on');scrim.classList.add('on');H.classList.add('tfbz-lock');btn.setAttribute('aria-expanded','true');setTimeout(function(){x.focus()},50)}
+ function close(){dr.classList.remove('on');scrim.classList.remove('on');H.classList.remove('tfbz-lock');btn.setAttribute('aria-expanded','false');dr.inert=true;btn.focus()}
+ btn.addEventListener('click',open);x.addEventListener('click',close);scrim.addEventListener('click',close);
+ d.addEventListener('keydown',function(e){if(!dr.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='Tab'){var fs=[].slice.call(dr.querySelectorAll('a,button,summary')).filter(function(z){return z.offsetParent!==null});if(!fs.length)return;var fi=fs[0],la=fs[fs.length-1];if(e.shiftKey&&d.activeElement===fi){e.preventDefault();la.focus()}else if(!e.shiftKey&&d.activeElement===la){e.preventDefault();fi.focus()}}});
+ dr.addEventListener('click',function(e){var t=e.target.closest('a');if(t)close()});
+ /* open the group matching this page */
+ var gs=body.querySelectorAll('details');[].some.call(gs,function(g){return [].some.call(g.querySelectorAll('a'),function(l){var u=new URL(l.href);if(u.pathname!=='/'&&u.pathname===location.pathname){g.open=true;return true}})});
+}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',init,{once:true});else init();
+
+/* ---- shared 3D pop engine ---- */
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var SETS=[{sel:'.dz-rowp .dz-t span',row:'.dz-rowp',k:1},{sel:'.dz-poster',row:null,k:.6},{sel:'.tb-grid .tb-art',row:null,k:.3}];
+var touched=null,ticking=false,vis=new Set(),io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)vis.add(e.target);else vis.delete(e.target)});req()},{rootMargin:'80px'}):null;
+function shadow(z){var dd=Math.round(18+z*0.9),b=Math.round(26+z*1.1);return '0 1px 0 rgba(255,255,255,.16) inset,0 0 0 1px rgba(255,255,255,'+(0.06+z/350).toFixed(3)+'),0 '+dd+'px '+b+'px -'+Math.round(dd*0.55)+'px rgba(0,0,0,.97),0 '+Math.round(dd/2)+'px '+Math.round(b/2)+'px -8px rgba(0,0,0,.92)'}
+function collect(){if(!io)return;SETS.forEach(function(S){d.querySelectorAll(S.sel).forEach(function(e){if(e.dataset.tpop)return;e.dataset.tpop='1';e._S=S;e.classList.add('tfbz-pop');io.observe(e);bind(e)})})}
+function frame(){ticking=false;var vh=innerHeight;vis.forEach(function(e){if(e===touched)return;var S=e._S,k=S.k,r=e.getBoundingClientRect();
+ var dy=Math.max(-1,Math.min(1,((r.top+r.height/2)-vh/2)/(vh/2))),dx=0,near;
+ if(S.row){var row=e.closest(S.row);if(!row)return;var rr=row.getBoundingClientRect();dx=Math.max(-1,Math.min(1,((r.left+r.width/2)-(rr.left+rr.width/2))/(rr.width/2)));near=1-Math.abs(dx)}else near=1-Math.abs(dy);
+ var z=Math.round(near*near*75*k);
+ e.style.transform='perspective(700px) rotateY('+(-dx*32*k).toFixed(2)+'deg) rotateX('+(dy*12*k).toFixed(2)+'deg) translateZ('+z+'px) scale('+(1+near*near*0.1*k).toFixed(3)+')';
+ e.style.boxShadow=shadow(z);e.style.setProperty('--gx',(50-dx*45).toFixed(1)+'%');e.style.setProperty('--gy',(dy*-30).toFixed(1)+'%');e.style.setProperty('--go',(0.3+near*0.5).toFixed(2));e.style.zIndex=String(1+Math.round(near*4))})}
+function req(){if(!ticking){ticking=true;requestAnimationFrame(frame)}}
+function bind(e){var k=e._S.k;function mv(ev){var p=ev.touches?ev.touches[0]:ev;var r=e.getBoundingClientRect();var x=(p.clientX-r.left)/r.width-.5,y=(p.clientY-r.top)/r.height-.5;touched=e;e.classList.add('tfbz-touch');
+  e.style.transform='perspective(560px) rotateY('+(x*30*Math.max(k,.6)).toFixed(2)+'deg) rotateX('+(-y*30*Math.max(k,.6)).toFixed(2)+'deg) translateZ('+Math.round(95*k)+'px) scale('+(1+0.16*k).toFixed(3)+')';
+  e.style.boxShadow=shadow(110*k);e.style.setProperty('--gx',((x+.5)*100).toFixed(0)+'%');e.style.setProperty('--gy',((y+.5)*100).toFixed(0)+'%');e.style.setProperty('--go','.95')}
+ function end(){if(touched===e)touched=null;e.classList.remove('tfbz-touch');req()}
+ e.addEventListener('pointermove',function(ev){if(ev.pointerType==='mouse')mv(ev)});e.addEventListener('pointerleave',end);
+ e.addEventListener('touchstart',mv,{passive:true});e.addEventListener('touchmove',mv,{passive:true});e.addEventListener('touchend',end,{passive:true});e.addEventListener('touchcancel',end,{passive:true})}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);
+d.addEventListener('scroll',function(e){var t=e.target;if(t&&t.classList&&t.classList.contains('dz-rowp'))req()},{passive:true,capture:true});
+window.tfbzPopScan=function(){collect();req()};
+function boot(){collect();req()}
+if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',function(){setTimeout(boot,700)});else setTimeout(boot,700);
+addEventListener('load',function(){setTimeout(boot,1500)});
+})();
+</script>
+<!-- /wp:html -->

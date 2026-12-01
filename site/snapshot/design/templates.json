@@ -1,0 +1,272 @@
+[
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//archive-tfbz_movie",
+    "slug": "archive-tfbz_movie",
+    "title": {
+      "raw": "Movie Catalog Archive — Cinema Grid",
+      "rendered": "Movie Catalog Archive — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/archive-tfbz_movie.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_director",
+    "slug": "taxonomy-tfbz_film_director",
+    "title": {
+      "raw": "Director Filmography — Cinema Grid",
+      "rendered": "Director Filmography — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_director.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_actor",
+    "slug": "taxonomy-tfbz_film_actor",
+    "title": {
+      "raw": "Actor Filmography — Cinema Grid",
+      "rendered": "Actor Filmography — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_actor.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_year",
+    "slug": "taxonomy-tfbz_film_year",
+    "title": {
+      "raw": "Movie Year — Cinema Grid",
+      "rendered": "Movie Year — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_year.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_language",
+    "slug": "taxonomy-tfbz_film_language",
+    "title": {
+      "raw": "Movie Language — Cinema Grid",
+      "rendered": "Movie Language — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_language.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_genre",
+    "slug": "taxonomy-tfbz_film_genre",
+    "title": {
+      "raw": "Movie Genre — Cinema Grid",
+      "rendered": "Movie Genre — Cinema Grid"
+    },
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_genre.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_language-telugu",
+    "slug": "taxonomy-tfbz_film_language-telugu",
+    "title": {
+      "raw": "Telugu Movies — Homepage Cinema Grid",
+      "rendered": "Telugu Movies — Homepage Cinema Grid"
+    },
+    "description": "Dedicated Telugu film taxonomy template: 30 films, 3-column mobile grid, homepage dark cards and existing watchlist/trailer controls.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/taxonomy-tfbz_film_language-telugu.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//page-no-title",
+    "slug": "page-no-title",
+    "title": {
+      "raw": "Page without title",
+      "rendered": "Page without title"
+    },
+    "description": "",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/page-no-title.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//search",
+    "slug": "search",
+    "title": {
+      "raw": "Search Results",
+      "rendered": "Search Results"
+    },
+    "description": "Displays when a visitor performs a search on your website.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/search.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//archive",
+    "slug": "archive",
+    "title": {
+      "raw": "All Archives",
+      "rendered": "All Archives"
+    },
+    "description": "Displays any archive, including posts by a single author, category, tag, taxonomy, custom post type, and date. This template will serve as a fallback when more specific templates (e.g. Category or Tag) cannot be found.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/archive.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//home",
+    "slug": "home",
+    "title": {
+      "raw": "Blog Home",
+      "rendered": "Blog Home"
+    },
+    "description": "Displays the latest posts as either the site homepage or as the \"Posts page\" as defined under reading settings. If it exists, the Front Page template overrides this template when posts are shown on the homepage.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/home.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single",
+    "slug": "single",
+    "title": {
+      "raw": "Single Posts",
+      "rendered": "Single Posts"
+    },
+    "description": "Displays a single post on your website unless a custom template has been applied to that post or a dedicated template exists.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/single.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single-tfbz_person",
+    "slug": "single-tfbz_person",
+    "title": {
+      "raw": "Person — Film Universe",
+      "rendered": "Person — Film Universe"
+    },
+    "description": "Cinematic people profiles with responsive typography, accessible navigation and film discovery links.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/single-tfbz_person.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single-tfbz_movie",
+    "slug": "single-tfbz_movie",
+    "title": {
+      "raw": "Movie — Film Universe",
+      "rendered": "Movie — Film Universe"
+    },
+    "description": "Cinematic film profiles with responsive sourced box-office tables, accessible navigation and discovery links.",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/single-tfbz_movie.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//the-cinema-immersive",
+    "slug": "the-cinema-immersive",
+    "title": {
+      "raw": "THE CINEMA — Immersive",
+      "rendered": "THE CINEMA — Immersive"
+    },
+    "description": "",
+    "status": "publish",
+    "source": "custom",
+    "has_theme_file": false,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/the-cinema-immersive.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//page",
+    "slug": "page",
+    "title": {
+      "raw": "Pages",
+      "rendered": "Pages"
+    },
+    "description": "Displays a static page unless a custom template has been applied to that page or a dedicated template exists.",
+    "status": "publish",
+    "source": "theme",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/page.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//404",
+    "slug": "404",
+    "title": {
+      "raw": "Page: 404",
+      "rendered": "Page: 404"
+    },
+    "description": "Displays when a visitor views a non-existent page, such as a dead link or a mistyped URL.",
+    "status": "publish",
+    "source": "theme",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/404.html"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//index",
+    "slug": "index",
+    "title": {
+      "raw": "Index",
+      "rendered": "Index"
+    },
+    "description": "Used as a fallback template for all pages when a more specific template is not defined.",
+    "status": "publish",
+    "source": "theme",
+    "has_theme_file": true,
+    "type": "wp_template",
+    "theme": "179a477a-813d-4255-8c88-1838549fff48",
+    "path": "design/templates/index.html"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "source": "https://tfibuzzzone.com/",
+  "linked_assets": [
+    {
+      "tag": "link",
+      "id": "all-css-bf23a8651cdba20fffabd5884856fff1",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/wp-content/plugins/jetpack/modules/related-posts/related-posts.css?m=1771329624"
+    },
+    {
+      "tag": "link",
+      "id": "all-css-b39b239f88868b0cfbe112cb4d4c52e5",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/wp-content/plugins/gutenberg/build/styles/block-library/navigation/style.min.css?m=1795634668"
+    },
+    {
+      "tag": "link",
+      "id": "all-css-4aac233c1129376a80c724f248ec3af1",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/_static/??-eJydy1EOgyAMANALjTHUIX4Yz1JopySuElr1+sYr+P7fWUzaWInVlnWfM4udKxygUA3xApwIbdzziraAKlUWIwtUwncSeZ0POmHWO0//0fXdx3vnm8ZEalufIMTwG3r8utAN4QJ8Fjgz"
+    },
+    {
+      "tag": "link",
+      "id": "all-css-38f397f6160a11eac0c25de46324b720",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/wp-content/plugins/gravatar-enhanced/build/patterns-view.css?m=1740661622"
+    },
+    {
+      "tag": "link",
+      "id": "all-css-df4c8fef723980dc5c67aa74ffe5c953",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/_static/??-eJx9i8EOwiAQRH9IpFpo8WD8lnWhhKTdJbCkiV9vm/aql5l5k7w1K2SSQKLz3GKiqmV6fxSCwMxRTdzIgyQmfV5XrPWy/tIShQVUleYT64P+CiVkLpIobgu5+KrP3q3X8ryND2uM3VL5u3M29H1nhg7dMIKH8AVr+UV2"
+    },
+    {
+      "tag": "link",
+      "id": "all-css-ad725d7790b10af4a51159c80944feef",
+      "rel": "stylesheet",
+      "href": "https://tfibuzzzone.com/_static/??-eJylzNERwjAIANCFxEgDBj48Z0EatB+N3iVn17euoAO8t73An23UNtJ41LX2hEWNSjEQzDPQxAziIoCShUkjgiQ1G8u7Hr33w/bbELvp/wRz7cu9fYfretkFZ1SdCNg02PUcZCiijvl0+wB7p0PZ"
+    },
+    {
+      "tag": "link",
+      "rel": "icon",
+      "href": "https://i0.wp.com/tfibuzzzone.com/wp-content/uploads/2026/11/site-icon.png?fit=32%2C32&ssl=1",
+      "sizes": "32x32"
+    },
+    {
+      "tag": "link",
+      "rel": "icon",
+      "href": "https://i0.wp.com/tfibuzzzone.com/wp-content/uploads/2026/11/site-icon.png?fit=192%2C192&ssl=1",
+      "sizes": "192x192"
+    },
+    {
+      "tag": "link",
+      "rel": "apple-touch-icon",
+      "href": "https://i0.wp.com/tfibuzzzone.com/wp-content/uploads/2026/11/site-icon.png?fit=180%2C180&ssl=1"
+    },
+    {
+      "tag": "script",
+      "src": "https://s0.wp.com/wp-content/js/bilmur.min.js?m=202649"
+    },
+    {
+      "tag": "script",
+      "id": "@wordpress/block-library/navigation/view-js-module",
+      "src": "https://tfibuzzzone.com/wp-content/plugins/gutenberg/build/modules/block-library/navigation/view.min.js?ver=53c531adfee7aab5fbe9",
+      "type": "module"
+    },
+    {
+      "tag": "script",
+      "src": "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/navigation.js?m=1795319924",
+      "type": "text/javascript"
+    },
+    {
+      "tag": "script",
+      "id": "jetpack-stats-js",
+      "src": "https://stats.wp.com/e-202649.js"
+    }
+  ],
+  "rendered_font_urls": [
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-400-italic.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-400.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-600-italic.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-600.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-700-italic.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/inter-700.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/oswald-400.woff2",
+    "https://tfibuzzzone.com/wp-content/themes/179a477a-813d-4255-8c88-1838549fff48/assets/fonts/oswald-600.woff2",
+    "https://tfibuzzzone.com/wp-content/uploads/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2_3TcuKECcrs.woff2",
+    "https://tfibuzzzone.com/wp-content/uploads/fonts/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1_3TcuKECcrs.woff2"
+  ]
+}

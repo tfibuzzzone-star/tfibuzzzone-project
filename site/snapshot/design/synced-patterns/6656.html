@@ -1,0 +1,61 @@
+<!-- wp:html -->
+<style id="tfbz-titlecard-v1-css">
+/* tfbz-titlecard-v1 (30 Nov 2026): designed title cards for films without cleared artwork + synopsis/points cleanup + individual publisher scores hidden (source register: not cleared) + shared, queued REST requests with retry on 429 + one visible H1 per page. Remove the footer reference to this pattern to roll back. */
+.tzc{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:2/3;width:100%;overflow:hidden;border-radius:10px;padding:9% 9% 10%;box-sizing:border-box;container-type:inline-size;color:#F9F9F9;text-decoration:none!important;background:linear-gradient(160deg,var(--a) 0%,var(--b) 62%,#0b0d14 100%);border:3px solid rgba(249,249,249,.1);box-shadow:0 26px 30px -10px rgba(0,0,0,.69),0 16px 10px -10px rgba(0,0,0,.73);font-family:Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.tzc::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 120% 70% at 85% 0%,rgba(255,255,255,.16),transparent 60%),repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 9px);pointer-events:none}
+.tzc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(0deg,rgba(8,9,14,.75),transparent);pointer-events:none}
+.tzc>*{position:relative;z-index:1;margin:0!important}
+.tzc .tzc-k{font:700 max(7px,5.2cqi)/1 Inter,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(249,249,249,.7)}
+.tzc .tzc-t{font:800 max(10px,var(--fs,13cqi))/1.02 Inter,system-ui,sans-serif;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.tzc .tzc-y{display:flex;align-items:center;gap:6px;font:600 max(8px,6.5cqi)/1 Inter,system-ui,sans-serif;color:#f0d78a;letter-spacing:.06em}
+.tzc .tzc-y::before{content:"";width:16%;height:2px;border-radius:2px;background:#f0d78a}
+html body .tfbz-telugu-archive .type-tfbz_movie.tz-hasc::before{content:none!important;display:none!important}
+.type-tfbz_movie:has(.wp-block-post-featured-image img)>.tzc,.type-tfbz_movie:has(.wp-block-post-featured-image img) .tzc{display:none!important}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.tzc{transition:transform .25s,border-color .25s}.type-tfbz_movie:hover .tzc,a.tzc:hover{transform:scale(1.04);border-color:rgba(249,249,249,.67)}}
+a.tzc:focus-visible{outline:2px solid #f0d78a;outline-offset:3px}
+.dz-hero-in>.tzc{margin:0 auto!important;width:min(58vw,240px);border-radius:10px}
+@media(min-width:900px){.dz-hero-in>.tzc{width:280px;margin:0!important}}
+.dz-syn.tzc-empty{display:none!important}
+.dz-points.tzc-junk{display:none!important}
+.mv-rc .sc{display:none!important}
+.mv-rc{grid-template-columns:1fr!important}
+</style>
+<script id="tfbz-titlecard-v1">
+(function(){if(!window.fetch||window.__tzFetch)return;window.__tzFetch=1;var of=window.fetch.bind(window),cache={},q=[],busy=0,MAX=2;
+function key(u,o){try{var m=(o&&o.method)||(u&&u.method)||'GET';if(String(m).toUpperCase()!=='GET')return null;var s=typeof u==='string'?u:(u&&u.url);var url=new URL(s,location.href);if(url.origin!==location.origin||url.pathname.indexOf('/wp-json/')!==0)return null;return url.href}catch(e){return null}}
+function pump(){while(busy<MAX&&q.length){var j=q.shift();busy++;j()}}
+function slot(fn){return new Promise(function(res,rej){q.push(function(){fn().then(function(r){busy--;pump();res(r)},function(e){busy--;pump();rej(e)})});pump()})}
+function go(u,o,n){return slot(function(){return of(u,o)}).then(function(r){if(r.status===429&&n<3){return new Promise(function(res){setTimeout(res,1500*(n+1))}).then(function(){return go(u,o,n+1)})}return r})}
+window.fetch=function(u,o){var k=key(u,o);if(!k)return of(u,o);if(!cache[k]){cache[k]=go(u,o,0).then(function(r){if(!r.ok)delete cache[k];return r},function(e){delete cache[k];throw e})}return cache[k].then(function(r){return r.clone()})};})();
+(function(){
+var P=[["#5b1f2e","#1d1220"],["#1f3b5b","#111a2b"],["#2c4a3a","#0f1d17"],["#4a3a1f","#1c160c"],["#3e2a5c","#160f24"],["#5a2b1a","#1f100b"],["#1f4f55","#0d1e21"],["#4b1f4a","#1b0d1b"],["#283a63","#0e1426"],["#5c3d1d","#22160a"]];
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function parts(raw){var t=(raw||'').replace(/\s+/g,' ').trim(),m=t.match(/^(.*?)\s*\(((?:19|20)\d\d)\)\s*$/);return m?{t:m[1],y:m[2]}:{t:t,y:''}}
+function card(raw,href,yearHint){var p=parts(raw);if(!p.t)return null;var y=p.y||yearHint||'';var e=document.createElement(href?'a':'div');e.className='tzc';if(href){e.href=href;e.setAttribute('aria-label',p.t+(y?' ('+y+')':''))}else{e.setAttribute('role','img');e.setAttribute('aria-label',p.t+' title card')}
+var c=P[hash(p.t.toLowerCase())%P.length];e.style.setProperty('--a',c[0]);e.style.setProperty('--b',c[1]);
+var n=p.t.length;e.style.setProperty('--fs',(n<=8?17:n<=14?14:n<=22?12:n<=34?10:8.5)+'cqi');
+var k=document.createElement('span');k.className='tzc-k';k.textContent='TFIBuzzZone';k.setAttribute('aria-hidden','true');
+var t=document.createElement('span');t.className='tzc-t';t.textContent=p.t;if(href)t.setAttribute('aria-hidden','true');
+var w=document.createElement('span');w.className='tzc-y';w.textContent=y||'Telugu cinema';if(href)w.setAttribute('aria-hidden','true');
+e.appendChild(k);e.appendChild(t);e.appendChild(w);return e}
+function grid(){[].forEach.call(document.querySelectorAll('.wp-block-post.type-tfbz_movie'),function(c){if(c.querySelector('.tzc'))return;if(c.querySelector('.wp-block-post-featured-image img'))return;var h=c.querySelector('.wp-block-post-title');var a=h&&h.querySelector('a');var x=card(h?h.textContent:'',a?a.getAttribute('href'):null);if(!x)return;var host=c.querySelector('.wp-block-group')||c;var fig=host.querySelector('.wp-block-post-featured-image');if(fig)fig.after(x);else host.insertBefore(x,host.firstChild);c.classList.add('tz-hasc')})}
+function hero(){var hin=document.querySelector('.dz-film .dz-hero-in');if(!hin||hin.querySelector('.dz-poster img,.tzc'))return;var h1=document.querySelector('.dz-film .dz-title');var yr=document.querySelector('.dz-film .dz-year');var x=card(h1?h1.textContent:'',null,yr?yr.textContent.trim().slice(0,4):'');if(x)hin.insertBefore(x,hin.firstChild)}
+var JUNK=/\s*(Film reference\b|Watch (the )?trailer at\b|Critic Meter|Score available at|\d+\s+verified critics?|Audience Meter|Collections pending|Reader voting)[\s\S]*$/i;
+var PJ=/›|MOVIEPOSTER|THE FILM FILE|Not verified|Overview Ratings|Cast & Crew Media|✦|Critic Meter|verified critics?|Score available/i;
+function clean(t){return String(t||'').replace(/\s+/g,' ').trim().replace(JUNK,'').replace(/\s*[·•]\s*$/,'').trim()}
+function syn(){[].forEach.call(document.querySelectorAll('.dz-film .dz-syn'),function(s){if(s.dataset.tzd)return;s.dataset.tzd='1';var p=s.querySelector('p')||s;var t=p.textContent.replace(/\s+/g,' ').trim();
+if(PJ.test(clean(t))||/›|MOVIEPOSTER/.test(t)){s.classList.add('tzc-empty');var m=document.body.className.match(/postid-(\d+)/);if(!m)return;
+fetch('/wp-json/wp/v2/tfbz-movies/'+m[1]+'?_fields=excerpt',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.excerpt)return;var d=new DOMParser().parseFromString(j.excerpt.rendered||'','text/html');var c=clean(d.body.textContent);if(c.length>=25&&!PJ.test(c)){p.textContent=c;s.classList.remove('tzc-empty');var o=document.querySelector('.dz-film .dz-points');if(!o||o.hidden)s.classList.remove('dz-hide')}}).catch(function(){});return}
+var c=clean(t);if(c.length<25){s.classList.add('tzc-empty')}else if(c!==t){p.textContent=c}})}
+function points(){var o=document.querySelector('.dz-film .dz-points');if(!o||o.hidden||o.classList.contains('tzc-junk'))return;if(PJ.test(o.textContent)){o.classList.add('tzc-junk');o.hidden=true;var s=document.querySelector('.dz-film .dz-syn');if(s&&!s.classList.contains('tzc-empty'))s.classList.remove('dz-hide')}}
+function scores(){[].forEach.call(document.querySelectorAll('.tfbz-meter-critic li, .rm-source-details li'),function(li){if(li.dataset.tzs)return;li.dataset.tzs='1';[].forEach.call(li.querySelectorAll('strong'),function(s){if(/^\s*\d+(\.\d+)?\s*\/\s*(5|10)\s*$/.test(s.textContent))s.remove()});[].forEach.call(li.childNodes,function(n){if(n.nodeType===3){n.textContent=n.textContent.replace(/\s*·\s*Record updated[^·]*UTC\s*/,'').replace(/(\s*·\s*){2,}/g,' · ').replace(/\s*·\s*$/,'')}})})}
+function h1fix(){function vis(h){var r=h.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(h).visibility!=='hidden'}var hs=[].filter.call(document.querySelectorAll('h1'),vis);hs.slice(1).forEach(function(h){var cs=getComputedStyle(h),n=document.createElement('h2');[].forEach.call(h.attributes,function(a){n.setAttribute(a.name,a.value)});['font-family','font-size','font-weight','font-style','line-height','letter-spacing','text-transform','color','margin-top','margin-bottom','margin-left','margin-right','padding-top','padding-bottom','text-align','max-width','text-wrap'].forEach(function(k){n.style.setProperty(k,cs.getPropertyValue(k))});while(h.firstChild)n.appendChild(h.firstChild);h.replaceWith(n)})}
+function run(){try{syn()}catch(e){}try{hero()}catch(e){}try{grid()}catch(e){}try{scores()}catch(e){}try{points()}catch(e){}}
+run();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run,{once:true});
+if(document.readyState==='complete'){try{h1fix()}catch(e){}}else window.addEventListener('load',function(){try{h1fix()}catch(e){}},{once:true});
+var n=0,iv=setInterval(function(){grid();scores();points();if(++n>12)clearInterval(iv)},500);
+try{var o=document.querySelector('.dz-film .dz-points');if(o&&window.MutationObserver)new MutationObserver(points).observe(o,{childList:true,attributes:true})}catch(e){}
+})();
+</script>
+<!-- /wp:html -->

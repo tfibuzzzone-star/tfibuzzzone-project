@@ -1,6 +1,6 @@
 # TFIBuzzZone site handoff
 
-Start with the [project goal](../GOAL.md), [blueprint](../docs/blueprint.md), [design sources](../design/), and [execution plans](../docs/plan/). The [production inventory](production-inventory.json) records observed versions, WordPress IDs, and catalogue totals. The [100-step runbook](runbook.md) covers capture, staging, launch, and recovery.
+Start with the [project goal](../GOAL.md), [blueprint](../docs/blueprint.md), [design sources](../design/), and [execution plans](../docs/plan/). The [production inventory](production-inventory.json) records observed versions, WordPress IDs, and catalogue totals. The [100-step runbook](runbook.md) covers capture, staging, launch, and recovery. The [production snapshot](snapshot/README.md) contains captured design and catalog data. The [deployment guide](deployment.md) covers the remaining inputs and the staging, release, and rollback sequence.
 
 | Area | Tracked source or recovery owner | Evidence still required |
 | --- | --- | --- |
