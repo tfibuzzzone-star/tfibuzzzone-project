@@ -1,0 +1,408 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","area":"header","theme":"179a477a-813d-4255-8c88-1838549fff48"} /-->
+
+<!-- wp:html -->
+<style id="tfbz-dz-film-css">
+/* tfbz-disney-v1: film page template */
+.dz-film{--ink:#F9F9F9;--mut:#CACACA;--sur:#252833;--line:rgba(249,249,249,.12);--ring:rgba(249,249,249,.1);--sh:0 26px 30px -10px rgba(0,0,0,.69),0 16px 10px -10px rgba(0,0,0,.73);--ease:cubic-bezier(.25,.46,.45,.94);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;margin:0!important;padding:0 0 56px!important;max-width:none!important}
+.dz-film *{box-sizing:border-box}
+.dz-film a{color:inherit;text-decoration:none}
+.dz-hero{position:relative;isolation:isolate;overflow:hidden;margin:0!important;padding:28px 16px 28px!important;min-height:0}
+.dz-hero .dz-bg{position:absolute!important;inset:-40px;z-index:-2;margin:0!important;max-width:none!important;width:auto!important;height:auto!important}
+.dz-hero .dz-bg img{width:100%!important;height:100%!important;object-fit:cover;filter:blur(34px) saturate(1.25);transform:scale(1.15);opacity:.55}
+.dz-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#1A1D29 0%,rgba(26,29,41,.72) 45%,rgba(26,29,41,.35) 100%)}
+.dz-hero-in{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:1240px;margin:0 auto!important;align-items:end}
+.dz-poster{margin:0 auto!important;width:min(58vw,240px)!important;border-radius:10px;overflow:hidden;border:3px solid var(--ring);box-shadow:var(--sh)}
+.dz-poster img{display:block;width:100%!important;height:auto!important;aspect-ratio:2/3;object-fit:cover}
+.dz-info{display:flex;flex-direction:column;gap:12px;min-width:0;text-align:center;align-items:center}
+.dz-info>*{margin:0!important}
+.dz-genres{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.dz-genres a{color:var(--mut)!important}
+.dz-genres .wp-block-post-terms__separator{opacity:.5}
+.dz-title{font:800 clamp(38px,10vw,84px)/.95 Inter!important;letter-spacing:-.02em!important;color:var(--ink)!important;text-wrap:balance}
+.dz-meta{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;font:500 14px Inter;color:var(--mut)}
+.dz-meta>*{margin:0!important}
+.dz-meta p:empty,.dz-meta .wp-block-post-terms:empty{display:none}
+.dz-rt:not(:empty)::after{content:" min"}
+.dz-cert:not(:empty){padding:2px 7px;border:1px solid var(--mut);border-radius:3px;font-size:12px}
+.dz-syn{max-width:640px;font:400 16px/1.6 Inter;color:#E5E6EA}
+.dz-syn p{margin:0}
+.dz-points{list-style:none;margin:0!important;padding:4px 20px;display:flex;flex-direction:column;gap:0;max-width:640px;text-align:left;width:100%;border-radius:12px;background:rgba(37,40,51,.72);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.dz-points[hidden]{display:none!important}
+.dz-points li{position:relative;margin:0;padding:14px 0 14px 18px;font:400 15px/1.6 Inter;color:#E5E6EA;box-shadow:inset 0 -1px 0 rgba(249,249,249,.1)}
+.dz-points li:last-child{box-shadow:none}
+.dz-points li::before{content:"";position:absolute;left:0;top:23px;width:6px;height:6px;border-radius:50%;background:#CACACA}
+.dz-syn.dz-hide{display:none!important}
+
+.dz-acts{display:flex;flex-wrap:nowrap;gap:10px;justify-content:center;margin-top:4px!important;width:100%}
+.dz-acts .wp-block-button{flex:1 1 0;max-width:220px}.dz-acts .wp-block-button__link{width:100%}
+.dz-acts .wp-block-button{margin:0}
+.dz-acts .wp-block-button__link{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px!important;border-radius:4px!important;font:700 14px Inter!important;letter-spacing:.14em!important;text-transform:uppercase;background:#F9F9F9!important;color:#0F1118!important;border:0!important;transition:background .2s}
+.dz-acts .wp-block-button__link:hover{background:#DDDDDD!important}
+@media(max-width:600px){.dz-acts .wp-block-button__link{padding:0 10px!important;font-size:12px!important;letter-spacing:.1em!important;white-space:nowrap}}
+.dz-acts .is-style-outline .wp-block-button__link{background:rgba(0,0,0,.3)!important;color:#F9F9F9!important;box-shadow:inset 0 0 0 1px #F9F9F9}
+.dz-acts .is-style-outline .wp-block-button__link:hover{background:#F9F9F9!important;color:#0F1118!important}
+.dz-trailer a:not([href*="youtu"]){display:none!important}
+.dz-tabs{position:sticky;top:0;z-index:5;display:flex;gap:28px;overflow-x:auto;max-width:none;margin:0!important;padding:0 16px!important;background:#1A1D29;box-shadow:inset 0 -1px 0 var(--line);scrollbar-width:none}
+.dz-tabs a{display:inline-flex;align-items:center;min-height:52px;font:700 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)!important;white-space:nowrap;box-shadow:inset 0 -3px 0 transparent;transition:box-shadow .2s,color .2s}
+.dz-tabs a:first-child,.dz-tabs a:hover{color:var(--ink)!important;box-shadow:inset 0 -3px 0 #F9F9F9}
+.dz-sec{max-width:1240px;margin:0 auto!important;padding:32px 16px 0!important;scroll-margin-top:60px}
+.dz-sec>*{margin-block:0!important}
+.dz-h{font:700 20px Inter!important;letter-spacing:0!important;color:var(--ink)!important;margin:0 0 14px!important}
+.dz-people{display:flex;flex-wrap:nowrap;gap:18px;overflow-x:auto;padding:4px 2px 6px;scrollbar-width:none}
+.dz-people::-webkit-scrollbar{display:none}
+.dz-people a{flex:none;width:84px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font:600 13px/1.3 Inter;color:var(--ink)!important;background:none;border:0;padding:0}
+.dz-people a::before{content:attr(data-ini);display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;flex:none;background:linear-gradient(145deg,#3E4456,#262A36);box-shadow:0 0 0 2px rgba(249,249,249,.1),0 10px 18px -8px rgba(0,0,0,.7);font:700 22px Inter;letter-spacing:.02em;color:#E5E6EA;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.dz-people .wp-block-post-terms__separator{display:none}
+.dz-people a.dz-has-ph::before{content:"";background:var(--ph) center/cover no-repeat}
+@media(hover:hover){.dz-people a:hover::before{transform:scale(1.06);box-shadow:0 0 0 2px #F9F9F9,0 10px 18px -8px rgba(0,0,0,.7)}}
+.dz-role{font:600 11px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)!important;margin:16px 0 8px!important}
+.dz-list{border-radius:10px;overflow:hidden;background:var(--sur);border:1px solid var(--line)}
+.dz-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:10px 16px;box-shadow:inset 0 -1px 0 var(--line)}
+.dz-row:last-child{box-shadow:none}
+.dz-row>*{margin:0!important}
+.dz-row .dz-k{font:500 15px Inter;color:var(--mut)}
+.dz-row .dz-v{font:600 15px Inter;color:var(--ink);text-align:right}
+.dz-row .dz-v a{color:var(--ink)!important}
+.dz-row:has(.dz-v:empty){display:none}
+.dz-watch{margin-top:32px!important}
+.dz-watch .dz-ott{font:500 16px/1.6 Inter;color:var(--ink);padding:16px;border-radius:10px;background:var(--sur);border:1px solid var(--line)}
+.dz-watch .dz-ott:empty{display:none}
+.dz-watch .dz-ott-none{display:none;font:400 15px Inter;color:var(--mut)}
+.dz-watch:has(.dz-ott:empty) .dz-ott-none{display:block}
+.dz-note{font:400 13px Inter;color:var(--mut);margin-top:8px!important}
+.dz-rowp{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px) / 3.1);gap:12px;overflow-x:auto;padding:4px 16px 26px;margin:0 -16px!important;scroll-padding-inline:16px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.dz-rowp::-webkit-scrollbar,.dz-tabs::-webkit-scrollbar{display:none}
+.dz-t{scroll-snap-align:start;min-width:0;display:block}
+.dz-t span{display:block;aspect-ratio:2/3;border-radius:10px;overflow:hidden;border:3px solid var(--ring);box-shadow:var(--sh);background:var(--sur);transition:transform .25s var(--ease),border-color .25s var(--ease)}
+.dz-t img{width:100%;height:100%;object-fit:cover;display:block}
+.dz-t b{display:block;margin-top:8px;font:600 13px Inter;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(hover:hover){.dz-t:hover span{transform:scale(1.05);border-color:rgba(249,249,249,.8)}}
+@media(min-width:900px){
+.dz-hero{padding:72px 60px 56px!important}
+.dz-hero-in{grid-template-columns:280px minmax(0,1fr);gap:48px}
+.dz-poster{width:280px!important;margin:0!important}
+.dz-info{text-align:left;align-items:flex-start}
+.dz-genres,.dz-meta,.dz-acts{justify-content:flex-start}
+.dz-tabs{padding:0 max(60px,calc((100% - 1120px) / 2))!important}
+.dz-sec{padding:40px max(60px,calc((100% - 1120px) / 2)) 0!important;max-width:none!important}
+.dz-acts .wp-block-button{flex:0 0 auto}
+.dz-two{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:48px;max-width:1240px;margin:0 auto}
+.dz-two>.dz-sec{max-width:none!important;margin:0!important;padding:40px 0 0!important}
+.dz-two{padding:0 max(60px,calc((100% - 1120px) / 2))!important;max-width:none!important}
+.dz-rowp{grid-auto-columns:calc((100% - 6*20px) / 7);gap:20px;padding:4px 60px 30px;margin:0 -60px!important;scroll-padding-inline:60px}
+}
+@media(prefers-reduced-motion:reduce){.dz-t span,.dz-tabs a,.dz-people a::before{transition:none}}
+</style>
+<!-- /wp:html -->
+
+<!-- wp:group {"tagName":"main","align":"full","className":"dz-film","layout":{"type":"default"}} -->
+<main class="wp-block-group alignfull dz-film"><!-- wp:group {"tagName":"section","className":"dz-hero","layout":{"type":"default"}} -->
+<section class="wp-block-group dz-hero"><!-- wp:post-featured-image {"className":"dz-bg"} /-->
+
+<!-- wp:group {"className":"dz-hero-in","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-hero-in"><!-- wp:post-featured-image {"aspectRatio":"2/3","className":"dz-poster"} /-->
+
+<!-- wp:group {"className":"dz-info","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-info"><!-- wp:post-terms {"term":"tfbz_film_genre","separator":" · ","className":"dz-genres"} /-->
+
+<!-- wp:post-title {"level":1,"className":"dz-title"} /-->
+
+<!-- wp:group {"className":"dz-meta","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-meta"><!-- wp:post-terms {"term":"tfbz_film_year","separator":" · ","className":"dz-year"} /-->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_runtime"}}}},"className":"dz-rt"} -->
+<p class="dz-rt"></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_original_language"}}}},"className":"dz-lang"} -->
+<p class="dz-lang"></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_age_rating"}}}},"className":"dz-cert"} -->
+<p class="dz-cert"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:post-excerpt {"className":"dz-syn"} /-->
+
+<!-- wp:html -->
+<ol class="dz-points" aria-label="About the film" hidden></ol>
+<!-- /wp:html -->
+
+<!-- wp:buttons {"className":"dz-acts"} -->
+<div class="wp-block-buttons dz-acts"><!-- wp:button {"className":"dz-trailer","metadata":{"bindings":{"url":{"source":"core/post-meta","args":{"key":"tfbz_trailer_url"}}}}} -->
+<div class="wp-block-button dz-trailer"><a class="wp-block-button__link wp-element-button">▶ Trailer</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#dz-watch">Where to watch</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<nav class="dz-tabs" aria-label="Film sections"><a href="#dz-cast">Cast &amp; crew</a><a href="#dz-watch">Where to watch</a><a href="#dz-details">Details</a><a href="#dz-more">More films</a></nav>
+<!-- /wp:html -->
+
+<!-- wp:group {"className":"dz-two","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-two"><!-- wp:group {"tagName":"section","anchor":"dz-cast","className":"dz-sec","layout":{"type":"default"}} -->
+<section id="dz-cast" class="wp-block-group dz-sec"><!-- wp:heading {"className":"dz-h"} -->
+<h2 class="wp-block-heading dz-h">Cast &amp; crew</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"dz-role"} -->
+<p class="dz-role">Starring</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"tfbz_film_actor","className":"dz-people"} /-->
+
+<!-- wp:paragraph {"className":"dz-role"} -->
+<p class="dz-role">Directed by</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"tfbz_film_director","className":"dz-people"} /--></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"dz-details","className":"dz-sec","layout":{"type":"default"}} -->
+<section id="dz-details" class="wp-block-group dz-sec"><!-- wp:heading {"className":"dz-h"} -->
+<h2 class="wp-block-heading dz-h">Details</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"dz-list","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-list"><!-- wp:group {"className":"dz-row","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-row"><!-- wp:paragraph {"className":"dz-k"} -->
+<p class="dz-k">Director</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"tfbz_film_director","className":"dz-v"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"dz-row","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-row"><!-- wp:paragraph {"className":"dz-k"} -->
+<p class="dz-k">Language</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_original_language"}}}},"className":"dz-v"} -->
+<p class="dz-v"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"dz-row","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-row"><!-- wp:paragraph {"className":"dz-k"} -->
+<p class="dz-k">Runtime</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_runtime"}}}},"className":"dz-v dz-rt"} -->
+<p class="dz-v dz-rt"></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"dz-row","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-row"><!-- wp:paragraph {"className":"dz-k"} -->
+<p class="dz-k">Genres</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-terms {"term":"tfbz_film_genre","separator":", ","className":"dz-v"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"dz-row","layout":{"type":"default"}} -->
+<div class="wp-block-group dz-row"><!-- wp:paragraph {"className":"dz-k"} -->
+<p class="dz-k">Box office</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"dz-v"} -->
+<p class="dz-v">Pending a cleared source</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"div","anchor":"dz-watch","className":"dz-watch","layout":{"type":"default"}} -->
+<div id="dz-watch" class="wp-block-group dz-watch"><!-- wp:heading {"className":"dz-h"} -->
+<h2 class="wp-block-heading dz-h">Where to watch</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"core/post-meta","args":{"key":"tfbz_ott_status"}}}},"className":"dz-ott"} -->
+<p class="dz-ott"></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"dz-ott-none"} -->
+<p class="dz-ott-none">Streaming details will appear here once confirmed.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"dz-note"} -->
+<p class="dz-note">Availability can differ by country.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<section id="dz-more" class="dz-sec"><h2 class="dz-h">More Telugu blockbusters</h2><div class="dz-rowp"><a class="dz-t" href="/movies/rrr-2022/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/rrr-2022-poster.jpg" alt="RRR poster" loading="lazy"></span><b>RRR</b></a><a class="dz-t" href="/movies/baahubali-2-the-conclusion-2017/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/baahubali-2-the-conclusion-2017-poster.jpg" alt="Baahubali 2 poster" loading="lazy"></span><b>Baahubali 2</b></a><a class="dz-t" href="/movies/kalki-2898-ad-2024/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/kalki-2898-ad-2024-poster.jpg" alt="Kalki 2898 AD poster" loading="lazy"></span><b>Kalki 2898 AD</b></a><a class="dz-t" href="/movies/pushpa-2-the-rule-2024/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/pushpa-2-the-rule-2024-poster.jpg" alt="Pushpa 2 poster" loading="lazy"></span><b>Pushpa 2</b></a><a class="dz-t" href="/movies/salaar-part-1-ceasefire-2023/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/salaar-part-1-ceasefire-2023-poster.jpg" alt="Salaar poster" loading="lazy"></span><b>Salaar</b></a><a class="dz-t" href="/movies/devara-part-1-2024/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/devara-part-1-2024-poster.jpg" alt="Devara poster" loading="lazy"></span><b>Devara</b></a><a class="dz-t" href="/movies/hanu-man-2024/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/hanu-man-2024-poster.jpg" alt="Hanu-Man poster" loading="lazy"></span><b>Hanu-Man</b></a><a class="dz-t" href="/movies/mahanati-2018/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/mahanati-2018-poster.jpg" alt="Mahanati poster" loading="lazy"></span><b>Mahanati</b></a><a class="dz-t" href="/movies/sita-ramam-2022/"><span><img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/sita-ramam-2022-poster.jpg" alt="Sita Ramam poster" loading="lazy"></span><b>Sita Ramam</b></a></div></section>
+<!-- /wp:html --></main>
+<!-- /wp:group -->
+
+
+<!-- wp:html -->
+<script id="tfbz-dz-points">(function(){function split(t){return t.replace(/\s+/g," ").trim().split(/(?<=[a-z0-9\)’']{2}[.!?])\s+(?=[A-Z“"])/).map(function(x){return x.trim()}).filter(function(x){return x.length>20})}
+function show(list){var ol=document.querySelector(".dz-points");if(!ol||list.length<2)return;ol.replaceChildren();list.slice(0,3).forEach(function(t){var li=document.createElement("li");li.textContent=t;ol.appendChild(li)});ol.hidden=false;var ex=document.querySelector(".dz-syn");if(ex)ex.classList.add("dz-hide")}
+function init(){var m=document.body.className.match(/postid-(\d+)/);var ex=document.querySelector(".dz-syn");var fallback=ex?split(ex.textContent):[];if(!m){show(fallback);return}
+fetch("/wp-json/wp/v2/tfbz-movies/"+m[1]+"?_fields=content",{credentials:"same-origin"}).then(function(r){return r.ok?r.json():null}).then(function(j){var html=j&&j.content&&j.content.rendered||"";var doc=new DOMParser().parseFromString(html,"text/html");var ps=[].slice.call(doc.querySelectorAll("p")).filter(function(p){return !p.className.match(/kicker|meter|label/)&&!p.closest(".tfbz-dossier-meter,.bz-card,.tfbzb-meter")&&p.textContent.trim().length>80&&!/verified|voting|pending|platform|source:|trailer|availability|subscrib/i.test(p.textContent)});var text=ps.length?ps[0].textContent:"";var list=split(text);show(list.length>=2?list:fallback)}).catch(function(){show(fallback)})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init()})();</script>
+<!-- /wp:html -->
+
+
+<!-- wp:html -->
+<script id="tfbz-dz-cast-photos">(function(){function init(){var links=[].slice.call(document.querySelectorAll(".dz-people a[href]"));if(!links.length)return;
+links.forEach(function(a){var w=a.textContent.replace(/[^A-Za-z\s.]/g," ").split(/[\s.]+/).filter(function(x){return x.length&&!/^(jr|sr)$/i.test(x)});var ini=w.length?(w.length>1?w[0][0]+w[w.length-1][0]:w[0].slice(0,2)):"";a.setAttribute("data-ini",ini.toUpperCase())});
+fetch("/wp-json/wp/v2/types/tfbz_person",{credentials:"same-origin"}).then(function(r){return r.ok?r.json():null}).then(function(t){if(!t||!t.rest_base)return;var base="/wp-json/"+(t.rest_namespace||"wp/v2")+"/"+t.rest_base;
+links.forEach(function(a){var m=a.getAttribute("href").match(/\/film-(?:actor|director)\/([^\/]+)\/?/);if(!m)return;
+fetch(base+"?slug="+encodeURIComponent(m[1])+"&_fields=link,featured_media,_links,_embedded&_embed=wp:featuredmedia",{credentials:"same-origin"}).then(function(r){return r.ok?r.json():[]}).then(function(list){var p=list&&list[0];if(!p)return;try{var u=new URL(p.link,location.href);if(u.origin===location.origin)a.href=u.href}catch(e){}
+var media=p._embedded&&p._embedded["wp:featuredmedia"]&&p._embedded["wp:featuredmedia"][0];var src=media&&(media.media_details&&media.media_details.sizes&&media.media_details.sizes.thumbnail&&media.media_details.sizes.thumbnail.source_url||media.source_url);
+if(src){try{var s=new URL(src,location.href);if(s.origin!==location.origin)return;a.style.setProperty("--ph",'url("'+s.href+'")');a.classList.add("dz-has-ph")}catch(e){}}}).catch(function(){})})}).catch(function(){})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init()})();</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style id="tfbz-mv2-tpl-css">
+/* mv2: movie page v2 rollout (29 Nov). Remove this block to roll back. */
+.dz-film .dz-h{display:flex!important;align-items:center;gap:10px}
+.dz-film .dz-h::before{content:"";flex:0 0 4px;width:4px;height:1.05em;border-radius:2px;background:#f0d78a}
+.dz-tabs{gap:6px!important;padding:10px 16px!important;background:#0f1118f2!important;backdrop-filter:blur(8px)}
+.dz-tabs a{min-height:40px!important;padding:0 16px;border-radius:999px;letter-spacing:0!important;text-transform:none!important;font:600 14px Inter,sans-serif!important;box-shadow:none!important;color:#cfd0d8!important}
+.dz-tabs a:first-child,.dz-tabs a:hover{box-shadow:none!important}
+.dz-tabs a{flex:0 0 auto!important;white-space:nowrap!important;display:inline-flex!important;align-items:center}
+.mv-rc[hidden]{display:none!important}
+.dz-tabs a.mv-on{background:#F9F9F9;color:#0f1118!important}
+.dz-tabs a:focus-visible{outline:2px solid #f0d78a}
+@media(min-width:601px){.admin-bar .dz-tabs{top:var(--wp-admin--admin-bar--height,32px)}}
+.dz-film .dz-acts{flex-direction:column;align-items:stretch;max-width:640px}
+.dz-film .dz-acts .wp-block-button{max-width:none!important;flex:1 1 auto}
+.dz-film .dz-acts .wp-block-button__link{height:48px!important;border-radius:12px!important;letter-spacing:0!important;text-transform:none!important;font:700 15px Inter,sans-serif!important}
+.dz-film .dz-acts .dz-trailer{display:none!important}
+.mv-wlb{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;border-radius:12px;background:#f0d78a;color:#0f1118;font:700 15px Inter,sans-serif}
+.dz-film .dz-acts .wp-block-button__link{width:100%!important}
+.mv-wlb[aria-pressed=true]{background:#2f3a2c;color:#d8f0c4;box-shadow:inset 0 0 0 1px #6b8f55}
+.mv-wlb:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+@media(min-width:900px){.dz-film .dz-acts{flex-direction:row}.dz-film .dz-acts>*{flex:1 1 0}}
+.mv-tr{position:relative;width:100%;max-width:640px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;cursor:pointer;box-shadow:0 20px 30px -14px #000c}
+.mv-tr img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
+.mv-tr button{all:unset;cursor:pointer;position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:10px;font:600 15px Inter,sans-serif;color:#fff;text-shadow:0 1px 4px #000}
+.mv-tr button span{width:52px;height:52px;border-radius:50%;border:2px solid #fff;display:grid;place-items:center;background:#0006;font-size:20px;text-shadow:none}
+.mv-tr button:focus-visible span{outline:2px solid #f0d78a;outline-offset:3px}
+.mv-tr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mv-score{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:640px;text-align:left}
+.mv-sc{background:#252833;border-radius:14px;padding:14px;border:1px solid #ffffff12}
+.mv-sc b{display:block;font:800 40px/1 Inter,sans-serif;color:#f0d78a}
+.mv-sc b small{font:600 15px Inter,sans-serif;color:#cfd0d8}
+.mv-sc .l{font:700 13px Inter,sans-serif;margin-top:6px;color:#F9F9F9}
+.mv-sc .s{font:400 13px/1.4 Inter,sans-serif;color:#cfd0d8}
+.mv-sc .bar{height:6px;border-radius:3px;background:#ffffff1a;margin-top:10px;overflow:hidden}
+.mv-sc .bar i{display:block;height:100%;background:#f0d78a}
+.mv-sc.pend b{color:#cfd0d8;font-size:28px}
+.mv-sc a{color:#f0d78a!important;font:600 13px Inter,sans-serif;display:inline-block;margin-top:8px}
+.mv-revs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mv-rc{background:#252833;border:1px solid #ffffff12;border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.mv-rc .o{font:700 15px Inter,sans-serif;color:#F9F9F9}
+.mv-rc .o a:hover{text-decoration:underline!important}
+.mv-rc .c{font:400 14px Inter,sans-serif;color:#cfd0d8;grid-column:1}
+.mv-rc .d{font:400 13px Inter,sans-serif;color:#a9acbb;grid-column:1}
+.mv-rc .sc{grid-column:2;grid-row:1/span 3;min-width:56px;height:44px;border-radius:10px;background:#0f1118;border:1px solid #f0d78a55;display:grid;place-items:center;font:800 16px Inter,sans-serif;color:#f0d78a}
+.mv-rc .sc small{font:600 11px Inter,sans-serif;color:#a9acbb}
+.mv-more{all:unset;cursor:pointer;margin-top:10px;display:inline-flex;min-height:44px;align-items:center;padding:0 16px;border-radius:999px;border:1px solid #ffffff40;color:#F9F9F9;font:600 14px Inter,sans-serif}
+.mv-more:focus-visible{outline:2px solid #f0d78a}
+.mv-bo{font:400 15px/1.6 Inter,sans-serif;color:#E5E6EA}
+.mv-bo a{color:#f0d78a!important}
+.mv-pendnote{font:400 14px/1.5 Inter,sans-serif;color:#cfd0d8;padding:14px 16px;border-radius:12px;background:#252833;border:1px solid #ffffff12}
+.mv-bar{position:fixed;left:0;right:0;bottom:0;z-index:100001;display:flex;align-items:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#161a24f5;backdrop-filter:blur(10px);border-top:1px solid #ffffff1a;transform:translateY(110%);transition:transform .25s}
+.mv-bar.on{transform:none}
+.mv-bar img{width:34px;height:51px;object-fit:cover;border-radius:4px}
+.mv-bar .bt{flex:1;min-width:0;font:700 15px Inter,sans-serif;color:#F9F9F9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mv-bar a,.mv-bar button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 14px;border-radius:999px;display:flex;align-items:center;font:700 14px Inter,sans-serif;white-space:nowrap}
+.mv-bar .p{background:#f0d78a;color:#0f1118}
+.mv-bar .s{border:1px solid #ffffff40;color:#F9F9F9}
+.mv-bar a:focus-visible,.mv-bar button:focus-visible{outline:2px solid #f0d78a;outline-offset:2px}
+@media(min-width:900px){.mv-bar{left:50%;right:auto;bottom:16px;transform:translate(-50%,140%);border-radius:999px;border:1px solid #ffffff1a;min-width:560px}.mv-bar.on{transform:translate(-50%,0)}.mv-revs{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.mv-bar{transition:none}}
+.dz-film{padding-bottom:96px!important}
+</style>
+<script id="tfbz-mv2-tpl-js">
+(function(){
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
+function ytId(u){var m=(u||'').match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/);return m?m[1]:null}
+function init(){
+ var film=document.querySelector('.dz-film');if(!film||film.dataset.mv2)return;film.dataset.mv2='1';
+ var info=film.querySelector('.dz-info'),meta=film.querySelector('.dz-meta'),acts=film.querySelector('.dz-acts');
+ var h1=film.querySelector('.dz-title'),title=(h1?h1.textContent.trim():document.title).replace(/\s*\((19|20)\d\d\)\s*$/,'');
+ var pimg=film.querySelector('.dz-poster img'),poster=pimg?(pimg.currentSrc||pimg.src):'';
+ var sm=location.pathname.match(/\/movies\/([^\/]+)\/?/),slug=sm?sm[1]:'';
+ var idm=document.body.className.match(/postid-(\d+)/),pid=idm?idm[1]:null;
+ /* trailer facade */
+ var ta=film.querySelector('.dz-trailer a'),yid=ta&&ytId(ta.getAttribute('href'));
+ var tr=null;
+ if(yid&&meta){tr=el('div','mv-tr');tr.id='mv-tr';var ti=el('img');ti.src='https://i.ytimg.com/vi/'+yid+'/hqdefault.jpg';ti.alt=title+' trailer preview';ti.loading='eager';var tb=el('button');tb.type='button';tb.setAttribute('aria-label','Play '+title+' trailer');var sp=el('span',null,'▶');sp.setAttribute('aria-hidden','true');tb.appendChild(sp);tb.appendChild(document.createTextNode('Play trailer'));tr.appendChild(ti);tr.appendChild(tb);
+  tr.addEventListener('click',function(){if(tr.querySelector('iframe'))return;var f=el('iframe');f.title=title+' trailer';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.src='https://www.youtube-nocookie.com/embed/'+yid+'?autoplay=1&rel=0';tr.appendChild(f)});
+  meta.after(tr)}
+ /* score cards */
+ var score=el('div','mv-score');
+ var crit=el('div','mv-sc pend');crit.innerHTML='<b>–</b><div class="l">Critic Meter</div><div class="s">Loading verified reviews…</div>';
+ var fans=el('div','mv-sc pend');fans.innerHTML='<b>–</b><div class="l">Fans score</div><div class="s">Opens after 100 moderated votes</div>';
+ score.appendChild(crit);score.appendChild(fans);
+ (tr||meta||info.firstChild).after(score);
+ /* watchlist button */
+ var KEY='tfbz-watchlist';function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}}function save(l){try{localStorage.setItem(KEY,JSON.stringify(l))}catch(e){}}
+ var wl=el('button','mv-wlb');wl.type='button';
+ if(acts)acts.insertBefore(wl,acts.firstChild);
+ /* sections: reviews + box office */
+ var more=document.getElementById('dz-more');
+ var rev=el('section','dz-sec');rev.id='dz-rev';rev.innerHTML='<h2 class="dz-h">Critic reviews</h2>';var rbody=el('div');rbody.appendChild(el('p','mv-pendnote','Loading verified reviews…'));rev.appendChild(rbody);
+ var bo=el('section','dz-sec');bo.id='dz-bo';bo.innerHTML='<h2 class="dz-h">Box office</h2>';var bbody=el('div','mv-bo');bbody.appendChild(el('p','mv-pendnote','Collections pending a sourced report.'));bo.appendChild(bbody);
+ if(more){more.before(rev);more.before(bo)}else{film.appendChild(rev);film.appendChild(bo)}
+ film.querySelectorAll('.dz-row').forEach(function(r){var k=r.querySelector('.dz-k');if(k&&/^Box office$/i.test(k.textContent.trim()))r.style.display='none'});
+ /* tabs */
+ var tabs=film.querySelector('.dz-tabs');
+ if(tabs){var add=function(h,t,after){if(tabs.querySelector('a[href="'+h+'"]'))return;var a=el('a',null,t);a.href=h;var ref=after&&tabs.querySelector('a[href="'+after+'"]');if(ref)ref.after(a);else tabs.appendChild(a)};add('#dz-rev','Reviews','#dz-watch');add('#dz-bo','Box office','#dz-rev')}
+ /* sticky bar */
+ var bar=el('div','mv-bar');bar.setAttribute('aria-hidden','true');
+ if(poster){var bi=el('img');bi.src=poster;bi.alt='';bar.appendChild(bi)}
+ bar.appendChild(el('div','bt',title));
+ var bp=el('a','p',yid?'▶ Trailer':'Where to watch');bp.href=yid?'#':'#dz-watch';bp.tabIndex=-1;
+ if(yid)bp.addEventListener('click',function(e){e.preventDefault();tr.scrollIntoView({behavior:'smooth',block:'center'});tr.click()});
+ var bs=el('button','s');bs.type='button';bs.tabIndex=-1;bar.appendChild(bp);bar.appendChild(bs);film.appendChild(bar);
+ function sync(){var on=load().some(function(o){return o.slug===slug});wl.setAttribute('aria-pressed',on);wl.textContent=on?'✓ In My list':'+ Add to My list';bs.setAttribute('aria-pressed',on);bs.textContent=on?'✓ Listed':'+ My list'}
+ function tog(){var l=load(),i=l.findIndex(function(o){return o.slug===slug});if(i<0)l.unshift({slug:slug,title:title,img:poster});else l.splice(i,1);save(l.slice(0,40));sync()}
+ wl.addEventListener('click',tog);bs.addEventListener('click',tog);sync();
+ var tlinks=tabs?[].slice.call(tabs.querySelectorAll('a')):[];
+ function onS(){var r=acts?acts.getBoundingClientRect():null;var show=!!r&&r.bottom<0;bar.classList.toggle('on',show);bar.setAttribute('aria-hidden',!show);bp.tabIndex=bs.tabIndex=show?0:-1;
+  var cur=null;tlinks.forEach(function(t){var s=document.querySelector(t.getAttribute('href'));if(s&&s.getBoundingClientRect().top<140)cur=t});tlinks.forEach(function(t){t.classList.toggle('mv-on',t===cur)})}
+ addEventListener('scroll',onS,{passive:true});onS();
+ /* data: verified critic meter + collections from the film record */
+ if(!pid){crit.querySelector('.s').textContent='Score appears after 5 verified reviews';rbody.firstChild.textContent='No verified reviews yet.';return}
+ fetch('/wp-json/wp/v2/tfbz-movies/'+pid+'?_fields=content',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+  var doc=new DOMParser().parseFromString(j&&j.content&&j.content.rendered||'','text/html');
+  var m=doc.querySelector('.tfbz-meter-critic');var st=m&&m.querySelector(':scope > p strong');
+  var mm=st&&st.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*(10|5)$/);var n=null;
+  if(m)[].forEach.call(m.querySelectorAll(':scope > p'),function(p){var x=p.textContent.match(/^\s*(\d+)\s+verified reviews?/i);if(x&&n===null)n=+x[1]});
+  if(mm&&n>=5){var v=+mm[1]*(mm[2]==='5'?2:1);crit.classList.remove('pend');crit.innerHTML='';var b=el('b',null,v.toFixed(1)+' ');b.appendChild(el('small',null,'/10'));crit.appendChild(b);crit.appendChild(el('div','l','Critic Meter'));crit.appendChild(el('div','s',n+' verified reviews'));var bar2=el('div','bar'),bi2=el('i');bi2.style.width=(v*10)+'%';bar2.appendChild(bi2);crit.appendChild(bar2);var ra=el('a',null,'Read reviews →');ra.href='#dz-rev';crit.appendChild(ra)}
+  else{crit.querySelector('.s').textContent='Score appears after 5 verified reviews'}
+  var lis=m?[].slice.call(m.querySelectorAll('li')):[];rbody.textContent='';
+  if(!lis.length){rbody.appendChild(el('p','mv-pendnote','No verified reviews yet. A score appears after 5.'))}
+  else{var ul=el('ul','mv-revs');lis.forEach(function(li,i){var a=li.querySelector('a');var parts=li.textContent.split(' · ').map(function(x){return x.trim()});
+   var sc=parts.filter(function(x){return /^\d+(\.\d+)?\/(5|10)$/.test(x)})[0]||'';var dt=parts.filter(function(x){return /^\d{4}-\d{2}-\d{2}$/.test(x)})[0]||'';
+   var c=el('li','mv-rc');if(i>=6)c.hidden=true;var o=el('div','o');if(a&&/^https?:/.test(a.getAttribute('href'))){var l=el('a',null,parts[0]+' ↗');l.href=a.getAttribute('href');l.target='_blank';l.rel='noopener noreferrer';o.appendChild(l)}else o.textContent=parts[0];c.appendChild(o);
+   if(parts[1]&&parts[1]!==sc)c.appendChild(el('div','c',parts[1]));
+   if(dt){var d=new Date(dt+'T00:00:00');c.appendChild(el('div','d',d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})))}
+   if(sc){var sp2=sc.split('/'),s=el('div','sc',sp2[0]);s.setAttribute('aria-label','Score '+sc);s.appendChild(el('small',null,'/'+sp2[1]));c.appendChild(s)}
+   ul.appendChild(c)});rbody.appendChild(ul);
+   if(lis.length>6){var mb=el('button','mv-more','Show all '+lis.length+' reviews');mb.type='button';mb.addEventListener('click',function(){[].forEach.call(ul.children,function(x){x.hidden=false});mb.remove()});rbody.appendChild(mb)}}
+  var bs2=doc.querySelector('#tfbz-v3-boxoffice');
+  if(bs2){var kids=[].slice.call(bs2.children).filter(function(k){return !/^H2$/.test(k.tagName)&&!k.classList.contains('tfbz-dossier-kicker')});if(kids.length){bbody.textContent='';kids.forEach(function(k){bbody.appendChild(document.importNode(k,true))})}}
+ }).catch(function(){crit.querySelector('.s').textContent='Score appears after 5 verified reviews';rbody.textContent='';rbody.appendChild(el('p','mv-pendnote','Reviews could not be loaded.'))});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer","theme":"179a477a-813d-4255-8c88-1838549fff48"} /-->

@@ -1,0 +1,49 @@
+{
+  "api": "https://tfibuzzzone.com/wp-json/wp/v2/",
+  "captured_from_utc": "2026-12-01T14:47:56+00:00",
+  "captured_to_utc": "2026-12-01T14:48:42+00:00",
+  "wordpress_api_counts": {
+    "tfbz-movies": 1698,
+    "tfbz-people": 1422,
+    "media": 100,
+    "film_languages": 6,
+    "film_genres": 18,
+    "film_years": 21,
+    "film_actors": 949,
+    "film_directors": 460
+  },
+  "returned_counts": {
+    "tfbz-movies": 1698,
+    "tfbz-people": 1422,
+    "media": 99,
+    "film_languages": 6,
+    "film_genres": 18,
+    "film_years": 21,
+    "film_actors": 949,
+    "film_directors": 460
+  },
+  "included_counts": {
+    "movies": 1698,
+    "people": 1422,
+    "media_references": 99
+  },
+  "coverage": {
+    "movies_with_description": 1698,
+    "movies_with_release_year_term": 1694,
+    "movies_with_release_date": 1694,
+    "movies_with_runtime": 89,
+    "movies_with_poster_reference": 174,
+    "movies_with_featured_attachment": 78,
+    "movies_with_parsed_credits": 527,
+    "people_with_portrait_reference": 0,
+    "people_with_featured_attachment": 0,
+    "unresolved_credit_person_ids": [],
+    "invalid_credit_movie_ids": []
+  },
+  "sha256": {
+    "movies.json": "0e420d94b6746296c129e818c3e4a95804115a912794ee18fc2142daff6e8a75",
+    "people.json": "8c711fcf3c806890fe9732ce015efd5d9e5522b9a56e1eb32f0601356a986f21",
+    "media-references.json": "7a79b376a1eadcb57367ba4bb528da66ccad65cc6ad5d4b707b923659cd76287",
+    "film-taxonomies.json": "7db62e89f519363c4eaa7e939637f09f90592e3a6bd027b30bc00e1f230797c3"
+  }
+}
