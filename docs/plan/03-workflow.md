@@ -89,7 +89,7 @@ A running agent cannot message the Orchestrator until it finishes. So each worke
 - The hourly scheduled Orchestrator first pulls and reads the lease:
   - **Under 75 minutes old** (longest 45-minute time box + 30 minutes): another Orchestrator is alive, so it writes nothing and exits.
   - **Older:** it writes a **new token**, pushes it, and resumes from the register.
-- **Fencing:** before every register write or release, an Orchestrator pulls the lease and checks the token is still its own. If not, it stops at once and writes nothing more. Git rejects a push based on a stale lease commit, which is a second guard.
+- **Fencing:** before every register write or release, the Orchestrator checks its token and uses a non-force compare-and-set Git ref update against the observed head for register mutations. Git fencing does NOT fence an external WordPress mutation. No shared staging or live write may transfer automatically on expiry. Int-19 must record a release intent and in-flight marker, confirm the previous writer has stopped or lost write access, reconcile the current revision/hash and any in-flight calls, and record an explicit serialized handoff before a replacement writer may mutate that resource. If any call is uncertain, freeze the resource as BLOCKED_UNCERTAIN_WRITE until resolved; never replay blindly. An enforced external gateway may replace manual serialization only after independent testing and approval. Read-only and isolated attempt-specific work may continue.
 - **Standby:** Int-19's duties (release) and Orch-16's duties (dispatch) can each be done by the other if one is down. The register records who acted.
 
 ## Gates per task
