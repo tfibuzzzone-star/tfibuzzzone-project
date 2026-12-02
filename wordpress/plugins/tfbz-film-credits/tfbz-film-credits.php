@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Film Credits
  * Description: Displays the film's linked people, cast and crew, credited sources and poster attribution in the movie template.
- * Version: 1.2.0
+ * Version: 1.2.1
  */
 defined('ABSPATH') || exit;
 
@@ -87,7 +87,7 @@ function tfbz_fc_editorial($movie) {
         $url = get_post_meta($movie->ID, 'tfbz_source_url', true);
         if ($url) $sources[] = '<p><a href="' . esc_url($url) . '">Film reference</a></p>';
     }
-    return implode('', array_merge($items, $sources));
+    return '<div class="dz-people tfbz-editorial-block">' . implode('', array_merge($items, $sources)) . '</div>';
 }
 function tfbz_fc_render($content, $block) {
     if (($block['attrs']['anchor'] ?? '') !== 'dz-cast' || !is_singular('tfbz_movie')) return $content;
@@ -121,7 +121,7 @@ function tfbz_fc_render($content, $block) {
     if (!$groups) return $html . ($editorial ?: '<p>Verified credits pending.</p>') . '</section>';
     foreach (array_unique(array_merge(array('Cast','Direction','Screenplay','Production','Music','Cinematography','Editing'), array_keys($groups))) as $role) {
         if (empty($groups[$role])) continue;
-        $html .= '<h3 class="dz-role">' . esc_html($role) . '</h3><ul>';
+        $html .= '<h3 class="tfbz-credit-role">' . esc_html($role) . '</h3><ul class="dz-people">';
         foreach ($groups[$role] as $entry) {
             $label = esc_html($entry['name']);
             if (strpos($entry['role'], '·') !== false) $label .= '<small>' . esc_html(trim(explode('·', $entry['role'], 2)[1])) . '</small>';
@@ -144,11 +144,11 @@ function tfbz_fc_render($content, $block) {
         $html .= '</ul>';
     }
     if ($photo_credits) {
-        $html .= '<details class="tfbz-photo-credits"><summary>Photo credits</summary>';
+        $html .= '<details class="tfbz-photo-credits dz-people"><summary>Photo credits</summary>';
         foreach ($photo_credits as $name => $credit) $html .= '<p><strong>' . esc_html($name) . '</strong> · ' . wp_kses_post($credit) . '</p>';
         $html .= '</details>';
     }
-    if ($data) $html .= '<p class="dz-note"><a href="' . esc_url($data['url']) . '">' . (strpos($data['url'], 'wikidata.org') !== false ? 'Wikidata film credits' : 'Production credits') . '</a></p>';
+    if ($data) $html .= '<p class="dz-note dz-people tfbz-credit-source"><a href="' . esc_url($data['url']) . '">' . (strpos($data['url'], 'wikidata.org') !== false ? 'Wikidata film credits' : 'Production credits') . '</a></p>';
     if ($editorial) $html .= $has_catalog_credits ? '<details><summary>Editorial credits and sources</summary>' . $editorial . '</details>' : $editorial;
     $thumb = get_post_thumbnail_id($id);
     if (in_array($thumb, array(7773, 7776), true)) {
@@ -160,5 +160,5 @@ function tfbz_fc_render($content, $block) {
 add_filter('render_block_core/group', 'tfbz_fc_render', 15, 2);
 
 add_action('wp_enqueue_scripts', static function () {
-    if (is_singular('tfbz_movie')) wp_enqueue_style('tfbz-film-credits', plugins_url('credits.css', __FILE__), array(), '1.2.0');
+    if (is_singular('tfbz_movie')) wp_enqueue_style('tfbz-film-credits', plugins_url('credits.css', __FILE__), array(), '1.2.1');
 });
