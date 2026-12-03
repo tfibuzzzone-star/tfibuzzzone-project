@@ -17,6 +17,9 @@ function apply_filters($tag,$value,...$a){
     if ($tag==='tfbz_dossier_artwork_attribution' && $a[0]===226 && $a[1]==='poster') {
         return ['creator'=>'Fixture & author','source'=>'https://example.test/poster-credits','license'=>'CC BY 4.0','license_url'=>'https://creativecommons.org/licenses/by/4.0/','changes'=>'Resized'];
     }
+    if ($tag==='tfbz_dossier_artwork_attribution' && $a[1]==='portrait') {
+        return ['title'=>'Portrait <at event>','creator'=>'Original photographer','source'=>'https://example.test/file-page','original_source'=>$a[2],'license'=>'CC BY-SA 4.0','license_url'=>'https://creativecommons.org/licenses/by-sa/4.0/','changes'=>'Displayed with circular mask'];
+    }
     return $value;
 }
 function esc_html($v){return htmlspecialchars($v,ENT_QUOTES,'UTF-8');}
@@ -82,3 +85,7 @@ check(strpos($hero,'poster-800.jpg 800w')!==false && strpos($hero,'poster-240.jp
 check(strpos($hero,'fetchpriority="high"')!==false && strpos($hero,'alt="Fixture Film poster"')!==false && strpos($credit,'Fixture &amp; author')!==false && strpos($credit,'CC BY 4.0')!==false,'hero and separate visible artwork credit');
 [$card,$credit] = tfbz_dossier_poster_content(226,'medium');
 check(strpos($card,'loading="lazy"')!==false && strpos($card,'alt=""')!==false && strpos($card,'fetchpriority')===false,'related artwork uses a lazy decorative image');
+$credit = tfbz_dossier_artwork_credit(422,'portrait','https://example.test/upstream');
+check(str_contains($credit,'<a href="https://example.test/file-page">Portrait &lt;at event&gt;</a> by <a href="https://example.test/upstream">Original photographer</a>') && str_contains($credit,'Displayed with circular mask'),'show the file title, linked photographer, licence and presentation change');
+$credit = tfbz_dossier_artwork_credit(422,'portrait','javascript:alert(1)');
+check(!str_contains($credit,'javascript:'),'reject a non-HTTPS original attribution source');

@@ -344,6 +344,112 @@
       "source": "https://www.youtube.com/watch?v=5V9gNyaKpxg",
       "publisher": "Vyjayanthi Network",
       "publisher_evidence": "https://www.cinemaexpress.com/amp/story/telugu/news/2025/Dec/19/ram-charan-like-magadheera-for-me-i-hope-champion-becomes-a-big-success-for-roshan"
+    },
+    {
+      "id": 1253,
+      "slug": "repu-udayam-10-gantalaku-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "source": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "publisher": "Telugu Filmnagar",
+      "publisher_evidence": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "publisher_relationship": "Verified outlet's trailer explicitly presented by the film's producer and production banner Mango Mass Media, naming Ram Veerapaneni as producer.",
+      "trailer_evidence": "The verified uploader identifies this release asset as Movie Trailer 4K. Its team interview also links to this exact trailer. A separate teaser URL was not relied on.",
+      "supporting_sources": [
+        "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+        "https://www.youtube.com/watch?v=USdUzZIvDIA",
+        "https://www.imdb.com/video/vi2529217305/",
+        "https://www.district.in/movies/repu-udayam-10-gantalaku-movie-tickets-in-hyderabad-MV216738"
+      ]
+    },
+    {
+      "id": 1350,
+      "slug": "police-complaint-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=fU1O5IZOMPM",
+      "source": "https://www.youtube.com/watch?v=fU1O5IZOMPM",
+      "publisher": "Anwika Audios",
+      "publisher_evidence": "https://tezflicks.com/titles/police-complaint/",
+      "publisher_relationship": "Film promotional audio label, not production banner MSK Pramidha Shee Films. Its trailer upload is the exact one the film's TezFlicks catalogue and ETimes embed.",
+      "trailer_evidence": "District labels the matching asset a 2:41 trailer; D1obzKy3BN4 is the separate video titled Police Complaint Movie Official Teaser on the same uploader's channel.",
+      "supporting_sources": [
+        "https://tezflicks.com/titles/police-complaint/",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/police-complaint-official-trailer/videoshow/131530840.cms",
+        "https://www.district.in/movies/police-complaint-movie-tickets-in-pen-MV223917",
+        "https://www.youtube.com/watch?v=D1obzKy3BN4",
+        "https://businessoftollywood.com/news/police-complaint-movie-trailer-songs-launched"
+      ]
+    },
+    {
+      "id": 2024,
+      "slug": "dhandoraa-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5P7pEqSTojo",
+      "source": "https://www.youtube.com/watch?v=5P7pEqSTojo",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://www.telugutimes.net/en/cinemas/cinema-news/dhandoraa-trailer-unleashes-the-drumbeat-of-a-raw-telangana-drama-on-caste-power-awakening-334519.html",
+      "publisher_relationship": "The official audio partner uploaded the Loukya Entertainments release asset. Telugu Times embeds the exact trailer and identifies T-Series as the film's audio rights partner; the Telugu Film Producers Council also credits T-Series.",
+      "trailer_evidence": "The matching release trailer is 2:23; the earlier 1:52 #DHANDORAA Teaser is 1q6E9RK0Aek.",
+      "supporting_sources": [
+        "https://www.telugutimes.net/en/cinemas/cinema-news/dhandoraa-trailer-unleashes-the-drumbeat-of-a-raw-telangana-drama-on-caste-power-awakening-334519.html",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/dhandoraa-official-trailer/videoshow/126135246.cms",
+        "https://www.district.in/movies/dhandoraa-movie-tickets-in-duggirala-MV209997",
+        "https://tfpc.in/2025/12/13/dhandora-title-song-release/",
+        "https://www.youtube.com/watch?v=1q6E9RK0Aek"
+      ]
+    },
+    {
+      "id": 2040,
+      "slug": "vrusshabha-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HLNYbvGhklY",
+      "source": "https://www.youtube.com/watch?v=HLNYbvGhklY",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://urbanasian.com/featured/2025/12/mohanlal-returns-in-a-powerful-father-son-saga-this-christmas-with-vrusshabha-trailer-out-now/",
+      "publisher_relationship": "Official partner upload naming Telugu distributor Geetha Arts. Coverage of the producers' 16 December launch links this exact YouTube ID for the Telugu trailer.",
+      "trailer_evidence": "The trade/ticketing listing distinguishes this 1:47 Telugu trailer from the separate Hindi trailer. The producer launch coverage designates this exact ID as Telugu.",
+      "supporting_sources": [
+        "https://urbanasian.com/featured/2025/12/mohanlal-returns-in-a-powerful-father-son-saga-this-christmas-with-vrusshabha-trailer-out-now/",
+        "https://www.district.in/movies/vrusshabha-movie-tickets-in-devarakonda-MV164684"
+      ]
+    },
+    {
+      "id": 1741,
+      "slug": "ghaati-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=cHd-vTYZ87A",
+      "source": "https://www.youtube.com/watch?v=cHd-vTYZ87A",
+      "publisher": "UV Creations",
+      "publisher_evidence": "https://www.district.in/movies/ghaati-movie-tickets-MV182357",
+      "publisher_relationship": "The film’s presenting studio uploaded this theatrical release trailer on its own YouTube channel.",
+      "trailer_evidence": "The theatre listing identifies a 2:21 Telugu trailer; the separately reported release glimpse is a different promotional asset.",
+      "supporting_sources": [
+        "https://www.district.in/movies/ghaati-movie-tickets-MV182357",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/ghaati-official-telugu-trailer/videoshow/123143498.cms",
+        "https://www.123telugu.com/videos/videos/ghaati-movie-latest-videos.html"
+      ]
+    },
+    {
+      "id": 1441,
+      "slug": "subham-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5pB51v3EpeQ",
+      "source": "https://www.youtube.com/watch?v=5pB51v3EpeQ",
+      "publisher": "Samantha",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI4MDQyMDI1MDAwMTI%3D",
+      "publisher_relationship": "The certification identifies Samantha Ruth Prabhu as a trailer co-producer for Tra-la-la Moving Pictures; her official account uploaded the original theatrical trailer.",
+      "trailer_evidence": "District separately identifies the 1:56 official teaser and the 2:51 trailer.",
+      "supporting_sources": [
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI4MDQyMDI1MDAwMTI%3D",
+        "https://theprint.in/feature/trailer-of-samantha-ruth-prabhus-debut-production-subham-out-now/2605892/",
+        "https://www.district.in/movies/subham-movie-tickets-MV196464"
+      ]
     }
   ]
 }

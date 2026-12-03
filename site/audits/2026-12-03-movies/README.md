@@ -26,7 +26,7 @@ To refresh the audit, run `python3 site/audit-movie-pages.py /tmp/tfbz-movie-pag
 
 [Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 43 proposed credit assignments for Mana Shankara Vara Prasad Garu, Dacoit: A Love Story, Mehbooba and Keedaa Cola. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
 
-[Local candidate replay](candidate-replay.json) records the 1,698-title render verification. The fixture has 538 titles with both structured credit sections. It includes the Keedaa Cola credit proposal and preserves existing editorial credit paragraphs. The active live credit and artwork coverage require parity checks on staging.
+[Local candidate replay](candidate-replay.json) records the 1,698-title render verification. The fixture has 541 titles with both structured credit sections. It includes the Keedaa Cola proposal and 45 sourced roles from the [2026 credit change set](../../../changesets/movie-experience-credits-2026-wave2.json). Nine of the 45 roles have exact public profile matches. The other roles use local fixture profiles. Existing editorial credit paragraphs still need parity checks with the live plugin on staging.
 
 ### Full-catalogue completion check
 
@@ -34,9 +34,11 @@ The snapshot contains 8,781 rendered credit entries across 1,272 titles. Of thos
 
 Ten priority films have [poster-source evidence](priority-poster-sources.json). The records checked contain no file-level written reuse permission for those candidates.
 
+[Licensed poster evidence](licensed-poster-sources.json) identifies two producer-supplied *Rey* assets with file-level CC BY-SA 4.0 permission. The 2,400 × 3,400 portrait is the preferred hero candidate. Wikimedia rate-limited the original byte download, leaving the file hash and browser rendering pending.
+
 [Performance results](candidate-performance.json) record the local mobile and desktop medians and the five-profile SQL comparison. The updated replay checks the new streaming listings, a keyboard-accessible My list toggle, and filtered pagination while preserving legacy film notes.
 
-[Artwork rendering results](candidate-artwork.json) record responsive source selection, circular portraits, attribution and revocation using synthetic media. Actual artwork permissions and regional playback remain release tests.
+[Artwork rendering results](candidate-artwork.json) record responsive source selection and revocation using synthetic media. The follow-up loaded five genuine portraits at 375 and 1440 px and verified circular rendering, source links and reciprocal profiles. The [portrait change set](../../../changesets/movie-experience-portraits.json) records eight file-level licenses and the live credit-card evidence. Source Register approval and live artwork parity remain release requirements.
 
 [Storefront evidence](streaming-storefront-evidence.json) records official title-page locale and canonical path for 36 checks on nine films. A selected storefront only shows listings with that recorded storefront.
 
@@ -44,4 +46,4 @@ Ten priority films have [poster-source evidence](priority-poster-sources.json). 
 
 [Studio trailer tests](studio-trailer-tests.json) document the exact RRR player error, the Mana Shankara Vara Prasad Garu player at 0:00, and the exact saved studio URLs for Hanu-Man and Kalki 2898 AD. The candidate keeps the RRR direct official trailer link and leaves its unreliable inline player out.
 
-[Studio trailer parity](studio-trailer-parity.json) verifies seven studio uploads that match the exact saved live film URLs. It also records two alternate official producer uploads and preserves the saved Pushpa distributor links. The local replay renders 45 official trailer destinations, including the direct RRR link. Publisher identity and trailer control rendering are verified independently of playback.
+[Studio trailer parity](studio-trailer-parity.json) verifies seven studio uploads that match the exact saved live film URLs. It also records two alternate official producer uploads and preserves the saved Pushpa distributor links. The [blank-field follow-up](studio-trailer-fill.json) stages six title-matched official uploads and holds one title for clarification of the uploader’s relationship. The local replay renders 51 official trailer destinations, including the direct RRR link. Playback remains pending independent verification.

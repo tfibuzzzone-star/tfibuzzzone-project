@@ -56,6 +56,36 @@ function tfbz_dossier_official_trailers() {
             'url' => 'https://www.youtube.com/watch?v=aozErj9NqeE',
             'publisher' => 'Bhadrakali Pictures',
         ],
+        1253 => [
+            'slug' => 'repu-udayam-10-gantalaku-2026',
+            'url' => 'https://www.youtube.com/watch?v=HVHG_Q7PBQs',
+            'publisher' => 'Telugu Filmnagar',
+        ],
+        1350 => [
+            'slug' => 'police-complaint-2026',
+            'url' => 'https://www.youtube.com/watch?v=fU1O5IZOMPM',
+            'publisher' => 'Anwika Audios',
+        ],
+        2024 => [
+            'slug' => 'dhandoraa-2025',
+            'url' => 'https://www.youtube.com/watch?v=5P7pEqSTojo',
+            'publisher' => 'T-Series Telugu',
+        ],
+        2040 => [
+            'slug' => 'vrusshabha-2025',
+            'url' => 'https://www.youtube.com/watch?v=HLNYbvGhklY',
+            'publisher' => 'T-Series Telugu',
+        ],
+        1741 => [
+            'slug' => 'ghaati-2025',
+            'url' => 'https://www.youtube.com/watch?v=cHd-vTYZ87A',
+            'publisher' => 'UV Creations',
+        ],
+        1441 => [
+            'slug' => 'subham-2025',
+            'url' => 'https://www.youtube.com/watch?v=5pB51v3EpeQ',
+            'publisher' => 'Samantha',
+        ],
         1098 => [
             'slug' => 'mana-shankara-vara-prasad-garu-2026',
             'url' => 'https://www.youtube.com/watch?v=UtVijamJJcg',
@@ -268,11 +298,19 @@ function tfbz_dossier_artwork_credit($id, $kind, $url) {
         return is_string($value) && wp_parse_url($value, PHP_URL_SCHEME) === 'https' ? esc_url($value, ['https']) : '';
     };
     $name = esc_html($record['creator']);
+    $title = is_string($record['title'] ?? null) ? esc_html(trim($record['title'])) : '';
     $source = $https_link($record['source'] ?? null);
+    $original_source = $https_link($record['original_source'] ?? null);
     $license = is_string($record['license'] ?? null) ? esc_html($record['license']) : '';
     $license_url = $https_link($record['license_url'] ?? null);
     $changes = is_string($record['changes'] ?? null) ? esc_html($record['changes']) : '';
-    $credit = $source ? '<a href="'.$source.'">'.$name.'</a>' : $name;
+    $subject = $title !== '' ? $title : $name;
+    $credit = $source ? '<a href="'.$source.'">'.$subject.'</a>' : $subject;
+    if ($title !== '') {
+        $credit .= ' by '.($original_source && $original_source !== $source ? '<a href="'.$original_source.'">'.$name.'</a>' : $name);
+    } elseif ($original_source && $original_source !== $source) {
+        $credit .= ' · <a href="'.$original_source.'">Original source</a>';
+    }
     if ($license !== '') $credit .= ' · '.($license_url ? '<a href="'.$license_url.'">'.$license.'</a>' : $license);
     if ($changes !== '') $credit .= ' · '.$changes;
     return $credit;

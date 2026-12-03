@@ -1,17 +1,17 @@
 {
-  "scope": "Local WordPress replay of the 1,698 public film IDs, fresh synopsis and structured credit data, public snapshot taxonomy, and one sample body with legacy credit paragraphs. This replay also applies the Keedaa Cola credit proposal to a disposable local copy. It does not reconstruct the deployed theme plugins or establish original asset licensing.",
+  "scope": "Local WordPress replay of all 1,698 public film IDs, fresh synopsis and published credit data, public snapshot taxonomy, and a sample film body with legacy credit paragraphs. The disposable fixture includes the Keedaa Cola proposal, three additional 2026 proposals and media tests. The deployed theme plugins and live artwork require production-equivalent staging.",
   "wordpress_engine": "WordPress with SQLite integration",
   "http_checks": 1698,
   "matched_live_synopses_on_http": 1698,
   "final_block_checks": {
     "rendered": 1698,
     "exact_synopsis": 1698,
-    "trailer_controls": 45,
+    "trailer_controls": 51,
     "direct_streaming_listings": 54,
     "linked_years": 1694,
-    "with_structured_cast": 571,
-    "with_structured_crew": 546,
-    "with_both_structure_groups": 538,
+    "with_structured_cast": 574,
+    "with_structured_crew": 549,
+    "with_both_structure_groups": 541,
     "source_credits_fixture": 1,
     "self_related": 0
   },
@@ -115,7 +115,7 @@
     ],
     "scope": "Official provider page locality. Current playback, subscription eligibility and licensing territory remain unverified."
   },
-  "trailer_controls_note": "Among the 45 sourced trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 44 render a locally tested inline control. The count describes markup independently of playback.",
+  "trailer_controls_note": "Among 51 sourced trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 50 render inline controls. The count describes markup independently of playback.",
   "audio_and_storefront_filters": {
     "browser_runs": [
       {
@@ -240,5 +240,68 @@
         "comparison_scope": "The video catalogue entry persisted. This signed-out browsing context localized both outbound links to Singapore. No same-market playback or overall comparison win was established."
       }
     }
+  },
+  "credits_2026_replay": {
+    "scope": "The film records and nine resolved public person IDs retain their live identities in the fixture. The other 36 credit assignments use temporary local person records until the real project profiles are independently resolved.",
+    "results": [
+      {
+        "viewport_px": 375,
+        "movie_id": 5141,
+        "rendered_roles": 17,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": []
+      },
+      {
+        "viewport_px": 375,
+        "movie_id": 5140,
+        "rendered_roles": 15,
+        "reciprocal_paths_checked": 8,
+        "linked_production_profile_count": 7,
+        "character_labels": [
+          "Actor as Garividi Lakshmi"
+        ]
+      },
+      {
+        "viewport_px": 375,
+        "movie_id": 5144,
+        "rendered_roles": 13,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": [
+          "Actor as Mayookha",
+          "Actor as Father"
+        ]
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5141,
+        "rendered_roles": 17,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": []
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5140,
+        "rendered_roles": 15,
+        "reciprocal_paths_checked": 8,
+        "linked_production_profile_count": 7,
+        "character_labels": [
+          "Actor as Garividi Lakshmi"
+        ]
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5144,
+        "rendered_roles": 13,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": [
+          "Actor as Mayookha",
+          "Actor as Father"
+        ]
+      }
+    ]
   }
 }

@@ -79,5 +79,192 @@
     }
   ],
   "tested": "The browser selected the 240-pixel or 840-pixel approved poster for its viewport and pixel density. It requested neither the uncleared variant nor the variant with a different crop ratio. Portraits remained circular and properly linked, creator and license links rendered separately, and revocation removed the portrait, attribution and alternate poster source.",
-  "pending": "Repeat using verified production assets and the final CDN URLs on production-equivalent staging. Confirm the register allows the actual crop, uses and derivatives."
+  "pending": "Repeat using verified production assets and the final CDN URLs on production-equivalent staging. Confirm the register allows the actual crop, uses and derivatives.",
+  "licensed_portrait_replay": {
+    "scope": "Five original file downloads were mounted on a disposable local WordPress fixture. Chromium intercepted the fixture-only HTTPS image destinations and decoded the exact original bytes. Local fixture attachments and original bytes were kept outside Git.",
+    "source_evidence": "../../../changesets/movie-experience-portraits.json",
+    "results": [
+      {
+        "person_id": 469,
+        "film_path": "/movies/rao-bahadur-2026/",
+        "profile_path": "/people/satyadev/",
+        "viewport_width_px": 375,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            1924,
+            2624
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 422,
+        "film_path": "/movies/pelli-choopulu-2016/",
+        "profile_path": "/people/tharun-bhascker/",
+        "viewport_width_px": 375,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            1998,
+            3056
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 246,
+        "film_path": "/movies/dacoit-a-love-story-2026/",
+        "profile_path": "/people/mrunal-thakur/",
+        "viewport_width_px": 375,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            718,
+            900
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 228,
+        "film_path": "/movies/baahubali-2-the-conclusion-2017/",
+        "profile_path": "/people/rana-daggubati/",
+        "viewport_width_px": 375,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            2892,
+            3834
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 233,
+        "film_path": "/movies/pushpa-2-the-rule-2024/",
+        "profile_path": "/people/allu-arjun/",
+        "viewport_width_px": 375,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            585,
+            827
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 469,
+        "film_path": "/movies/rao-bahadur-2026/",
+        "profile_path": "/people/satyadev/",
+        "viewport_width_px": 1440,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            1924,
+            2624
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 422,
+        "film_path": "/movies/pelli-choopulu-2016/",
+        "profile_path": "/people/tharun-bhascker/",
+        "viewport_width_px": 1440,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            1998,
+            3056
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 246,
+        "film_path": "/movies/dacoit-a-love-story-2026/",
+        "profile_path": "/people/mrunal-thakur/",
+        "viewport_width_px": 1440,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            718,
+            900
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 228,
+        "film_path": "/movies/baahubali-2-the-conclusion-2017/",
+        "profile_path": "/people/rana-daggubati/",
+        "viewport_width_px": 1440,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            2892,
+            3834
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      },
+      {
+        "person_id": 233,
+        "film_path": "/movies/pushpa-2-the-rule-2024/",
+        "profile_path": "/people/allu-arjun/",
+        "viewport_width_px": 1440,
+        "image": {
+          "width": 64,
+          "height": 64,
+          "radius": "50%",
+          "pixels": [
+            585,
+            827
+          ],
+          "fit": "cover"
+        },
+        "attribution_links_pass": true,
+        "reciprocal_pass": true
+      }
+    ],
+    "limitations": "These tests verify local rendering, the linked license and creator credits, keyboard access to attribution and reciprocal profile routes. Media optimization, release-register approval and deployed image parity remain staging checks. Two sampled live film cards already display a bundled portrait."
+  }
 }

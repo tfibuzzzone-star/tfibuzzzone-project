@@ -1,0 +1,877 @@
+{
+  "scope": "Public evidence for three recent Telugu releases missing normalized cast and crew credits. No changes to WordPress or repository.",
+  "site_id": 258869191,
+  "checked_utc": "2026-12-03T06:03:58+00:00",
+  "person_lookup_method": "Public IDs checked against REST and exact slug candidates checked in groups. Archive profile titles were reviewed for aliases. Unmatched rows have no safe exact published profile identified.",
+  "films": [
+    {
+      "wp_id": 5141,
+      "slug": "418-2026",
+      "title": "418 (2026)",
+      "url": "https://tfibuzzzone.com/movies/418-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-10-23",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5141",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Surya Raj Veerabathini",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Charan Lakkaraju",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Kirtan Nadagouda",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Venky GG",
+            "roles": "Music",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Ramesh Indira",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Naveen Yerneni",
+            "roles": "Producer",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Dinesh Divakaran",
+            "roles": "Cinematographer",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.netflix.com/in/title/82193859": "Netflix India title page, 2026, Telugu original audio and ten cast names.",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ": "Official Mythri Movie Makers theatrical trailer description, cast and job credits.",
+        "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/": "Independent contemporaneous corroboration of director, presenter and producers, including Yalamanchili Ravi Shankar’s full name."
+      },
+      "cast": [
+        {
+          "name": "Chaithra J. Achar",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Surya Raj Veerabathini",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Charan Lakkaraju",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Preethi Pagadala",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ramesh Indira",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Kota Jayaram",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shrikanth Ganesh",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Goparaju Vijay",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "V. Shree Vaishnav",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shashank Patil",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Kirtan Nadagouda",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ",
+            "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Naveen Yerneni",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ",
+            "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Yalamanchili Ravi Shankar",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ",
+            "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Mythri Movie Makers": "Ravi Shankar"
+          }
+        },
+        {
+          "name": "Prashanth Neel",
+          "role": "Presenter",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ",
+            "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/"
+          ],
+          "person_id": 206,
+          "person_profile": {
+            "id": 206,
+            "slug": "prashanth-neel",
+            "title": "Prashanth Neel",
+            "url": "https://tfibuzzzone.com/people/prashanth-neel/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?include=206&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Director",
+            "match_basis": "Exact filmmaker identified as presenter in the studio upload. The published profile identifies the director of KGF and Salaar."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Dinesh Divakaran",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Venky GG",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Akul Avinash",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Primary-source credits are a selected key-crew subset. No character names are asserted."
+      ]
+    },
+    {
+      "wp_id": 5140,
+      "slug": "garividi-lakshmi-2026",
+      "title": "Garividi Lakshmi (2026)",
+      "url": "https://tfibuzzzone.com/movies/garividi-lakshmi-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-10-17",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5140",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Anandhi",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/anandhi/",
+            "portraits": []
+          },
+          {
+            "name": "Rag Mayur",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/rag-mayur/",
+            "portraits": []
+          },
+          {
+            "name": "Gowri Naidu Jammu",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Naresh",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/naresh/",
+            "portraits": []
+          },
+          {
+            "name": "Raasi",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Ankith Koyya",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/ankith-koyya/",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP": "Prime Video exact 2026 film, named production studio, director, producers and nine cast names.",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8": "Official People Media Factory trailer description, which identifies Anandhi as the title character and names technical crew.",
+        "https://www.cinemaexpress.com/amp/story/telugu/news/2026/Sep/23/anandhis-garividi-lakshmi-to-release-in-october": "Independent trade confirmation of music and cinematography. Uses J Aditya for the cinematographer.",
+        "https://www.youtube.com/watch?v=kX5vAM8TXzE": "People Media Factory Phalana Abbayi Phalana Ammayi theatrical trailer confirms director Srinivas Avasarala.",
+        "https://tfibuzzzone.com/movies/phalana-abbayi-phalana-ammayi-2023/": "Site film record associates person 4206 with this director credit and existing cast credit.",
+        "https://www.rediff.com/movies/slide-show/slide-show-1-avasarala-srinivas-i-always-wanted-to-direct-films-south/20140617.htm": "First-person interview identifies Avasarala Srinivas by the other ordering and confirms he works as an actor and director.",
+        "https://tfibuzzzone.com/movies/malli-pelli-2023/": "Site film record also associates person 3114 with Malli Pelli.",
+        "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/actor-naresh-vk-pavitra-lokesh-ms-rajus-telugu-kannada-bilingual-malli-pelli-matthe-madhuve-teaser-unveiled/amp_articleshow/99703918.cms": "Cross-film coverage identifies Naresh in Malli Pelli as Naresh VK, also known as Naresh Vijaya Krishna."
+      },
+      "cast": [
+        {
+          "name": "Anandhi",
+          "role": "Actor",
+          "character": "Garividi Lakshmi",
+          "character_source_url": "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 3345,
+          "person_profile": {
+            "id": 3345,
+            "slug": "anandhi",
+            "title": "Anandhi",
+            "url": "https://tfibuzzzone.com/people/anandhi/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people/3345?_fields=id,slug,status,title,link,meta",
+            "profession": "Actor",
+            "match_basis": "Official studio spelling matches the published actor profile and the same legacy film association."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Prime Video": "Anadhi"
+          }
+        },
+        {
+          "name": "Rag Mayur",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 2848,
+          "person_profile": {
+            "id": 2848,
+            "slug": "rag-mayur",
+            "title": "Rag Mayur",
+            "url": "https://tfibuzzzone.com/people/rag-mayur/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?include=2848&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact actor name and existing link on the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "V. K. Naresh",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 3114,
+          "person_profile": {
+            "id": 3114,
+            "slug": "naresh",
+            "title": "Naresh",
+            "url": "https://tfibuzzzone.com/people/naresh/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?include=3114&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Prime Video disambiguates V. K. Naresh. The studio uses Naresh and the same published film already links that alias to the published actor profile. The profile also links to Malli Pelli, corroborated as the Naresh VK film."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "People Media Factory": "Naresh",
+            "TFIBuzzZone published profile": "Naresh"
+          }
+        },
+        {
+          "name": "Ankith Koyya",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 3335,
+          "person_profile": {
+            "id": 3335,
+            "slug": "ankith-koyya",
+            "title": "Ankith Koyya",
+            "url": "https://tfibuzzzone.com/people/ankith-koyya/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people/3335?_fields=id,slug,status,title,link,meta",
+            "profession": "Actor",
+            "match_basis": "Exact actor name and existing link on the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "L. B. Sriram",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 3719,
+          "person_profile": {
+            "id": 3719,
+            "slug": "l-b-sriram",
+            "title": "L. B. Sriram",
+            "url": "https://tfibuzzzone.com/people/l-b-sriram/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people/3719?_fields=id,slug,status,title,link,meta",
+            "profession": "Actor",
+            "match_basis": "Prime Video uses the same full initialized name as the sole exact actor profile."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "People Media Factory": "L B Sreeram"
+          }
+        },
+        {
+          "name": "Raasi",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Srinivas Avasarala",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 4206,
+          "person_profile": {
+            "id": 4206,
+            "slug": "srinivas-avasarala",
+            "title": "Srinivas Avasarala",
+            "url": "https://tfibuzzzone.com/people/srinivas-avasarala/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?include=4206&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Director",
+            "match_basis": "The full two-part name is reversed in the sources. The published Telugu filmmaker also acts. The People Media Factory Phalana Abbayi Phalana Ammayi trailer and the existing site credit tie the same director to that title. A first-person interview confirms the reversed credited name."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Prime Video and People Media Factory": "Avasarala Srinivas"
+          }
+        },
+        {
+          "name": "Sharanya Pradeep",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shakalaka Shankar",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": 3383,
+          "person_profile": {
+            "id": 3383,
+            "slug": "shakalaka-shankar",
+            "title": "Shakalaka Shankar",
+            "url": "https://tfibuzzzone.com/people/shakalaka-shankar/",
+            "status": "publish",
+            "source_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?include=3383&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact actor stage name in both primary sources and the sole exact actor profile."
+          },
+          "profile_match_status": "verified"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Gowri Naidu Jammu",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "T. G. Vishwa Prasad",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Krithi Prasad",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Charan Arjun",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+            "https://www.cinemaexpress.com/amp/story/telugu/news/2026/Sep/23/anandhis-garividi-lakshmi-to-release-in-october"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Aditya Javvadi",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+            "https://www.cinemaexpress.com/amp/story/telugu/news/2026/Sep/23/anandhis-garividi-lakshmi-to-release-in-october"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ravi Teja Girijala",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Primary-source credits are a selected key-crew subset. Prime Video spells Anandhi as Anadhi. Studio title-role evidence and existing profile support Anandhi. Raasi and Raashi Khanna are different actors."
+      ]
+    },
+    {
+      "wp_id": 5144,
+      "slug": "mayookha-2026",
+      "title": "Mayookha (2026)",
+      "url": "https://tfibuzzzone.com/movies/mayookha-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-10-09",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5144",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Payal Chengappa",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Muralidhar Goud",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/muralidhar-goud/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/muralidhargoud.webp"
+            ]
+          },
+          {
+            "name": "Shree Tej SK",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in": "Prime Video exact 2026 film, eleven named actor/director links and producer.",
+        "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq": "Apple TV India exact Telugu original title, two named character credits, director, producer and writer."
+      },
+      "cast": [
+        {
+          "name": "Payal Chengappa",
+          "role": "Actor",
+          "character": "Mayookha",
+          "character_source_url": "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq",
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+            "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Abilash Adda",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Charishma Dabbara",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Satyavittal Dhulipudi",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Muralidhar Goud",
+          "role": "Actor",
+          "character": "Father",
+          "character_source_url": "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq",
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+            "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+          ],
+          "person_id": 3799,
+          "person_profile": {
+            "id": 3799,
+            "slug": "muralidhar-goud",
+            "title": "Muralidhar Goud",
+            "url": "https://tfibuzzzone.com/people/muralidhar-goud/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people/3799?_fields=id,slug,status,title,link,meta",
+            "profession": "Actor",
+            "match_basis": "Exact actor name and existing link on the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Sashi Kadiri",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Pavan Lakkireddy",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Aman Masud",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Vegi Naidu",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Prashvitha Nalla",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Shree Tej SK",
+          "role": "Director",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+            "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sasidhar Nalla",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+            "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Chinthakindi Kiran Kumar",
+          "role": "Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Primary-source credits are a selected key-crew subset. Shree Tej SK is the credited director and is distinct from the similarly named actor Sri Tej."
+      ]
+    }
+  ],
+  "status": "source_verified_proposals_for_staging",
+  "integration": "Verify each movie ID, slug and prior credit string. Preserve existing credit notes. Resolve unresolved names through exact identity review before creating profiles or writing linked credits. Encode the explicit character in the role only where character evidence is recorded, such as Actor as Mayookha."
+}

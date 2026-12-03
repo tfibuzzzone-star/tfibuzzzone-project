@@ -113,6 +113,7 @@ credit_check(strpos($html, '/people/known-actor/') !== false && strpos($html, '/
 credit_check(strpos($html, '/movies/?tfbz_actor=shared-actor') !== false && strpos($html, '/movies/?tfbz_director=example-director-unlinked') !== false && substr_count($html, '>Browse films<') === 3, 'unlinked terms lead to accurately labelled directory filters');
 credit_check(count($queries) === 3 && count($clearances) === 6, 'profiles, exact-slug matches and attachments are queried in bounded batches');
 credit_check(tfbz_dossier_credit_initials('శ్రీ దేవి') === 'శ్రీదే', 'initials retain combining marks in Telugu');
+credit_check(tfbz_dossier_credit_group('Presenter') === 'Crew' && tfbz_dossier_credit_group('Actor as a presenter') === 'Cast', 'keep a film presenter credit in crew and cast role labels in cast');
 
 $credits = '{malformed';
 $terms = [];

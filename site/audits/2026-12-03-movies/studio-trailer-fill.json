@@ -1,0 +1,173 @@
+{
+  "scope": "Public WordPress field readback and official trailer source review. Playback remains pending verification.",
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "candidate_registry_checked": "development/movie-dossier/media.php at b04d345",
+  "verified_date_utc": "2026-12-03",
+  "records": [
+    {
+      "id": 1350,
+      "title": "Police Complaint (2026)",
+      "slug": "police-complaint-2026",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/police-complaint-2026/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=fU1O5IZOMPM",
+      "uploader": "Anwika Audios",
+      "uploader_url": "https://www.youtube.com/@Anwikaaudios",
+      "uploader_relationship": "Film promotional audio label, not production banner MSK Pramidha Shee Films. Its trailer upload is the exact one the film's TezFlicks catalogue and ETimes embed.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "Police Complaint Telugu Trailer| Varalaxmi Sarathkumar| Naveen Chandra| Ragini Dwivedi|Krishna Sai",
+      "trailer_vs_teaser": "District labels the matching asset a 2:41 trailer; D1obzKy3BN4 is the separate video titled Police Complaint Movie Official Teaser on the same uploader's channel.",
+      "sources": [
+        "https://tezflicks.com/titles/police-complaint/",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/police-complaint-official-trailer/videoshow/131530840.cms",
+        "https://www.district.in/movies/police-complaint-movie-tickets-in-pen-MV223917",
+        "https://www.youtube.com/watch?v=D1obzKy3BN4",
+        "https://businessoftollywood.com/news/police-complaint-movie-trailer-songs-launched"
+      ]
+    },
+    {
+      "id": 1253,
+      "title": "Repu Udayam 10 Gantalaku (2026)",
+      "slug": "repu-udayam-10-gantalaku-2026",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/repu-udayam-10-gantalaku-2026/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "uploader": "Telugu Filmnagar",
+      "uploader_url": "https://www.youtube.com/@telugufilmnagar",
+      "uploader_relationship": "Verified outlet's trailer explicitly presented by the film's producer and production banner Mango Mass Media, naming Ram Veerapaneni as producer.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "Repu Udayam 10 Gantalaku Movie Trailer 4K | Abhinav Gomatam | Hebah Patel | Chaitanya Rao | TFN",
+      "trailer_vs_teaser": "The verified uploader identifies this release asset as Movie Trailer 4K. Its team interview also links to this exact trailer. A separate teaser URL was not relied on.",
+      "sources": [
+        "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+        "https://www.youtube.com/watch?v=USdUzZIvDIA",
+        "https://www.imdb.com/video/vi2529217305/",
+        "https://www.district.in/movies/repu-udayam-10-gantalaku-movie-tickets-in-hyderabad-MV216738"
+      ]
+    },
+    {
+      "id": 2040,
+      "title": "Vrusshabha (2025)",
+      "slug": "vrusshabha-2025",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/vrusshabha-2025/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HLNYbvGhklY",
+      "uploader": "T-Series Telugu",
+      "uploader_url": "https://www.youtube.com/@TseriesTelugu",
+      "uploader_relationship": "Official partner upload naming Telugu distributor Geetha Arts. Coverage of the producers' 16 December launch links this exact YouTube ID for the Telugu trailer.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "Vrusshabha Trailer | Mohanlal as a King | Naandda Kishore | 25th-Dec-2025 | Sam CS | Geetha Arts",
+      "trailer_vs_teaser": "The trade/ticketing listing distinguishes this 1:47 Telugu trailer from the separate Hindi trailer. The producer launch coverage designates this exact ID as Telugu.",
+      "sources": [
+        "https://urbanasian.com/featured/2025/12/mohanlal-returns-in-a-powerful-father-son-saga-this-christmas-with-vrusshabha-trailer-out-now/",
+        "https://www.district.in/movies/vrusshabha-movie-tickets-in-devarakonda-MV164684"
+      ]
+    },
+    {
+      "id": 2024,
+      "title": "Dhandoraa (2025)",
+      "slug": "dhandoraa-2025",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/dhandoraa-2025/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5P7pEqSTojo",
+      "uploader": "T-Series Telugu",
+      "uploader_url": "https://www.youtube.com/@TseriesTelugu",
+      "uploader_relationship": "The official audio partner uploaded the Loukya Entertainments release asset. Telugu Times embeds the exact trailer and identifies T-Series as the film's audio rights partner; the Telugu Film Producers Council also credits T-Series.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "#DHANDORAA Trailer | Shivaji | Bindu | Navdeep | Nandu| Ravi| Murali Kanth | Loukya Entertainments",
+      "trailer_vs_teaser": "The matching release trailer is 2:23; the earlier 1:52 #DHANDORAA Teaser is 1q6E9RK0Aek.",
+      "sources": [
+        "https://www.telugutimes.net/en/cinemas/cinema-news/dhandoraa-trailer-unleashes-the-drumbeat-of-a-raw-telangana-drama-on-caste-power-awakening-334519.html",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/dhandoraa-official-trailer/videoshow/126135246.cms",
+        "https://www.district.in/movies/dhandoraa-movie-tickets-in-duggirala-MV209997",
+        "https://tfpc.in/2025/12/13/dhandora-title-song-release/",
+        "https://www.youtube.com/watch?v=1q6E9RK0Aek"
+      ]
+    },
+    {
+      "id": 1741,
+      "title": "Ghaati (2025)",
+      "slug": "ghaati-2025",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/ghaati-2025/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=cHd-vTYZ87A",
+      "uploader": "UV Creations",
+      "uploader_url": "https://www.youtube.com/@UVCreations",
+      "uploader_relationship": "The film’s presenting studio uploaded this theatrical release trailer on its own YouTube channel.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "GHAATI Trailer (Telugu) | Anushka Shetty | Vikram Prabhu | Krish Jagarlamudi | UV Creations",
+      "trailer_vs_teaser": "The theatre listing identifies a 2:21 Telugu trailer; the separately reported release glimpse is a different promotional asset.",
+      "sources": [
+        "https://www.district.in/movies/ghaati-movie-tickets-MV182357",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/ghaati-official-telugu-trailer/videoshow/123143498.cms",
+        "https://www.123telugu.com/videos/videos/ghaati-movie-latest-videos.html"
+      ]
+    },
+    {
+      "id": 1441,
+      "title": "Subham (2025)",
+      "slug": "subham-2025",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/subham-2025/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5pB51v3EpeQ",
+      "uploader": "Samantha",
+      "uploader_url": "https://www.youtube.com/@samanthaofficial",
+      "uploader_relationship": "The certification identifies Samantha Ruth Prabhu as a trailer co-producer for Tra-la-la Moving Pictures; her official account uploaded the original theatrical trailer.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "Subham | Official Trailer | Tralala Moving Pictures | May 9th In Theatres",
+      "trailer_vs_teaser": "District separately identifies the 1:56 official teaser and the 2:51 trailer.",
+      "sources": [
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI4MDQyMDI1MDAwMTI%3D",
+        "https://theprint.in/feature/trailer-of-samantha-ruth-prabhus-debut-production-subham-out-now/2605892/",
+        "https://www.district.in/movies/subham-movie-tickets-MV196464"
+      ]
+    }
+  ],
+  "uploader_note": "Some original release trailers were issued through promotional channels rather than the production banner’s own account. The uploader and provenance are stated per record. If release policy requires a direct studio account, keep those rows as source references until separately cleared.",
+  "held_for_uploader_relationship_review": [
+    {
+      "id": 1114,
+      "title": "Honey (2026)",
+      "slug": "honey-2026",
+      "status": "publish",
+      "wordpress_url": "https://tfibuzzzone.com/movies/honey-2026/",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=1LGDJx1JV3o",
+      "uploader": "Sekhar Music",
+      "uploader_url": "https://www.youtube.com/@ItsSekharMusic",
+      "uploader_relationship": "Sekhar Music published the exact ETimes official-trailer embed. V. J. Sekhar is credited as a co-producer by independent film sources; channel ownership or authorization by registered production company OVA Entertainments LLP is not independently established.",
+      "asset_kind": "Telugu theatrical trailer",
+      "uploader_video_title": "HONEY TRAILER | NAVEEN CHANDRA | DIVYA PILLAI | DIVI | KARUNA KUMAR | RAVI PEETLA | SEKHAR MASTER",
+      "trailer_vs_teaser": "District identifies the matching asset as a 1:55 trailer. The Telugu Film Producers Council publicized a separate January 21 HONEY TEASER before the February 4 trailer.",
+      "sources": [
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/honey-official-trailer/videoshow/127908900.cms",
+        "https://www.district.in/movies/honey-movie-tickets-in-puducherry-MV212926",
+        "https://tfpc.in/2026/01/21/naveen-chandra-honey-teaser-released/",
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzEzMDEyMDI2MDAwMTE%3D",
+        "https://www.nowrunning.com/movie/31872/honey/"
+      ]
+    }
+  ],
+  "implemented_film_ids": [
+    1350,
+    1253,
+    2040,
+    2024,
+    1741,
+    1441
+  ]
+}
