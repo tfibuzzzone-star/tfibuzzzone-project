@@ -61,12 +61,18 @@ function tfbz_filmography_structured_ids($person_id) {
         }
     }
 
-    // Use core queries in fixed-size batches on backends without JSON containment.
+    // A decimal ID appears as digits, or as a string containing an escaped digit.
+    // Narrow the batches cheaply, then decode the JSON for the exact match.
+    $credit_candidates = [
+        'relation' => 'OR',
+        ['key' => 'tfbz_credits', 'value' => (string) $person_id, 'compare' => 'LIKE'],
+        ['key' => 'tfbz_credits', 'value' => '\\u003', 'compare' => 'LIKE'],
+    ];
     $ids = [];
     for ($page = 1; ; $page++) {
         $movies = tfbz_filmography_movies([
             'paged' => $page,
-            'meta_query' => [['key' => 'tfbz_credits', 'compare' => 'EXISTS']],
+            'meta_query' => $credit_candidates,
         ]);
         foreach ($movies as $movie) {
             if (tfbz_filmography_roles($movie->ID, $person_id)) $ids[] = (int) $movie->ID;

@@ -33,3 +33,5 @@ To refresh the audit, run `python3 site/audit-movie-pages.py /tmp/tfbz-movie-pag
 The snapshot contains 8,781 rendered credit entries across 1,272 titles. Of those entries, 1,036 have both a direct person link and portrait markup. Thirteen titles have both for every detected credit entry. Zero of all 1,698 titles meet the combined markup check for synopsis, hero art, trailer, cast, crew, linked year and fully linked and pictured visible credit entries. The CSV identifies which fields are missing. The strict audit flag checks markup. Independently verify asset identity, reuse permissions, rendering and playback.
 
 Ten priority films have [poster-source evidence](priority-poster-sources.json). The records checked contain no file-level written reuse permission for those candidates.
+
+[Performance results](candidate-performance.json) record the local mobile and desktop medians and the five-profile SQL comparison. The updated replay checks the new streaming listings, a keyboard-accessible My list toggle, and filtered pagination while preserving legacy film notes.

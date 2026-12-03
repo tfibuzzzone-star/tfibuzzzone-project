@@ -127,7 +127,18 @@
     }
 
     .tfbz-explorer-label {
-        flex-basis: 100%;
+        flex-basis: auto;
+    }
+
+    .tfbz-explorer-facets {
+        flex-wrap: nowrap;
+        padding: 4px;
+        margin-inline: -4px;
+        overflow-x: auto;
+    }
+
+    .tfbz-explorer-facets a {
+        flex: 0 0 auto;
     }
 
     .tfbz-explorer-facets + .tfbz-explorer-facets {

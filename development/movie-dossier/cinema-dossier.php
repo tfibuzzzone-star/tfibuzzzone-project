@@ -146,6 +146,23 @@ function tfbz_dossier_split_notes($content) {
     return [trim(serialize_blocks($notes)), trim(serialize_blocks($credits))];
 }
 
+function tfbz_dossier_render_notes($content, $id) {
+    $omit_duplicate = static function ($result, $tag, $attributes, $match) use ($id) {
+        if ($result === false && empty($match[5]) && $attributes === ['movie' => (string) $id]
+            && in_array($tag, ['tfbz_live_critics', 'tfbz_live_collections'], true)) {
+            return '';
+        }
+        return $result;
+    };
+
+    add_filter('pre_do_shortcode_tag', $omit_duplicate, 10, 4);
+    try {
+        return do_shortcode(do_blocks($content));
+    } finally {
+        remove_filter('pre_do_shortcode_tag', $omit_duplicate, 10);
+    }
+}
+
 function tfbz_dossier_render() {
     $id = get_queried_object_id();
     if (!is_singular('tfbz_movie') || !$id || get_post_status($id) !== 'publish') return '';
@@ -165,7 +182,7 @@ function tfbz_dossier_render() {
     $trailer = is_string($trailer) && tfbz_dossier_cleared($id, 'official_trailer', $trailer) ? $trailer : '';
     $video = $trailer ? tfbz_dossier_youtube_id($trailer) : '';
     $related = tfbz_dossier_related($id);
-    $source = tfbz_dossier_meta($id, 'tfbz_source_url');
+    $source = wp_http_validate_url(tfbz_dossier_meta($id, 'tfbz_source_url'));
     [$notes, $credit_notes] = tfbz_dossier_split_notes(trim((string)get_post_field('post_content', $id)));
     $sections = ['cd-cast' => 'Cast & crew', 'cd-watch' => 'Where to watch', 'cd-reviews' => 'Reviews', 'cd-trade' => 'Box office'];
     if ($related) $sections['cd-related'] = 'More films';
@@ -191,7 +208,7 @@ function tfbz_dossier_render() {
           <div class="cd-actions">
             <?php if ($trailer): ?><a class="cd-button cd-trailer" href="<?php echo esc_url($trailer); ?>" <?php if ($video): ?>data-video="<?php echo esc_attr($video); ?>"<?php endif; ?>><span class="cd-play-icon" aria-hidden="true"></span>Play trailer</a><?php endif; ?>
             <a class="cd-button<?php if ($trailer) echo ' cd-secondary'; ?>" href="#cd-watch">Where to watch</a>
-            <button class="cd-button cd-secondary cd-save" type="button" aria-pressed="false" hidden>Save to My list</button>
+            <button class="cd-button cd-secondary cd-save" type="button" aria-pressed="false" hidden><span class="cd-save-icon" aria-hidden="true">+</span>My list</button>
           </div>
         </div>
       </section>
@@ -206,7 +223,7 @@ function tfbz_dossier_render() {
         <div class="cd-section-heading"><h2 id="cd-cast-title">Cast &amp; crew</h2><a href="<?php echo esc_url(home_url('/people/')); ?>">Browse people →</a></div>
         <?php echo tfbz_dossier_credits($id); ?>
         <?php if ($credit_notes !== ''): ?><details class="cd-panel cd-credit-notes"><summary>Credits from film notes</summary>
-          <?php echo do_shortcode(do_blocks($credit_notes)); ?>
+          <?php echo tfbz_dossier_render_notes($credit_notes, $id); ?>
         </details><?php endif; ?>
       </section>
       <aside class="cd-side" aria-label="Film details and viewing options">
@@ -226,9 +243,9 @@ function tfbz_dossier_render() {
     <?php if ($related): ?><section class="cd-section" id="cd-related" aria-labelledby="cd-related-title"><div class="cd-section-heading"><h2 id="cd-related-title">More films</h2><a href="<?php echo esc_url(tfbz_dossier_browse($genres ? ['tfbz_genre' => $genres[0]->slug] : ($year ? ['tfbz_year' => $year] : []))); ?>">See all →</a></div>
       <ul class="cd-related"><?php foreach ($related as $film): ?><li><a href="<?php echo esc_url(get_permalink($film)); ?>"><?php echo tfbz_dossier_poster_markup($film->ID, 'medium'); ?><strong><?php echo esc_html(get_the_title($film)); ?></strong></a></li><?php endforeach; ?></ul>
     </section><?php endif; ?>
-    <?php if ($notes !== '' || wp_http_validate_url($source)): ?><details class="cd-panel cd-sources"><summary>Film notes and sources</summary>
-      <?php if ($notes !== '') echo do_shortcode(do_blocks($notes)); ?>
-      <?php if (wp_http_validate_url($source)): ?><p><a href="<?php echo esc_url($source); ?>">Catalogue source</a></p><?php endif; ?>
+    <?php if ($notes !== '' || $source): ?><details class="cd-panel cd-sources"><summary>Film notes and sources</summary>
+      <?php if ($notes !== '') echo tfbz_dossier_render_notes($notes, $id); ?>
+      <?php if ($source): ?><p><a href="<?php echo esc_url($source); ?>">Catalogue source</a></p><?php endif; ?>
     </details><?php endif; ?>
   </div>
   <?php if ($video): ?><dialog class="cd-dialog" aria-labelledby="cd-dialog-title">

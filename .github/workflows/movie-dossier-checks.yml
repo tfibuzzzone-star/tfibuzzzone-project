@@ -5,6 +5,7 @@ on:
       - 'development/movie-dossier/**'
       - 'development/movie-explorer/wordpress/**'
       - 'site/audit-movie-pages.py'
+      - 'changesets/movie-experience-*.json'
       - '.github/workflows/movie-dossier-checks.yml'
 permissions:
   contents: read
@@ -15,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Lint and test movie and person rendering
         run: |
-          find development/movie-dossier development/movie-explorer/wordpress -name '*.php' -exec php -l {} \;
+          find development/movie-dossier development/movie-explorer/wordpress -name '*.php' -print0 | xargs -0 -n1 php -l
           php development/movie-dossier/test.php
           php development/movie-dossier/credits.test.php
           php development/movie-dossier/filmography.test.php

@@ -93,7 +93,10 @@ function get_posts($query) {
         if (isset($query['post__in']) && !in_array($post->ID, $query['post__in'], true)) return false;
         if (isset($query['post_name__in']) && !in_array($post->post_name, $query['post_name__in'], true)) return false;
         if (isset($query['tax_query']) && !in_array($query['tax_query'][0]['terms'][0], $GLOBALS['assignments'][$post->ID] ?? [], true)) return false;
-        return !isset($query['meta_query']) || isset($GLOBALS['meta'][$post->ID]['tfbz_credits']);
+        if (!isset($query['meta_query'])) return true;
+        $credits = $GLOBALS['meta'][$post->ID]['tfbz_credits'] ?? '';
+        return strpos($credits, $query['meta_query'][0]['value']) !== false
+            || strpos($credits, $query['meta_query'][1]['value']) !== false;
     });
     return array_values(array_slice($matching, (($query['paged'] ?? 1) - 1) * $query['posts_per_page'], $query['posts_per_page']));
 }
@@ -130,9 +133,11 @@ for ($id = 200; $id <= 305; $id++) {
     $meta[$id]['tfbz_credits'] = json_encode([['person_id' => 312, 'role' => 'Actor']]);
 }
 $meta[305]['tfbz_credits'] = json_encode([['person_id' => 12, 'role' => 'Actor']]);
+$movies[306] = new WP_Post(306, 'fixture-306', 'Fixture 306', 'tfbz_movie');
+$meta[306]['tfbz_credits'] = '[{"person_id":"1\u0032","role":"Director"}]';
 $queries = [];
 $entries = tfbz_filmography_entries($profile);
-filmography_check(array_column($entries, 'id') === [103, 100, 101, 102, 305, 108], 'exact portable fallback reads beyond the first 100 records');
+filmography_check(array_column($entries, 'id') === [103, 100, 101, 102, 305, 306, 108], 'exact portable fallback reads beyond the first 100 candidates and preserves escaped digits');
 filmography_check(max(array_column($queries, 'posts_per_page')) === 100 && !$wpdb->suppressed, 'portable query batches stay bounded after native errors');
 
 $current = $movies[100];

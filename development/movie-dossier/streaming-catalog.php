@@ -36,6 +36,18 @@ return [
             ['Netflix', 'https://www.netflix.com/in/title/81950906', 'India listing', '2026-12-02'],
         ],
     ],
+    590 => [
+        'slug' => 'thandel-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81784087', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
+    593 => [
+        'slug' => 'hit-the-third-case-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81999621', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
     1098 => [
         'slug' => 'mana-shankara-vara-prasad-garu-2026',
         'providers' => [
@@ -84,6 +96,12 @@ return [
             ['ZEE5', 'https://www.zee5.com/movies/details/hey-balwanth/0-0-1z5934774', 'Telugu audio · subscription shown', '2026-12-02'],
         ],
     ],
+    1191 => [
+        'slug' => 'daaku-maharaaj-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81715676', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
     1243 => [
         'slug' => 'vishnu-vinyasam-2026',
         'providers' => [
@@ -100,6 +118,12 @@ return [
         'slug' => 'ustaad-bhagat-singh-2026',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/82180524', 'India listing', '2026-12-02'],
+        ],
+    ],
+    1257 => [
+        'slug' => 'band-melam-2026',
+        'providers' => [
+            ['ZEE5', 'https://www.zee5.com/movies/details/band-melam/0-0-1z5947328', 'Telugu audio · subscription shown', '2026-12-02'],
         ],
     ],
     1263 => [
@@ -120,6 +144,18 @@ return [
             ['Prime Video', 'https://www.primevideo.com/detail/0U1APLVDPHLV8AYRJ9QGKP7ORH', '', '2026-12-02'],
         ],
     ],
+    1280 => [
+        'slug' => 'thimmarajupalli-tv-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0HS46RM8GRJYREQO6B7XSVTLBQ', 'Telugu audio · check regional access', '2026-12-02'],
+        ],
+    ],
+    1284 => [
+        'slug' => 'gedela-raju-kakinada-taluka-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T', 'Telugu audio · check regional access', '2026-12-02'],
+        ],
+    ],
     1293 => [
         'slug' => 'gaayapadda-simham-2026',
         'providers' => [
@@ -130,6 +166,12 @@ return [
         'slug' => 'godari-gattupaina-2026',
         'providers' => [
             ['Prime Video', 'https://www.primevideo.com/detail/0SLY2FQWF05TSA5H4POWC32OM6', 'Telugu audio · Prime membership shown', '2026-12-02'],
+        ],
+    ],
+    1309 => [
+        'slug' => 'sathi-leelavathi-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC', 'Telugu audio · check regional access', '2026-12-02'],
         ],
     ],
     1346 => [
@@ -154,6 +196,24 @@ return [
         'slug' => 'sammathame-2022',
         'providers' => [
             ['aha', 'https://www.aha.video/movie/sammathame', '', '2026-12-02'],
+        ],
+    ],
+    1757 => [
+        'slug' => 'telusu-kada-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82020122', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
+    1773 => [
+        'slug' => 'mass-jathara-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81678098', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
+    2021 => [
+        'slug' => 'champion-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81994053', 'India listing · Telugu original audio', '2026-12-02'],
         ],
     ],
 ];

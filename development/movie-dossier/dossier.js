@@ -50,6 +50,7 @@
     if (!save || !slug) return;
 
     const key = 'tfbz-watchlist';
+    const saveIcon = save.querySelector('.cd-save-icon');
     function read() {
         const raw = localStorage.getItem(key);
         if (!raw) return [];
@@ -63,7 +64,7 @@
 
     function display(added) {
         save.setAttribute('aria-pressed', String(added));
-        save.textContent = added ? 'Saved to My list' : 'Save to My list';
+        if (saveIcon) saveIcon.textContent = added ? '✓' : '+';
     }
 
     try {
