@@ -39,6 +39,15 @@ function tfbz_dossier_credit_people($filter, $values, $limit) {
     ]);
 }
 
+function tfbz_dossier_credit_content($id) {
+    if (function_exists('tfbz_fc_render') && $id === (int)get_queried_object_id()) {
+        // Keep the installed catalogue, image attributions and editorial sources together.
+        $existing = tfbz_fc_render('', ['attrs' => ['anchor' => 'dz-cast']]);
+        if (is_string($existing) && $existing !== '') return '<div class="cd-existing-credits">'.$existing.'</div>';
+    }
+    return tfbz_dossier_credits($id);
+}
+
 function tfbz_dossier_credits($id) {
     $roles = ['Cast' => [], 'Crew' => [], 'Other credits' => []];
     $value = json_decode(tfbz_dossier_meta($id, 'tfbz_credits'), true);

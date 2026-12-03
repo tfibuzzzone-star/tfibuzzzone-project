@@ -331,5 +331,46 @@
     "The canonical box office module executed once on the real legacy RRR body. Editorial notes and separate contextual calls were preserved.",
     "My list uses a stable accessible name and exposes its pressed state. Five viewports passed the browser flow.",
     "Trailer opens on request and Escape restores focus. The live provider could not be verified in the browser with the available environment."
-  ]
+  ],
+  "streaming_guide_sql": {
+    "scope": "Fresh CLI process per case with the WordPress cache flushed before the shortlist render. WordPress SQLite fixture with 54 public films and 72 provider links. Baseline b04d345 filter behavior is unchanged in 2976528, the immediate pre-batching revision. This records query counts and exact rendered hash, independently of production speed.",
+    "baseline_revision": "29765282c63c32f007b6f9232d96ae7f423f0ab2",
+    "results": [
+      {
+        "case": "all",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 72,
+        "matches_baseline_html_sha256": "fe27ac167b9cc2a2ccf736c4cbe5dc6c6b8607e64679cfa72e8f097611a6daf1"
+      },
+      {
+        "case": "india_original_telugu",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 25,
+        "matches_baseline_html_sha256": "ecf5fd93fa493820b7397afa371a288390fe66f6cf02095196fc452d1ff87886"
+      },
+      {
+        "case": "india_english",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 2,
+        "matches_baseline_html_sha256": "ab746449a3323219c82021e604d6d167bc610cb08550f9f4a70883055db8e474"
+      },
+      {
+        "case": "court_singapore",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 1,
+        "matches_baseline_html_sha256": "fd3a2e1585490ce1c43a09b7d3c9ce737f2860e4041614e7bfaeedb355c389fb"
+      },
+      {
+        "case": "us_zero_results",
+        "before_queries": 55,
+        "after_queries": 1,
+        "listing_links": 0,
+        "matches_baseline_html_sha256": "b688c2532b8b52b9746db14e4b7078fca46e233746218fa2e4f39c9de4777b9a"
+      }
+    ]
+  }
 }

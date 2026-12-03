@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "films": 1698,
+    "production_audit_names": 8781,
+    "legacy_replay_names": 5920,
+    "dossier_names": 2465,
+    "audited_names_missing_from_legacy_replay": 2894,
+    "audited_names_missing_from_dossier": 6349,
+    "legacy_replay_names_missing_from_dossier": 3455,
+    "audited_unique_portrait_urls": 1710,
+    "legacy_replay_portraits": 1540,
+    "dossier_portraits": 28,
+    "compatibility_exact_html_matches": 1698,
+    "compatibility_photo_entries": 1540
+  },
+  "examples": [
+    {
+      "film_id": 226,
+      "path": "https://tfibuzzzone.com/movies/rrr-2022/",
+      "audited_names": 21,
+      "legacy_replay_names": 21,
+      "dossier_names": 6,
+      "live_unique_portrait_urls": 10,
+      "legacy_replay_portrait_entries": 11,
+      "dossier_portrait_entries": 0,
+      "sample_live_names_to_preserve": [
+        "M. M. Keeravani",
+        "Ajay Devgn",
+        "Alia Bhatt",
+        "Alison Doody",
+        "Chatrapathi Sekhar",
+        "Edward Sonnenblick",
+        "Makarand Deshpande",
+        "Nabin Luhagun",
+        "Olivia Morris",
+        "Rajiv Kanakala",
+        "Ray Stevenson",
+        "Spandan Chaturvedi",
+        "A. Sreekar Prasad",
+        "DVV Danayya",
+        "Senthil Kumar"
+      ]
+    },
+    {
+      "film_id": 243,
+      "path": "https://tfibuzzzone.com/movies/hanu-man-2024/",
+      "audited_names": 16,
+      "legacy_replay_names": 14,
+      "dossier_names": 8,
+      "live_unique_portrait_urls": 3,
+      "legacy_replay_portrait_entries": 3,
+      "dossier_portrait_entries": 0,
+      "sample_live_names_to_preserve": [
+        "Anudeep Dev",
+        "Ganesh Janardhanan",
+        "Getup Srinu",
+        "Raj Deepak Shetty",
+        "Thalaivasal Vijay",
+        "Vinay Rai",
+        "Anudeep DevCast Ganesh Janardhanan",
+        "Vinay RaiWikidata film credits"
+      ]
+    },
+    {
+      "film_id": 1629,
+      "path": "https://tfibuzzzone.com/movies/keedaa-cola-2023/",
+      "audited_names": 8,
+      "legacy_replay_names": 11,
+      "dossier_names": 9,
+      "live_unique_portrait_urls": 3,
+      "legacy_replay_portrait_entries": 4,
+      "dossier_portrait_entries": 2,
+      "sample_live_names_to_preserve": [
+        "Tharun Bhascker Dhaassyam",
+        "Vivek Sagar",
+        "A. J. Aaron"
+      ]
+    },
+    {
+      "film_id": 5141,
+      "path": "https://tfibuzzzone.com/movies/418-2026/",
+      "audited_names": 7,
+      "legacy_replay_names": 17,
+      "dossier_names": 17,
+      "live_unique_portrait_urls": 0,
+      "legacy_replay_portrait_entries": 1,
+      "dossier_portrait_entries": 0,
+      "sample_live_names_to_preserve": []
+    },
+    {
+      "film_id": 5144,
+      "path": "https://tfibuzzzone.com/movies/mayookha-2026/",
+      "audited_names": 3,
+      "legacy_replay_names": 13,
+      "dossier_names": 13,
+      "live_unique_portrait_urls": 1,
+      "legacy_replay_portrait_entries": 1,
+      "dossier_portrait_entries": 0,
+      "sample_live_names_to_preserve": []
+    }
+  ],
+  "scope": "Compare the archived live audit, the standalone candidate, and a local WordPress replay using the repository credit plugin. Name counts are distinct normalized names per title. Portrait counts are card images in replay and distinct portrait URLs per title in the live audit. The local movie bodies do not reconstruct all deployed editorial blocks.",
+  "repository_credit_plugin": {
+    "version": "1.2.1",
+    "revision": "9f55a1044fb609d80b08342ed0f5397641a697d1",
+    "branch": "feature/film-credits-names-only-20261203",
+    "path": "wordpress/plugins/tfbz-film-credits"
+  },
+  "wordpress_plugin_inventory": {
+    "site_id": 258869191,
+    "active_production_version": "1.3.0",
+    "checked_date": "2026-12-03",
+    "version_match": false
+  },
+  "public_asset_comparison": [
+    {
+      "path": "films.json",
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/films.json",
+      "repository_sha256": "2673a3f29bda6cfa6747fab81cfc375bfa7617f126843dc9f965fdd2e9b6f9c0",
+      "repository_bytes": 183996,
+      "http": 200,
+      "final_url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/films.json",
+      "served_type": "application/json",
+      "live_sha256": "2673a3f29bda6cfa6747fab81cfc375bfa7617f126843dc9f965fdd2e9b6f9c0",
+      "live_bytes": 183996,
+      "byte_match": true
+    },
+    {
+      "path": "portraits.json",
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/portraits.json",
+      "repository_sha256": "f48f2c943e28fb2ce39f849aa08924c6489d6c58c4ea6e6fed4f864caad79419",
+      "repository_bytes": 56888,
+      "http": 200,
+      "final_url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/portraits.json",
+      "served_type": "application/json",
+      "live_sha256": "f48f2c943e28fb2ce39f849aa08924c6489d6c58c4ea6e6fed4f864caad79419",
+      "live_bytes": 56888,
+      "byte_match": true
+    },
+    {
+      "path": "credits.css",
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/credits.css",
+      "repository_sha256": "c611f5d9e662662c868dd522b589edcf2472ad9ee7b02d725099132929e37ece",
+      "repository_bytes": 2331,
+      "http": 200,
+      "final_url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/credits.css",
+      "served_type": "text/css",
+      "live_sha256": "bc00865fba4b910e2b7db8e17ef983f395842d8d4484d5f934b8881f1aa4adac",
+      "live_bytes": 3414,
+      "byte_match": false
+    }
+  ],
+  "sample_live_portrait_files": [
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/ntramaraojr.webp",
+      "status": 200,
+      "sha256": "622325cd4598f6d28ddc0045ae92e0d8229aec5040e94c78214d9afd2d531bd7",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/ramcharan.webp",
+      "status": 200,
+      "sha256": "246ec9fdb43d3ab277389e5836a52e60a037e954dfa97f51d6dcfdbdf38813ea",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/ssrajamouli.webp",
+      "status": 200,
+      "sha256": "08b46295b7f1ce28eeeb0136738fd731ad76786dc515f99ed3ab5fe5adec7aab",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/mmkeeravani.webp",
+      "status": 200,
+      "sha256": "3f667f550aa99f7d43d27498cf83bc94dfd7f6b19bcb1121db451d7701ac4113",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/mrunalthakur.webp",
+      "status": 200,
+      "sha256": "714477b4192b3ea8a1b03ec625c191924dbac4c04c7615081f179fb680ab8da2",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/ranadaggubati.webp",
+      "status": 200,
+      "sha256": "4d0adf9a93a711db590268e45fb2f534287d7800edd69c71731cd5415c66674a",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/vishwaksen.webp",
+      "status": 200,
+      "sha256": "52dac2828365350b115765b196d71c6fdb00dff01ba7af4fd4450692ed5d8fd4",
+      "same_as_repository_bundle": true
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/abhinavgomatam.webp",
+      "status": 200,
+      "sha256": "f2bc82bdd53318123919462b99c9c8f32cfc29f288aae8183ffad0e7a23923c2",
+      "same_as_repository_bundle": true
+    }
+  ],
+  "browser_sample": [
+    {
+      "viewport_width_px": 375,
+      "rrr_genuine_bundle_portraits": true,
+      "avatar_geometry": [
+        64,
+        64,
+        "50%"
+      ],
+      "photo_attributions_keyboard_test": true,
+      "new_roles": 41,
+      "verified_named_characters": 17
+    },
+    {
+      "viewport_width_px": 1440,
+      "rrr_genuine_bundle_portraits": true,
+      "avatar_geometry": [
+        64,
+        64,
+        "50%"
+      ],
+      "photo_attributions_keyboard_test": true,
+      "new_roles": 41,
+      "verified_named_characters": 17
+    }
+  ],
+  "reciprocity": {
+    "scope": "Direct person links emitted by the repository plugin against the local WordPress catalogue. The exact legacy-dataset join adds only matches for the unique current person, exact film title and public unprotected movie. The same fixture includes local placeholders for unresolved proposals. This measurement does not establish the live profile behavior or confirm placeholder identities.",
+    "before": {
+      "films_checked": 1698,
+      "direct_credit_cards": 3638,
+      "unique_profile_paths": 1452,
+      "unique_reciprocal_film_profile_pairs": 2506,
+      "fallback_discovery_filter_links": 0,
+      "temporary_proposal_profile_paths": 63,
+      "missing_reciprocal_pairs": 987
+    },
+    "after": {
+      "films_checked": 1698,
+      "direct_credit_cards": 3638,
+      "unique_profile_paths": 1452,
+      "unique_reciprocal_film_profile_pairs": 3493,
+      "fallback_discovery_filter_links": 0,
+      "temporary_proposal_profile_paths": 63,
+      "missing_reciprocal_pairs": 0
+    }
+  }
+}

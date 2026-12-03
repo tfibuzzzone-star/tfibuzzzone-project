@@ -19,6 +19,18 @@ function get_post(int $id): ?WP_Post {
     return $GLOBALS['posts'][$id] ?? null;
 }
 
+function get_posts(array $query): array {
+    $GLOBALS['streaming_queries'][] = $query;
+    $matches = [];
+    foreach ($query['post__in'] as $id) {
+        $post = $GLOBALS['posts'][$id] ?? null;
+        if ($post && $post->post_type === $query['post_type'] && $post->post_status === $query['post_status'] && $post->post_password === '') {
+            $matches[] = $post;
+        }
+    }
+    return $matches;
+}
+
 function get_permalink(WP_Post $post): string {
     return 'https://fixture.test/movies/' . $post->post_name . '/';
 }
@@ -135,7 +147,9 @@ $GLOBALS['movie_meta'][1098]['tfbz_ott_status'] = 'Premiere notes <dated archive
 check_streaming(str_contains(tfbz_dossier_streaming(1098), '<summary>Previous streaming notes</summary><p>Premiere notes &lt;dated archive&gt;</p>'), 'preserve and escape the previously published streaming note');
 check_streaming(tfbz_streaming_provider_links([['aha', $bundle[1629]['providers'][0][1], '', '2026-02-31']]) === '', 'reject impossible source check dates');
 
+$GLOBALS['streaming_queries'] = [];
 $hub = $GLOBALS['shortcodes']['tfbz_verified_streaming']();
+check_streaming(count($GLOBALS['streaming_queries']) === 1 && $GLOBALS['streaming_queries'][0]['post__in'] === array_keys($bundle), 'batch the public catalogue query in registry order');
 check_streaming(str_contains($hub, 'href="https://fixture.test/movies/keedaa-cola-2023/"'), 'link the hub to movie dossiers');
 check_streaming(str_contains($hub, 'Keedaa Cola &lt;2023&gt;'), 'escape titles rendered from WordPress');
 check_streaming(str_contains($hub, 'India storefront'), 'label the explicitly localized provider page');
@@ -158,7 +172,9 @@ check_streaming(!str_contains($market_hub, 'www.aha.video') && !str_contains($ma
 check_streaming(str_contains(tfbz_dossier_streaming(589), '/streaming-now/?tfbz_watch_market=in'), 'pass the market back to the streaming guide');
 check_streaming(!str_contains(tfbz_dossier_streaming(1629), 'www.aha.video'), 'keep an unscoped film listing out of a selected storefront');
 $_GET = ['tfbz_watch_market' => 'us'];
+$GLOBALS['streaming_queries'] = [];
 check_streaming(str_contains(tfbz_verified_streaming(), 'No films match these filters.') && !str_contains(tfbz_dossier_streaming(589), '81950906'), 'never borrow an India listing for a United States request');
+check_streaming(!$GLOBALS['streaming_queries'], 'skip the post query when no verified offer matches');
 $_GET = ['tfbz_watch_market' => ['in']];
 check_streaming(str_contains(tfbz_verified_streaming(), '3 films with checked listings'), 'ignore a non-scalar market parameter');
 check_streaming(tfbz_streaming_provider_links([['Netflix', 'https://www.netflix.com/in/title/81950906', '', '2026-12-02', 'us']]) === '', 'reject a Netflix market whose URL contradicts the declared storefront');

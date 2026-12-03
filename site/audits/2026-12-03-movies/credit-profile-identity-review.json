@@ -1,0 +1,983 @@
+{
+  "site_id": 258869191,
+  "public_profiles_examined": 1426,
+  "method": "Enumerated the published WordPress tfbz_person catalogue across all 15 pages in ascending ID order. Compared normalized titles and slugs against credit names and sourced spellings, searched biographies and film-credit associations, and checked close matches using studio, provider and on-site evidence. WordPress discovery endpoint: https://tfibuzzzone.com/wp-json/wp/v2/tfbz-people?per_page=100&orderby=id&order=asc.",
+  "resolution_rule": "Require a published exact same-person profile. Matching first names, surnames and ambiguous mononyms alone are insufficient.",
+  "checked_date": "2026-12-02",
+  "confirmed_additions": [],
+  "unresolved_count": 36,
+  "film_count": 3,
+  "roles": [
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Chaithra J. Achar",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Chaithra J. Achar",
+        "Chaithra J Achar",
+        "Chaithra Achar",
+        "Chaitra Achar"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 2883,
+          "slug": "saara-achar",
+          "title": "Saara Achar",
+          "link": "https://tfibuzzzone.com/people/saara-achar/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The Saara Achar taxonomy links to Jagannath under that exact spelling. Netflix and Mythri credit Chaithra J. Achar in 418. No same-person evidence.",
+          "sources": [
+            "https://tfibuzzzone.com/movies/jagannath-2026/",
+            "https://www.netflix.com/in/title/82193859",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Surya Raj Veerabathini",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Surya Raj Veerabathini"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Charan Lakkaraju",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Charan Lakkaraju"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Preethi Pagadala",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Preethi Pagadala"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Ramesh Indira",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Ramesh Indira",
+        "Ramesh Indhira"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3358,
+          "slug": "ramesh-desina",
+          "title": "Ramesh Desina",
+          "link": "https://tfibuzzzone.com/people/ramesh-desina/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "This record is film director Ramesh Desina, whose surname differs. Mythri identifies the 418 actor as Ramesh Indira.",
+          "sources": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        },
+        {
+          "id": 4250,
+          "slug": "ramesh-kaduri",
+          "title": "Ramesh Kaduri",
+          "link": "https://tfibuzzzone.com/people/ramesh-kaduri/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "This record is director Ramesh Kaduri, whose surname differs.",
+          "sources": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Kota Jayaram",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Kota Jayaram"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 4248,
+          "slug": "jayaram",
+          "title": "Jayaram",
+          "link": "https://tfibuzzzone.com/people/jayaram/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "Local Jayaram is associated with Hi Nanna, Game Changer and Radhe Shyam. The 418 actor is officially credited as Kota Jayaram and separately appears on Apple TV's Balagam as Gajula Ailayya. No exact Kota Jayaram WordPress person record.",
+          "sources": [
+            "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?film_actors=2719&_fields=id,slug,title,link",
+            "https://tv.apple.com/in/movie/balagam/umc.cmc.4apvjt1q96i6ofeb5qf8qqxpt",
+            "https://www.netflix.com/in/title/82193859"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Shrikanth Ganesh",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Shrikanth Ganesh"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Goparaju Vijay",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Goparaju Vijay",
+        "Vijay Goparaju",
+        "Gopa Raju Vijay"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 2811,
+          "slug": "goparaju-ramana",
+          "title": "Goparaju Ramana",
+          "link": "https://tfibuzzzone.com/people/goparaju-ramana/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The official Annapurna Studios Ramba Oorvasi Menaka trailer lists Goparaju Ramana and Goparaju Vijay separately. Independent reporting identifies Vijay as Ramana’s son.",
+          "sources": [
+            "https://www.youtube.com/watch?v=xp3mBhXY8Y8",
+            "https://english.tupaki.com/entertainment/goparaju-vijay-dubs-his-father-ramana-1408862"
+          ]
+        },
+        {
+          "id": 3705,
+          "slug": "akash-goparaju",
+          "title": "Akash Goparaju",
+          "link": "https://tfibuzzzone.com/people/akash-goparaju/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The similar Goparaju surname alone provides no link to the exact actor credited by Mythri and Annapurna.",
+          "sources": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ",
+            "https://www.youtube.com/watch?v=xp3mBhXY8Y8"
+          ]
+        },
+        {
+          "id": 276,
+          "slug": "vijay",
+          "title": "Vijay",
+          "link": "https://tfibuzzzone.com/people/vijay/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The local Vijay cast term is linked to Leo, where Vijay is the lead. Annapurna and Mythri credit the distinct full name Goparaju Vijay.",
+          "sources": [
+            "https://tfibuzzzone.com/movies/leo-2023/",
+            "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?film_actors=1452&_fields=id,slug,title,link",
+            "https://www.youtube.com/watch?v=xp3mBhXY8Y8",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "V. Shree Vaishnav",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "V. Shree Vaishnav",
+        "V Shree Vaishnav",
+        "Shree Vaishnav",
+        "Sree Vaishnav"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Shashank Patil",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Shashank Patil"
+      ],
+      "credential_sources": [
+        "https://www.netflix.com/in/title/82193859",
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3554,
+          "slug": "shashank",
+          "title": "Shashank",
+          "link": "https://tfibuzzzone.com/people/shashank/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The local mononym is associated with Sabari and Eleven. Prime Video lists the latter actor as Shashank. Mythri labels its 418 press-meet appearance and cast credit Shashank Patil. No same-person evidence.",
+          "sources": [
+            "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?film_actors=2228&_fields=id,slug,title,link",
+            "https://www.primevideo.com/detail/0RJAT6W82OKGON0M0V2DRAT2PP/",
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Kirtan Nadagouda",
+      "role": "Director and Writer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Kirtan Nadagouda"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ",
+        "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Naveen Yerneni",
+      "role": "Producer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Naveen Yerneni",
+        "Yerneni Naveen",
+        "Naveen"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ",
+        "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/",
+        "https://mythrimoviemakers.com/about-us/"
+      ],
+      "checked_candidates": [
+        {
+          "id": 4271,
+          "slug": "naveen-neni",
+          "title": "Naveen Neni",
+          "link": "https://tfibuzzzone.com/people/naveen-neni/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "Naveen Neni is in the acting roster and linked to Vidyarthi. Rangasthalam credits distinguish supporting cast member Naveen Neni from producer Naveen Yerneni. Mythri identifies Naveen Yerneni as co-founder.",
+          "sources": [
+            "https://tfibuzzzone.com/movies/vidyarthi-2023/",
+            "https://www.ragalahari.com/movies/review/1287/ram-charan-samantha-rangasthalam-movie-review.aspx",
+            "https://mythrimoviemakers.com/about-us/"
+          ]
+        },
+        {
+          "id": 4372,
+          "slug": "naveen-eragani",
+          "title": "Naveen Eragani",
+          "link": "https://tfibuzzzone.com/people/naveen-eragani/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The local Naveen Eragani profile is registered as Director and has no producer alias or same-person evidence. Mythri names its producer Naveen Yerneni.",
+          "sources": [
+            "https://mythrimoviemakers.com/about-us/"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Yalamanchili Ravi Shankar",
+      "role": "Producer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Yalamanchili Ravi Shankar",
+        "Ravi Shankar Yalamanchili",
+        "Ravi Shankar",
+        "Y Ravi Shankar",
+        "Y. Ravi Shankar",
+        "Ravi Shankar Y",
+        "Ravi Shankar Yalamanchilli"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ",
+        "https://indianexpress.com/article/entertainment/telugu/mythri-movie-makers-unveils-dread-filled-418-trailer-watch-10873929/lite/",
+        "https://mythrimoviemakers.com/about-us/"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Dinesh Divakaran",
+      "role": "Cinematographer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Dinesh Divakaran"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": [
+        {
+          "id": 4287,
+          "slug": "dinesh",
+          "title": "Dinesh",
+          "link": "https://tfibuzzzone.com/people/dinesh/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The local Dinesh profile has an actor profession and no alias or film evidence linking the name to Mythri’s credited cinematographer Dinesh Divakaran.",
+          "sources": [
+            "https://www.youtube.com/watch?v=teyF15t-8lQ"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Venky GG",
+      "role": "Composer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Venky GG",
+        "Venky G G",
+        "Venky G. G."
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5141,
+      "movie": "418 (2026)",
+      "name": "Akul Avinash",
+      "role": "Editor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Akul Avinash"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=teyF15t-8lQ"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Raasi",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Raasi",
+        "Rasi",
+        "Raasi Mantra",
+        "Mantra",
+        "Vijaya",
+        "Vijaya Lakshmi"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+        "https://www.youtube.com/watch?v=hA51Uo3aFtk",
+        "https://in.bookmyshow.com/person/raasi/1045359",
+        "https://sriatluri.blogspot.com/2008/04/raasi-first-interview.html"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Sharanya Pradeep",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Sharanya Pradeep",
+        "Saranya Pradeep",
+        "Sharanya",
+        "Saranya"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+        "https://www.youtube.com/watch?v=Na-xSg3qZiE"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3203,
+          "slug": "saranya-sharma",
+          "title": "Saranya Sharma",
+          "link": "https://tfibuzzzone.com/people/saranya-sharma/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The site's Saranya Sharma record has a different surname. Prime Video lists Sharanya Pradeep, and People Media Factory’s Swag teaser spells this actor’s name Saranya Pradeep.",
+          "sources": [
+            "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+            "https://www.youtube.com/watch?v=Na-xSg3qZiE"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Gowri Naidu Jammu",
+      "role": "Director and Writer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Gowri Naidu Jammu",
+        "Gauri Naidu Jammu",
+        "Jammu Gowri Naidu",
+        "Gowri Naidu",
+        "Gowri Jammu"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "T. G. Vishwa Prasad",
+      "role": "Producer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "T. G. Vishwa Prasad",
+        "TG Vishwa Prasad",
+        "Vishwa Prasad",
+        "T G Viswa Prasad",
+        "Vishwaprasad",
+        "Vishva Prasad",
+        "Vishwaprasad TG"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+        "https://www.peoplemediafactory.com/about-us/"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Krithi Prasad",
+      "role": "Producer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Krithi Prasad",
+        "Kriti Prasad",
+        "Krithiprasad"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+      ],
+      "checked_candidates": [
+        {
+          "id": 459,
+          "slug": "krithi-shetty",
+          "title": "Krithi Shetty",
+          "link": "https://tfibuzzzone.com/people/krithi-shetty/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "Krithi Shetty is identified in the local Actress profile by Shyam Singha Roy. Official People Media Factory credits identify Krithi Prasad as producer or creative producer.",
+          "sources": [
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+            "https://www.youtube.com/watch?v=Na-xSg3qZiE"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Charan Arjun",
+      "role": "Composer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Charan Arjun",
+        "Charan A",
+        "CharanArjun"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+        "https://www.cinemaexpress.com/amp/story/telugu/news/2026/Sep/23/anandhis-garividi-lakshmi-to-release-in-october"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Aditya Javvadi",
+      "role": "Cinematographer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Aditya Javvadi",
+        "J Aditya",
+        "J. Aditya",
+        "Aditya J",
+        "Javvadi Aditya"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8",
+        "https://www.cinemaexpress.com/amp/story/telugu/news/2026/Sep/23/anandhis-garividi-lakshmi-to-release-in-october"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5140,
+      "movie": "Garividi Lakshmi (2026)",
+      "name": "Ravi Teja Girijala",
+      "role": "Editor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Ravi Teja Girijala",
+        "Raviteja Girijala",
+        "Ravi Teja G",
+        "Girijala Ravi Teja"
+      ],
+      "credential_sources": [
+        "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3807,
+          "slug": "raviteja-duggirala",
+          "title": "Raviteja Duggirala",
+          "link": "https://tfibuzzzone.com/people/raviteja-duggirala/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The same-slug cast term connects Raviteja Duggirala to the acting roster of 8 Vasantalu. People Media Factory credits Ravi Teja Girijala as editor of Garividi Lakshmi.",
+          "sources": [
+            "https://tfibuzzzone.com/movies/8-vasantalu-2025/",
+            "https://ntvtelugu.com/reviews/8-vasantalu-review-and-rating-in-telulgu-816243.html",
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ]
+        },
+        {
+          "id": 2923,
+          "slug": "ravi-teja-mullapudi",
+          "title": "Ravi Teja Mullapudi",
+          "link": "https://tfibuzzzone.com/people/ravi-teja-mullapudi/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "This local profile is the director Ravi Teja Mullapudi, and the Garividi Lakshmi trailer gives the distinct editor’s full surname Girijala.",
+          "sources": [
+            "https://www.youtube.com/watch?v=F0B4WHNzKr8"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Payal Chengappa",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Payal Chengappa"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Abilash Adda",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Abilash Adda",
+        "Abhilash Adda",
+        "Abhilash",
+        "Adda Abhilash"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Charishma Dabbara",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Charishma Dabbara",
+        "Charisma Dabbara",
+        "Dabbara Charishma"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": [
+        {
+          "id": 4095,
+          "slug": "charishma-sreekar",
+          "title": "Charishma Sreekar",
+          "link": "https://tfibuzzzone.com/people/charishma-sreekar/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "Local Charishma Sreekar is credited in Vidhrohi. The Mayookha trailer from its official release labels the actor Charishma Dabbara. No explicit evidence connects the two names.",
+          "sources": [
+            "https://tfibuzzzone.com/movies/vidhrohi-2025/",
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Satyavittal Dhulipudi",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Satyavittal Dhulipudi",
+        "Satya Vittal Dhulipudi",
+        "Sathya Vittal Dhulipudi",
+        "Satyavittal Dhoolipudi"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Sashi Kadiri",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Sashi Kadiri",
+        "Shashi Kadiri",
+        "Sasi Kadiri",
+        "Kadiri Sashi"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": [
+        {
+          "id": 454,
+          "slug": "sashi-kiran-tikka",
+          "title": "Sashi Kiran Tikka",
+          "link": "https://tfibuzzzone.com/people/sashi-kiran-tikka/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The local profile is Goodachari director Sashi Kiran Tikka. Prime and the Mayookha trailer name actor Sashi Kadiri.",
+          "sources": [
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Pavan Lakkireddy",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Pavan Lakkireddy",
+        "Pavan Lakki Reddy",
+        "Pawan Lakkireddy",
+        "Lakkireddy Pavan"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Aman Masud",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Aman Masud",
+        "Aman Masood",
+        "Aman"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3118,
+          "slug": "aman",
+          "title": "Aman",
+          "link": "https://tfibuzzzone.com/people/aman/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The local Aman is attached to Trishanku, whose official trailer bills Aman and whose BookMyShow profile identifies the actor as Aman Preet Singh. The Mayookha trailer expressly credits Aman Masud.",
+          "sources": [
+            "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?film_actors=1901&_fields=id,slug,title,link",
+            "https://www.youtube.com/watch?v=Oevo9hullRk",
+            "https://in.bookmyshow.com/person/aman-preet-singh/2008857",
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Vegi Naidu",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Vegi Naidu"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3596,
+          "slug": "jogi-naidu",
+          "title": "Jogi Naidu",
+          "link": "https://tfibuzzzone.com/people/jogi-naidu/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The Jogi Naidu profile is linked to Ghatikachalam under that full title in Prime Video and on the site. Mayookha names Vegi Naidu. No source shows the same identity.",
+          "sources": [
+            "https://www.primevideo.com/detail/0KHZ51456GNEM5V6YBH29MW99Y",
+            "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Prashvitha Nalla",
+      "role": "Actor",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Prashvitha Nalla"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in"
+      ],
+      "checked_candidates": []
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Shree Tej SK",
+      "role": "Director",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Shree Tej SK",
+        "Srikanth Kandragula",
+        "Srikanth Kandregula",
+        "Srikanth (Shree Tej) SK",
+        "Srikanth Kandragula SK",
+        "Shree Tej",
+        "Sree Tej SK"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY",
+        "https://www.primevideo.com/detail/0P6UBT2VBPBRHUPSOT5R6KM0BV?tr=in"
+      ],
+      "checked_candidates": [
+        {
+          "id": 4002,
+          "slug": "srikanth",
+          "title": "Srikanth",
+          "link": "https://tfibuzzzone.com/people/srikanth/",
+          "profile_status": "publish",
+          "status": "different credited identity",
+          "basis": "The studio’s Mayookha trailer expands the screen name to Srikanth Kandragula. The archive’s generic Srikanth is linked to Game Changer, Hunt and Devara. The Telugu Film Producers Council interview describes Game Changer actor Srikanth’s different established filmography.",
+          "sources": [
+            "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?film_actors=2546&_fields=id,slug,title,link",
+            "https://www.youtube.com/watch?v=tRTLQ-IClwU",
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        },
+        {
+          "id": 3784,
+          "slug": "thota-srikanth-kumar",
+          "title": "Thota Srikanth Kumar",
+          "link": "https://tfibuzzzone.com/people/thota-srikanth-kumar/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "This local director’s full name is Thota Srikanth Kumar. There is no link to the studio’s Srikanth Kandragula alias.",
+          "sources": [
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Sasidhar Nalla",
+      "role": "Producer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Sasidhar Nalla",
+        "Shashidhar Nalla",
+        "Nalla Sasidhar"
+      ],
+      "credential_sources": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9?tr=in",
+        "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": [
+        {
+          "id": 3675,
+          "slug": "d-naga-sasidhar-reddy",
+          "title": "D. Naga Sasidhar Reddy",
+          "link": "https://tfibuzzzone.com/people/d-naga-sasidhar-reddy/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The local D. Naga Sasidhar Reddy profile is listed as director. The Mayookha trailer gives the producer's name as Sasidhar Nalla. No common credit or alias.",
+          "sources": [
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        },
+        {
+          "id": 3773,
+          "slug": "raghav-omkar-sasidhar",
+          "title": "Raghav Omkar Sasidhar",
+          "link": "https://tfibuzzzone.com/people/raghav-omkar-sasidhar/",
+          "profile_status": "publish",
+          "status": "unconfirmed similarity",
+          "basis": "The local Raghav Omkar Sasidhar profile is listed as director. The Mayookha trailer gives the producer's name as Sasidhar Nalla. No common credit or alias.",
+          "sources": [
+            "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+          ]
+        }
+      ]
+    },
+    {
+      "movie_id": 5144,
+      "movie": "Mayookha (2026)",
+      "name": "Chinthakindi Kiran Kumar",
+      "role": "Writer",
+      "status": "unresolved",
+      "person_id": null,
+      "variants_checked": [
+        "Chinthakindi Kiran Kumar",
+        "Chintakindi Kiran Kumar",
+        "Chinthakindi Kiran"
+      ],
+      "credential_sources": [
+        "https://tv.apple.com/in/movie/mayookha/umc.cmc.2eforo9ujjxnze6t5dqexrruq",
+        "https://www.youtube.com/watch?v=pYB9ImQYNjY"
+      ],
+      "checked_candidates": []
+    }
+  ]
+}

@@ -284,6 +284,12 @@ return [
             ['Prime Video', 'https://www.primevideo.com/detail/0QNBHVX9N19LTON75UF1AP3VP7', 'check regional access', '2026-12-02', '', ['te' => 'listed']],
         ],
     ],
+    1353 => [
+        'slug' => 'jack-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81680625', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
+        ],
+    ],
     1362 => [
         'slug' => 'srinivasa-mangapuram-2026',
         'providers' => [
@@ -296,10 +302,46 @@ return [
             ['ZEE5', 'https://www.zee5.com/movies/details/lenin/0-0-1z51012712', '', '2026-12-02'],
         ],
     ],
+    1439 => [
+        'slug' => 'single-2025',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0RYN3Z3S8BHERLMEK6EIE8COLT', 'Prime membership shown', '2026-12-03', '', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'listed']],
+        ],
+    ],
+    1481 => [
+        'slug' => '8-vasantalu-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82077136', '', '2026-12-03', 'in', ['kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
+        ],
+    ],
+    1487 => [
+        'slug' => 'thammudu-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/83072495', '', '2026-12-03', 'in', ['kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
+        ],
+    ],
+    1490 => [
+        'slug' => 'uppu-kappurambu-2025',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3', 'Prime membership shown', '2026-12-03', '', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'listed']],
+        ],
+    ],
     1629 => [
         'slug' => 'keedaa-cola-2023',
         'providers' => [
             ['aha', 'https://www.aha.video/movie/keedaa-cola', '', '2026-12-02'],
+        ],
+    ],
+    1631 => [
+        'slug' => 'hari-hara-veera-mallu-2025',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0H8UM5BEBJ8UUF1N2QAOTDTPDX', 'Prime membership shown', '2026-12-03', '', ['kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'listed']],
+        ],
+    ],
+    1635 => [
+        'slug' => 'mahavatar-narsimha-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82131939', '', '2026-12-03', 'in', ['hi' => 'original', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'listed']],
         ],
     ],
     1639 => [
@@ -312,6 +354,18 @@ return [
         'slug' => 'sammathame-2022',
         'providers' => [
             ['aha', 'https://www.aha.video/movie/sammathame', '', '2026-12-02'],
+        ],
+    ],
+    1741 => [
+        'slug' => 'ghaati-2025',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0LWF4ZWEJ50MQIMUZE503J4HUO', 'Prime membership shown', '2026-12-03', '', ['kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'listed']],
+        ],
+    ],
+    1743 => [
+        'slug' => 'little-hearts-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82640314', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
         ],
     ],
     1751 => [
@@ -332,6 +386,12 @@ return [
         'slug' => 'mass-jathara-2025',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/81678098', '', '2026-12-02', 'in', ['te' => 'original']],
+        ],
+    ],
+    1901 => [
+        'slug' => 'the-girlfriend-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82050268', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
         ],
     ],
     1992 => [

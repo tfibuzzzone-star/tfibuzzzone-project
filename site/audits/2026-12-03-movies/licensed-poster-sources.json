@@ -6,7 +6,7 @@
     "catalogue_year_floor": 2005,
     "register_id": 939,
     "register_link": "https://tfibuzzzone.com/source-register/",
-    "finding": "Commons verifies the two producer-licensed Rey files. No verified grants were identified for the other sampled films and source leads. The original URL was confirmed by following each Commons file’s original-file link. Shell retrieval returned Wikimedia HTTP 429 with Retry-After 600, so the original SHA-256 remains unverified."
+    "finding": "The exact portrait original was downloaded and hashed after the provider retry window elapsed. The licensed landscape edition remains listed as a source."
   },
   "affirmative": [
     {
@@ -24,8 +24,7 @@
         "width": 2400,
         "height": 3400
       },
-      "original_sha256": null,
-      "hash_status": "HTTP Error 429: Too Many Requests",
+      "original_sha256": "2524db6c46d6a6e9fefc6829d8ee8447ddc049eb722006f0cd7a03dfbac9f3a4",
       "placement": "Primary portrait-format poster",
       "source_description": "Original film publicity file supplied by producer.",
       "copyright_holder": "Yalamanchili Venkata Satyanarayana Chowdary",
@@ -39,7 +38,63 @@
       },
       "credit": "Rey film poster by Yalamanchili Venkata Satyanarayana Chowdary, CC BY-SA 4.0, via Wikimedia Commons.",
       "reuse_terms": "Keep the credit and licence link. Identify alterations. Share a cropped or adapted version under CC BY-SA 4.0 or a compatible licence. Preserve the film title and producer credits when cropping.",
-      "project_status": "Source-verified. Record the exact file and VRT reference in the Project Source Register before production use."
+      "project_status": "Source-verified. Record the exact file and VRT reference in the Project Source Register before production use.",
+      "original_download": {
+        "attempt_at_utc": "2026-12-03T06:13:54.000125Z",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rey_film_poster_%281%29.jpg",
+        "method": "single GET following the 600-second Retry-After",
+        "sha256": "2524db6c46d6a6e9fefc6829d8ee8447ddc049eb722006f0cd7a03dfbac9f3a4",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "resolved_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rey_film_poster_%281%29.jpg",
+        "bytes": 849624,
+        "dimensions_px": [
+          2400,
+          3400
+        ]
+      },
+      "local_browser_render": [
+        {
+          "viewport_px": 320,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 375,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 768,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 1440,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        }
+      ]
     },
     {
       "film": {
@@ -337,5 +392,20 @@
       }
     }
   ],
-  "copyright_rules_source": "https://copyright.gov.in/Copyright_Act_1957/chapter_v.html"
+  "copyright_rules_source": "https://copyright.gov.in/Copyright_Act_1957/chapter_v.html",
+  "follow_up_screening": {
+    "commons_category": "https://commons.wikimedia.org/wiki/Category:Film_posters_of_India",
+    "indexed_filename_count": 328,
+    "catalogue_title_matches": [
+      [
+        2237,
+        "Rey (2015)",
+        [
+          "Rey film poster (1).jpg",
+          "Rey film poster (2).jpg"
+        ]
+      ]
+    ],
+    "method": "Title and any stated filename year screened against a 1,698-film catalogue snapshot. Targeted licensing searches and live connector checks followed."
+  }
 }

@@ -46,6 +46,7 @@ $movies = [];
 $meta = [];
 $shortcodes = [];
 $queries = [];
+$legacy_catalogue = [];
 $taxonomy_terms = ['tfbz_film_actor' => 81, 'tfbz_film_director' => 91];
 $assignments = [100 => [81, 91], 101 => [81], 102 => [91], 105 => [81], 106 => [81]];
 $people = [12 => $profile, 312 => new WP_Post(312, 'sample-person-alike', 'Sample Person', 'tfbz_person')];
@@ -79,6 +80,9 @@ function get_permalink($id) { return 'https://example.test/movies/' . $GLOBALS['
 function esc_html($value) { return htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); }
 function esc_url($url) { return strpos($url, 'https://') === 0 ? esc_html($url) : ''; }
 function tfbz_dossier_meta($id, $key) { return $GLOBALS['meta'][$id][$key] ?? ''; }
+function tfbz_fc_dataset() { return $GLOBALS['legacy_catalogue']; }
+function tfbz_fc_name($value) { return strtolower(preg_replace('/[^a-z0-9]/i', '', $value)); }
+function sanitize_title($value) { return strtolower(str_replace(' ', '-', $value)); }
 
 function get_term_by($kind, $slug, $taxonomy) {
     if ($kind !== 'slug' || $slug !== 'sample-person') return false;
@@ -116,6 +120,8 @@ filmography_check($shortcodes === ['tfbz_person_filmography' => 'tfbz_filmograph
 $entries = tfbz_filmography_entries($profile);
 filmography_check(array_column($entries, 'id') === [103, 100, 101, 102, 108], 'published films deduplicate and sort by confirmed date, title and ID');
 filmography_check(array_values($entries[1]['roles']) === ['Lead actor', 'Writer & director'], 'canonical roles replace equivalent generic taxonomy roles');
+filmography_check(tfbz_filmography_taxonomy_covered(['Director and Writer'], 'Director')
+    && !tfbz_filmography_taxonomy_covered(['Director of photography'], 'Director'), 'deduplicate a combined film directing credit without conflating cinematography');
 filmography_check(array_values($entries[2]['roles']) === ['Actor'] && array_values($entries[3]['roles']) === ['Director'], 'taxonomy-only credits remain available');
 filmography_check($wpdb->prepared[1] === ['tfbz_credits', 'tfbz_movie', 'publish', '[{"person_id":12}]', '[{"person_id":"12"}]'], 'native query prepares exact numeric and string JSON IDs');
 filmography_check(strpos($wpdb->prepared[0], 'JSON_CONTAINS') !== false && stripos($wpdb->prepared[0], ' LIKE ') === false && !$wpdb->suppressed, 'no SQL substring matching and error settings restored');
@@ -139,6 +145,16 @@ $queries = [];
 $entries = tfbz_filmography_entries($profile);
 filmography_check(array_column($entries, 'id') === [103, 100, 101, 102, 305, 306, 108], 'exact portable fallback reads beyond the first 100 candidates and preserves escaped digits');
 filmography_check(max(array_column($queries, 'posts_per_page')) === 100 && !$wpdb->suppressed, 'portable query batches stay bounded after native errors');
+
+$legacy_catalogue = [
+    100 => ['title' => 'Film <A>', 'rows' => [['Cast', 'Sample Person']]],
+    104 => ['title' => 'Film E', 'rows' => [['Screenwriter', 'Sample Person'], ['Cast', 'Sample, Person']]],
+    105 => ['title' => 'Private Film', 'rows' => [['Cast', 'Sample Person']]],
+    106 => ['title' => 'Protected Film', 'rows' => [['Cast', 'Sample Person']]],
+    107 => ['title' => 'Wrong Film Title', 'rows' => [['Cast', 'Sample Person']]],
+];
+$existing = tfbz_filmography_existing_roles($profile, 'sample-person', [100 => ['Lead actor']]);
+filmography_check($existing === [104 => ['screenwriter' => 'Screenwriter']], 'restore only exact public film and profile matches from the installed credits catalogue');
 
 $current = $movies[100];
 filmography_check(tfbz_filmography_render() === '', 'shortcode stays inert on movie and generic pages');

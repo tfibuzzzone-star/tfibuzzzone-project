@@ -29,14 +29,9 @@ function tfbz_streaming_official_url(string $provider, string $url): bool {
     return false;
 }
 
-function tfbz_streaming_public_movie(int $id, string $slug): ?WP_Post {
-    $post = $id > 0 ? get_post($id) : null;
-    if (!$post || $post->post_type !== 'tfbz_movie' || $post->post_status !== 'publish'
-        || $post->post_password !== '' || $post->post_name !== $slug) {
-        return null;
-    }
-
-    return $post;
+function tfbz_streaming_movie_matches(?WP_Post $post, string $slug): bool {
+    return $post !== null && $post->post_type === 'tfbz_movie' && $post->post_status === 'publish'
+        && $post->post_password === '' && $post->post_name === $slug;
 }
 
 function tfbz_streaming_markets(): array {
@@ -117,7 +112,8 @@ function tfbz_streaming_provider_links(array $providers, string $selected_market
 
 function tfbz_dossier_streaming(int $id): string {
     $listing = tfbz_streaming_catalog()[$id] ?? null;
-    $post = $listing ? tfbz_streaming_public_movie($id, $listing['slug']) : null;
+    $post = $listing ? get_post($id) : null;
+    if ($listing && !tfbz_streaming_movie_matches($post, $listing['slug'])) $post = null;
     $services = tfbz_streaming_services();
     [$selected, , $market, $audio] = tfbz_streaming_filters($_GET, $services);
     $provider = $services[$selected][0] ?? '';
@@ -203,24 +199,38 @@ function tfbz_verified_streaming(): string {
     $services = tfbz_streaming_services();
     [$selected, $search, $market, $audio] = tfbz_streaming_filters($_GET, $services);
     $provider = $services[$selected][0] ?? '';
+    $catalog = tfbz_streaming_catalog();
+    $offers = [];
+    foreach ($catalog as $id => $listing) {
+        $links = tfbz_streaming_provider_links($listing['providers'], $market, $provider, $audio);
+        if ($links !== '') $offers[$id] = $links;
+    }
+
+    $posts = $offers ? get_posts([
+        'post_type' => 'tfbz_movie',
+        'post_status' => 'publish',
+        'has_password' => false,
+        'post__in' => array_keys($offers),
+        'posts_per_page' => count($offers),
+        'orderby' => 'post__in',
+        'update_post_meta_cache' => false,
+        'update_post_term_cache' => false,
+    ]) : [];
     $movies = [];
-    foreach (tfbz_streaming_catalog() as $id => $listing) {
-        $post = tfbz_streaming_public_movie($id, $listing['slug']);
-        if (!$post) {
-            continue;
-        }
+    foreach ($posts as $post) {
+        $id = $post->ID;
+        if (!isset($offers[$id]) || !tfbz_streaming_movie_matches($post, $catalog[$id]['slug'])) continue;
 
         $title = get_the_title($post);
         if ($search !== '' && stripos(remove_accents($title), remove_accents($search)) === false) continue;
 
         $permalink = get_permalink($post);
-        $providers = tfbz_streaming_provider_links($listing['providers'], $market, $provider, $audio);
-        if ($permalink && $providers !== '') {
+        if ($permalink) {
             if ($market !== '' || $audio !== '' || $selected !== '') {
                 $permalink = tfbz_streaming_list_url($permalink, $market, $audio, $selected).'#cd-watch';
             }
             $movies[] = '<li><a href="' . esc_url($permalink) . '">' . esc_html($title)
-                . '</a>' . $providers . '</li>';
+                . '</a>' . $offers[$id] . '</li>';
         }
     }
 

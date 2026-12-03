@@ -204,7 +204,7 @@ function tfbz_dossier_render() {
     <div class="cd-columns">
       <section class="cd-section" id="cd-cast" aria-labelledby="cd-cast-title">
         <div class="cd-section-heading"><h2 id="cd-cast-title">Cast &amp; crew</h2><a href="<?php echo esc_url(home_url('/people/')); ?>">Browse people →</a></div>
-        <?php echo tfbz_dossier_credits($id); ?>
+        <?php echo tfbz_dossier_credit_content($id); ?>
         <?php if ($credit_notes !== ''): ?><details class="cd-panel cd-credit-notes"><summary>Credits from film notes</summary>
           <?php echo tfbz_dossier_render_notes($credit_notes, $id); ?>
         </details><?php endif; ?>

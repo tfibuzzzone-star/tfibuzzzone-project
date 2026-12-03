@@ -378,6 +378,19 @@ a.cd-person:focus-visible {
     overflow: hidden;
 }
 
+.cd-existing-credits .tfbz-film-credits > .dz-h {
+    display: none;
+}
+
+.cd .cd-existing-credits .tfbz-film-credits ul.dz-people {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 100px), 1fr));
+}
+
+.cd .cd-existing-credits .tfbz-film-credits .tfbz-face {
+    width: 64px;
+    height: 64px;
+}
+
 .cd-person strong {
     font: 600 14px/1.35 Inter, sans-serif;
 }

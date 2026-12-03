@@ -82,12 +82,15 @@ function tfbz_filmography_structured_ids($person_id) {
     return $ids;
 }
 
-function tfbz_filmography_taxonomy($person) {
+function tfbz_filmography_exact_slug($person): string {
     $slug = $person->post_name;
-    if ($slug === '') return [];
+    if ($slug === '') return '';
     $matches = tfbz_dossier_credit_people('post_name__in', [$slug], 2);
-    if (count($matches) !== 1 || (int) $matches[0]->ID !== (int) $person->ID || $matches[0]->post_name !== $slug) return [];
+    return count($matches) === 1 && (int)$matches[0]->ID === (int)$person->ID && $matches[0]->post_name === $slug ? $slug : '';
+}
 
+function tfbz_filmography_taxonomy(string $slug) {
+    if ($slug === '') return [];
     $terms = [];
     foreach (['tfbz_film_actor' => 'Actor', 'tfbz_film_director' => 'Director'] as $taxonomy => $role) {
         $term = get_term_by('slug', $slug, $taxonomy);
@@ -99,9 +102,39 @@ function tfbz_filmography_taxonomy($person) {
 function tfbz_filmography_taxonomy_covered($roles, $role) {
     foreach ($roles as $structured) {
         if ($role === 'Actor' && tfbz_dossier_credit_group($structured) === 'Cast') return true;
-        if ($role === 'Director' && preg_match('/(?:^|[&\/,]|\band\b)\s*(?:co-)?(?:director|direction)\s*$/i', $structured)) return true;
+        if ($role === 'Director' && preg_match('/(?:^|[&\/,]|\band\b)\s*(?:co-)?(?:director|direction)(?=\s*(?:$|[&\/,]|\band\b))/i', $structured)) return true;
     }
     return false;
+}
+
+function tfbz_filmography_existing_roles($person, string $slug, array $current): array {
+    if ($slug === '' || !function_exists('tfbz_fc_dataset') || !function_exists('tfbz_fc_name')) return [];
+
+    $name = tfbz_fc_name($person->post_title);
+    if ($name === '') return [];
+
+    $matches = [];
+    foreach (tfbz_fc_dataset() as $id => $film) {
+        if (isset($current[$id])) continue;
+        foreach ($film['rows'] ?? [] as [$role, $credited]) {
+            // Use the exact identity the installed renderer would link.
+            if (tfbz_fc_name($credited) === $name && sanitize_title($credited) === $slug) {
+                $matches[$id]['title'] = $film['title'];
+                $matches[$id]['roles'][strtolower($role)] = $role;
+            }
+        }
+    }
+
+    $roles = [];
+    foreach (array_chunk(array_keys($matches), 100) as $ids) {
+        foreach (tfbz_filmography_movies(['post__in' => $ids]) as $movie) {
+            $match = $matches[$movie->ID];
+            if (tfbz_fc_name($movie->post_title) === tfbz_fc_name($match['title'])) {
+                $roles[$movie->ID] = $match['roles'];
+            }
+        }
+    }
+    return $roles;
 }
 
 function tfbz_filmography_entries($person) {
@@ -114,7 +147,8 @@ function tfbz_filmography_entries($person) {
         }
     }
 
-    foreach (tfbz_filmography_taxonomy($person) as $taxonomy => [$term_id, $role]) {
+    $slug = tfbz_filmography_exact_slug($person);
+    foreach (tfbz_filmography_taxonomy($slug) as $taxonomy => [$term_id, $role]) {
         for ($page = 1; ; $page++) {
             $related = tfbz_filmography_movies([
                 'paged' => $page,
@@ -128,6 +162,8 @@ function tfbz_filmography_entries($person) {
             if (count($related) < 100) break;
         }
     }
+
+    $movies += tfbz_filmography_existing_roles($person, $slug, $movies);
 
     $entries = [];
     foreach ($movies as $id => $roles) {
