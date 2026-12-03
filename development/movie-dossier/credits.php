@@ -87,9 +87,13 @@ function tfbz_dossier_credits($id) {
         if (!isset($people[$pid])) continue;
         $name = get_the_title($pid);
         if (trim($name) === '') continue;
+        $grouped_roles = [];
         foreach ($credits as $role) {
-            $group = tfbz_dossier_credit_group($role);
-            $roles[$group][] = [$name, $role, $pid, get_permalink($pid), false];
+            $grouped_roles[tfbz_dossier_credit_group($role)][] = $role;
+        }
+        $profile = get_permalink($pid);
+        foreach ($grouped_roles as $group => $labels) {
+            $roles[$group][] = [$name, implode(' · ', $labels), $pid, $profile, false];
             $included[$group][$pid] = true;
         }
     }
@@ -112,7 +116,6 @@ function tfbz_dossier_credits($id) {
         }
     }
 
-    $legacy = strpos((string) get_post_field('post_content', $id, 'raw'), 'tfbz-credit-reference') !== false;
     $out = '';
     $profile_ids = [];
     foreach ($included as $group) $profile_ids += $group;
@@ -126,8 +129,7 @@ function tfbz_dossier_credits($id) {
         $out .= '</ul></section>';
     }
 
-    if ($out === '') $out = tfbz_dossier_pending('Cast and crew credits are awaiting verification.');
-    if ($legacy) $out .= '<p class="cd-note">Additional editorial credits are awaiting verification for the linked cast and crew list.</p>';
+    if ($out === '') $out = tfbz_dossier_pending('Linked cast and crew profiles are awaiting verification.');
     return '<div class="cd-credits">' . $out . '</div>';
 }
 

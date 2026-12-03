@@ -19,6 +19,8 @@ function get_post_status($id){return 'publish';}
 function get_post($id){return (object)['ID'=>$id];}
 function post_password_required($post){return $post->ID===226;}
 function get_the_password_form($post){return '<form>Movie password</form>';}
+function parse_blocks($s){return $GLOBALS['parsed_fixture'];}
+function serialize_blocks($blocks){return implode('',array_column($blocks,'innerHTML'));}
 require __DIR__.'/cinema-dossier.php';
 function check($condition,$name){if(!$condition){fwrite(STDERR,"FAIL $name\n");exit(1);}echo "PASS $name\n";}
 $id='Gg7_9Xd06rk';
@@ -39,3 +41,11 @@ check(tfbz_dossier_select_official_trailer('original',38)==='original','unknown 
 check(!tfbz_dossier_media_approval(false,226,'poster','https://www.youtube.com/watch?v=NgBoMJy386M'),'official trailer does not clear a poster');
 check(tfbz_dossier_media_approval(false,226,'official_trailer','https://www.youtube.com/watch?v=NgBoMJy386M'),'exact verified source is eligible');
 check(tfbz_dossier_render()==='<form>Movie password</form>','protected movie stops before rendering its data');
+$GLOBALS['parsed_fixture'] = [
+    ['blockName'=>'core/paragraph','attrs'=>[],'innerHTML'=>'<p><strong>Selected cast</strong> Cast name.</p>'],
+    ['blockName'=>'core/paragraph','attrs'=>[],'innerHTML'=>'<p><strong>Crew</strong> Crew name.</p>'],
+    ['blockName'=>'core/paragraph','attrs'=>['className'=>'extra tfbz-credit-reference'],'innerHTML'=>'<p>Film credit reference.</p>'],
+    ['blockName'=>'core/paragraph','attrs'=>[],'innerHTML'=>'<p>Unique editorial note.</p>'],
+];
+[$notes,$credits] = tfbz_dossier_split_notes('fixture');
+check($notes==='<p>Unique editorial note.</p>' && substr_count($credits,'<p>')===3 && strpos($credits,'Film credit reference.')!==false,'move only existing credit paragraphs into the credits section');

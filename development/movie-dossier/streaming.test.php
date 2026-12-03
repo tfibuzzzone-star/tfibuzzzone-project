@@ -35,6 +35,10 @@ function wp_parse_url(string $url) {
     return parse_url($url);
 }
 
+function tfbz_dossier_meta(int $id, string $key): string {
+    return $GLOBALS['movie_meta'][$id][$key] ?? '';
+}
+
 function esc_html(string $value): string {
     return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 }
@@ -106,6 +110,8 @@ check_streaming(!str_contains($dossier, 'India listing'), 'do not infer country 
 $empty = tfbz_dossier_streaming(999);
 check_streaming(str_contains($empty, 'No verified streaming link is listed for this film.'), 'describe missing evidence without claiming unavailability');
 check_streaming(!str_contains($empty, 'href="https://www.'), 'avoid a provider link for an unverified title');
+$GLOBALS['movie_meta'][1098]['tfbz_ott_status'] = 'Premiere notes <dated archive>';
+check_streaming(str_contains(tfbz_dossier_streaming(1098), '<summary>Previous streaming notes</summary><p>Premiere notes &lt;dated archive&gt;</p>'), 'preserve and escape the previously published streaming note');
 check_streaming(tfbz_streaming_provider_links([['aha', $bundle[1629]['providers'][0][1], '', '2026-02-31']]) === '', 'reject impossible source check dates');
 
 $hub = $GLOBALS['shortcodes']['tfbz_verified_streaming']();

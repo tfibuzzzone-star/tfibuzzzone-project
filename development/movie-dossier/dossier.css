@@ -420,15 +420,19 @@ a.cd-person:focus-visible {
     font: 600 14px/1.35 Inter, sans-serif;
 }
 
-.cd-sources summary {
+.cd :is(.cd-sources, .cd-credit-notes) summary {
     min-height: 44px;
     cursor: pointer;
     font-weight: 600;
     padding-block: 8px;
 }
 
-.cd-sources p {
+.cd :is(.cd-sources, .cd-credit-notes) p {
     margin-block: 12px;
+}
+
+.cd-credit-notes {
+    margin-top: 20px;
 }
 
 .cd-dialog {
@@ -534,6 +538,21 @@ a.cd-person:focus-visible {
 .cd-panel .tfbz-streaming-providers small {
     display: block;
     color: var(--cd-muted);
+}
+
+.cd-watch-history {
+    margin-block: 8px;
+}
+
+.cd-watch-history summary {
+    min-height: 44px;
+    padding-block: 10px;
+    cursor: pointer;
+}
+
+.cd-watch-history p {
+    color: var(--cd-muted);
+    font-size: 14px;
 }
 
 .tfbz-verified-streaming {

@@ -7,6 +7,18 @@ if (!defined('ABSPATH')) {
 function tfbz_streaming_catalog(): array {
     // Each direct title page is also the source. A blank region means the source did not establish one.
     return [
+        226 => [
+            'slug' => 'rrr-2022',
+            'providers' => [['ZEE5', 'https://www.zee5.com/movies/details/rrr/0-0-1z5145092', 'Telugu · subscription', '2026-12-03']],
+        ],
+        247 => [
+            'slug' => 'sita-ramam-2022',
+            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0G2G9F9BZAJUW8XZ2RQ5N3MRBS', '', '2026-12-03']],
+        ],
+        254 => [
+            'slug' => 'mahanati-2018',
+            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0OO3IZOUKK5UD2OCTPVXBA4AO0', 'Telugu', '2026-12-03']],
+        ],
         1098 => [
             'slug' => 'mana-shankara-vara-prasad-garu-2026',
             'providers' => [
@@ -98,15 +110,15 @@ function tfbz_streaming_public_movie(int $id, string $slug): ?WP_Post {
 
 function tfbz_streaming_provider_links(array $providers): string {
     $links = '';
-    foreach ($providers as [$provider, $url, $region, $checked]) {
+    foreach ($providers as [$provider, $url, $details, $checked]) {
         $date = DateTimeImmutable::createFromFormat('!Y-m-d', $checked);
         if (!$date || $date->format('Y-m-d') !== $checked || !tfbz_streaming_official_url($provider, $url)) {
             continue;
         }
 
         $links .= '<li><a href="' . esc_url($url) . '">' . esc_html($provider) . '</a>';
-        if ($region !== '') {
-            $links .= ' <span>(' . esc_html($region) . ')</span>';
+        if ($details !== '') {
+            $links .= ' <span>(' . esc_html($details) . ')</span>';
         }
         $links .= ' <small>Link checked <time datetime="' . esc_attr($checked) . '">'
             . esc_html($date->format('j M Y')) . '</time></small></li>';
@@ -122,6 +134,11 @@ function tfbz_dossier_streaming(int $id): string {
     $note = $providers === ''
         ? '<p class="cd-note">No verified streaming link is listed for this film.</p>'
         : '<p class="cd-note">Availability may vary by country and account.</p>';
+
+    $history = tfbz_dossier_meta($id, 'tfbz_ott_status');
+    if ($history !== '' && $history !== 'Not yet independently verified') {
+        $note .= '<details class="cd-watch-history"><summary>Previous streaming notes</summary><p>' . esc_html($history) . '</p></details>';
+    }
 
     return $providers . $note . '<p><a href="' . esc_url(home_url('/streaming-now/'))
         . '">Browse verified streaming links</a></p>';

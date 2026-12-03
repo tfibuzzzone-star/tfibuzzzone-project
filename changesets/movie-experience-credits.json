@@ -1,0 +1,232 @@
+{
+  "site_id": 258869191,
+  "status": "candidate",
+  "checked_date": "2026-12-03",
+  "scope": "Initial cast and crew expansion for two exact titles. Search names and aliases in WordPress before creating any missing profile. Resolve every person_slug to a verified published person ID before encoding the new movie field. No portrait file is included.",
+  "proposed_people": [
+    {
+      "slug": "sahu-garapati",
+      "title": "Sahu Garapati",
+      "profession": "Producer",
+      "bio": "Sahu Garapati produced Mana Shankara Vara Prasad Garu (2026) and founded Shine Screens.",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "sushmita-konidela",
+      "title": "Sushmita Konidela",
+      "profession": "Producer",
+      "bio": "Sushmita Konidela is a credited producer of Mana Shankara Vara Prasad Garu (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "bheems-ceciroleo",
+      "title": "Bheems Ceciroleo",
+      "profession": "Music director",
+      "bio": "Bheems Ceciroleo is credited for the film music of Mana Shankara Vara Prasad Garu (2026) and Dacoit: A Love Story (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "sameer-reddy",
+      "title": "Sameer Reddy",
+      "profession": "Cinematographer",
+      "bio": "Sameer Reddy is the cinematographer of Mana Shankara Vara Prasad Garu (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "tammiraju",
+      "title": "Tammiraju",
+      "profession": "Editor",
+      "bio": "Tammiraju is the editor of Mana Shankara Vara Prasad Garu (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "zarina-wahab",
+      "title": "Zarina Wahab",
+      "profession": "Actor",
+      "bio": "Zarina Wahab plays Vara Prasad’s mother in Mana Shankara Vara Prasad Garu (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "harsha-vardhan",
+      "title": "Harsha Vardhan",
+      "profession": "Actor",
+      "bio": "Harsha Vardhan plays Narayana in Mana Shankara Vara Prasad Garu (2026).",
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "slug": "supriya-yarlagadda",
+      "title": "Supriya Yarlagadda",
+      "profession": "Producer",
+      "bio": "Supriya Yarlagadda produced Dacoit: A Love Story (2026).",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "slug": "danush-bhaskar",
+      "title": "Danush Bhaskar",
+      "profession": "Cinematographer",
+      "bio": "Danush Bhaskar is the director of photography for Dacoit: A Love Story (2026).",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "slug": "kodati-pavan-kalyan",
+      "title": "Kodati Pavan Kalyan",
+      "profession": "Editor",
+      "bio": "Kodati Pavan Kalyan edited Dacoit: A Love Story (2026).",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "slug": "abburi-ravi",
+      "title": "Abburi Ravi",
+      "profession": "Writer",
+      "bio": "Abburi Ravi is credited for script guidance and Telugu dialogue on Dacoit: A Love Story (2026).",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "slug": "zayn-marie-khan",
+      "title": "Zayn Marie Khan",
+      "profession": "Actor",
+      "bio": "Zayn Marie Khan is in the cast of Dacoit: A Love Story (2026).",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    }
+  ],
+  "changes": [
+    {
+      "id": 1098,
+      "slug": "mana-shankara-vara-prasad-garu-2026",
+      "field": "meta.tfbz_credits",
+      "old": "[{\"person_id\":481,\"role\":\"Director\"},{\"person_id\":2845,\"role\":\"Lead actor\"},{\"person_id\":264,\"role\":\"Lead actor\"},{\"person_id\":370,\"role\":\"Lead actor\"}]",
+      "new": [
+        {
+          "person_id": 481,
+          "role": "Director"
+        },
+        {
+          "person_id": 2845,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 264,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 370,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 466,
+          "role": "Cast · Jwala"
+        },
+        {
+          "person_id": 4254,
+          "role": "Cast · GVR"
+        },
+        {
+          "person_id": 481,
+          "role": "Writer"
+        },
+        {
+          "person_slug": "zarina-wahab",
+          "role": "Cast · Varaprasad’s mother"
+        },
+        {
+          "person_slug": "harsha-vardhan",
+          "role": "Cast · Narayana"
+        },
+        {
+          "person_slug": "sahu-garapati",
+          "role": "Producer"
+        },
+        {
+          "person_slug": "sushmita-konidela",
+          "role": "Producer"
+        },
+        {
+          "person_slug": "bheems-ceciroleo",
+          "role": "Music director"
+        },
+        {
+          "person_slug": "sameer-reddy",
+          "role": "Director of photography"
+        },
+        {
+          "person_slug": "tammiraju",
+          "role": "Editor"
+        }
+      ],
+      "source": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+    },
+    {
+      "id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "field": "meta.tfbz_credits",
+      "old": "[{\"person_id\":3354,\"role\":\"Director\"},{\"person_id\":429,\"role\":\"Lead actor\"},{\"person_id\":246,\"role\":\"Lead actor\"},{\"person_id\":3385,\"role\":\"Lead actor\"}]",
+      "new": [
+        {
+          "person_id": 3354,
+          "role": "Director"
+        },
+        {
+          "person_id": 429,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 246,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 3385,
+          "role": "Lead actor"
+        },
+        {
+          "person_id": 352,
+          "role": "Cast"
+        },
+        {
+          "person_id": 328,
+          "role": "Cast"
+        },
+        {
+          "person_id": 451,
+          "role": "Cast"
+        },
+        {
+          "person_id": 3270,
+          "role": "Cast"
+        },
+        {
+          "person_slug": "zayn-marie-khan",
+          "role": "Cast"
+        },
+        {
+          "person_id": 3354,
+          "role": "Story and screenplay"
+        },
+        {
+          "person_id": 429,
+          "role": "Story and screenplay"
+        },
+        {
+          "person_slug": "supriya-yarlagadda",
+          "role": "Producer"
+        },
+        {
+          "person_slug": "danush-bhaskar",
+          "role": "Director of photography"
+        },
+        {
+          "person_slug": "bheems-ceciroleo",
+          "role": "Music director"
+        },
+        {
+          "person_slug": "kodati-pavan-kalyan",
+          "role": "Editor"
+        },
+        {
+          "person_slug": "abburi-ravi",
+          "role": "Writer · Telugu dialogue"
+        }
+      ],
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    }
+  ]
+}

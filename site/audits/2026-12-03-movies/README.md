@@ -21,3 +21,9 @@ WordPress had 172 saved trailer URLs and 1,526 blank trailer fields across the c
 [Portrait candidates](portrait-candidates.json) document eight exact person profiles, licensed files, attribution and crop terms. These links identify source files for the Source Register review. The candidate does not include image copies. The [trailers change set](../../../changesets/movie-experience-trailers.json) and [genres change set](../../../changesets/movie-experience-2026-genres.json) pair each proposed film-record update with its current value and source.
 
 To refresh the audit, run `python3 site/audit-movie-pages.py /tmp/tfbz-movie-pages.json`. Add `--probe-trailers` if the execution environment can reach provider probe endpoints. Use a visual browser for actual playback and keyboard checks.
+
+[Navigation checks](navigation.json) record 54 separate route requests, the current URL for movie-directory pagination, exact language counts, four films without year terms and how the release sections use JavaScript to load homepage cards. The [release-year change set](../../../changesets/movie-experience-release-years.json) proposes filter memberships for those four titles.
+
+[Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 22 additional credit links for Mana Shankara Vara Prasad Garu and Dacoit: A Love Story. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
+
+[Local candidate replay](candidate-replay.json) records the completed 1,698-title render verification and the limits of that test. The current candidate has 537 titles with both structured credit sections in this replay. Existing editorial credit paragraphs are preserved separately, and matching the active live credit and artwork coverage remains a release requirement.

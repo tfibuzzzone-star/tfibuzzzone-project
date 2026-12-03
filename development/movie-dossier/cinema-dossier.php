@@ -129,6 +129,23 @@ function tfbz_dossier_related($id) {
     return $q->posts;
 }
 
+function tfbz_dossier_split_notes($content) {
+    if ($content === '') return ['', ''];
+    $notes = [];
+    $credits = [];
+    $credit_label = '/^\s*<p(?:\s[^>]*)?>\s*<strong>\s*(?:selected\s+)?(?:cast(?:\s*(?:&amp;|and)\s*crew)?|crew)\s*:?\s*<\/strong>/i';
+    foreach (parse_blocks($content) as $block) {
+        $class = $block['attrs']['className'] ?? '';
+        $classes = is_string($class) ? preg_split('/\s+/', $class, -1, PREG_SPLIT_NO_EMPTY) : [];
+        if ($block['blockName'] === 'core/paragraph' && (in_array('tfbz-credit-reference', $classes, true) || preg_match($credit_label, $block['innerHTML']))) {
+            $credits[] = $block;
+        } else {
+            $notes[] = $block;
+        }
+    }
+    return [trim(serialize_blocks($notes)), trim(serialize_blocks($credits))];
+}
+
 function tfbz_dossier_render() {
     $id = get_queried_object_id();
     if (!is_singular('tfbz_movie') || !$id || get_post_status($id) !== 'publish') return '';
@@ -149,7 +166,7 @@ function tfbz_dossier_render() {
     $video = $trailer ? tfbz_dossier_youtube_id($trailer) : '';
     $related = tfbz_dossier_related($id);
     $source = tfbz_dossier_meta($id, 'tfbz_source_url');
-    $notes = trim((string)get_post_field('post_content', $id));
+    [$notes, $credit_notes] = tfbz_dossier_split_notes(trim((string)get_post_field('post_content', $id)));
     $sections = ['cd-cast' => 'Cast & crew', 'cd-watch' => 'Where to watch', 'cd-reviews' => 'Reviews', 'cd-trade' => 'Box office'];
     if ($related) $sections['cd-related'] = 'More films';
     ob_start(); ?>
@@ -188,6 +205,9 @@ function tfbz_dossier_render() {
       <section class="cd-section" id="cd-cast" aria-labelledby="cd-cast-title">
         <div class="cd-section-heading"><h2 id="cd-cast-title">Cast &amp; crew</h2><a href="<?php echo esc_url(home_url('/people/')); ?>">Browse people →</a></div>
         <?php echo tfbz_dossier_credits($id); ?>
+        <?php if ($credit_notes !== ''): ?><details class="cd-panel cd-credit-notes"><summary>Credits from film notes</summary>
+          <?php echo do_shortcode(do_blocks($credit_notes)); ?>
+        </details><?php endif; ?>
       </section>
       <aside class="cd-side" aria-label="Film details and viewing options">
         <section class="cd-panel" id="cd-watch" aria-labelledby="cd-watch-title" tabindex="-1">
