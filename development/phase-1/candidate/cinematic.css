@@ -13,3 +13,52 @@
 .tfbz-phase1 .tfbz-site-header .tfbz-mobile-rail a {min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:600px){.tfbz-phase1 .dz-hero-in{min-width:0;max-width:100%}.tfbz-phase1 .dz-hero:after{background:linear-gradient(0deg,#08090d 5%,rgba(8,9,13,.5) 100%)}}
 @media(prefers-reduced-motion:reduce){.tfbz-phase1 :is(.dz-film,.tfbz-telugu-archive,.tfbz-site-header) *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Public homepage carousel, page 5094. Opt in on the preview ancestor. */
+.tfbz-phase1 #tfbzdh .dh-imax-info .dh-h {
+  color: var(--p1-ink) !important;
+  font-size: clamp(2.25rem, 5.5vw, 5rem) !important;
+  line-height: 1.05 !important;
+  overflow-wrap: anywhere;
+}
+.tfbz-phase1 #tfbzdh .dh-imax-info .dh-k {
+  color: var(--p1-gold) !important;
+}
+.tfbz-phase1 #tfbzdh .dh-imax-info .dh-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem;
+}
+.tfbz-phase1 #tfbzdh .dh-imax-info .dh-b {
+  min-height: 44px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+}
+.tfbz-phase1 #tfbzdh .dh-imax-info .dh-b:first-child {
+  background: var(--p1-gold) !important;
+  color: var(--p1-bg) !important;
+}
+.tfbz-phase1 #tfbzdh :is(a, button):focus-visible {
+  outline: 2px solid var(--p1-gold) !important;
+  outline-offset: 3px;
+}
+
+.tfbz-phase1 .tfbz-directory .tfbz-cat-card {
+  min-width: 0;
+  border-radius: .75rem;
+  background: var(--p1-bg);
+}
+.tfbz-phase1 .tfbz-directory .tfbz-cat-poster {
+  aspect-ratio: 2 / 3;
+  border-radius: .75rem .75rem 0 0;
+  overflow: hidden;
+}
+.tfbz-phase1 .tfbz-directory .tfbz-cat-card-copy {
+  padding: .875rem;
+  overflow-wrap: anywhere;
+}
+.tfbz-phase1 .tfbz-directory .tfbz-cat-card-link:focus-visible {
+  outline: 2px solid var(--p1-gold);
+  outline-offset: 3px;
+}
