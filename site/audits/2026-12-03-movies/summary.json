@@ -12,7 +12,8 @@
     "javascript_candidates": "Observed script and an eligible markup input. Scripts were not executed; these are not confirmations of browser behavior.",
     "real_poster_markup": "Image source in the movie poster slot, excluding title cards, site icons and video thumbnails. Artwork rights, accuracy and rendering were not tested.",
     "trailers": "Valid HTTP video targets in the delivered HTML, which may be style-hidden before the JavaScript player runs. With probes enabled, YouTube oEmbed or the other host endpoint is checked, without asserting playback or regional availability.",
-    "ott_links": "Clickable known streaming-provider URLs in the Where to watch section. Provider text without an anchor is counted separately."
+    "ott_links": "Clickable known streaming-provider URLs in the Where to watch section. Provider text without an anchor is counted separately.",
+    "complete_movie_markup": "Checks the delivered title, synopsis, poster, trailer target, cast, crew, linked year and a profile link and image for each visible credit entry. Eligibility, exact matching, circle rendering and playback need separate evidence."
   },
   "coverage": {
     "parsed_film_pages": 1698,
@@ -35,7 +36,14 @@
     "noindex": 1698,
     "javascript_trailer_candidate": 173,
     "javascript_people_candidate": 0,
-    "generated_title_card_candidate": 1618
+    "generated_title_card_candidate": 1618,
+    "pages_with_credit_entries": 1272,
+    "credit_entries": 8781,
+    "credit_entries_with_profile": 4158,
+    "credit_entries_with_portrait": 1718,
+    "credit_entries_with_profile_and_portrait": 1036,
+    "all_credit_entries_have_both": 13,
+    "complete_movie_markup": 0
   },
   "metadata_counts": {
     "movies": 1698,
@@ -53,5 +61,15 @@
     "youtube_video_thumbnail": 91,
     "none": 1522
   },
-  "trailer_probe_outcome": "The network proxy blocked all 173 endpoint checks. No playback result could be established from these probes."
+  "trailer_probe_outcome": "The network proxy blocked all 173 endpoint checks. No playback result could be established from these probes.",
+  "rendered_gap_counts": {
+    "poster_urls": 1618,
+    "credit_portrait_markup": 1240,
+    "credit_profile_links": 1034,
+    "trailer_hrefs": 1525,
+    "crew": 488,
+    "cast": 541,
+    "no_individual_credit_rows": 426,
+    "year_urls": 4
+  }
 }

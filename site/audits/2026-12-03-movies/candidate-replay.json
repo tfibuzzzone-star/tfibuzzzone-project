@@ -6,8 +6,8 @@
   "final_block_checks": {
     "rendered": 1698,
     "exact_synopsis": 1698,
-    "trailer_controls": 35,
-    "direct_streaming_listings": 15,
+    "trailer_controls": 36,
+    "direct_streaming_listings": 25,
     "linked_years": 1694,
     "with_structured_cast": 570,
     "with_structured_crew": 545,
@@ -23,5 +23,26 @@
     1440
   ],
   "automated_wcag_a_aa_component_violations": 0,
-  "live_rrr_player": "The T-Series Telugu player UI loaded. Playback stayed at 0:00 during the browser check."
+  "live_rrr_player": "The T-Series Telugu player UI loaded. Playback stayed at 0:00 during the browser check.",
+  "streaming_filters": {
+    "widths_px": [
+      320,
+      375,
+      768,
+      1024,
+      1440
+    ],
+    "javascript_enabled": false,
+    "checks": [
+      "provider and film title filters",
+      "stable URL after reload",
+      "film-to-hub round trip",
+      "empty-state behavior",
+      "filter reset"
+    ],
+    "accessibility_checked_widths_px": [
+      375,
+      1440
+    ]
+  }
 }

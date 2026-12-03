@@ -5,97 +5,28 @@ if (!defined('ABSPATH')) {
 }
 
 function tfbz_streaming_catalog(): array {
-    // Each direct title page is also the source. A blank region means the source did not establish one.
+    return require __DIR__ . '/streaming-catalog.php';
+}
+
+function tfbz_streaming_services(): array {
     return [
-        226 => [
-            'slug' => 'rrr-2022',
-            'providers' => [['ZEE5', 'https://www.zee5.com/movies/details/rrr/0-0-1z5145092', 'Telugu · subscription', '2026-12-03']],
-        ],
-        247 => [
-            'slug' => 'sita-ramam-2022',
-            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0G2G9F9BZAJUW8XZ2RQ5N3MRBS', '', '2026-12-03']],
-        ],
-        254 => [
-            'slug' => 'mahanati-2018',
-            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0OO3IZOUKK5UD2OCTPVXBA4AO0', 'Telugu', '2026-12-03']],
-        ],
-        1098 => [
-            'slug' => 'mana-shankara-vara-prasad-garu-2026',
-            'providers' => [
-                ['ZEE5', 'https://www.zee5.com/movies/details/mana-shankara-vara-prasad-garu/0-0-1z5904059', '', '2026-12-02'],
-            ],
-        ],
-        1099 => [
-            'slug' => 'bhartha-mahasayulaku-wignyapthi-2026',
-            'providers' => [['ZEE5', 'https://www.zee5.com/movies/details/bhartha-mahasayulaku-wignyapthi/0-0-1z5916299', '', '2026-12-02']],
-        ],
-        1100 => [
-            'slug' => 'anaganaga-oka-raju-2026',
-            'providers' => [['Netflix', 'https://www.netflix.com/in/title/81641433', 'India listing', '2026-12-02']],
-        ],
-        1124 => [
-            'slug' => 'couple-friendly-2026',
-            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0PZ8BT07CJIHUYCKBJ4HAJ8FL1', '', '2026-12-02']],
-        ],
-        1255 => [
-            'slug' => 'ustaad-bhagat-singh-2026',
-            'providers' => [['Netflix', 'https://www.netflix.com/in/title/82180524', 'India listing', '2026-12-02']],
-        ],
-        1269 => [
-            'slug' => 'dacoit-a-love-story-2026',
-            'providers' => [['Prime Video', 'https://www.primevideo.com/detail/0U1APLVDPHLV8AYRJ9QGKP7ORH', '', '2026-12-02']],
-        ],
-        1346 => [
-            'slug' => 'peddi-2026',
-            'providers' => [['Netflix', 'https://www.netflix.com/in/title/83075036', 'India listing', '2026-12-02']],
-        ],
-        1363 => [
-            'slug' => 'lenin-2026',
-            'providers' => [['ZEE5', 'https://www.zee5.com/movies/details/lenin/0-0-1z51012712', '', '2026-12-02']],
-        ],
-        589 => [
-            'slug' => 'court-state-vs-a-nobody-2025',
-            'providers' => [
-                ['Netflix', 'https://www.netflix.com/in/title/81950906', 'India listing', '2026-12-02'],
-            ],
-        ],
-        243 => [
-            'slug' => 'hanu-man-2024',
-            'providers' => [
-                ['ZEE5', 'https://www.zee5.com/movies/details/hanu-man/0-0-1z5531939', '', '2026-12-02'],
-            ],
-        ],
-        1629 => [
-            'slug' => 'keedaa-cola-2023',
-            'providers' => [
-                ['aha', 'https://www.aha.video/movie/keedaa-cola', '', '2026-12-02'],
-            ],
-        ],
-        1732 => [
-            'slug' => 'sammathame-2022',
-            'providers' => [
-                ['aha', 'https://www.aha.video/movie/sammathame', '', '2026-12-02'],
-            ],
-        ],
+        'aha' => ['aha', 'www.aha.video', '~^/movie/[a-z0-9-]+/?$~D'],
+        'netflix' => ['Netflix', 'www.netflix.com', '~^/(?:in/)?title/[0-9]+/?$~D'],
+        'prime-video' => ['Prime Video', 'www.primevideo.com', '~^/detail/[A-Z0-9]{10,32}/?$~D'],
+        'zee5' => ['ZEE5', 'www.zee5.com', '~^/movies/details/[a-z0-9-]+/0-0-[a-z0-9]+/?$~D'],
     ];
 }
 
 function tfbz_streaming_official_url(string $provider, string $url): bool {
-    $routes = [
-        'ZEE5' => ['www.zee5.com', '~^/movies/details/[a-z0-9-]+/0-0-[a-z0-9]+/?$~D'],
-        'aha' => ['www.aha.video', '~^/movie/[a-z0-9-]+/?$~D'],
-        'Netflix' => ['www.netflix.com', '~^/(?:in/)?title/[0-9]+/?$~D'],
-        'Prime Video' => ['www.primevideo.com', '~^/detail/[A-Z0-9]{10,32}/?$~D'],
-    ];
-    $parts = wp_parse_url($url);
-    if (!isset($routes[$provider]) || !is_array($parts) || ($parts['scheme'] ?? '') !== 'https'
-        || array_intersect_key($parts, array_flip(['user', 'pass', 'port', 'query', 'fragment']))) {
-        return false;
+    foreach (tfbz_streaming_services() as [$name, $host, $path_pattern]) {
+        if ($name !== $provider) continue;
+        $parts = wp_parse_url($url);
+        return is_array($parts) && ($parts['scheme'] ?? '') === 'https'
+            && !array_intersect_key($parts, array_flip(['user', 'pass', 'port', 'query', 'fragment']))
+            && ($parts['host'] ?? '') === $host
+            && preg_match($path_pattern, $parts['path'] ?? '') === 1;
     }
-
-    [$host, $path_pattern] = $routes[$provider];
-    return ($parts['host'] ?? '') === $host
-        && preg_match($path_pattern, $parts['path'] ?? '') === 1;
+    return false;
 }
 
 function tfbz_streaming_public_movie(int $id, string $slug): ?WP_Post {
@@ -144,27 +75,67 @@ function tfbz_dossier_streaming(int $id): string {
         . '">Browse verified streaming links</a></p>';
 }
 
+function tfbz_streaming_filters(array $request, array $services): array {
+    $provider = $request['tfbz_watch_provider'] ?? '';
+    $title = $request['tfbz_watch_q'] ?? '';
+
+    return [
+        is_string($provider) && isset($services[$provider]) ? $provider : '',
+        is_string($title) && strlen($title) <= 480 ? sanitize_text_field(wp_unslash($title)) : '',
+    ];
+}
+
+function tfbz_streaming_filter_form(array $services, string $selected, string $title): string {
+    $url = esc_url(home_url('/streaming-now/'));
+    $filter_id = esc_attr(wp_unique_id('tfbz-streaming-filter-'));
+    $options = '<option value="">All providers</option>';
+    foreach ($services as $key => [$name]) {
+        $options .= '<option value="' . esc_attr($key) . '"' . ($key === $selected ? ' selected' : '')
+            . '>' . esc_html($name) . '</option>';
+    }
+
+    return '<form class="tfbz-streaming-filters" method="get" action="' . $url . '" role="search" aria-label="Streaming titles">'
+        . '<div class="tfbz-streaming-field"><label for="' . $filter_id . '-title">Film title</label><input id="' . $filter_id
+        . '-title" type="search" name="tfbz_watch_q" value="' . esc_attr($title) . '" maxlength="120"></div>'
+        . '<div class="tfbz-streaming-field"><label for="' . $filter_id . '-provider">Provider</label><select id="' . $filter_id
+        . '-provider" name="tfbz_watch_provider">' . $options . '</select></div>'
+        . '<button type="submit">Find films</button>'
+        . (($title !== '' || $selected !== '') ? '<a href="' . $url . '">Clear filters</a>' : '') . '</form>';
+}
+
 function tfbz_verified_streaming(): string {
-    $movies = '';
+    $services = tfbz_streaming_services();
+    [$selected, $search] = tfbz_streaming_filters($_GET, $services);
+    $provider = $services[$selected][0] ?? '';
+    $movies = [];
     foreach (tfbz_streaming_catalog() as $id => $listing) {
         $post = tfbz_streaming_public_movie($id, $listing['slug']);
         if (!$post) {
             continue;
         }
 
+        $title = get_the_title($post);
+        if ($search !== '' && stripos(remove_accents($title), remove_accents($search)) === false) continue;
+
         $permalink = get_permalink($post);
-        $providers = tfbz_streaming_provider_links($listing['providers']);
+        $offers = $provider === '' ? $listing['providers'] : array_filter($listing['providers'], static function ($offer) use ($provider) {
+            return $offer[0] === $provider;
+        });
+        $providers = tfbz_streaming_provider_links($offers);
         if ($permalink && $providers !== '') {
-            $movies .= '<li><a href="' . esc_url($permalink) . '">' . esc_html(get_the_title($post))
+            $movies[] = '<li><a href="' . esc_url($permalink) . '">' . esc_html($title)
                 . '</a>' . $providers . '</li>';
         }
     }
 
-    $content = $movies !== '' ? '<ul class="tfbz-streaming-movies">' . $movies . '</ul>'
-        : '<p>Verified streaming links will appear here as they are added.</p>';
+    $count = count($movies);
+    $empty = ($selected !== '' || $search !== '') ? 'No films match these filters.' : 'Verified streaming links will appear here as they are added.';
+    $content = $count ? '<p class="tfbz-streaming-count">' . $count . ($count === 1 ? ' film' : ' films') . '</p>'
+        . '<ul class="tfbz-streaming-movies">' . implode('', $movies) . '</ul>' : '<p>' . $empty . '</p>';
     return '<section class="tfbz-verified-streaming" aria-label="Verified streaming links">'
         . '<h2>Verified streaming links</h2><p>Availability may vary by country and account.</p>'
-        . $content . '<p><a href="' . esc_url(home_url('/ott/')) . '">Read OTT coverage</a></p></section>';
+        . tfbz_streaming_filter_form($services, $selected, $search) . $content
+        . '<p><a href="' . esc_url(home_url('/ott/')) . '">Read OTT coverage</a></p></section>';
 }
 
 function tfbz_streaming_register_shortcode(): void {

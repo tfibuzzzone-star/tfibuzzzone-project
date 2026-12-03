@@ -24,6 +24,12 @@ To refresh the audit, run `python3 site/audit-movie-pages.py /tmp/tfbz-movie-pag
 
 [Navigation checks](navigation.json) record 54 separate route requests, the current URL for movie-directory pagination, exact language counts, four films without year terms and how the release sections use JavaScript to load homepage cards. The [release-year change set](../../../changesets/movie-experience-release-years.json) proposes filter memberships for those four titles.
 
-[Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 22 additional credit links for Mana Shankara Vara Prasad Garu and Dacoit: A Love Story. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
+[Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 32 credit assignments for Mana Shankara Vara Prasad Garu, Dacoit: A Love Story and Mehbooba. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
 
 [Local candidate replay](candidate-replay.json) records the completed 1,698-title render verification and the limits of that test. The current candidate has 537 titles with both structured credit sections in this replay. Existing editorial credit paragraphs are preserved separately, and matching the active live credit and artwork coverage remains a release requirement.
+
+### Full-catalogue completion check
+
+The snapshot contains 8,781 rendered credit entries across 1,272 titles. Of those entries, 1,036 have both a direct person link and portrait markup. Thirteen titles have both for every detected credit entry. Zero of all 1,698 titles meet the combined markup check for synopsis, hero art, trailer, cast, crew, linked year and fully linked and pictured visible credit entries. The CSV identifies which fields are missing. The strict audit flag checks markup. Independently verify asset identity, reuse permissions, rendering and playback.
+
+Ten priority films have [poster-source evidence](priority-poster-sources.json). The records checked contain no file-level written reuse permission for those candidates.

@@ -87,6 +87,48 @@
       "profession": "Actor",
       "bio": "Zayn Marie Khan is in the cast of Dacoit: A Love Story (2026).",
       "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "slug": "neha-shetty",
+      "title": "Neha Shetty",
+      "profession": "Actor",
+      "bio": "Neha Shetty is an actor in the Telugu film Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "akash-puri",
+      "title": "Akash Puri",
+      "profession": "Actor",
+      "bio": "Akash Puri is an actor in the Telugu film Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "charmy-kaur",
+      "title": "Charmy Kaur",
+      "profession": "Producer",
+      "bio": "Charmy Kaur is a producer credited for Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "a-r-sreedhar",
+      "title": "A. R. Sreedhar",
+      "profession": "Writer",
+      "bio": "A. R. Sreedhar is a writer credited for Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "thatavarthi-kiran",
+      "title": "Thatavarthi Kiran",
+      "profession": "Writer",
+      "bio": "Thatavarthi Kiran is a writer credited for Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "sandeep-chowta",
+      "title": "Sandeep Chowta",
+      "profession": "Composer",
+      "bio": "Sandeep Chowta composed music for Mehbooba (2018).",
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
     }
   ],
   "changes": [
@@ -227,6 +269,67 @@
         }
       ],
       "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "id": 2324,
+      "slug": "mehbooba-2018",
+      "field": "meta.tfbz_credits",
+      "old": "",
+      "new": [
+        {
+          "person_id": 4129,
+          "role": "Cast"
+        },
+        {
+          "person_id": 365,
+          "role": "Director"
+        },
+        {
+          "person_id": 365,
+          "role": "Producer"
+        },
+        {
+          "person_id": 365,
+          "role": "Writer"
+        },
+        {
+          "person_slug": "neha-shetty",
+          "role": "Cast"
+        },
+        {
+          "person_slug": "akash-puri",
+          "role": "Cast"
+        },
+        {
+          "person_slug": "charmy-kaur",
+          "role": "Producer"
+        },
+        {
+          "person_slug": "a-r-sreedhar",
+          "role": "Writer"
+        },
+        {
+          "person_slug": "thatavarthi-kiran",
+          "role": "Writer"
+        },
+        {
+          "person_slug": "sandeep-chowta",
+          "role": "Composer"
+        }
+      ],
+      "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw",
+      "corroborating_source": "https://www.youtube.com/watch?v=hvDDl1feEug"
+    }
+  ],
+  "display_corrections": [
+    {
+      "id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "section": "Live Film Credits plugin",
+      "observed": "The delivered film page lists Shruti Haasan as cast.",
+      "proposed": "Use the released film’s cast list. Retain any dated development reporting in its editorial context.",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY",
+      "corroborating_source": "https://indianexpress.com/article/entertainment/telugu/mrunal-thakur-replaces-shruti-haasan-in-adivi-seshs-dacoit-see-first-poster-9729610/lite/"
     }
   ]
 }

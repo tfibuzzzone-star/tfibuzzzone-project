@@ -16,6 +16,16 @@
       "publisher_evidence": "https://shinescreens.in/"
     },
     {
+      "id": 1103,
+      "slug": "devagudi-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=rX37hKrzaWY",
+      "source": "https://www.youtube.com/watch?v=rX37hKrzaWY",
+      "publisher": "Pushyami Filmmakers",
+      "publisher_evidence": "https://www.businessoftollywood.com/archive/devagudi-movie-trailer/"
+    },
+    {
       "id": 1120,
       "slug": "amaravathiki-aahvanam-2026",
       "field": "meta.tfbz_trailer_url",

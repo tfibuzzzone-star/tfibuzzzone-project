@@ -258,8 +258,11 @@ def usable_trailer(url):
     return not urlsplit(url).fragment
 
 
-def person_link(url):
-    return bool(re.fullmatch(r"/people/[^/]+/?", urlsplit(url).path))
+def person_link(url, base):
+    if not http_target(url):
+        return False
+    target = urlsplit(url)
+    return target.netloc == urlsplit(base).netloc and bool(re.fullmatch(r"/people/[^/]+/?", target.path))
 
 
 def filter_link(url, role):
@@ -287,7 +290,7 @@ def credits(root, base):
             roles = with_class(row, "cd-credit-role")
         if not names:
             continue
-        person = next((url for url, _ in links(row, base) if person_link(url)), "")
+        person = next((url for url, _ in links(row, base) if person_link(url, base)), "")
         result.append({"name": names[0].text(), "roles": " · ".join(role.text() for role in roles), "person_url": person,
                        "portraits": image_sources(row, base)})
     return result
@@ -368,7 +371,7 @@ def inspect(document, base, rec):
             "cast": bool(cast_taxonomy or "cast" in credit_groups or any(CAST_ROLE.search(row["roles"]) for row in credit_rows)),
             "crew": bool(crew_taxonomy or "crew" in credit_groups or any(CREW_ROLE.search(row["roles"]) for row in credit_rows)),
             "credits": credit_rows,
-            "person_urls": sorted({url for url, _ in links(cast_node, base) if person_link(url)}),
+            "person_urls": sorted({url for url, _ in links(cast_node, base) if person_link(url, base)}),
             "actor_taxonomy_urls": cast_taxonomy,
             "director_taxonomy_urls": crew_taxonomy,
             "portrait_urls": image_sources(cast_node, base),
@@ -426,12 +429,30 @@ def trailer_check(client, trailer):
         return {"state": "verification_blocked_or_failed", "error": str(error)}
 
 
+def rendered_gaps(row):
+    if row.get("http_status") != 200 or "server" not in row:
+        return ["unavailable_movie_page"]
+    server = row["server"]
+    missing = [key for key in ("title", "description", "poster_urls", "trailer_hrefs", "cast", "crew", "year_urls")
+               if not server[key]]
+    credits = server["credits"]
+    if not credits:
+        return missing + ["no_individual_credit_rows"]
+    if any(not credit["person_url"] for credit in credits):
+        missing.append("credit_profile_links")
+    if any(not credit["portraits"] for credit in credits):
+        missing.append("credit_portrait_markup")
+    return missing
+
+
 def summarize(rows):
     coverage = Counter({key: 0 for key in (
         "parsed_film_pages", "failed_or_unparsed_pages", "title", "short_description", "real_poster_markup",
         "poster_metadata_only", "valid_trailer_href", "trailer_endpoint_responded", "cast", "crew", "cast_and_crew",
         "person_links", "portrait_markup", "year", "year_links", "ott_text", "ott_links", "noindex",
         "javascript_trailer_candidate", "javascript_people_candidate", "generated_title_card_candidate",
+        "pages_with_credit_entries", "credit_entries", "credit_entries_with_profile", "credit_entries_with_portrait",
+        "credit_entries_with_profile_and_portrait", "all_credit_entries_have_both", "complete_movie_markup",
     )})
     for row in rows:
         if "server" not in row:
@@ -440,6 +461,12 @@ def summarize(rows):
         coverage["parsed_film_pages"] += 1
         s = row["server"]
         j = row["javascript_candidates"]
+        credits = s["credits"]
+        with_both = sum(bool(credit["person_url"] and credit["portraits"]) for credit in credits)
+        coverage["credit_entries"] += len(credits)
+        coverage["credit_entries_with_profile"] += sum(bool(credit["person_url"]) for credit in credits)
+        coverage["credit_entries_with_portrait"] += sum(bool(credit["portraits"]) for credit in credits)
+        coverage["credit_entries_with_profile_and_portrait"] += with_both
         flags = {
             "title": s["title"], "short_description": s["description"], "real_poster_markup": s["poster_urls"],
             "poster_metadata_only": not s["poster_urls"] and row["metadata"]["poster_url_is_image_candidate"],
@@ -452,6 +479,9 @@ def summarize(rows):
             "noindex": "noindex" in row["robots"].casefold(), "javascript_trailer_candidate": j["trailer_player"],
             "javascript_people_candidate": j["cast_terms_may_resolve_to_portraits_or_people"],
             "generated_title_card_candidate": j["generated_title_card"],
+            "pages_with_credit_entries": bool(credits),
+            "all_credit_entries_have_both": bool(credits) and with_both == len(credits),
+            "complete_movie_markup": not rendered_gaps(row),
         }
         for key, present in flags.items():
             coverage[key] += bool(present)
@@ -467,9 +497,12 @@ def main():
     parser.add_argument("--timeout", type=float, default=18, help="Request timeout in seconds")
     parser.add_argument("--retries", type=int, default=3, help="Retries for transient request failures")
     parser.add_argument("--probe-trailers", action="store_true", help="Probe each unique trailer endpoint once")
+    parser.add_argument("--require-complete-markup", action="store_true", help="Exit 3 if any movie lacks a required rendered field")
     args = parser.parse_args()
     if (args.limit is not None and args.limit < 1) or args.interval < 0 or args.timeout <= 0 or args.retries < 0:
         parser.error("Use a positive limit and timeout and nonnegative interval and retries")
+    if args.require_complete_markup and args.limit is not None:
+        parser.error("--require-complete-markup requires the entire public catalogue")
 
     client = Client(args.interval, args.retries, args.timeout)
     started = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -492,6 +525,8 @@ def main():
             for row in rows:
                 row["trailer_checks"] = {url: checks[url] for url in row.get("server", {}).get("trailer_hrefs", [])}
     coverage = summarize(rows)
+    for row in rows:
+        row["rendered_gaps"] = rendered_gaps(row)
     report = {
         "started_utc": started,
         "finished_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -508,12 +543,15 @@ def main():
             "real_poster_markup": "Image source in the movie poster slot, excluding title cards, site icons and video thumbnails. Artwork rights, accuracy and rendering were not tested.",
             "trailers": "Valid HTTP video targets in the delivered HTML, which may be style-hidden before the JavaScript player runs. With probes enabled, YouTube oEmbed or the other host endpoint is checked, without asserting playback or regional availability.",
             "ott_links": "Clickable known streaming-provider URLs in the Where to watch section. Provider text without an anchor is counted separately.",
+            "complete_movie_markup": "Checks the delivered title, synopsis, poster, trailer target, cast, crew, linked year and a profile link and image for each visible credit entry. Asset rights and accuracy, circle shape and playback require separate evidence.",
         },
         "coverage": coverage,
         "pages": rows,
     }
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(coverage, indent=2), flush=True)
+    if args.require_complete_markup and (len(rows) != total or coverage["complete_movie_markup"] != total):
+        return 3
     return int(bool(coverage["failed_or_unparsed_pages"]))
 
 

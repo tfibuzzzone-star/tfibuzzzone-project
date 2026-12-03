@@ -51,6 +51,23 @@ function esc_url(string $value): string {
     return esc_html($value);
 }
 
+function sanitize_text_field(string $value): string {
+    return trim(strip_tags($value));
+}
+
+function wp_unslash(string $value): string {
+    return stripslashes($value);
+}
+
+function remove_accents(string $value): string {
+    return $value;
+}
+
+function wp_unique_id(string $prefix): string {
+    static $counter = 0;
+    return $prefix . ++$counter;
+}
+
 function add_action(string $event, string $callback): void {
     $GLOBALS['actions'][$event] = $callback;
 }
@@ -120,6 +137,17 @@ check_streaming(str_contains($hub, 'Keedaa Cola &lt;2023&gt;'), 'escape titles r
 check_streaming(str_contains($hub, 'India listing'), 'label the explicitly localized provider page');
 check_streaming(!str_contains($hub, 'hanu-man-2024') && !str_contains($hub, 'sammathame-2022'), 'exclude draft and password-protected films');
 check_streaming(str_contains($hub, 'href="https://fixture.test/ott/"'), 'link the hub to OTT editorial coverage');
+
+$_GET = ['tfbz_watch_provider' => 'aha', 'tfbz_watch_q' => 'KEEDAA'];
+$filtered = tfbz_verified_streaming();
+check_streaming(str_contains($filtered, '1 film') && str_contains($filtered, 'Keedaa Cola'), 'combine title and provider filters');
+check_streaming(!str_contains($filtered, '/title/81950906') && !str_contains($filtered, '/0-0-1z5904059'), 'exclude provider links outside the selected service');
+check_streaming(str_contains($filtered, 'value="aha" selected') && str_contains($filtered, 'value="KEEDAA"') && str_contains($filtered, 'Clear filters'), 'keep active filter values and provide a reset');
+$_GET = ['tfbz_watch_provider' => 'netflix', 'tfbz_watch_q' => 'Keedaa'];
+check_streaming(str_contains(tfbz_verified_streaming(), 'No films match these filters.'), 'explain a valid combination with zero results');
+$_GET = ['tfbz_watch_provider' => 'https://example.test', 'tfbz_watch_q' => ['Keedaa']];
+check_streaming(str_contains(tfbz_verified_streaming(), '3 films'), 'ignore invalid provider names and non-scalar search queries');
+$_GET = [];
 
 $GLOBALS['posts'][1629]->post_name = 'unrelated-record';
 check_streaming(!str_contains(tfbz_dossier_streaming(1629), 'www.aha.video'), 'avoid linking a mismatched WordPress record');

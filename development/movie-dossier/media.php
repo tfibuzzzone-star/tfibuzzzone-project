@@ -15,6 +15,11 @@ function tfbz_dossier_official_trailers() {
             'url' => 'https://www.youtube.com/watch?v=UtVijamJJcg',
             'publisher' => 'Shine Screens',
         ],
+        1103 => [
+            'slug' => 'devagudi-2026',
+            'url' => 'https://www.youtube.com/watch?v=rX37hKrzaWY',
+            'publisher' => 'Pushyami Filmmakers',
+        ],
         1255 => [
             'slug' => 'ustaad-bhagat-singh-2026',
             'url' => 'https://www.youtube.com/watch?v=MLU5ZEp9YDo',

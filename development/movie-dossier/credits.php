@@ -6,7 +6,7 @@ function tfbz_dossier_credit_group($role) {
     if (preg_match('/^(?:(?:lead|supporting|voice|child)\s+)?(?:cast|actors?|actresses?|performers?|cameo|self|narrator)\b/i', $role)) {
         return 'Cast';
     }
-    if (preg_match('/\b(?:directors?|direction|writers?|writing|screenplay|producers?|production|music|composers?|cinematography|cinematographers?|photography|editors?|editing|choreographers?|choreography|makeup|costumes?|lyrics|lyricists?|stunts?|sound|design|art|story)\b/i', $role)) {
+    if (preg_match('/\b(?:directors?|direction|writers?|writing|screenwriters?|screenplay|producers?|production|music|composers?|cinematography|cinematographers?|photography|editors?|editing|choreographers?|choreography|makeup|costumes?|lyrics|lyricists?|stunts?|sound|design|art|story)\b/i', $role)) {
         return 'Crew';
     }
     return 'Other credits';

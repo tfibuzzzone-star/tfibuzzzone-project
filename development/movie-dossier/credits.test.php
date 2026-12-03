@@ -43,7 +43,7 @@ $credits = json_encode([
     ['person_id' => 1, 'role' => 'Lead actor'],
     ['person_id' => '1', 'role' => 'Lead actor'],
     ['person_id' => 1, 'role' => 'Producer'],
-    ['person_id' => 1, 'role' => 'Writer'],
+    ['person_id' => 1, 'role' => 'Screenwriter'],
     ['person_id' => 2, 'role' => 'Writer & director'],
     ['person_id' => 3, 'role' => 'Cameo'],
     ['person_id' => 8, 'role' => 'Composer'],
@@ -99,7 +99,7 @@ require __DIR__ . '/credits.php';
 
 $html = tfbz_dossier_credits(10);
 credit_check(strpos($html, '<h3>Cast</h3>') !== false && strpos($html, '<h3>Crew</h3>') !== false, 'cast and crew render in separate groups');
-credit_check(substr_count($html, '/people/sameera-example/') === 2 && substr_count($html, '>Lead actor<') === 1 && strpos($html, '>Producer · Writer<') !== false, 'group roles on one card per person in each section');
+credit_check(substr_count($html, '/people/sameera-example/') === 2 && substr_count($html, '>Lead actor<') === 1 && strpos($html, '>Producer · Screenwriter<') !== false, 'group roles on one card per person in each section');
 credit_check(strpos($html, '<img class="cd-credit-avatar" loading="lazy" decoding="async" width="64" height="64" src="https://example.test/media/101-full.jpg"') !== false, 'only the approved image URL renders and it loads lazily');
 credit_check(strpos($html, '/media/101-thumbnail.jpg') === false && strpos($html, '/media/102-') === false && strpos($html, '/media/106-') === false, 'unapproved renditions and a non-image attachment are withheld');
 credit_check(substr_count($html, 'cd-credit-initials') >= 3, 'initials cover missing or uncleared headshots');
