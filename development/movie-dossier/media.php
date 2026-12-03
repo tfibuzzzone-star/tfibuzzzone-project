@@ -1,0 +1,203 @@
+<?php
+if (!defined('ABSPATH')) exit;
+
+// The studio uploads below were verified against the exact film and channel.
+// Add new entries only with a directly attributable official video.
+function tfbz_dossier_official_trailers() {
+    return [
+        226 => [
+            'slug' => 'rrr-2022',
+            'url' => 'https://www.youtube.com/watch?v=NgBoMJy386M',
+            'publisher' => 'DVV Entertainment',
+        ],
+        1098 => [
+            'slug' => 'mana-shankara-vara-prasad-garu-2026',
+            'url' => 'https://www.youtube.com/watch?v=UtVijamJJcg',
+            'publisher' => 'Shine Screens',
+        ],
+        1255 => [
+            'slug' => 'ustaad-bhagat-singh-2026',
+            'url' => 'https://www.youtube.com/watch?v=MLU5ZEp9YDo',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        1257 => [
+            'slug' => 'band-melam-2026',
+            'url' => 'https://www.youtube.com/watch?v=DHu2ZHqBJek',
+            'publisher' => 'Kona Venkat',
+        ],
+        1269 => [
+            'slug' => 'dacoit-a-love-story-2026',
+            'url' => 'https://www.youtube.com/watch?v=8Y_D7-GCcxY',
+            'publisher' => 'Annapurna Studios',
+        ],
+        1324 => [
+            'slug' => 'mr-work-from-home-2026',
+            'url' => 'https://www.youtube.com/watch?v=X1OSaCIYA6c',
+            'publisher' => 'Lotus Creative Works',
+        ],
+        1360 => [
+            'slug' => 'nagabandham-2026',
+            'url' => 'https://www.youtube.com/watch?v=4YkbZTSoG2g',
+            'publisher' => 'Abhishek Pictures',
+        ],
+        1405 => [
+            'slug' => 'samajavaragamana-2023',
+            'url' => 'https://www.youtube.com/watch?v=NrRhdApPgmQ',
+            'publisher' => 'AK Entertainments',
+        ],
+        1892 => [
+            'slug' => 'oke-oka-jeevitham-2022',
+            'url' => 'https://www.youtube.com/watch?v=8JdpwtkFML0',
+            'publisher' => 'Dream Warrior Pictures',
+        ],
+        1992 => [
+            'slug' => 'akhanda-2-thaandavam-2025',
+            'url' => 'https://www.youtube.com/watch?v=qlCBzdZSnlY',
+            'publisher' => '14 Reels Plus',
+        ],
+        2324 => [
+            'slug' => 'mehbooba-2018',
+            'url' => 'https://www.youtube.com/watch?v=hvDDl1feEug',
+            'publisher' => 'Puri Jagannadh',
+        ],
+        1120 => [
+            'slug' => 'amaravathiki-aahvanam-2026',
+            'url' => 'https://www.youtube.com/watch?v=WTlJQkqya4c',
+            'publisher' => 'Light House Cine Magic',
+        ],
+        1123 => [
+            'slug' => 'sky-2026',
+            'url' => 'https://www.youtube.com/watch?v=p3ze3r5AC5A',
+            'publisher' => 'Valour Entertainment Studios',
+        ],
+        1343 => [
+            'slug' => 'sandigdham-2026',
+            'url' => 'https://www.youtube.com/watch?v=p5bD4a_q9PE',
+            'publisher' => 'Thirdha Creations',
+        ],
+        1191 => [
+            'slug' => 'daaku-maharaaj-2025',
+            'url' => 'https://www.youtube.com/watch?v=fNDRSver0uM',
+            'publisher' => 'Sithara Entertainments',
+        ],
+        1195 => [
+            'slug' => 'gandhi-tatha-chettu-2025',
+            'url' => 'https://www.youtube.com/watch?v=A1Xozp18TMM',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        1211 => [
+            'slug' => 'brahma-anandam-2025',
+            'url' => 'https://www.youtube.com/watch?v=B2WVxBp0ngU',
+            'publisher' => 'Swadharm Entertainment',
+        ],
+        1222 => [
+            'slug' => 'mazaka-2025',
+            'url' => 'https://www.youtube.com/watch?v=K8m3Ke1-fY4',
+            'publisher' => 'AK Entertainments',
+        ],
+        1345 => [
+            'slug' => 'robinhood-2025',
+            'url' => 'https://www.youtube.com/watch?v=NfsTxYtBiWg',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        1347 => [
+            'slug' => 'mad-square-2025',
+            'url' => 'https://www.youtube.com/watch?v=x9jlQ0_K5Zc',
+            'publisher' => 'Sithara Entertainments',
+        ],
+        1353 => [
+            'slug' => 'jack-2025',
+            'url' => 'https://www.youtube.com/watch?v=orJ_CQ3VU28',
+            'publisher' => 'Sri Venkateswara Cine Chitra',
+        ],
+        1403 => [
+            'slug' => 'arjun-son-of-vyjayanthi-2025',
+            'url' => 'https://www.youtube.com/watch?v=hFNCZ_oVOZ4',
+            'publisher' => 'NTR Arts',
+        ],
+        1419 => [
+            'slug' => 'sarangapani-jathakam-2025',
+            'url' => 'https://www.youtube.com/watch?v=W0OqqkXP2_c',
+            'publisher' => 'Sridevi Movies',
+        ],
+        1460 => [
+            'slug' => 'shashtipoorthi-2025',
+            'url' => 'https://www.youtube.com/watch?v=_qb8UCGY6-g',
+            'publisher' => 'Maa Aaie Productions',
+        ],
+        1631 => [
+            'slug' => 'hari-hara-veera-mallu-2025',
+            'url' => 'https://www.youtube.com/watch?v=Qv-NEQJehVU',
+            'publisher' => 'Mega Surya Production',
+        ],
+        1747 => [
+            'slug' => 'mirai-2025',
+            'url' => 'https://www.youtube.com/watch?v=ggJg6CcKtZE',
+            'publisher' => 'People Media Factory',
+        ],
+        1751 => [
+            'slug' => 'they-call-him-og-2025',
+            'url' => 'https://www.youtube.com/watch?v=_8J8LwoVH_0',
+            'publisher' => 'DVV Entertainment',
+        ],
+        2021 => [
+            'slug' => 'champion-2025',
+            'url' => 'https://www.youtube.com/watch?v=5V9gNyaKpxg',
+            'publisher' => 'Vyjayanthi Network',
+        ],
+        1998 => [
+            'slug' => 'mowgli-2025',
+            'url' => 'https://www.youtube.com/watch?v=gd3xol_YZyU',
+            'publisher' => 'People Media Factory',
+        ],
+        1986 => [
+            'slug' => 'andhra-king-taluka-2025',
+            'url' => 'https://www.youtube.com/watch?v=oeY828c-AXo',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        1901 => [
+            'slug' => 'the-girlfriend-2025',
+            'url' => 'https://www.youtube.com/watch?v=XgLlPN7oxwY',
+            'publisher' => 'Geetha Arts',
+        ],
+        1773 => [
+            'slug' => 'mass-jathara-2025',
+            'url' => 'https://www.youtube.com/watch?v=Qm-wNxOcEL4',
+            'publisher' => 'Sithara Entertainments',
+        ],
+        1765 => [
+            'slug' => 'baahubali-the-epic-2025',
+            'url' => 'https://www.youtube.com/watch?v=22oYiWnAcKM',
+            'publisher' => 'Baahubali Movie',
+        ],
+        1759 => [
+            'slug' => 'k-ramp-2025',
+            'url' => 'https://www.youtube.com/watch?v=3dK_Qs_5Vv8',
+            'publisher' => 'Hasya Movies',
+        ],
+        1757 => [
+            'slug' => 'telusu-kada-2025',
+            'url' => 'https://www.youtube.com/watch?v=clB21Xnu_SU',
+            'publisher' => 'People Media Factory',
+        ],
+    ];
+}
+
+function tfbz_dossier_official_trailer($id) {
+    $entry = tfbz_dossier_official_trailers()[$id] ?? null;
+    if (!$entry || get_post_field('post_name', $id) !== $entry['slug']) return null;
+    return $entry;
+}
+
+function tfbz_dossier_media_approval($cleared, $id, $kind, $url) {
+    if ($cleared || $kind !== 'official_trailer') return $cleared;
+    $entry = tfbz_dossier_official_trailer($id);
+    return $entry && $url === $entry['url'];
+}
+
+function tfbz_dossier_select_official_trailer($url, $id) {
+    return tfbz_dossier_official_trailer($id)['url'] ?? $url;
+}
+
+add_filter('tfbz_dossier_cleared_asset', 'tfbz_dossier_media_approval', 10, 4);
+add_filter('tfbz_dossier_trailer_url', 'tfbz_dossier_select_official_trailer', 10, 2);

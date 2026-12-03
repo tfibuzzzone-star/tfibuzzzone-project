@@ -1,0 +1,339 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "status": "candidate",
+  "checked_date": "2026-12-03",
+  "playback": "Publisher identity checked. Regional playback is pending verification.",
+  "changes": [
+    {
+      "id": 1098,
+      "slug": "mana-shankara-vara-prasad-garu-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=UtVijamJJcg",
+      "source": "https://www.youtube.com/watch?v=UtVijamJJcg",
+      "publisher": "Shine Screens",
+      "publisher_evidence": "https://shinescreens.in/"
+    },
+    {
+      "id": 1120,
+      "slug": "amaravathiki-aahvanam-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=WTlJQkqya4c",
+      "source": "https://www.youtube.com/watch?v=WTlJQkqya4c",
+      "publisher": "Light House Cine Magic",
+      "publisher_evidence": "https://www.sakshipost.com/amp/news/movies/video-amaravathiki-aahvanam-trailer-out-ester-dhanya-shine-horror-thriller-477274"
+    },
+    {
+      "id": 1123,
+      "slug": "sky-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=p3ze3r5AC5A",
+      "source": "https://www.youtube.com/watch?v=p3ze3r5AC5A",
+      "publisher": "Valour Entertainment Studios",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAzMTIyMDI1MDAwMTE%3D"
+    },
+    {
+      "id": 1191,
+      "slug": "daaku-maharaaj-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=fNDRSver0uM",
+      "source": "https://www.youtube.com/watch?v=fNDRSver0uM",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://www.hindustantimes.com/entertainment/telugu-cinema/daaku-maharaaj-trailer-bobby-deol-locks-horns-with-nandamuri-balakrishna-in-telugu-debut-watch-101736047736288.html"
+    },
+    {
+      "id": 1195,
+      "slug": "gandhi-tatha-chettu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=A1Xozp18TMM",
+      "source": "https://www.youtube.com/watch?v=A1Xozp18TMM",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzIzMTIyMDIzMDAwMjI%3D"
+    },
+    {
+      "id": 1211,
+      "slug": "brahma-anandam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=B2WVxBp0ngU",
+      "source": "https://www.youtube.com/watch?v=B2WVxBp0ngU",
+      "publisher": "Swadharm Entertainment",
+      "publisher_evidence": "https://www.youtube.com/@SwadharmEntertainment"
+    },
+    {
+      "id": 1222,
+      "slug": "mazaka-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=K8m3Ke1-fY4",
+      "source": "https://www.youtube.com/watch?v=K8m3Ke1-fY4",
+      "publisher": "AK Entertainments",
+      "publisher_evidence": "https://www.youtube.com/watch?v=K8m3Ke1-fY4"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=MLU5ZEp9YDo",
+      "source": "https://www.youtube.com/watch?v=MLU5ZEp9YDo",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://indianexpress.com/article/entertainment/telugu/pawan-kalyan-promises-real-violence-in-ustaad-bhagat-singh-trailer-watch-video-10582633/lite/"
+    },
+    {
+      "id": 1257,
+      "slug": "band-melam-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=DHu2ZHqBJek",
+      "source": "https://www.youtube.com/watch?v=DHu2ZHqBJek",
+      "publisher": "Kona Venkat",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzE1MDQyMDI2MDAwMTY%3D"
+    },
+    {
+      "id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=8Y_D7-GCcxY",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY",
+      "publisher": "Annapurna Studios",
+      "publisher_evidence": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "id": 1324,
+      "slug": "mr-work-from-home-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=X1OSaCIYA6c",
+      "source": "https://www.youtube.com/watch?v=X1OSaCIYA6c",
+      "publisher": "Lotus Creative Works Official",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzEyMDEyMDI2MDAwMTA%3D"
+    },
+    {
+      "id": 1343,
+      "slug": "sandigdham-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=p5bD4a_q9PE",
+      "source": "https://www.youtube.com/watch?v=p5bD4a_q9PE",
+      "publisher": "Thirdha Creations",
+      "publisher_evidence": "https://www.moviebuff.com/sandigdham"
+    },
+    {
+      "id": 1345,
+      "slug": "robinhood-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NfsTxYtBiWg",
+      "source": "https://www.youtube.com/watch?v=NfsTxYtBiWg",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://www.youtube.com/watch?v=NfsTxYtBiWg"
+    },
+    {
+      "id": 1347,
+      "slug": "mad-square-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc",
+      "source": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc"
+    },
+    {
+      "id": 1353,
+      "slug": "jack-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=orJ_CQ3VU28",
+      "source": "https://www.youtube.com/watch?v=orJ_CQ3VU28",
+      "publisher": "Sri Venkateswara Cine Chitra",
+      "publisher_evidence": "https://www.youtube.com/watch?v=orJ_CQ3VU28"
+    },
+    {
+      "id": 1360,
+      "slug": "nagabandham-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=4YkbZTSoG2g",
+      "source": "https://www.youtube.com/watch?v=4YkbZTSoG2g",
+      "publisher": "Abhishek Pictures",
+      "publisher_evidence": "https://redchilliesvfx.com/projects/N"
+    },
+    {
+      "id": 1403,
+      "slug": "arjun-son-of-vyjayanthi-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4",
+      "source": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4",
+      "publisher": "NTR Arts",
+      "publisher_evidence": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4"
+    },
+    {
+      "id": 1405,
+      "slug": "samajavaragamana-2023",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NrRhdApPgmQ",
+      "source": "https://www.youtube.com/watch?v=NrRhdApPgmQ",
+      "publisher": "AK Entertainments",
+      "publisher_evidence": "https://www.classification.gov.au/titles/samajavaragamana"
+    },
+    {
+      "id": 1419,
+      "slug": "sarangapani-jathakam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=W0OqqkXP2_c",
+      "source": "https://www.youtube.com/watch?v=W0OqqkXP2_c",
+      "publisher": "Sridevi Movies",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI5MDMyMDI1MDAwNDU%3D"
+    },
+    {
+      "id": 1460,
+      "slug": "shashtipoorthi-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=_qb8UCGY6-g",
+      "source": "https://www.youtube.com/watch?v=_qb8UCGY6-g",
+      "publisher": "Maa Aaie Productions",
+      "publisher_evidence": "https://www.youtube.com/watch?v=_qb8UCGY6-g"
+    },
+    {
+      "id": 1631,
+      "slug": "hari-hara-veera-mallu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=Qv-NEQJehVU",
+      "source": "https://www.youtube.com/watch?v=Qv-NEQJehVU",
+      "publisher": "Mega Surya Production",
+      "publisher_evidence": "https://www.youtube.com/watch?v=Qv-NEQJehVU"
+    },
+    {
+      "id": 1747,
+      "slug": "mirai-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=ggJg6CcKtZE",
+      "source": "https://www.youtube.com/watch?v=ggJg6CcKtZE",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://www.youtube.com/watch?v=ggJg6CcKtZE"
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=_8J8LwoVH_0",
+      "source": "https://www.youtube.com/watch?v=_8J8LwoVH_0",
+      "publisher": "DVV Entertainment",
+      "publisher_evidence": "https://www.youtube.com/watch?v=_8J8LwoVH_0"
+    },
+    {
+      "id": 1757,
+      "slug": "telusu-kada-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=clB21Xnu_SU",
+      "source": "https://www.youtube.com/watch?v=clB21Xnu_SU",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://www.classification.gov.au/titles/telusu-kada"
+    },
+    {
+      "id": 1759,
+      "slug": "k-ramp-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=3dK_Qs_5Vv8",
+      "source": "https://www.youtube.com/watch?v=3dK_Qs_5Vv8",
+      "publisher": "Hasya Movies",
+      "publisher_evidence": "https://telugu.abplive.com/entertainment/cinema/kiran-abbavaram-yukti-thareja-starrer-k-ramp-movie-trailer-release-watch-here-223233"
+    },
+    {
+      "id": 1765,
+      "slug": "baahubali-the-epic-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=22oYiWnAcKM",
+      "source": "https://www.youtube.com/watch?v=22oYiWnAcKM",
+      "publisher": "Baahubali Movie",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzIzMDgyMDI1MDAwNDQ%3D"
+    },
+    {
+      "id": 1773,
+      "slug": "mass-jathara-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=Qm-wNxOcEL4",
+      "source": "https://www.youtube.com/watch?v=Qm-wNxOcEL4",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzE1MTAyMDI1MDAwNTY%3D"
+    },
+    {
+      "id": 1892,
+      "slug": "oke-oka-jeevitham-2022",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=8JdpwtkFML0",
+      "source": "https://www.youtube.com/watch?v=8JdpwtkFML0",
+      "publisher": "Dream Warrior Pictures",
+      "publisher_evidence": "https://www.dwp.in/video/oke-oka-jeevitham/"
+    },
+    {
+      "id": 1901,
+      "slug": "the-girlfriend-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=XgLlPN7oxwY",
+      "source": "https://www.youtube.com/watch?v=XgLlPN7oxwY",
+      "publisher": "Geetha Arts",
+      "publisher_evidence": "https://tfda.in/news/103-playing-the-role-of-durga-in-the-girlfriend-gave-me-immense-satisfaction-young-and-talented-actress-anu-emmanuel"
+    },
+    {
+      "id": 1986,
+      "slug": "andhra-king-taluka-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=oeY828c-AXo",
+      "source": "https://www.youtube.com/watch?v=oeY828c-AXo",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAxMTIyMDI1MDAwMzE%3D"
+    },
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=qlCBzdZSnlY",
+      "source": "https://www.youtube.com/watch?v=qlCBzdZSnlY",
+      "publisher": "14 Reels Plus",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI2MTEyMDI1MDAwNDE%3D"
+    },
+    {
+      "id": 1998,
+      "slug": "mowgli-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=gd3xol_YZyU",
+      "source": "https://www.youtube.com/watch?v=gd3xol_YZyU",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAyMTIyMDI1MDAwNDM%3D"
+    },
+    {
+      "id": 2021,
+      "slug": "champion-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5V9gNyaKpxg",
+      "source": "https://www.youtube.com/watch?v=5V9gNyaKpxg",
+      "publisher": "Vyjayanthi Network",
+      "publisher_evidence": "https://www.cinemaexpress.com/amp/story/telugu/news/2025/Dec/19/ram-charan-like-magadheera-for-me-i-hope-champion-becomes-a-big-success-for-roshan"
+    }
+  ]
+}

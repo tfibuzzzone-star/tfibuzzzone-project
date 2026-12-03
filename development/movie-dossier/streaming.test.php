@@ -1,0 +1,123 @@
+<?php
+
+// Standalone contract tests. Run with php development/movie-dossier/streaming.test.php.
+define('ABSPATH', __DIR__);
+
+class WP_Post {
+    public function __construct(
+        public int $ID,
+        public string $post_name,
+        public string $post_title,
+        public string $post_status = 'publish',
+        public string $post_type = 'tfbz_movie',
+        public string $post_password = ''
+    ) {
+    }
+}
+
+function get_post(int $id): ?WP_Post {
+    return $GLOBALS['posts'][$id] ?? null;
+}
+
+function get_permalink(WP_Post $post): string {
+    return 'https://fixture.test/movies/' . $post->post_name . '/';
+}
+
+function get_the_title(WP_Post $post): string {
+    return $post->post_title;
+}
+
+function home_url(string $path): string {
+    return 'https://fixture.test' . $path;
+}
+
+function wp_parse_url(string $url) {
+    return parse_url($url);
+}
+
+function esc_html(string $value): string {
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+}
+
+function esc_attr(string $value): string {
+    return esc_html($value);
+}
+
+function esc_url(string $value): string {
+    return esc_html($value);
+}
+
+function add_action(string $event, string $callback): void {
+    $GLOBALS['actions'][$event] = $callback;
+}
+
+function add_shortcode(string $tag, string $callback): void {
+    $GLOBALS['shortcodes'][$tag] = $callback;
+}
+
+function check_streaming(bool $condition, string $name): void {
+    if (!$condition) {
+        fwrite(STDERR, "FAIL $name\n");
+        exit(1);
+    }
+    echo "PASS $name\n";
+}
+
+require __DIR__ . '/streaming.php';
+
+$GLOBALS['actions']['init']();
+check_streaming($GLOBALS['shortcodes']['tfbz_verified_streaming'] === 'tfbz_verified_streaming', 'register the hub shortcode');
+
+$GLOBALS['posts'] = [
+    1098 => new WP_Post(1098, 'mana-shankara-vara-prasad-garu-2026', 'Mana Shankara Vara Prasad Garu (2026)'),
+    1629 => new WP_Post(1629, 'keedaa-cola-2023', 'Keedaa Cola <2023>'),
+    589 => new WP_Post(589, 'court-state-vs-a-nobody-2025', 'Court: State vs a Nobody'),
+    243 => new WP_Post(243, 'hanu-man-2024', 'Hanu-Man', 'draft'),
+    1732 => new WP_Post(1732, 'sammathame-2022', 'Sammathame', post_password: 'fixture'),
+];
+
+$bundle = tfbz_streaming_catalog();
+foreach ($bundle as $listing) {
+    foreach ($listing['providers'] as [$provider, $url]) {
+        check_streaming(tfbz_streaming_official_url($provider, $url), 'accept seed link for ' . $url);
+    }
+}
+
+foreach ([
+    'http://www.aha.video/movie/keedaa-cola',
+    'https://www.aha.video.example/movie/keedaa-cola',
+    'https://www.aha.video@example.test/movie/keedaa-cola',
+    'https://example.test@www.aha.video/movie/keedaa-cola',
+    'https://www.aha.video:444/movie/keedaa-cola',
+    'https://www.aha.video/movie/keedaa-cola?continue=https://example.test',
+    'https://www.aha.video/movie/keedaa-cola#malformed',
+    'https://www.aha.video/trailer/keedaa-cola',
+] as $unsafe) {
+    check_streaming(!tfbz_streaming_official_url('aha', $unsafe), 'reject an unsupported provider URL');
+}
+check_streaming(!tfbz_streaming_official_url('ZEE5', $bundle[1629]['providers'][0][1]), 'match a provider name to its own host');
+
+$dossier = tfbz_dossier_streaming(1098);
+check_streaming(str_contains($dossier, 'https://www.zee5.com/movies/details/mana-shankara-vara-prasad-garu/0-0-1z5904059'), 'render the provider link for the matching film');
+check_streaming(str_contains($dossier, '<time datetime="2026-12-02">2 Dec 2026</time>'), 'render the source check date');
+check_streaming(str_contains($dossier, 'href="https://fixture.test/streaming-now/"'), 'link the dossier to the canonical hub');
+check_streaming(!str_contains($dossier, 'India listing'), 'do not infer country scope');
+
+$empty = tfbz_dossier_streaming(999);
+check_streaming(str_contains($empty, 'No verified streaming link is listed for this film.'), 'describe missing evidence without claiming unavailability');
+check_streaming(!str_contains($empty, 'href="https://www.'), 'avoid a provider link for an unverified title');
+check_streaming(tfbz_streaming_provider_links([['aha', $bundle[1629]['providers'][0][1], '', '2026-02-31']]) === '', 'reject impossible source check dates');
+
+$hub = $GLOBALS['shortcodes']['tfbz_verified_streaming']();
+check_streaming(str_contains($hub, 'href="https://fixture.test/movies/keedaa-cola-2023/"'), 'link the hub to movie dossiers');
+check_streaming(str_contains($hub, 'Keedaa Cola &lt;2023&gt;'), 'escape titles rendered from WordPress');
+check_streaming(str_contains($hub, 'India listing'), 'label the explicitly localized provider page');
+check_streaming(!str_contains($hub, 'hanu-man-2024') && !str_contains($hub, 'sammathame-2022'), 'exclude draft and password-protected films');
+check_streaming(str_contains($hub, 'href="https://fixture.test/ott/"'), 'link the hub to OTT editorial coverage');
+
+$GLOBALS['posts'][1629]->post_name = 'unrelated-record';
+check_streaming(!str_contains(tfbz_dossier_streaming(1629), 'www.aha.video'), 'avoid linking a mismatched WordPress record');
+$GLOBALS['posts'][589]->post_type = 'page';
+check_streaming(!str_contains(tfbz_verified_streaming(), '81950906'), 'exclude a non-movie record from the hub');
+$GLOBALS['posts'] = [];
+check_streaming(str_contains(tfbz_verified_streaming(), 'Verified streaming links will appear here'), 'handle an empty public registry');

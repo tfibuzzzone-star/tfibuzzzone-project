@@ -1,121 +1,233 @@
 <?php
 /**
  * Plugin Name: TFIBuzzZone Cinema Dossier Candidate
- * Description: Isolated Dev-04 movie-profile renderer. Do not activate on production before release approval.
- * Version: 0.1.0
+ * Description: Read-only movie experience for the TFIBuzzZone movie and person catalogue.
+ * Version: 0.2.0
  */
 if (!defined('ABSPATH')) exit;
 
+require_once __DIR__.'/credits.php';
+require_once __DIR__.'/filmography.php';
+require_once __DIR__.'/media.php';
+require_once __DIR__.'/streaming.php';
+
 function tfbz_dossier_pending($reason) {
-    return '<span class="cd-pending">Pending</span><p class="cd-note">'.esc_html($reason).'</p>';
+    return '<p class="cd-note">'.esc_html($reason).'</p>';
 }
-function tfbz_dossier_meta($id,$key) {
-    $value=get_post_meta($id,$key,true);
+
+function tfbz_dossier_meta($id, $key) {
+    $value = get_post_meta($id, $key, true);
     return is_scalar($value) ? trim((string)$value) : '';
 }
-// A URL is not proof of rights. Data-18 must supply per-item clearance and verification evidence.
-function tfbz_dossier_cleared($id,$kind,$url) {
-    if (!$url || !wp_http_validate_url($url) || strtolower((string)wp_parse_url($url,PHP_URL_SCHEME)) !== 'https') return false;
-    return apply_filters('tfbz_dossier_cleared_asset',false,$id,$kind,$url) === true;
+
+// The source register grants clearance per asset. An attachment or URL alone is
+// not evidence that an image or video has been approved.
+function tfbz_dossier_cleared($id, $kind, $url) {
+    if (!is_string($url) || strtolower((string)wp_parse_url($url, PHP_URL_SCHEME)) !== 'https') return false;
+    return apply_filters('tfbz_dossier_cleared_asset', false, $id, $kind, $url) === true && (bool) wp_http_validate_url($url);
 }
+
 function tfbz_dossier_youtube_id($url) {
-    $p=wp_parse_url($url);
-    if (!is_array($p) || ($p['scheme']??'') !== 'https' || isset($p['user']) || isset($p['pass']) || isset($p['port'])) return '';
-    $host=strtolower($p['host']??''); $path=$p['path']??''; $id='';
-    if ($host==='youtu.be') $id=ltrim($path,'/');
-    elseif (in_array($host,['youtube.com','www.youtube.com','m.youtube.com'],true)) {
-        if ($path==='/watch') {parse_str($p['query']??'',$q); $id=$q['v']??'';}
-        elseif (strpos($path,'/embed/')===0) $id=substr($path,7);
+    $p = wp_parse_url($url);
+    if (!is_array($p) || ($p['scheme'] ?? '') !== 'https' || isset($p['user']) || isset($p['pass']) || isset($p['port'])) return '';
+    $host = strtolower($p['host'] ?? '');
+    $path = $p['path'] ?? '';
+    $id = '';
+    if ($host === 'youtu.be') {
+        $id = ltrim($path, '/');
+    } elseif (in_array($host, ['youtube.com', 'www.youtube.com', 'm.youtube.com'], true)) {
+        if ($path === '/watch') {
+            parse_str($p['query'] ?? '', $params);
+            $id = $params['v'] ?? '';
+        } elseif (strpos($path, '/embed/') === 0) {
+            $id = substr($path, 7);
+        }
     }
-    return is_string($id)&&preg_match('/^[A-Za-z0-9_-]{11}$/D',$id) ? $id : '';
+    return is_string($id) && preg_match('/^[A-Za-z0-9_-]{11}$/D', $id) ? $id : '';
 }
-function tfbz_dossier_component($tag,$id,$pending) {
-    // Reuse owning team's existing shortcode, never compute or read shadow totals here.
-    if (!in_array($tag,['tfbz_live_critics','tfbz_live_collections'],true)||!shortcode_exists($tag)) return tfbz_dossier_pending($pending);
-    $html=do_shortcode('['.$tag.' movie="'.absint($id).'"]');
-    return trim(wp_strip_all_tags($html))!=='' ? $html : tfbz_dossier_pending($pending);
-}
-function tfbz_dossier_credits($id) {
-    $rows=json_decode(tfbz_dossier_meta($id,'tfbz_credits'),true);
-    if (!is_array($rows)) return tfbz_dossier_pending('Verified cast and crew links are not available.');
-    $out=''; $seen=[];
-    foreach ($rows as $row) {
-        if (!is_array($row)) continue;
-        $pid=absint($row['person_id']??0); $role=$row['role']??'';
-        if (!$pid || !is_string($role) || !$role || get_post_type($pid)!=='tfbz_person'||get_post_status($pid)!=='publish') continue;
-        $key=$pid.':'.$role; if(isset($seen[$key]))continue; $seen[$key]=true;
-        $name=get_the_title($pid); $photo=get_the_post_thumbnail_url($pid,'medium');
-        $image=tfbz_dossier_cleared($pid,'portrait',$photo) ? '<img loading="lazy" decoding="async" width="480" height="600" src="'.esc_url($photo).'" alt="'.esc_attr($name).'">' : '<span class="cd-art cd-portrait" aria-hidden="true"></span>';
-        $out.='<a class="cd-person" href="'.esc_url(get_permalink($pid)).'">'.$image.'<strong>'.esc_html($name).'</strong><span>'.esc_html($role).'</span></a>';
+
+function tfbz_dossier_component($tag, $id, $pending) {
+    if (!in_array($tag, ['tfbz_live_critics', 'tfbz_live_collections'], true) || !shortcode_exists($tag)) {
+        return tfbz_dossier_pending($pending);
     }
-    return $out ? '<div class="cd-people">'.$out.'</div>' : tfbz_dossier_pending('Verified cast and crew links are not available.');
+    $html = do_shortcode('['.$tag.' movie="'.absint($id).'"]');
+    return trim(wp_strip_all_tags($html)) !== '' ? $html : tfbz_dossier_pending($pending);
 }
+
+function tfbz_dossier_browse($filters = []) {
+    return add_query_arg($filters, home_url('/movies/'));
+}
+
+function tfbz_dossier_terms($id, $taxonomy) {
+    $terms = get_the_terms($id, $taxonomy);
+    return is_array($terms) ? $terms : [];
+}
+
+function tfbz_dossier_poster($id, $size = 'large') {
+    $url = get_the_post_thumbnail_url($id, $size);
+    if (tfbz_dossier_cleared($id, 'poster', $url)) return $url;
+    $url = tfbz_dossier_meta($id, 'tfbz_poster_url');
+    if (in_array(strtolower((string)wp_parse_url($url, PHP_URL_HOST)), ['i.ytimg.com', 'img.youtube.com'], true)) return '';
+    return tfbz_dossier_cleared($id, 'poster', $url) ? $url : '';
+}
+
+function tfbz_dossier_poster_markup($id, $size = 'large') {
+    $title = get_the_title($id);
+    $poster = tfbz_dossier_poster($id, $size);
+    if (!$poster) {
+        return '<div class="cd-poster cd-no-art"><span>Poster unavailable</span></div>';
+    }
+    $loading = $size === 'large' ? 'fetchpriority="high"' : 'loading="lazy"';
+    return '<img class="cd-poster" src="'.esc_url($poster).'" alt="'.esc_attr($title.' poster').'" width="600" height="900" decoding="async" '.$loading.'>';
+}
+
+function tfbz_dossier_year($id) {
+    $year = '';
+    foreach (tfbz_dossier_terms($id, 'tfbz_film_year') as $term) {
+        if (preg_match('/^(?:19|20)\d{2}$/D', $term->slug)) {
+            $year = $term->slug;
+            break;
+        }
+    }
+    if ($year !== '') return $year;
+    $date = tfbz_dossier_meta($id, 'tfbz_release_date');
+    return preg_match('/^((?:19|20)\d{2})-\d{2}-\d{2}$/D', $date, $parts) ? $parts[1] : '';
+}
+
 function tfbz_dossier_facts($id) {
-    $release=tfbz_dossier_meta($id,'tfbz_release_date');
-    $d=DateTimeImmutable::createFromFormat('!Y-m-d',$release);
-    $release=($d && $d->format('Y-m-d')===$release) ? $d->format('j M Y') : '';
-    $runtime=tfbz_dossier_meta($id,'tfbz_runtime');
-    $runtime=ctype_digit($runtime)&&(int)$runtime>0 ? (int)$runtime.' min' : '';
-    $genres=wp_get_post_terms($id,'tfbz_film_genre',['fields'=>'names']);
-    $fields=['Release date'=>$release,'Runtime'=>$runtime,'Language'=>tfbz_dossier_meta($id,'tfbz_original_language'),'Genre'=>is_wp_error($genres)?'':implode(', ',$genres)];
-    $out='<dl class="cd-facts">';
-    foreach ($fields as $k=>$v) $out.='<div><dt>'.esc_html($k).'</dt><dd>'.esc_html($v?:'Not yet verified').'</dd></div>';
-    return $out.'</dl>';
+    $date = tfbz_dossier_meta($id, 'tfbz_release_date');
+    $parsed_date = DateTimeImmutable::createFromFormat('!Y-m-d', $date);
+    $release = $parsed_date && $parsed_date->format('Y-m-d') === $date ? $parsed_date->format('j M Y') : '';
+    $runtime = tfbz_dossier_meta($id, 'tfbz_runtime');
+    $names = wp_list_pluck(tfbz_dossier_terms($id, 'tfbz_film_genre'), 'name');
+    return array_filter([
+        'Release date' => $release,
+        'Runtime' => ctype_digit($runtime) && (int)$runtime > 0 ? (int)$runtime.' min' : '',
+        'Original language' => tfbz_dossier_meta($id, 'tfbz_original_language'),
+        'Certificate' => tfbz_dossier_meta($id, 'tfbz_age_rating'),
+        'Genre' => implode(' · ', $names),
+    ]);
 }
+
 function tfbz_dossier_related($id) {
-    $terms=wp_get_post_terms($id,'tfbz_film_genre',['fields'=>'ids']);
-    if(is_wp_error($terms)||!$terms)return tfbz_dossier_pending('Related titles need verified genre relationships.');
-    $q=new WP_Query(['post_type'=>'tfbz_movie','post_status'=>'publish','posts_per_page'=>6,'post__not_in'=>[$id],'no_found_rows'=>true,'tax_query'=>[['taxonomy'=>'tfbz_film_genre','field'=>'term_id','terms'=>$terms]]]);
-    $out='';foreach($q->posts as $p) $out.='<a class="cd-related-card" href="'.esc_url(get_permalink($p)).'">'.esc_html(get_the_title($p)).'</a>';
-    return $out?'<div class="cd-related">'.$out.'</div>':tfbz_dossier_pending('No matching films are available.');
+    $genres = wp_list_pluck(tfbz_dossier_terms($id, 'tfbz_film_genre'), 'term_id');
+    $year_terms = wp_list_pluck(tfbz_dossier_terms($id, 'tfbz_film_year'), 'term_id');
+    $tax_query = $genres
+        ? [['taxonomy' => 'tfbz_film_genre', 'field' => 'term_id', 'terms' => $genres]]
+        : ($year_terms ? [['taxonomy' => 'tfbz_film_year', 'field' => 'term_id', 'terms' => $year_terms]] : []);
+    if (!$tax_query) return [];
+    $q = new WP_Query([
+        'post_type' => 'tfbz_movie',
+        'post_status' => 'publish',
+        'has_password' => false,
+        'posts_per_page' => 6,
+        'post__not_in' => [$id],
+        'no_found_rows' => true,
+        'tax_query' => $tax_query,
+        'orderby' => ['date' => 'DESC', 'ID' => 'DESC'],
+    ]);
+    return $q->posts;
 }
+
 function tfbz_dossier_render() {
-    $id=get_queried_object_id();
-    if (!is_singular('tfbz_movie')||!$id||get_post_status($id)!=='publish') return '';
-    $title=get_the_title($id); $poster=get_the_post_thumbnail_url($id,'large');
-    $poster=tfbz_dossier_cleared($id,'poster',$poster)?$poster:'';
-    // Do not stretch a poster into a backdrop or fetch unlicensed images.
-    $backdrop=apply_filters('tfbz_dossier_backdrop_url','',$id);
-    $backdrop=is_string($backdrop)&&tfbz_dossier_cleared($id,'backdrop',$backdrop)?$backdrop:'';
-    $trailer=tfbz_dossier_meta($id,'tfbz_trailer_url');
-    $video=tfbz_dossier_cleared($id,'official_trailer',$trailer)?tfbz_dossier_youtube_id($trailer):'';
-    $source=tfbz_dossier_meta($id,'tfbz_source_url');
-    $verified=apply_filters('tfbz_dossier_facts_verified_at','',$id);
-    $summary=trim(wp_strip_all_tags(get_the_excerpt($id)));
-    $sections=['intelligence'=>'Movie intelligence','story'=>'Story & details','trailer'=>'Trailer','cast'=>'Cast & crew','watch'=>'Where to watch','trade'=>'Box office','reviews'=>'Reviews','related'=>'Related films','news'=>'News & gallery','sources'=>'Sources'];
+    $id = get_queried_object_id();
+    if (!is_singular('tfbz_movie') || !$id || get_post_status($id) !== 'publish') return '';
+    $post = get_post($id);
+    if (post_password_required($post)) return get_the_password_form($post);
+    $title = get_the_title($id);
+    $year = tfbz_dossier_year($id);
+    $summary = wp_strip_all_tags((string)get_post_field('post_excerpt', $id), true);
+    $genres = tfbz_dossier_terms($id, 'tfbz_film_genre');
+    $facts = tfbz_dossier_facts($id);
+    $languages = tfbz_dossier_terms($id, 'tfbz_film_language');
+    $featured_language = reset($languages);
+    $language = tfbz_dossier_meta($id, 'tfbz_original_language');
+    $trailer_publisher = tfbz_dossier_official_trailer($id)['publisher'] ?? '';
+    $trailer = tfbz_dossier_meta($id, 'tfbz_trailer_url');
+    $trailer = apply_filters('tfbz_dossier_trailer_url', $trailer, $id);
+    $trailer = is_string($trailer) && tfbz_dossier_cleared($id, 'official_trailer', $trailer) ? $trailer : '';
+    $video = $trailer ? tfbz_dossier_youtube_id($trailer) : '';
+    $related = tfbz_dossier_related($id);
+    $source = tfbz_dossier_meta($id, 'tfbz_source_url');
+    $notes = trim((string)get_post_field('post_content', $id));
+    $sections = ['cd-cast' => 'Cast & crew', 'cd-watch' => 'Where to watch', 'cd-reviews' => 'Reviews', 'cd-trade' => 'Box office'];
+    if ($related) $sections['cd-related'] = 'More films';
     ob_start(); ?>
-    <main class="cd" id="cinema-dossier">
-      <section class="cd-hero" aria-labelledby="cd-title">
-        <?php if($backdrop):?><img class="cd-backdrop" src="<?php echo esc_url($backdrop);?>" alt="" decoding="async"><?php endif;?>
-        <div class="cd-hero-inner">
-          <?php if($poster):?><img class="cd-poster" src="<?php echo esc_url($poster);?>" alt="<?php echo esc_attr($title.' poster');?>" width="600" height="900" fetchpriority="high"><?php else:?><div class="cd-art cd-poster"><strong><?php echo esc_html($title);?></strong><small>Artwork pending clearance</small></div><?php endif;?>
-          <div><p class="cd-kicker">CINEMA DOSSIER</p><h1 id="cd-title"><?php echo esc_html($title);?></h1>
-          <?php echo tfbz_dossier_facts($id);?>
-          <?php if($video):?><a class="cd-button" href="#cd-trailer">Official trailer</a><?php endif;?>
-          <a class="cd-button cd-secondary" href="#cd-intelligence">Movie intelligence</a></div>
+<main class="cd" id="cinema-dossier" data-film-slug="<?php echo esc_attr(get_post_field('post_name', $id)); ?>">
+  <div class="cd-hero">
+    <div class="cd-wrap">
+      <nav class="cd-back" aria-label="Movie directory"><a href="<?php echo esc_url(tfbz_dossier_browse()); ?>">← All movies</a></nav>
+      <section class="cd-hero-inner" aria-labelledby="cd-title">
+        <div class="cd-artwork"><?php echo tfbz_dossier_poster_markup($id); ?></div>
+        <div class="cd-title-block">
+          <?php if ($genres): ?><ul class="cd-genres">
+            <?php foreach ($genres as $genre): ?><li><a href="<?php echo esc_url(tfbz_dossier_browse(['tfbz_genre' => $genre->slug])); ?>"><?php echo esc_html($genre->name); ?></a></li><?php endforeach; ?>
+          </ul><?php endif; ?>
+          <h1 id="cd-title"><?php echo esc_html($title); ?></h1>
+          <ul class="cd-meta" aria-label="Film information">
+            <?php if ($year): ?><li><a href="<?php echo esc_url(tfbz_dossier_browse(['tfbz_year' => $year])); ?>"><?php echo esc_html($year); ?></a></li><?php endif; ?>
+            <?php if ($language): ?><li><?php if ($featured_language): ?><a href="<?php echo esc_url(tfbz_dossier_browse(['tfbz_language' => $featured_language->slug])); ?>"><?php echo esc_html($language); ?></a><?php else: echo esc_html($language); endif; ?></li><?php endif; ?>
+            <?php if (isset($facts['Runtime'])): ?><li><?php echo esc_html($facts['Runtime']); ?></li><?php endif; ?>
+            <?php if (isset($facts['Certificate'])): ?><li><?php echo esc_html($facts['Certificate']); ?></li><?php endif; ?>
+          </ul>
+          <?php if ($summary !== ''): ?><p class="cd-summary"><?php echo esc_html($summary); ?></p><?php else: echo tfbz_dossier_pending('A sourced short description is pending.'); endif; ?>
+          <div class="cd-actions">
+            <?php if ($trailer): ?><a class="cd-button cd-trailer" href="<?php echo esc_url($trailer); ?>" <?php if ($video): ?>data-video="<?php echo esc_attr($video); ?>"<?php endif; ?>><span class="cd-play-icon" aria-hidden="true"></span>Play trailer</a><?php endif; ?>
+            <a class="cd-button<?php if ($trailer) echo ' cd-secondary'; ?>" href="#cd-watch">Where to watch</a>
+            <button class="cd-button cd-secondary cd-save" type="button" aria-pressed="false" hidden>Save to My list</button>
+          </div>
         </div>
       </section>
-      <nav class="cd-nav" aria-label="Movie sections"><?php foreach($sections as $key=>$label):?><a href="#cd-<?php echo esc_attr($key);?>"><?php echo esc_html($label);?></a><?php endforeach;?></nav>
-      <section class="cd-section" id="cd-intelligence"><h2>Movie intelligence</h2><div class="cd-meters">
-        <article><h3>Critic Meter</h3><?php echo tfbz_dossier_component('tfbz_live_critics',$id,'Awaiting at least five eligible numeric reviews and source clearance.');?></article>
-        <article><h3>Audience Meter</h3><?php echo tfbz_dossier_pending('Awaiting 100 eligible ratings and an approved calculation. External platform scores are not cleared for reuse.');?></article>
-        <article><h3>Box Office</h3><p>Canonical trade report</p><a class="cd-button cd-secondary" href="#cd-trade">View sourced collections</a></article>
-      </div></section>
-      <section class="cd-section" id="cd-story"><h2>Story &amp; details</h2><?php if($summary):?><p><?php echo esc_html($summary);?></p><?php else: echo tfbz_dossier_pending('Synopsis awaiting verification.');endif;?></section>
-      <section class="cd-section" id="cd-trailer"><h2>Official trailer</h2><?php if($video):?><button class="cd-button cd-play" type="button" data-video="<?php echo esc_attr($video);?>">Play official trailer</button><div class="cd-player"></div><p><a href="<?php echo esc_url($trailer);?>">Official video source</a></p><?php else: echo tfbz_dossier_pending('Official channel and embed clearance awaiting verification.');endif;?></section>
-      <section class="cd-section" id="cd-cast"><h2>Cast &amp; crew</h2><?php echo tfbz_dossier_credits($id);?></section>
-      <section class="cd-section" id="cd-watch"><h2>Where to watch</h2><?php $ott=tfbz_dossier_meta($id,'tfbz_ott_status'); if($ott):?><p><?php echo esc_html($ott);?></p><p class="cd-note">Availability varies by country; check the streaming service directly.</p><?php else:echo tfbz_dossier_pending('Streaming availability awaiting confirmation.');endif;?></section>
-      <section class="cd-section" id="cd-trade"><h2>Box office</h2><details open><summary>Canonical collection report</summary><div class="cd-report"><?php echo tfbz_dossier_component('tfbz_live_collections',$id,'Awaiting a cleared canonical report.');?></div></details><p class="cd-note">Daily and regional figures appear only when the shared trade component supplies verified observations.</p></section>
-      <section class="cd-section" id="cd-reviews"><h2>Reviews</h2><p>Review sources and eligibility are listed in the <a href="#cd-intelligence">Critic Meter</a>. Reader voting remains closed pending consent and moderation approval.</p></section>
-      <section class="cd-section" id="cd-related"><h2>Related films</h2><?php echo tfbz_dossier_related($id);?></section>
-      <section class="cd-section" id="cd-news"><h2>News, videos &amp; galleries</h2><?php echo tfbz_dossier_pending('Film-linked editorial and rights-cleared gallery records are not connected yet.');?></section>
-      <section class="cd-section" id="cd-sources"><h2>Sources &amp; verification</h2><?php if(wp_http_validate_url($source)):?><p><a href="<?php echo esc_url($source);?>">Catalog source reference</a> (not proof of clearance)</p><?php endif;?><p><?php echo esc_html(is_string($verified)&&$verified ? 'Last verified: '.$verified : 'Last verified: Pending — no approved verification timestamp supplied.');?></p></section>
-    </main>
-    <?php return ob_get_clean();
+    </div>
+  </div>
+  <nav class="cd-nav" aria-label="Movie sections"><div class="cd-wrap">
+    <?php foreach ($sections as $key => $label): ?><a href="#<?php echo esc_attr($key); ?>"><?php echo esc_html($label); ?></a><?php endforeach; ?>
+  </div></nav>
+  <div class="cd-wrap cd-content">
+    <div class="cd-columns">
+      <section class="cd-section" id="cd-cast" aria-labelledby="cd-cast-title">
+        <div class="cd-section-heading"><h2 id="cd-cast-title">Cast &amp; crew</h2><a href="<?php echo esc_url(home_url('/people/')); ?>">Browse people →</a></div>
+        <?php echo tfbz_dossier_credits($id); ?>
+      </section>
+      <aside class="cd-side" aria-label="Film details and viewing options">
+        <section class="cd-panel" id="cd-watch" aria-labelledby="cd-watch-title" tabindex="-1">
+          <h2 id="cd-watch-title">Where to watch</h2>
+          <?php echo tfbz_dossier_streaming($id); ?>
+        </section>
+        <?php if ($facts): ?><section class="cd-panel" id="cd-details" aria-labelledby="cd-details-title"><h2 id="cd-details-title">Film details</h2><dl class="cd-facts">
+          <?php foreach ($facts as $label => $value): ?><div><dt><?php echo esc_html($label); ?></dt><dd><?php echo esc_html($value); ?></dd></div><?php endforeach; ?>
+        </dl></section><?php endif; ?>
+      </aside>
+    </div>
+    <div class="cd-columns cd-reporting">
+      <section class="cd-section" id="cd-reviews" aria-labelledby="cd-reviews-title"><h2 id="cd-reviews-title">Critic reviews</h2><?php echo tfbz_dossier_component('tfbz_live_critics', $id, 'Critic coverage is pending verification.'); ?></section>
+      <section class="cd-section" id="cd-trade" aria-labelledby="cd-trade-title"><h2 id="cd-trade-title">Box office</h2><?php echo tfbz_dossier_component('tfbz_live_collections', $id, 'A sourced box-office report is pending.'); ?></section>
+    </div>
+    <?php if ($related): ?><section class="cd-section" id="cd-related" aria-labelledby="cd-related-title"><div class="cd-section-heading"><h2 id="cd-related-title">More films</h2><a href="<?php echo esc_url(tfbz_dossier_browse($genres ? ['tfbz_genre' => $genres[0]->slug] : ($year ? ['tfbz_year' => $year] : []))); ?>">See all →</a></div>
+      <ul class="cd-related"><?php foreach ($related as $film): ?><li><a href="<?php echo esc_url(get_permalink($film)); ?>"><?php echo tfbz_dossier_poster_markup($film->ID, 'medium'); ?><strong><?php echo esc_html(get_the_title($film)); ?></strong></a></li><?php endforeach; ?></ul>
+    </section><?php endif; ?>
+    <?php if ($notes !== '' || wp_http_validate_url($source)): ?><details class="cd-panel cd-sources"><summary>Film notes and sources</summary>
+      <?php if ($notes !== '') echo do_shortcode(do_blocks($notes)); ?>
+      <?php if (wp_http_validate_url($source)): ?><p><a href="<?php echo esc_url($source); ?>">Catalogue source</a></p><?php endif; ?>
+    </details><?php endif; ?>
+  </div>
+  <?php if ($video): ?><dialog class="cd-dialog" aria-labelledby="cd-dialog-title">
+    <div class="cd-dialog-top"><h2 id="cd-dialog-title">Official trailer</h2><form method="dialog"><button type="submit" class="cd-button cd-secondary">Close</button></form></div>
+    <div class="cd-player"></div>
+    <p><a href="<?php echo esc_url($trailer); ?>"><?php echo esc_html($trailer_publisher !== '' ? 'Watch on '.$trailer_publisher : 'Open official video'); ?></a> · <a class="cd-watch-jump" href="#cd-watch">Where to watch</a> · <a href="<?php echo esc_url(home_url('/streaming-now/')); ?>">Streaming guide</a></p>
+  </dialog><?php endif; ?>
+</main>
+<?php return ob_get_clean();
 }
-add_shortcode('tfbz_cinema_dossier_candidate','tfbz_dossier_render');
-add_action('wp_enqueue_scripts',function(){
-    if(!is_singular('tfbz_movie'))return;
-    wp_enqueue_style('tfbz-cinema-dossier-candidate',plugins_url('dossier.css',__FILE__),[], '0.1.0');
-    wp_enqueue_script('tfbz-cinema-dossier-candidate',plugins_url('dossier.js',__FILE__),[], '0.1.0',true);
+
+add_shortcode('tfbz_cinema_dossier_candidate', 'tfbz_dossier_render');
+add_action('init', function () {
+    wp_register_script('tfbz-cinema-dossier-editor', plugins_url('editor.js', __FILE__), ['wp-blocks', 'wp-element', 'wp-block-editor'], '0.2.0', true);
+    register_block_type(__DIR__, ['render_callback' => 'tfbz_dossier_render']);
+});
+add_action('wp_enqueue_scripts', function () {
+    if (!is_singular(['tfbz_movie', 'tfbz_person']) && !is_page('streaming-now')) return;
+    wp_enqueue_style('tfbz-cinema-dossier-candidate', plugins_url('dossier.css', __FILE__), [], '0.2.0');
+    if (!is_singular('tfbz_movie')) return;
+    wp_enqueue_script('tfbz-cinema-dossier-candidate', plugins_url('dossier.js', __FILE__), [], '0.2.0', true);
 });
