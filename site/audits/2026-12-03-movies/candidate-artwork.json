@@ -1,0 +1,83 @@
+{
+  "checked_date": "2026-12-03",
+  "scope": "Local WordPress and Chromium. Synthetic fixture images were deliberately supplied as stand-ins for rights-cleared visual material. No production file was used or cleared.",
+  "browser_runs": [
+    {
+      "width": 320,
+      "dpr": 1,
+      "poster": "narrow.png",
+      "portrait_shape": [
+        64,
+        64,
+        "50%",
+        ""
+      ],
+      "assets": [
+        "narrow.png",
+        "circle.png"
+      ]
+    },
+    {
+      "width": 375,
+      "dpr": 1,
+      "poster": "narrow.png",
+      "portrait_shape": [
+        64,
+        64,
+        "50%",
+        ""
+      ],
+      "assets": [
+        "narrow.png",
+        "circle.png"
+      ]
+    },
+    {
+      "width": 768,
+      "dpr": 1,
+      "poster": "narrow.png",
+      "portrait_shape": [
+        64,
+        64,
+        "50%",
+        ""
+      ],
+      "assets": [
+        "narrow.png",
+        "circle.png"
+      ]
+    },
+    {
+      "width": 1024,
+      "dpr": 2,
+      "poster": "primary.png",
+      "portrait_shape": [
+        64,
+        64,
+        "50%",
+        ""
+      ],
+      "assets": [
+        "primary.png",
+        "circle.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "dpr": 2,
+      "poster": "primary.png",
+      "portrait_shape": [
+        64,
+        64,
+        "50%",
+        ""
+      ],
+      "assets": [
+        "primary.png",
+        "circle.png"
+      ]
+    }
+  ],
+  "tested": "The browser selected the 240-pixel or 840-pixel approved poster for its viewport and pixel density. It requested neither the uncleared variant nor the variant with a different crop ratio. Portraits remained circular and properly linked, creator and license links rendered separately, and revocation removed the portrait, attribution and alternate poster source.",
+  "pending": "Repeat using verified production assets and the final CDN URLs on production-equivalent staging. Confirm the register allows the actual crop, uses and derivatives."
+}

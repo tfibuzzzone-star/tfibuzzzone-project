@@ -24,7 +24,7 @@ To refresh the audit, run `python3 site/audit-movie-pages.py /tmp/tfbz-movie-pag
 
 [Navigation checks](navigation.json) record 54 separate route requests, the current URL for movie-directory pagination, exact language counts, four films without year terms and how the release sections use JavaScript to load homepage cards. The [release-year change set](../../../changesets/movie-experience-release-years.json) proposes filter memberships for those four titles.
 
-[Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 32 credit assignments for Mana Shankara Vara Prasad Garu, Dacoit: A Love Story and Mehbooba. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
+[Studio-sourced credit proposals](../../../changesets/movie-experience-credits.json) preserve current structured values and propose 43 proposed credit assignments for Mana Shankara Vara Prasad Garu, Dacoit: A Love Story, Mehbooba and Keedaa Cola. The evidence distinguishes published people IDs from profiles proposed for creation. Recheck names and aliases before assigning new IDs.
 
 [Local candidate replay](candidate-replay.json) records the completed 1,698-title render verification and the limits of that test. The current candidate has 537 titles with both structured credit sections in this replay. Existing editorial credit paragraphs are preserved separately, and matching the active live credit and artwork coverage remains a release requirement.
 
@@ -35,3 +35,5 @@ The snapshot contains 8,781 rendered credit entries across 1,272 titles. Of thos
 Ten priority films have [poster-source evidence](priority-poster-sources.json). The records checked contain no file-level written reuse permission for those candidates.
 
 [Performance results](candidate-performance.json) record the local mobile and desktop medians and the five-profile SQL comparison. The updated replay checks the new streaming listings, a keyboard-accessible My list toggle, and filtered pagination while preserving legacy film notes.
+
+[Artwork rendering results](candidate-artwork.json) record responsive source selection, circular portraits, attribution and revocation using synthetic media. The current local replay includes the Keedaa Cola credit proposal and 44 title-level streaming listings. Actual artwork permissions and regional playback remain release tests.

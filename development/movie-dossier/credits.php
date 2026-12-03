@@ -130,6 +130,12 @@ function tfbz_dossier_credits($id) {
     }
 
     if ($out === '') $out = tfbz_dossier_pending('Linked cast and crew profiles are awaiting verification.');
+    $sources = '';
+    foreach ($avatars as $pid => $url) {
+        $credit = tfbz_dossier_artwork_credit($pid, 'portrait', $url);
+        if ($credit !== '') $sources .= '<li>'.esc_html(get_the_title($pid)).' · '.$credit.'</li>';
+    }
+    if ($sources !== '') $out .= '<details class="cd-portrait-sources"><summary>Portrait sources</summary><ul>'.$sources.'</ul></details>';
     return '<div class="cd-credits">' . $out . '</div>';
 }
 
@@ -158,7 +164,7 @@ function tfbz_dossier_credit_avatars($profile_ids) {
     $photos = [];
     foreach ($attachments as $pid => $attachment_id) {
         if (!isset($images[$attachment_id])) continue;
-        foreach (['thumbnail', 'full'] as $size) {
+        foreach (['thumbnail', 'medium', 'full'] as $size) {
             $url = wp_get_attachment_image_url($attachment_id, $size);
             if (is_string($url) && tfbz_dossier_cleared($pid, 'portrait', $url)) {
                 $photos[$pid] = esc_url_raw($url);

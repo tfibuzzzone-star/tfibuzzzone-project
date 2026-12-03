@@ -129,6 +129,41 @@
       "profession": "Composer",
       "bio": "Sandeep Chowta composed music for Mehbooba (2018).",
       "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw"
+    },
+    {
+      "slug": "raghu-ram",
+      "title": "Raghu Ram",
+      "profession": "Actor",
+      "bio": "Raghu Ram appears in Keedaa Cola (2023) as Shots.",
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba"
+    },
+    {
+      "slug": "vishnu-oi",
+      "title": "Vishnu Oi",
+      "profession": "Actor",
+      "bio": "Vishnu Oi appears in Keedaa Cola (2023) as Sikandar.",
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba"
+    },
+    {
+      "slug": "ravindra-vijay",
+      "title": "Ravindra Vijay",
+      "profession": "Actor",
+      "bio": "Ravindra Vijay appears in Keedaa Cola (2023) as CEO.",
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba"
+    },
+    {
+      "slug": "jeevan-kumar",
+      "title": "Jeevan Kumar",
+      "profession": "Actor",
+      "bio": "Jeevan Kumar appears in Keedaa Cola (2023) as Jeevan.",
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba"
+    },
+    {
+      "slug": "saikrishna-gadwal",
+      "title": "Saikrishna Gadwal",
+      "profession": "Producer",
+      "bio": "Saikrishna Gadwal is credited as a producer of Keedaa Cola (2023).",
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba"
     }
   ],
   "changes": [
@@ -319,6 +354,61 @@
       ],
       "source": "https://tv.apple.com/in/movie/mehbooba/umc.cmc.7euguxdaoc8dssvw7rw9cu4qw",
       "corroborating_source": "https://www.youtube.com/watch?v=hvDDl1feEug"
+    },
+    {
+      "id": 1629,
+      "slug": "keedaa-cola-2023",
+      "field": "meta.tfbz_credits",
+      "old": "",
+      "new": [
+        {
+          "person_id": 422,
+          "role": "Cast · Naidu"
+        },
+        {
+          "person_id": 422,
+          "role": "Director"
+        },
+        {
+          "person_id": 422,
+          "role": "Producer"
+        },
+        {
+          "person_id": 2986,
+          "role": "Cast · Varadaraju"
+        },
+        {
+          "person_id": 4078,
+          "role": "Cast · Vaasthu"
+        },
+        {
+          "person_id": 2848,
+          "role": "Cast · Lancham"
+        },
+        {
+          "person_slug": "raghu-ram",
+          "role": "Cast · Shots"
+        },
+        {
+          "person_slug": "vishnu-oi",
+          "role": "Cast · Sikandar"
+        },
+        {
+          "person_slug": "ravindra-vijay",
+          "role": "Cast · CEO"
+        },
+        {
+          "person_slug": "jeevan-kumar",
+          "role": "Cast · Jeevan"
+        },
+        {
+          "person_slug": "saikrishna-gadwal",
+          "role": "Producer"
+        }
+      ],
+      "source": "https://tv.apple.com/in/movie/keedaa-cola/umc.cmc.1k1p9y2rk0kfex0rf0682ghba",
+      "corroborating_source": "https://www.aha.video/movie/keedaa-cola",
+      "identity_notes": "Aha names Chaitanya Rao Madadi in this role. Use that exact published profile (4078). Leave the similar title of person 3276 to a separate identity review. The board credits Dhaassyam Tharun Bhasker as director."
     }
   ],
   "display_corrections": [

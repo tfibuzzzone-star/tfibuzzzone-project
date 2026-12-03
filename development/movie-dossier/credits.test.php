@@ -64,6 +64,9 @@ function get_the_title($id) { return $GLOBALS['people'][$id]->post_title ?? ''; 
 function get_permalink($id) { return 'https://example.test/people/' . $GLOBALS['people'][$id]->post_name . '/'; }
 function get_post_thumbnail_id($pid) { return $GLOBALS['thumbnails'][$pid] ?? 0; }
 function wp_get_attachment_image_url($id, $size) { return 'https://example.test/media/' . $id . '-' . $size . '.jpg'; }
+function tfbz_dossier_artwork_credit($pid, $kind, $url) {
+    return $pid === 1 && $kind === 'portrait' && $url === 'https://example.test/media/101-full.jpg' ? '<a href="https://example.test/portrait-source">Fixture credit</a>' : '';
+}
 
 function tfbz_dossier_cleared($pid, $kind, $url) {
     $GLOBALS['clearances'][] = [$pid, $kind, $url];
@@ -102,12 +105,13 @@ credit_check(strpos($html, '<h3>Cast</h3>') !== false && strpos($html, '<h3>Crew
 credit_check(substr_count($html, '/people/sameera-example/') === 2 && substr_count($html, '>Lead actor<') === 1 && strpos($html, '>Producer · Screenwriter<') !== false, 'group roles on one card per person in each section');
 credit_check(strpos($html, '<img class="cd-credit-avatar" loading="lazy" decoding="async" width="64" height="64" src="https://example.test/media/101-full.jpg"') !== false, 'only the approved image URL renders and it loads lazily');
 credit_check(strpos($html, '/media/101-thumbnail.jpg') === false && strpos($html, '/media/102-') === false && strpos($html, '/media/106-') === false, 'unapproved renditions and a non-image attachment are withheld');
+credit_check(strpos($html, '<summary>Portrait sources</summary>') !== false && substr_count($html, 'Fixture credit') === 1, 'one approved attribution outside the profile links');
 credit_check(substr_count($html, 'cd-credit-initials') >= 3, 'initials cover missing or uncleared headshots');
 credit_check(strpos($html, 'Example &lt;Director&gt;') !== false && strpos($html, 'Writer &amp; director') !== false, 'names and roles are escaped');
 credit_check(strpos($html, '/people/draft-cameo/') === false && strpos($html, 'Protected Person') === false && strpos($html, 'Example Director Other') === false, 'draft, protected and malformed identity references are excluded');
 credit_check(strpos($html, '/people/known-actor/') !== false && strpos($html, '/people/shared-actor/') === false, 'an exact unique taxonomy slug can reach a profile, ambiguous slugs cannot');
 credit_check(strpos($html, '/movies/?tfbz_actor=shared-actor') !== false && strpos($html, '/movies/?tfbz_director=example-director-unlinked') !== false && substr_count($html, '>Browse films<') === 3, 'unlinked terms lead to accurately labelled directory filters');
-credit_check(count($queries) === 3 && count($clearances) === 4, 'profiles, exact-slug matches and attachments are queried in bounded batches');
+credit_check(count($queries) === 3 && count($clearances) === 6, 'profiles, exact-slug matches and attachments are queried in bounded batches');
 credit_check(tfbz_dossier_credit_initials('శ్రీ దేవి') === 'శ్రీదే', 'initials retain combining marks in Telugu');
 
 $credits = '{malformed';

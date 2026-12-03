@@ -1,5 +1,5 @@
 {
-  "scope": "Local WordPress replay of the 1,698 public film IDs, fresh synopsis and structured credit data, public snapshot taxonomy, and one sample body with legacy credit paragraphs. Captured sources and reporting integration stubs do not reconstruct the live theme plugins or the rights status of existing media.",
+  "scope": "Local WordPress replay of the 1,698 public film IDs, fresh synopsis and structured credit data, public snapshot taxonomy, and one sample body with legacy credit paragraphs. This replay also applies the Keedaa Cola credit proposal to a disposable local copy. It does not reconstruct the deployed theme plugins or establish original asset licensing.",
   "wordpress_engine": "WordPress with SQLite integration",
   "http_checks": 1698,
   "matched_live_synopses_on_http": 1698,
@@ -7,11 +7,11 @@
     "rendered": 1698,
     "exact_synopsis": 1698,
     "trailer_controls": 36,
-    "direct_streaming_listings": 35,
+    "direct_streaming_listings": 44,
     "linked_years": 1694,
-    "with_structured_cast": 570,
-    "with_structured_crew": 545,
-    "with_both_structure_groups": 537,
+    "with_structured_cast": 571,
+    "with_structured_crew": 546,
+    "with_both_structure_groups": 538,
     "source_credits_fixture": 1,
     "self_related": 0
   },

@@ -106,6 +106,21 @@
     box-shadow: 0 24px 56px #08090db8;
 }
 
+.cd .cd-art-credit,
+.cd .cd-portrait-sources {
+    margin-block-start: 8px;
+    color: var(--cd-muted);
+    font-size: 13px;
+}
+
+.cd .cd-portrait-sources summary {
+    display: list-item;
+    width: fit-content;
+    min-height: 44px;
+    padding-block: 12px;
+    cursor: pointer;
+}
+
 .cd-no-art {
     display: grid;
     align-content: end;

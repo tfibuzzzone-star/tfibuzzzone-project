@@ -206,3 +206,71 @@ function tfbz_dossier_select_official_trailer($url, $id) {
 
 add_filter('tfbz_dossier_cleared_asset', 'tfbz_dossier_media_approval', 10, 4);
 add_filter('tfbz_dossier_trailer_url', 'tfbz_dossier_select_official_trailer', 10, 2);
+
+function tfbz_dossier_artwork_credit($id, $kind, $url) {
+    $record = apply_filters('tfbz_dossier_artwork_attribution', [], $id, $kind, $url);
+    if (!is_array($record) || !is_string($record['creator'] ?? null) || trim($record['creator']) === '') return '';
+
+    $https_link = static function ($value) {
+        return is_string($value) && wp_parse_url($value, PHP_URL_SCHEME) === 'https' ? esc_url($value, ['https']) : '';
+    };
+    $name = esc_html($record['creator']);
+    $source = $https_link($record['source'] ?? null);
+    $license = is_string($record['license'] ?? null) ? esc_html($record['license']) : '';
+    $license_url = $https_link($record['license_url'] ?? null);
+    $changes = is_string($record['changes'] ?? null) ? esc_html($record['changes']) : '';
+    $credit = $source ? '<a href="'.$source.'">'.$name.'</a>' : $name;
+    if ($license !== '') $credit .= ' · '.($license_url ? '<a href="'.$license_url.'">'.$license.'</a>' : $license);
+    if ($changes !== '') $credit .= ' · '.$changes;
+    return $credit;
+}
+
+function tfbz_dossier_poster_is_cleared($id, $url) {
+    if (!is_string($url) || $url === '') return false;
+    $host = (string) wp_parse_url($url, PHP_URL_HOST);
+    if (preg_match('/(?:^|\.)ytimg\.com$|^img\.youtube\.com$/iD', $host)) return false;
+    return tfbz_dossier_cleared($id, 'poster', $url);
+}
+
+function tfbz_dossier_poster_renditions($id, $size) {
+    $attachment = (int) get_post_thumbnail_id($id);
+    $renditions = [];
+    if ($attachment && in_array(get_post_status($attachment), ['inherit', 'publish'], true) && wp_attachment_is_image($attachment)) {
+        $sizes = array_unique([$size, 'medium', 'medium_large', 'large', 'full']);
+        foreach ($sizes as $variant) {
+            $image = wp_get_attachment_image_src($attachment, $variant, false);
+            if (!$image) continue;
+            [$url, $width, $height] = $image;
+            if ($width > 0 && $height > 0 && !isset($renditions[$url]) && tfbz_dossier_poster_is_cleared($id, $url)) {
+                $renditions[$url] = [$url, (int) $width, (int) $height];
+            }
+        }
+    }
+
+    if ($renditions) return array_values($renditions);
+    $url = tfbz_dossier_meta($id, 'tfbz_poster_url');
+    return tfbz_dossier_poster_is_cleared($id, $url) ? [[$url, 600, 900]] : [];
+}
+
+function tfbz_dossier_poster_content($id, $size = 'large') {
+    $renditions = tfbz_dossier_poster_renditions($id, $size);
+    if (!$renditions) return ['<div class="cd-poster cd-no-art"><span>Poster unavailable</span></div>', ''];
+
+    [$url, $width, $height] = $renditions[0];
+    $credit = tfbz_dossier_artwork_credit($id, 'poster', $url);
+    $candidates = [];
+    foreach ($renditions as [$variant, $w, $h]) {
+        if (isset($candidates[$w]) || preg_match('/[\s,]/', $variant) || !wp_image_matches_ratio($width, $height, $w, $h)) continue;
+        if ($url !== $variant && $credit !== tfbz_dossier_artwork_credit($id, 'poster', $variant)) continue;
+        $candidates[$w] = esc_url_raw($variant).' '.$w.'w';
+    }
+
+    $hero = $size === 'large';
+    $sizes = $hero ? '(min-width: 900px) 288px, (min-width: 580px) 31vw, (min-width: 400px) 208px, 52vw'
+        : '(min-width: 900px) 195px, (min-width: 580px) 31vw, 46vw';
+    $responsive = count($candidates) > 1 ? ' srcset="'.esc_attr(implode(', ', $candidates)).'" sizes="'.$sizes.'"' : '';
+    $loading = $hero ? 'fetchpriority="high"' : 'loading="lazy"';
+    $alt = $hero ? get_the_title($id).' poster' : '';
+    $image = '<img class="cd-poster" src="'.esc_url($url).'" alt="'.esc_attr($alt).'" width="'.$width.'" height="'.$height.'" decoding="async" '.$loading.$responsive.'>';
+    return [$image, $credit];
+}

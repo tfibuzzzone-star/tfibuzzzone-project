@@ -63,24 +63,6 @@ function tfbz_dossier_terms($id, $taxonomy) {
     return is_array($terms) ? $terms : [];
 }
 
-function tfbz_dossier_poster($id, $size = 'large') {
-    $url = get_the_post_thumbnail_url($id, $size);
-    if (tfbz_dossier_cleared($id, 'poster', $url)) return $url;
-    $url = tfbz_dossier_meta($id, 'tfbz_poster_url');
-    if (in_array(strtolower((string)wp_parse_url($url, PHP_URL_HOST)), ['i.ytimg.com', 'img.youtube.com'], true)) return '';
-    return tfbz_dossier_cleared($id, 'poster', $url) ? $url : '';
-}
-
-function tfbz_dossier_poster_markup($id, $size = 'large') {
-    $title = get_the_title($id);
-    $poster = tfbz_dossier_poster($id, $size);
-    if (!$poster) {
-        return '<div class="cd-poster cd-no-art"><span>Poster unavailable</span></div>';
-    }
-    $loading = $size === 'large' ? 'fetchpriority="high"' : 'loading="lazy"';
-    return '<img class="cd-poster" src="'.esc_url($poster).'" alt="'.esc_attr($title.' poster').'" width="600" height="900" decoding="async" '.$loading.'>';
-}
-
 function tfbz_dossier_year($id) {
     $year = '';
     foreach (tfbz_dossier_terms($id, 'tfbz_film_year') as $term) {
@@ -182,6 +164,7 @@ function tfbz_dossier_render() {
     $trailer = is_string($trailer) && tfbz_dossier_cleared($id, 'official_trailer', $trailer) ? $trailer : '';
     $video = $trailer ? tfbz_dossier_youtube_id($trailer) : '';
     $related = tfbz_dossier_related($id);
+    [$hero_poster, $hero_credit] = tfbz_dossier_poster_content($id);
     $source = wp_http_validate_url(tfbz_dossier_meta($id, 'tfbz_source_url'));
     [$notes, $credit_notes] = tfbz_dossier_split_notes(trim((string)get_post_field('post_content', $id)));
     $sections = ['cd-cast' => 'Cast & crew', 'cd-watch' => 'Where to watch', 'cd-reviews' => 'Reviews', 'cd-trade' => 'Box office'];
@@ -192,7 +175,7 @@ function tfbz_dossier_render() {
     <div class="cd-wrap">
       <nav class="cd-back" aria-label="Movie directory"><a href="<?php echo esc_url(tfbz_dossier_browse()); ?>">← All movies</a></nav>
       <section class="cd-hero-inner" aria-labelledby="cd-title">
-        <div class="cd-artwork"><?php echo tfbz_dossier_poster_markup($id); ?></div>
+        <div class="cd-artwork"><?php echo $hero_poster; ?><?php if ($hero_credit !== ''): ?><p class="cd-art-credit"><?php echo $hero_credit; ?></p><?php endif; ?></div>
         <div class="cd-title-block">
           <?php if ($genres): ?><ul class="cd-genres">
             <?php foreach ($genres as $genre): ?><li><a href="<?php echo esc_url(tfbz_dossier_browse(['tfbz_genre' => $genre->slug])); ?>"><?php echo esc_html($genre->name); ?></a></li><?php endforeach; ?>
@@ -241,7 +224,11 @@ function tfbz_dossier_render() {
       <section class="cd-section" id="cd-trade" aria-labelledby="cd-trade-title"><h2 id="cd-trade-title">Box office</h2><?php echo tfbz_dossier_component('tfbz_live_collections', $id, 'A sourced box-office report is pending.'); ?></section>
     </div>
     <?php if ($related): ?><section class="cd-section" id="cd-related" aria-labelledby="cd-related-title"><div class="cd-section-heading"><h2 id="cd-related-title">More films</h2><a href="<?php echo esc_url(tfbz_dossier_browse($genres ? ['tfbz_genre' => $genres[0]->slug] : ($year ? ['tfbz_year' => $year] : []))); ?>">See all →</a></div>
-      <ul class="cd-related"><?php foreach ($related as $film): ?><li><a href="<?php echo esc_url(get_permalink($film)); ?>"><?php echo tfbz_dossier_poster_markup($film->ID, 'medium'); ?><strong><?php echo esc_html(get_the_title($film)); ?></strong></a></li><?php endforeach; ?></ul>
+      <ul class="cd-related"><?php foreach ($related as $film):
+        [$poster, $credit] = tfbz_dossier_poster_content($film->ID, 'medium'); ?>
+        <li><a href="<?php echo esc_url(get_permalink($film)); ?>"><?php echo $poster; ?><strong><?php echo esc_html(get_the_title($film)); ?></strong></a>
+          <?php if ($credit !== ''): ?><p class="cd-art-credit"><?php echo $credit; ?></p><?php endif; ?>
+        </li><?php endforeach; ?></ul>
     </section><?php endif; ?>
     <?php if ($notes !== '' || $source): ?><details class="cd-panel cd-sources"><summary>Film notes and sources</summary>
       <?php if ($notes !== '') echo tfbz_dossier_render_notes($notes, $id); ?>

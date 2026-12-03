@@ -30,6 +30,12 @@ return [
             ['Prime Video', 'https://www.primevideo.com/detail/0OO3IZOUKK5UD2OCTPVXBA4AO0', 'Telugu', '2026-12-03'],
         ],
     ],
+    430 => [
+        'slug' => 'sankranthiki-vasthunam-2025',
+        'providers' => [
+            ['ZEE5', 'https://www.zee5.com/movies/details/sankranthiki-vasthunam/0-0-1z5710014', 'Telugu audio · subscription shown', '2026-12-02'],
+        ],
+    ],
     589 => [
         'slug' => 'court-state-vs-a-nobody-2025',
         'providers' => [
@@ -46,6 +52,12 @@ return [
         'slug' => 'hit-the-third-case-2025',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/81999621', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
+    596 => [
+        'slug' => 'kuberaa-2025',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0H4F08S9TX79QMGPKI09RXMYXP', 'Telugu audio · Prime membership shown', '2026-12-02'],
         ],
     ],
     1098 => [
@@ -114,6 +126,12 @@ return [
             ['Netflix', 'https://www.netflix.com/in/title/82735085', 'India listing · Telugu original audio', '2026-12-02'],
         ],
     ],
+    1253 => [
+        'slug' => 'repu-udayam-10-gantalaku-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0UB3GUGE4ZC6H1Z9FN20H6PJ6P', 'Telugu audio listed · check regional access', '2026-12-02'],
+        ],
+    ],
     1255 => [
         'slug' => 'ustaad-bhagat-singh-2026',
         'providers' => [
@@ -174,10 +192,28 @@ return [
             ['Prime Video', 'https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC', 'Telugu audio · check regional access', '2026-12-02'],
         ],
     ],
+    1330 => [
+        'slug' => 'purushaha-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0LX9TVIJE3KM8X24ESECF8LNZ0', 'Telugu audio listed · check regional access', '2026-12-02'],
+        ],
+    ],
     1346 => [
         'slug' => 'peddi-2026',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/83075036', 'India listing', '2026-12-02'],
+        ],
+    ],
+    1348 => [
+        'slug' => 'kotha-malupu-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0QNBHVX9N19LTON75UF1AP3VP7', 'Telugu audio listed · check regional access', '2026-12-02'],
+        ],
+    ],
+    1362 => [
+        'slug' => 'srinivasa-mangapuram-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37/', 'Telugu audio · Prime membership shown', '2026-12-02'],
         ],
     ],
     1363 => [
@@ -192,10 +228,22 @@ return [
             ['aha', 'https://www.aha.video/movie/keedaa-cola', '', '2026-12-02'],
         ],
     ],
+    1639 => [
+        'slug' => 'kingdom-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81678097', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
     1732 => [
         'slug' => 'sammathame-2022',
         'providers' => [
             ['aha', 'https://www.aha.video/movie/sammathame', '', '2026-12-02'],
+        ],
+    ],
+    1751 => [
+        'slug' => 'they-call-him-og-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81902063', 'India listing · Telugu original audio', '2026-12-02'],
         ],
     ],
     1757 => [
@@ -208,6 +256,12 @@ return [
         'slug' => 'mass-jathara-2025',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/81678098', 'India listing · Telugu original audio', '2026-12-02'],
+        ],
+    ],
+    1992 => [
+        'slug' => 'akhanda-2-thaandavam-2025',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82180284', 'India listing · Telugu original audio', '2026-12-02'],
         ],
     ],
     2021 => [
