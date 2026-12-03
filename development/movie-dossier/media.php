@@ -86,6 +86,46 @@ function tfbz_dossier_official_trailers() {
             'url' => 'https://www.youtube.com/watch?v=5pB51v3EpeQ',
             'publisher' => 'Samantha',
         ],
+        1108 => [
+            'slug' => 'zamana-2026',
+            'url' => 'https://www.youtube.com/watch?v=NnXKG0Sdoj4',
+            'publisher' => 'T-Series Telugu',
+        ],
+        1109 => [
+            'slug' => 'barabar-premistha-2026',
+            'url' => 'https://www.youtube.com/watch?v=rs5RDZjl0ps',
+            'publisher' => 'Nivriti Vibes',
+        ],
+        1119 => [
+            'slug' => '1-1-offer-2026',
+            'url' => 'https://www.youtube.com/watch?v=coHtT-iUxs4',
+            'publisher' => 'TFPC',
+        ],
+        1330 => [
+            'slug' => 'purushaha-2026',
+            'url' => 'https://www.youtube.com/watch?v=xs_NcJrsVy8',
+            'publisher' => 'Junglee Music Telugu',
+        ],
+        1213 => [
+            'slug' => 'laila-2025',
+            'url' => 'https://www.youtube.com/watch?v=FyhFBHpTh6Y',
+            'publisher' => 'Junglee Music Telugu',
+        ],
+        1481 => [
+            'slug' => '8-vasantalu-2025',
+            'url' => 'https://www.youtube.com/watch?v=aPPME4nMcJI',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        1490 => [
+            'slug' => 'uppu-kappurambu-2025',
+            'url' => 'https://www.youtube.com/watch?v=nIiu4qqtJUk',
+            'publisher' => 'Prime Video India',
+        ],
+        1639 => [
+            'slug' => 'kingdom-2025',
+            'url' => 'https://www.youtube.com/watch?v=xqdXSA8hNI4',
+            'publisher' => 'Sithara Entertainments',
+        ],
         1098 => [
             'slug' => 'mana-shankara-vara-prasad-garu-2026',
             'url' => 'https://www.youtube.com/watch?v=UtVijamJJcg',

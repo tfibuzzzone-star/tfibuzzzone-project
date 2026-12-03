@@ -1,17 +1,17 @@
 {
-  "scope": "Local WordPress replay of all 1,698 public film IDs, fresh synopsis and published credit data, public snapshot taxonomy, and a sample film body with legacy credit paragraphs. The disposable fixture includes Keedaa Cola, six additional 2026 credit proposals, and an installed repository credit plugin. Media, plugin version and editorial parity require the production-equivalent staging copy.",
+  "scope": "Local WordPress replay of all 1,698 public film IDs, exact live synopses, public snapshot taxonomy and sampled editorial content. The disposable fixture includes credit proposals, an installed repository credit plugin and explicitly approved local test assets. Media, exact deployed plugin version and editorial parity require a production-equivalent staging copy.",
   "wordpress_engine": "WordPress with SQLite integration",
   "http_checks": 1698,
   "matched_live_synopses_on_http": 1698,
   "final_block_checks": {
     "rendered": 1698,
     "exact_synopsis": 1698,
-    "trailer_controls": 51,
-    "direct_streaming_listings": 64,
+    "trailer_controls": 59,
+    "direct_streaming_listings": 74,
     "linked_years": 1694,
-    "with_structured_cast": 577,
-    "with_structured_crew": 552,
-    "with_both_structure_groups": 544,
+    "with_structured_cast": 581,
+    "with_structured_crew": 556,
+    "with_both_structure_groups": 548,
     "source_credits_fixture": 1,
     "self_related": 0
   },
@@ -115,7 +115,7 @@
     ],
     "scope": "Official provider page locality. Current playback, subscription eligibility and licensing territory remain unverified."
   },
-  "trailer_controls_note": "Among 51 sourced trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 50 render inline controls. The count describes markup independently of playback.",
+  "trailer_controls_note": "Among 59 sourced official trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 58 render inline controls. Playback remains unverified.",
   "audio_and_storefront_filters": {
     "browser_runs": [
       {
@@ -408,5 +408,21 @@
       }
     ],
     "scope": "Anonymous local guide without JavaScript for catalogue filters. Provider destinations, locale scopes and audio fields come from the recorded provider rows. The keyboard trailer test uses a controlled iframe and does not verify playback."
+  },
+  "wave7_streaming_totals": {
+    "films": 74,
+    "provider_destinations": 93,
+    "provider_destinations_with_audio": 79,
+    "browser_verified_widths_px": [
+      375,
+      1440
+    ],
+    "separate_offer_test": {
+      "film": "Nagabandham",
+      "provider": "Prime Video",
+      "hindi_edition": "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+      "multilingual_edition": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+      "filter_selection_and_movie_handoff_passed": true
+    }
   }
 }

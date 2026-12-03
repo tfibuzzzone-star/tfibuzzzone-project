@@ -43,9 +43,73 @@ function tfbz_dossier_credit_content($id) {
     if (function_exists('tfbz_fc_render') && $id === (int)get_queried_object_id()) {
         // Keep the installed catalogue, image attributions and editorial sources together.
         $existing = tfbz_fc_render('', ['attrs' => ['anchor' => 'dz-cast']]);
-        if (is_string($existing) && $existing !== '') return '<div class="cd-existing-credits">'.$existing.'</div>';
+        if (is_string($existing) && $existing !== '') {
+            return '<div class="cd-existing-credits">'.tfbz_dossier_existing_portraits($existing).'</div>';
+        }
     }
     return tfbz_dossier_credits($id);
+}
+
+function tfbz_dossier_existing_portraits(string $html): string {
+    if (!class_exists('DOMDocument') || !str_contains($html, 'tfbz-credit-name')) return $html;
+
+    $document = new DOMDocument();
+    $source = '<!doctype html><html><head><meta charset="UTF-8"></head><body>'.$html.'</body></html>';
+    if (!$document->loadHTML($source, LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING)) return $html;
+    $xpath = new DOMXPath($document);
+    $pending = [];
+    $card_links = $xpath->query('//li/a[span[contains(concat(" ", normalize-space(@class), " "), " tfbz-credit-name ")] and not(.//img or .//picture)]');
+    foreach ($card_links as $anchor) {
+        $url = $anchor->getAttribute('href');
+        $path = wp_parse_url($url, PHP_URL_PATH);
+        if (is_string($path) && preg_match('~^/people/([^/]+)/$~D', $path, $match)) {
+            $pending[$match[1]][] = [$anchor, $url];
+        }
+    }
+    $profiles = [];
+    $limit = count($pending) * 2 + 1;
+    $people = tfbz_dossier_credit_people('post_name__in', array_keys($pending), $limit);
+    if (count($people) >= $limit) return $html;
+    foreach ($people as $post) {
+        $profiles[$post->post_name][] = $post;
+    }
+    $matches = [];
+    foreach ($profiles as $slug => $posts) {
+        if (count($posts) !== 1 || !isset($pending[$slug])) continue;
+        $person = $posts[0];
+        $permalink = get_permalink($person);
+        foreach ($pending[$slug] as [$anchor, $url]) {
+            if ($permalink === $url) $matches[$person->ID][] = $anchor;
+        }
+    }
+
+    $sources = '';
+    foreach (tfbz_dossier_credit_avatars(array_keys($matches)) as $id => $url) {
+        $credit = tfbz_dossier_artwork_credit($id, 'portrait', $url);
+        if ($credit === '') continue;
+
+        foreach ($matches[$id] as $anchor) {
+            $image = $document->createElement('img');
+            foreach (['class' => 'tfbz-face', 'width' => '64', 'height' => '64', 'src' => $url,
+                'loading' => 'lazy', 'decoding' => 'async', 'alt' => ''] as $attribute => $value) {
+                $image->setAttribute($attribute, $value);
+            }
+            $placeholder = $xpath->query('./span[contains(concat(" ", normalize-space(@class), " "), " tfbz-face-pending ")]', $anchor)->item(0);
+            if ($placeholder) {
+                $anchor->replaceChild($image, $placeholder);
+            } else {
+                $anchor->insertBefore($image, $anchor->firstChild);
+            }
+        }
+        $sources .= '<li>'.esc_html(get_the_title($id)).' · '.$credit.'</li>';
+    }
+    if ($sources === '') return $html;
+
+    $markup = '';
+    foreach ($document->getElementsByTagName('body')->item(0)->childNodes as $node) {
+        $markup .= $document->saveHTML($node);
+    }
+    return $markup.'<details class="cd-portrait-sources"><summary>Additional portrait sources</summary><ul>'.$sources.'</ul></details>';
 }
 
 function tfbz_dossier_credits($id) {

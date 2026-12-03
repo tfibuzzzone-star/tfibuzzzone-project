@@ -266,5 +266,140 @@
       }
     ],
     "limitations": "These tests verify local rendering, the linked license and creator credits, keyboard access to attribution and reciprocal profile routes. Media optimization, release-register approval and deployed image parity remain staging checks. Two sampled live film cards already display a bundled portrait."
+  },
+  "existing_renderer_portraits": {
+    "scope": "Disposable WordPress with the repository Film Credits plugin. The approved fixture includes ten genuine portraits and five exact existing live cast-card identities supplied to the local catalogue. The deployed version still requires staging parity. Production media was not changed.",
+    "render_preservation": {
+      "films": 1698,
+      "films_with_added_portraits": 132,
+      "preserved_existing_images": 1550,
+      "new_approved_image_cards": 169,
+      "dropped_people": 0,
+      "dropped_images": 0
+    },
+    "captured_name_only_card_tests": [
+      {
+        "film_id": 243,
+        "person_id": 2816,
+        "linked_live_credit_exists": true,
+        "name_only_markup_test": true
+      },
+      {
+        "film_id": 247,
+        "person_id": 4129,
+        "linked_live_credit_exists": true,
+        "name_only_markup_test": true
+      },
+      {
+        "film_id": 236,
+        "person_id": 3021,
+        "linked_live_credit_exists": true,
+        "name_only_markup_test": true
+      },
+      {
+        "film_id": 248,
+        "person_id": 231,
+        "linked_live_credit_exists": true,
+        "name_only_markup_test": true
+      },
+      {
+        "film_id": 327,
+        "person_id": 328,
+        "linked_live_credit_exists": true,
+        "name_only_markup_test": true
+      }
+    ],
+    "browser_sample": [
+      {
+        "person_id": 2816,
+        "film_path": "/movies/hanu-man-2024/",
+        "viewport_width_px": 375,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 4129,
+        "film_path": "/movies/sita-ramam-2022/",
+        "viewport_width_px": 375,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 3021,
+        "film_path": "/movies/pushpa-2-the-rule-2024/",
+        "viewport_width_px": 375,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 231,
+        "film_path": "/movies/rangasthalam-2018/",
+        "viewport_width_px": 375,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 328,
+        "film_path": "/movies/maryada-ramanna-2010/",
+        "viewport_width_px": 375,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 2816,
+        "film_path": "/movies/hanu-man-2024/",
+        "viewport_width_px": 1440,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 4129,
+        "film_path": "/movies/sita-ramam-2022/",
+        "viewport_width_px": 1440,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 3021,
+        "film_path": "/movies/pushpa-2-the-rule-2024/",
+        "viewport_width_px": 1440,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 231,
+        "film_path": "/movies/rangasthalam-2018/",
+        "viewport_width_px": 1440,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      },
+      {
+        "person_id": 328,
+        "film_path": "/movies/maryada-ramanna-2010/",
+        "viewport_width_px": 1440,
+        "circular_true_original_or_credited_derivative": true,
+        "attribution_passed": true,
+        "filmography_return_passed": true,
+        "revocation_preserved_original_card": true
+      }
+    ]
   }
 }

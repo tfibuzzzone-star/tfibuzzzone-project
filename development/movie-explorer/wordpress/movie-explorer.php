@@ -2,11 +2,13 @@
 /**
  * Plugin Name: TFIBuzzZone Movie Explorer
  * Description: Server-rendered discovery and navigation for the existing movie catalogue.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Requires PHP: 7.4
  */
 
 defined('ABSPATH') || exit;
+
+require_once __DIR__ . '/release-navigation.php';
 
 const TFBZ_EXPLORER_PAGE_SIZE = 30;
 
@@ -152,11 +154,11 @@ function tfbz_explorer_enhance_catalogue(string $catalogue, array $filters, int 
     [$markup, $offset] = $summary[0];
     $total = (int) str_replace(',', '', $summary[1][0]);
     $result = '<p class="tfbz-cat-summary" id="tfbz-explorer-results" tabindex="-1">' . esc_html($summary[1][0]) . ($total === 1 ? ' film found' : ' films found') . '</p>';
-    if ($total === 0 && $page > 1) {
+    $last = (int) ceil($total / TFBZ_EXPLORER_PAGE_SIZE);
+    if ($page > 1 && $page > $last) {
         $result .= '<p>' . tfbz_explorer_link('Back to the first page of these results', tfbz_explorer_url($filters)) . '</p>';
     }
     $catalogue = substr_replace($catalogue, $result, $offset, strlen($markup));
-    $last = (int) ceil($total / TFBZ_EXPLORER_PAGE_SIZE);
     $pager = tfbz_explorer_pagination($filters, $page, $last);
     if ($pager === '') {
         return $catalogue;
@@ -169,11 +171,11 @@ function tfbz_explorer_enhance_catalogue(string $catalogue, array $filters, int 
 }
 
 function tfbz_explorer_assets(): void {
-    wp_enqueue_style('tfbz-movie-explorer', plugins_url('explorer.css', __FILE__), [], '1.0.0');
+    wp_enqueue_style('tfbz-movie-explorer', plugins_url('explorer.css', __FILE__), [], '1.1.0');
 }
 
 function tfbz_explorer_enqueue(): void {
-    if (is_page('movies') || is_post_type_archive('tfbz_movie') || is_tax(array_values(tfbz_explorer_taxonomies()))) {
+    if (is_page(['movies', 'in-cinemas', 'streaming-now', 'coming-soon']) || is_post_type_archive('tfbz_movie') || is_tax(array_values(tfbz_explorer_taxonomies()))) {
         tfbz_explorer_assets();
     }
 }
@@ -209,6 +211,7 @@ function tfbz_explorer_archive_shortcode(): string {
 function tfbz_explorer_register(): void {
     add_shortcode('tfbz_movie_explorer', 'tfbz_explorer_shortcode');
     add_shortcode('tfbz_movie_explorer_navigation', 'tfbz_explorer_archive_shortcode');
+    add_shortcode('tfbz_release_fallback', 'tfbz_explorer_release_fallback');
 }
 
 add_action('init', 'tfbz_explorer_register');

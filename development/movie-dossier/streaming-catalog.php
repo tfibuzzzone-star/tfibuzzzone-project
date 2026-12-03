@@ -108,6 +108,12 @@ return [
             ['Netflix', 'https://www.netflix.com/in/title/81671559', '', '2026-12-02', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
         ],
     ],
+    1090 => [
+        'slug' => 'psych-siddhartha-2026',
+        'providers' => [
+            ['aha', 'https://www.aha.video/movie/psych-siddhartha', '', '2026-12-03', '', []],
+        ],
+    ],
     1098 => [
         'slug' => 'mana-shankara-vara-prasad-garu-2026',
         'providers' => [
@@ -138,6 +144,18 @@ return [
         'slug' => 'cheekatilo-2026',
         'providers' => [
             ['Prime Video', 'https://www.primevideo.com/detail/0GZG8X8UDN1GJT9HFB6KR07LCN', 'Prime membership shown', '2026-12-02', '', ['te' => 'listed']],
+        ],
+    ],
+    1113 => [
+        'slug' => 'euphoria-2026',
+        'providers' => [
+            ['aha', 'https://www.aha.video/movie/euphoria', '', '2026-12-03', '', []],
+        ],
+    ],
+    1120 => [
+        'slug' => 'amaravathiki-aahvanam-2026',
+        'providers' => [
+            ['aha', 'https://www.aha.video/movie/amaravathiki-ahwanam', '', '2026-12-03', '', []],
         ],
     ],
     1121 => [
@@ -290,6 +308,13 @@ return [
             ['Netflix', 'https://www.netflix.com/in/title/81680625', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
         ],
     ],
+    1360 => [
+        'slug' => 'nagabandham-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3', 'Multilingual edition · Prime membership shown', '2026-12-03', '', ['ta' => 'listed', 'te' => 'listed', 'kn' => 'listed', 'ml' => 'listed']],
+            ['Prime Video', 'https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA', 'Hindi edition · Prime membership shown', '2026-12-03', '', ['hi' => 'listed']],
+        ],
+    ],
     1362 => [
         'slug' => 'srinivasa-mangapuram-2026',
         'providers' => [
@@ -300,6 +325,18 @@ return [
         'slug' => 'lenin-2026',
         'providers' => [
             ['ZEE5', 'https://www.zee5.com/movies/details/lenin/0-0-1z51012712', '', '2026-12-02'],
+        ],
+    ],
+    1366 => [
+        'slug' => 'ranabaali-2026',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/81900289', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
+        ],
+    ],
+    1367 => [
+        'slug' => 'aadarsha-kutumbam-house-no-47-ak-47-2026',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/83072510', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
         ],
     ],
     1439 => [
@@ -406,6 +443,30 @@ return [
         'slug' => 'champion-2025',
         'providers' => [
             ['Netflix', 'https://www.netflix.com/in/title/81994053', '', '2026-12-02', 'in', ['te' => 'original']],
+        ],
+    ],
+    5140 => [
+        'slug' => 'garividi-lakshmi-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP', 'Prime membership shown', '2026-12-03', '', ['hi' => 'listed', 'ta' => 'listed', 'te' => 'listed', 'kn' => 'listed', 'ml' => 'listed']],
+        ],
+    ],
+    5141 => [
+        'slug' => '418-2026',
+        'providers' => [
+            ['Netflix', 'https://www.netflix.com/in/title/82193859', '', '2026-12-03', 'in', ['hi' => 'listed', 'kn' => 'listed', 'ml' => 'listed', 'ta' => 'listed', 'te' => 'original']],
+        ],
+    ],
+    5142 => [
+        'slug' => 'crazy-kalyanam-2026',
+        'providers' => [
+            ['aha', 'https://www.aha.video/movie/crazy-kalyanam', '', '2026-12-03', '', []],
+        ],
+    ],
+    5145 => [
+        'slug' => 'cult-2026',
+        'providers' => [
+            ['Prime Video', 'https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP', 'Prime membership shown', '2026-12-03', '', ['hi' => 'listed', 'ta' => 'listed', 'te' => 'listed', 'kn' => 'listed', 'ml' => 'listed']],
         ],
     ],
 ];

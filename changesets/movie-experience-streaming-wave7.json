@@ -1,0 +1,683 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "status": "candidate evidence only",
+  "checked_utc": "2026-12-03T06:31:20.100104+00:00",
+  "registry_checked": {
+    "commit": "277a01b45e7feddb8904c468cad21f3f6ee2a226",
+    "path": "development/movie-dossier/streaming-catalog.php",
+    "local_id_count": 64,
+    "combined_id_count": 64,
+    "staged_search_files": [
+      "tfbz-2026-ott-wave3-stage.json",
+      "tfbz-ott-wave4.json",
+      "tfbz-ott-wave5.json",
+      "tfbz-ott-wave6.json"
+    ]
+  },
+  "wordpress_evidence": "Exact published slugs verified in WordPress connector. Candidate IDs then read independently with context=edit for current metadata and password protection. No site edits.",
+  "note": "Anonymous official film page and title metadata checks. Playback was not tested. India Netflix localized catalogs are not viewing guarantees. Prime and aha storefronts are unspecified. Airtel metadata applies to its own licensed partner offering and is not substituted for an aha player audio list.",
+  "records": [
+    {
+      "id": 5141,
+      "slug": "418-2026",
+      "title": "418 (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/418-2026/",
+      "old": {
+        "tfbz_release_date": "2026-10-23",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": "Telugu, Tamil, Hindi, Kannada, Malayalam: Netflix (streaming from 20 Nov 2026; checked 29 Nov 2026)"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82193859",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82193859"
+        ],
+        "identity": "Chaithra J. Achar, Surya Raj Veerabathini, Charan Lakkaraju, Preethi Pagadala, Ramesh Indira, Kota Jayaram, Shrikanth Ganesh, Goparaju Vijay, V. Shree Vaishnav, and Shashank Patil",
+        "provider_title": "418",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/82193859",
+        "canonical_url": "https://www.netflix.com/in/title/82193859",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi, Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing",
+        "warning": null,
+        "visible_title_cta": "Join now. The detail page lists offline downloads.",
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/82193859",
+            "http": 200,
+            "canonical_url": "https://www.netflix.com/sg/title/82193859",
+            "locale": "en-SG",
+            "note": "A separate anonymous rendering localized the same title to Singapore."
+          }
+        ],
+        "evidence": [
+          "The anonymous India page used an en-IN locale, displayed India plans in rupees, and listed audio under a separate Audio heading. Playback was not tested."
+        ]
+      }
+    },
+    {
+      "id": 1367,
+      "slug": "aadarsha-kutumbam-house-no-47-ak-47-2026",
+      "title": "Aadarsha Kutumbam (House No: 47 - AK 47) (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/aadarsha-kutumbam-house-no-47-ak-47-2026/",
+      "old": {
+        "tfbz_release_date": "2026-10-30",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": "Telugu, Hindi, Tamil, Kannada, Malayalam: Netflix (streaming from 27 Nov 2026; checked 29 Nov 2026)"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/83072510",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/83072510"
+        ],
+        "identity": "Venkatesh Daggubati, Srinidhi Shetty, Nara Rohith, Nivetha Pethuraj, Yuvina Parthavi, Rao Ramesh, Satya Akkala, Nassar, Brahmaji, and Udaybir Sandhu",
+        "provider_title": "Ādarsha Kutumbam House No: 47-AK47",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/83072510",
+        "canonical_url": "https://www.netflix.com/in/title/83072510",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi, Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing",
+        "warning": null,
+        "visible_title_cta": "Join now. The detail page lists offline downloads.",
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/83072510?fromWatch=true",
+            "http": 200,
+            "canonical_url": "https://www.netflix.com/in/title/83072510",
+            "locale": "en-IN"
+          }
+        ],
+        "evidence": [
+          "The anonymous India page used an en-IN locale, displayed India plans in rupees, and listed audio under a separate Audio heading. Playback was not tested."
+        ]
+      }
+    },
+    {
+      "id": 1366,
+      "slug": "ranabaali-2026",
+      "title": "Ranabaali (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/ranabaali-2026/",
+      "old": {
+        "tfbz_release_date": "2026-09-11",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81900289",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/81900289"
+        ],
+        "identity": "Vijay Deverakonda, Rashmika Mandanna, Arnold Vosloo, Easwari Rao, Lal, Vinod Sagar, Luke McGibney, Vladimir Angelove, Benedict Garrett, and Jason Shah",
+        "provider_title": "Ranabaali",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/81900289",
+        "canonical_url": "https://www.netflix.com/in/title/81900289",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi, Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing",
+        "warning": null,
+        "visible_title_cta": "Join now. The detail page lists offline downloads.",
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/81900289?fromWatch=true",
+            "http": 200,
+            "canonical_url": "https://www.netflix.com/in/title/81900289",
+            "locale": "en-IN"
+          },
+          {
+            "url": "https://www.netflix.com/in/title/81900289",
+            "http": 200,
+            "canonical_url": "https://www.netflix.com/sg/title/81900289",
+            "locale": "en-SG",
+            "note": "A separate anonymous rendering localized the same title to Singapore."
+          }
+        ],
+        "evidence": [
+          "The anonymous India page used an en-IN locale, displayed India plans in rupees, and listed audio under a separate Audio heading. Playback was not tested."
+        ]
+      }
+    },
+    {
+      "id": 5140,
+      "slug": "garividi-lakshmi-2026",
+      "title": "Garividi Lakshmi (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/garividi-lakshmi-2026/",
+      "old": {
+        "tfbz_release_date": "2026-10-17",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": "Telugu: Prime Video (streaming from 27 Nov 2026; checked 29 Nov 2026)"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "hi": "listed",
+            "ta": "listed",
+            "te": "listed",
+            "kn": "listed",
+            "ml": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "identity": "Anadhi, Rag Mayur, V. K. Naresh, Ankith Koyya, L. B. Sriram, Raasi, Avasarala Srinivas, Sharanya Pradeep, Shakalaka Shankar",
+        "provider_title": "Garividi Lakshmi",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "canonical_url": "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
+        "market_locale": null,
+        "audio_exact_row": "हिन्दी, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "edition": "",
+        "variant_observations": [
+          {
+            "url": "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP?tr=in",
+            "http": 503,
+            "warning": null
+          }
+        ],
+        "urls": [
+          "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP"
+        ],
+        "evidence": [
+          "Prime Video title details and embedded Movie audioTracks agreed exactly. The audio choices are distinct from subtitles. Prime shows a title-specific membership/trial offer. No storefront or playback is inferred from the edge region or tr query."
+        ]
+      }
+    },
+    {
+      "id": 5145,
+      "slug": "cult-2026",
+      "title": "#Cult (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/cult-2026/",
+      "old": {
+        "tfbz_release_date": "2026-09-18",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": "Telugu: Prime Video (streaming from 19 Nov 2026; checked 29 Nov 2026)"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "hi": "listed",
+            "ta": "listed",
+            "te": "listed",
+            "kn": "listed",
+            "ml": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+        "identity": "Vishwak Sen, Gayatri Bharadwaj, Tarak Ponnappa, Vivek Chepuri, Murali Sharma, Srikanth Ayyangar, Ezy, Anirudh, Karthikeya, Yagna",
+        "provider_title": "#Cult",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+        "canonical_url": "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+        "market_locale": null,
+        "audio_exact_row": "हिन्दी, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "edition": "",
+        "variant_observations": [
+          {
+            "url": "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP?tr=in",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "urls": [
+          "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+        ],
+        "evidence": [
+          "Prime Video title details and embedded Movie audioTracks agreed exactly. The audio choices are distinct from subtitles. Prime shows a title-specific membership/trial offer. No storefront or playback is inferred from the edge region or tr query."
+        ]
+      }
+    },
+    {
+      "id": 1360,
+      "slug": "nagabandham-2026",
+      "title": "Nagabandham (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/nagabandham-2026/",
+      "old": {
+        "tfbz_release_date": "2026-07-03",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+          "Multilingual edition · Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "ta": "listed",
+            "te": "listed",
+            "kn": "listed",
+            "ml": "listed"
+          }
+        ],
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+          "Hindi edition · Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "hi": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+        "identity": "Virat Karna, Nabha Natesh, Rishabh Deepali Sahni, Jagapathi Babu, Dr. Murali Sharma, Mahesh Manjrekar, Iswarya Menon, Anasuya Bharadwaj",
+        "provider_title": "Nagabandham",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+        "canonical_url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+        "market_locale": null,
+        "audio_exact_row": "தமிழ், తెలుగు, తెలుగు, తెలుగు [ఆడియో వివరణ], ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "edition": "Multilingual edition",
+        "variant_observations": [
+          {
+            "url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3?tr=in",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "urls": [
+          "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+          "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA"
+        ],
+        "evidence": [
+          "Prime Video title details and embedded Movie audioTracks agreed exactly. The audio choices are distinct from subtitles. Prime shows a title-specific membership/trial offer. No storefront or playback is inferred from the edge region or tr query.",
+          "The original and Hindi edition are separately identified provider pages. Audio is tied to each URL. Hindi subtitles on the original edition do not count as Hindi audio."
+        ],
+        "edition_observations": [
+          {
+            "url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+            "identity": "Virat Karna, Nabha Natesh, Rishabh Deepali Sahni, Jagapathi Babu, Dr. Murali Sharma, Mahesh Manjrekar, Iswarya Menon, Anasuya Bharadwaj",
+            "provider_title": "Nagabandham",
+            "http": 200,
+            "final_url": "https://www.primevideo.com/region/fe/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+            "canonical_url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+            "market_locale": null,
+            "audio_exact_row": "தமிழ், తెలుగు, తెలుగు, తెలుగు [ఆడియో వివరణ], ಕನ್ನಡ, മലയാളം",
+            "territory": "Unspecified storefront",
+            "warning": null,
+            "visible_title_cta": "30-day free trial / Join Prime",
+            "edition": "Multilingual edition",
+            "variant_observations": [
+              {
+                "url": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3?tr=in",
+                "http": 200,
+                "warning": null
+              }
+            ]
+          },
+          {
+            "url": "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+            "identity": "Virat Karna, Nabha Natesh, Rishabh Deepali Sahni, Jagapathi Babu, Dr. Murali Sharma, Mahesh Manjrekar, Iswarya Menon, Anasuya Bharadwaj",
+            "provider_title": "Nagabandham",
+            "http": 200,
+            "final_url": "https://www.primevideo.com/region/fe/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+            "canonical_url": "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+            "market_locale": null,
+            "audio_exact_row": "हिन्दी, हिन्दी, हिन्दी [ऑडियो विवरण], हिन्दी Dialogue Boost: Medium, हिन्दी Dialogue Boost: High",
+            "territory": "Unspecified storefront",
+            "warning": null,
+            "visible_title_cta": "30-day free trial / Join Prime",
+            "edition": "Hindi edition",
+            "variant_observations": [
+              {
+                "url": "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA?tr=in",
+                "http": 200,
+                "warning": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 5142,
+      "slug": "crazy-kalyanam-2026",
+      "title": "Crazy Kalyanam (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/crazy-kalyanam-2026/",
+      "old": {
+        "tfbz_release_date": "2026-10-16",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": "Telugu, Tamil: aha (streaming from 20 Nov 2026; checked 29 Nov 2026)"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "aha",
+          "https://www.aha.video/movie/crazy-kalyanam",
+          "",
+          "2026-12-03",
+          "",
+          {}
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.aha.video/movie/crazy-kalyanam",
+          "https://www.airtelxstream.in/movies/crazy-kalyanam/AHA_MOVIE_13256"
+        ],
+        "identity": "Akhil Raj Uddemari, Tharun Bhascker, Anupama Parameswaran, Naresh",
+        "provider_title": "Crazy Kalyanam",
+        "http": 200,
+        "final_url": "https://www.aha.video/movie/crazy-kalyanam",
+        "canonical_url": "https://www.aha.video/movie/crazy-kalyanam",
+        "market_locale": null,
+        "audio_exact_row": null,
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": null,
+        "film_schema": {
+          "name": "Crazy Kalyanam Movie Online on aha | A Heartwarming Family Wedding Entertainer",
+          "duration": "PT2H22M",
+          "contentUrl": "https://www.aha.video/movie/crazy-kalyanam"
+        },
+        "partner_evidence": {
+          "url": "https://www.airtelxstream.in/movies/crazy-kalyanam/AHA_MOVIE_13256",
+          "http": 200,
+          "audio_exact_row": "Audio Available in: Tamil, Telugu",
+          "access": "Airtel Xstream Play via aha in India with eligible plan or paid subscription"
+        },
+        "evidence": [
+          "The canonical aha film URL identifies the feature with a 2h 22m VideoObject. Its logged-out direct response exposes no audio row or title-specific access requirements. The partnered India catalog names two tracks for its distribution. The primary aha offer carries no audio tags because the partner tracks were observed only on Airtel."
+        ]
+      }
+    },
+    {
+      "id": 1120,
+      "slug": "amaravathiki-aahvanam-2026",
+      "title": "Amaravathiki Aahvanam (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/amaravathiki-aahvanam-2026/",
+      "old": {
+        "tfbz_release_date": "2026-02-13",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "aha",
+          "https://www.aha.video/movie/amaravathiki-ahwanam",
+          "",
+          "2026-12-03",
+          "",
+          {}
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.aha.video/movie/amaravathiki-ahwanam"
+        ],
+        "identity": "Ester Noronha, Dhanya Balakrishna, Sheshayi Supritha",
+        "provider_title": "Amaraavathiki Ahwanam",
+        "http": 200,
+        "final_url": "https://www.aha.video/movie/amaravathiki-ahwanam",
+        "canonical_url": "https://www.aha.video/movie/amaravathiki-ahwanam",
+        "market_locale": null,
+        "audio_exact_row": null,
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": null,
+        "film_schema": {
+          "name": "Amaraavathiki Ahwanam 2026 Telugu Movie",
+          "duration": "PT2H19M",
+          "contentUrl": "https://www.aha.video/movie/amaravathiki-ahwanam"
+        },
+        "provider_language_label": "Telugu",
+        "evidence": [
+          "The official aha film listing names the feature’s language as Telugu in its page metadata and VideoObject. No exact full audio menu or title-specific entitlement was visible in the anonymous response."
+        ]
+      }
+    },
+    {
+      "id": 1113,
+      "slug": "euphoria-2026",
+      "title": "Euphoria (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/euphoria-2026/",
+      "old": {
+        "tfbz_release_date": "2026-02-06",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "aha",
+          "https://www.aha.video/movie/euphoria",
+          "",
+          "2026-12-03",
+          "",
+          {}
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.aha.video/movie/euphoria"
+        ],
+        "identity": "Vignesh Gavireddy, Sara Arjun, Bhumika",
+        "provider_title": "Euphoria",
+        "http": 200,
+        "final_url": "https://www.aha.video/movie/euphoria",
+        "canonical_url": "https://www.aha.video/movie/euphoria",
+        "market_locale": null,
+        "audio_exact_row": null,
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": null,
+        "film_schema": {
+          "name": "Euphoria 2026 Telugu in HD Movie",
+          "duration": "PT2H28M",
+          "contentUrl": "https://www.aha.video/movie/euphoria"
+        },
+        "provider_language_label": "Telugu",
+        "evidence": [
+          "The official aha film listing names the feature’s language as Telugu in its page metadata and VideoObject. No exact full audio menu or title-specific entitlement was visible in the anonymous response."
+        ]
+      }
+    },
+    {
+      "id": 1090,
+      "slug": "psych-siddhartha-2026",
+      "title": "Psych Siddhartha (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/psych-siddhartha-2026/",
+      "old": {
+        "tfbz_release_date": "2026-01-01",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "aha",
+          "https://www.aha.video/movie/psych-siddhartha",
+          "",
+          "2026-12-03",
+          "",
+          {}
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.aha.video/movie/psych-siddhartha"
+        ],
+        "identity": "Nandu, Yamini Bhasker, Priyanka Rebekah",
+        "provider_title": "Psych Siddhartha",
+        "http": 200,
+        "final_url": "https://www.aha.video/movie/psych-siddhartha",
+        "canonical_url": "https://www.aha.video/movie/psych-siddhartha",
+        "market_locale": null,
+        "audio_exact_row": null,
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": null,
+        "film_schema": {
+          "name": "Psych Siddhartha 2026 Telugu Movie",
+          "duration": "PT1H58M",
+          "contentUrl": "https://www.aha.video/movie/psych-siddhartha"
+        },
+        "provider_language_label": "Telugu",
+        "evidence": [
+          "The official aha film listing names the feature’s language as Telugu in its page metadata and VideoObject. No exact full audio menu or title-specific entitlement was visible in the anonymous response.",
+          "The provider’s own film page also says it is streaming on aha."
+        ]
+      }
+    }
+  ],
+  "held": [
+    {
+      "id": 5144,
+      "slug": "mayookha-2026",
+      "urls": [
+        "https://www.primevideo.com/detail/0GB988WYYVZ9CMS4ILRYQE31T9"
+      ],
+      "reason": "Exact Mayookha Prime listing returned HTTP 200 but displayed a title-specific currently unavailable message, including in the tested tr=in URL."
+    },
+    {
+      "id": 1114,
+      "slug": "honey-2026",
+      "urls": [
+        "https://www.primevideo.com/detail/0FWWVLMKWW9CETE4BLL5ABDAA4"
+      ],
+      "reason": "Exact Honey Prime listing returned HTTP 200 with a currently unavailable message in every checked edition/variant."
+    },
+    {
+      "id": 1291,
+      "slug": "sugriva-2026",
+      "urls": [
+        "https://www.aha.video/movie/sugriva-te",
+        "https://www.airtelxstream.in/movies/sugriva/AHA_MOVIE_13140"
+      ],
+      "reason": "Cached official aha film listing exists but exact direct URL returned HTTP 404 twice. Airtel’s exact telugu-partner feature page returned 200. The current registry recognizes only direct provider URLs."
+    },
+    {
+      "id": 5143,
+      "slug": "anumana-pakshi-2026",
+      "urls": [
+        "https://www.airtelxstream.in/movies/anumana-pakshi/SUNNXT_MOVIE_283744"
+      ],
+      "reason": "Airtel’s authorized partner offering explicitly lists the Telugu track via Sun NXT, but an exact direct Sun NXT title page was not independently identified."
+    },
+    {
+      "id": 1105,
+      "slug": "om-shanti-shanti-shantihi-2026",
+      "urls": [
+        "https://www.aha.video/movie/om-shanti-shanti-shantihi",
+        "https://www.airtelxstream.in/movies/om-shanti-shanti-shantihi/AHA_MOVIE_0DC150B0-1DDA-41F5-8971-51688F2EBA22"
+      ],
+      "reason": "Airtel’s partner offering lists Telugu via aha. Tested direct aha URL was 404."
+    },
+    {
+      "id": 1096,
+      "slug": "the-rajasaab-2026",
+      "urls": [],
+      "reason": "An exact direct JioHotstar movie page with source-verifiable film and language metadata was not identified."
+    }
+  ]
+}

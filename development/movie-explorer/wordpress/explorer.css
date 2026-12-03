@@ -104,6 +104,63 @@
     scroll-margin-block-start: 105px;
 }
 
+/* Retain the links if the existing widget cannot attach a film page to a card. */
+main:has(#tfbz-browse .tb-load[hidden]):not(:has(#tfbz-browse .tb-t a:not([href^="/movies/"]))) .tfbz-release-fallback {
+    display: none;
+}
+
+.tfbz-release-fallback {
+    padding: clamp(12px, 3vw, 24px);
+    border: 1px solid #6a6d76;
+    border-radius: 16px;
+    background: #14141a;
+    color: #f5f5f0;
+}
+
+.tfbz-release-fallback nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+}
+
+.tfbz-release-fallback a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: inherit;
+    text-underline-offset: .2em;
+}
+
+.tfbz-release-fallback a[aria-current] {
+    color: #d4af37;
+    font-weight: 700;
+}
+
+.tfbz-release-fallback a:focus-visible {
+    outline: 3px solid #d4af37;
+    outline-offset: 3px;
+}
+
+.tfbz-release-fallback .tfbz-release-links {
+    padding: 0;
+    list-style: none;
+}
+
+.tfbz-release-links li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 12px;
+    border-block-end: 1px solid #6a6d76;
+    overflow-wrap: anywhere;
+}
+
+.tfbz-release-links :is(time, span) {
+    color: #b8bbc4;
+    font-size: .875rem;
+}
+
 @media (hover: hover) {
     .tfbz-explorer-facets a:hover,
     .tfbz-explorer-pager a:hover {

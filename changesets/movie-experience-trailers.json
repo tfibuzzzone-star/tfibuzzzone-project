@@ -450,6 +450,141 @@
         "https://theprint.in/feature/trailer-of-samantha-ruth-prabhus-debut-production-subham-out-now/2605892/",
         "https://www.district.in/movies/subham-movie-tickets-MV196464"
       ]
+    },
+    {
+      "id": 1108,
+      "slug": "zamana-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NnXKG0Sdoj4",
+      "source": "https://www.youtube.com/watch?v=NnXKG0Sdoj4",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://www.tseries.com/music/zamana",
+      "publisher_role": "Film music label",
+      "trailer_vs_teaser": "The upload labels the full promotion as a trailer. The separate T-Series theme video is not the trailer.",
+      "evidence_urls": [
+        "https://www.tseries.com/music/zamana",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/zamana-official-trailer/videoshow/127552210.cms",
+        "https://www.district.in/movies/zamana-movie-tickets-in-pen-MV213079"
+      ]
+    },
+    {
+      "id": 1109,
+      "slug": "barabar-premistha-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=rs5RDZjl0ps",
+      "source": "https://www.youtube.com/watch?v=rs5RDZjl0ps",
+      "publisher": "Nivriti Vibes",
+      "publisher_evidence": "https://www.district.in/movies/barabar-premistha-movie-tickets-MV214397",
+      "publisher_role": "Film music label",
+      "trailer_vs_teaser": "The theatrical 2:29 trailer is distinct from the teaser reported December 19, 2024.",
+      "evidence_urls": [
+        "https://www.district.in/movies/barabar-premistha-movie-tickets-MV214397",
+        "https://www.cinemaexpress.com/telugu/news/2026/Feb/02/aadi-saikumar-barabar-premistha-gives-chandra-hass-a-breakthrough",
+        "https://www.cinemaexpress.com/telugu/news/2024/Dec/19/barabar-premistha-teaser-a-love-story-set-against-a-tense-rural-backdrop"
+      ]
+    },
+    {
+      "id": 1119,
+      "slug": "1-1-offer-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=coHtT-iUxs4",
+      "source": "https://www.youtube.com/watch?v=coHtT-iUxs4",
+      "publisher": "TFPC",
+      "publisher_evidence": "https://www.district.in/movies/1-1-offer-movie-tickets-MV214460",
+      "publisher_role": "Telugu Film Producers Council official publicity channel",
+      "trailer_vs_teaser": "The exact 1:48 upload identifies itself as the official Telugu trailer and is also labeled the trailer by District. A separate teaser link was not established.",
+      "evidence_urls": [
+        "https://www.district.in/movies/1-1-offer-movie-tickets-MV214460",
+        "https://www.businessoftollywood.com/archive/1-1-offer-movie-trailer/",
+        "https://in.bookmyshow.com/movies/delhi-ncr/11-offer/ET00484595"
+      ]
+    },
+    {
+      "id": 1330,
+      "slug": "purushaha-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=xs_NcJrsVy8",
+      "source": "https://www.youtube.com/watch?v=xs_NcJrsVy8",
+      "publisher": "Junglee Music Telugu",
+      "publisher_evidence": "https://www.district.in/movies/purushaha-movie-tickets-MV222419",
+      "publisher_role": "Official music publisher (Times Music)",
+      "trailer_vs_teaser": "District identifies a separate 1:38 teaser and the 2:44 trailer.",
+      "evidence_urls": [
+        "https://www.district.in/movies/purushaha-movie-tickets-MV222419",
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzA2MDUyMDI2MDAwMTA%3D",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/purushaha-official-trailer/videoshow/131222800.cms"
+      ]
+    },
+    {
+      "id": 1213,
+      "slug": "laila-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=FyhFBHpTh6Y",
+      "source": "https://www.youtube.com/watch?v=FyhFBHpTh6Y",
+      "publisher": "Junglee Music Telugu",
+      "publisher_evidence": "https://shinescreens.in/",
+      "publisher_role": "Producing studio’s linked music publisher",
+      "trailer_vs_teaser": "Junglee Music Telugu separately labels another upload Official Teaser.",
+      "evidence_urls": [
+        "https://shinescreens.in/",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/laila-official-trailer/videoshow/117991371.cms",
+        "https://www.indiatoday.in/movies/regional-cinema/story/vishwak-sens-laila-teaser-out-film-to-release-in-march-2666473-2025-01-18"
+      ]
+    },
+    {
+      "id": 1481,
+      "slug": "8-vasantalu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=aPPME4nMcJI",
+      "source": "https://www.youtube.com/watch?v=aPPME4nMcJI",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://www.cinemaexpress.com/telugu/news/2025/Jun/15/8-vasantalu-trailer-a-womans-fierce-journey-of-love-heartbreak-and-sacrifice",
+      "publisher_role": "Producing studio",
+      "trailer_vs_teaser": "The full 2:22 theatrical trailer has a separate 1:25 official teaser listing. The studio labels the linked other video Teaser 1.",
+      "evidence_urls": [
+        "https://www.cinemaexpress.com/telugu/news/2025/Jun/15/8-vasantalu-trailer-a-womans-fierce-journey-of-love-heartbreak-and-sacrifice",
+        "https://timesofindia.indiatimes.com/entertainment/Telugu/movie-details/8-Vasantalu/movieshow/121841766.cms"
+      ]
+    },
+    {
+      "id": 1490,
+      "slug": "uppu-kappurambu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=nIiu4qqtJUk",
+      "source": "https://www.youtube.com/watch?v=nIiu4qqtJUk",
+      "publisher": "Prime Video India",
+      "publisher_evidence": "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+      "publisher_role": "Original releasing platform",
+      "trailer_vs_teaser": "Prime and the launch report identify this as the Telugu full trailer. A separate teaser link was not established.",
+      "evidence_urls": [
+        "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+        "https://www.deccanchronicle.com/amp/entertainment/prime-video-launches-the-trailer-of-suhas-and-keerthy-suresh-starrer-uppu-kappurambu-1886382",
+        "https://timesofindia.indiatimes.com/videos/entertainment/web-series/telugu/uppu-kappurambu-trailer-video-suhas-pagolu-and-keerthy-suresh-starrer-uppu-kappurambu-official-trailer-video/videoshow/122262810.cms"
+      ]
+    },
+    {
+      "id": 1639,
+      "slug": "kingdom-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=xqdXSA8hNI4",
+      "source": "https://www.youtube.com/watch?v=xqdXSA8hNI4",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/kingdom-official-telugu-trailer/videoshow/122970110.cms",
+      "publisher_role": "Producing studio",
+      "trailer_vs_teaser": "The same producing studio has a separate Official Teaser. The trailer link here is the Telugu upload.",
+      "evidence_urls": [
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/kingdom-official-telugu-trailer/videoshow/122970110.cms",
+        "https://www.cinemaexpress.com/telugu/news/2025/Jul/22/vijay-deverakondas-kingdom-trailer-dropping-on-this-date",
+        "https://tv9telugu.com/entertainment/tollywood/vijay-devarakonda-kingdom-movie-trailer-trending-with-record-million-views-1590860.html"
+      ]
     }
   ]
 }
