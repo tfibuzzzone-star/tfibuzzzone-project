@@ -1,0 +1,5 @@
+# Phase 1 — live environment preflight (2026-12-03)
+
+Read-only WordPress checks: site 258869191, launched/public, indexing discouraged. This conflicts with GOAL.md Coming Soon requirement; no visibility changes made. Premium yearly; native staging endpoint rejected eligibility. Jetpack backup endpoint reports background backups but no self-service view/download/restore. Active custom block theme 1.0.0, global styles ID 36, 18 templates, 24 active plugins. Global CSS contains overlapping overrides and typography divergence from design tokens. Preserve all existing functionality.
+
+Release gates: reconcile visibility with owner; obtain isolated staging or equivalent restored private environment; export exact theme/plugins and configuration; independently verify recovery; reconcile design tokens with current editorial styles; obtain independent Rev-14/15 pre-development approval. No production changes, no visual QA pass, no implementation certification. Proposed first implementation: shared navigation, home hero, movie grid and dossier, tested at 320/375/768/1024/1440. No purchase or plan upgrade authorized.
