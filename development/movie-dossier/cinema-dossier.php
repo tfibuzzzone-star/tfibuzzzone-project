@@ -238,7 +238,7 @@ function tfbz_dossier_render() {
   <?php if ($video): ?><dialog class="cd-dialog" aria-labelledby="cd-dialog-title">
     <div class="cd-dialog-top"><h2 id="cd-dialog-title">Official trailer</h2><form method="dialog"><button type="submit" class="cd-button cd-secondary">Close</button></form></div>
     <div class="cd-player"></div>
-    <p><a href="<?php echo esc_url($trailer); ?>"><?php echo esc_html($trailer_publisher !== '' ? 'Watch on '.$trailer_publisher : 'Open official video'); ?></a> · <a class="cd-watch-jump" href="#cd-watch">Where to watch</a> · <a href="<?php echo esc_url(tfbz_streaming_market_url(home_url('/streaming-now/'), tfbz_streaming_selected_market($_GET))); ?>">Streaming guide</a></p>
+    <p><a href="<?php echo esc_url($trailer); ?>"><?php echo esc_html($trailer_publisher !== '' ? 'Watch on '.$trailer_publisher : 'Open official video'); ?></a> · <a class="cd-watch-jump" href="#cd-watch">Where to watch</a> · <a href="<?php echo esc_url(tfbz_streaming_guide_url($_GET)); ?>">Streaming guide</a></p>
   </dialog><?php endif; ?>
 </main>
 <?php return ob_get_clean();

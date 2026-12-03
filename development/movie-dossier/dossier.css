@@ -543,6 +543,7 @@ a.cd-person:focus-visible {
 }
 
 .cd-panel .tfbz-streaming-providers a,
+.cd-panel .tfbz-streaming-clear,
 .cd-panel .tfbz-streaming-guide-link {
     display: inline-flex;
     min-height: 44px;
@@ -585,7 +586,7 @@ a.cd-person:focus-visible {
 
 .tfbz-streaming-field {
     display: grid;
-    flex: 1 1 180px;
+    flex: 1 1 160px;
     gap: 4px;
     min-width: 0;
     font-size: 14px;
@@ -652,6 +653,10 @@ a.cd-person:focus-visible {
 .tfbz-streaming-movies .tfbz-streaming-providers small {
     display: block;
     color: #b8bbc4;
+}
+
+.cd-side .tfbz-streaming-providers .tfbz-streaming-audio {
+    color: #d1d2d9;
 }
 
 .tfbz-person-filmography {

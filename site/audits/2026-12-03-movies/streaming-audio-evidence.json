@@ -1,0 +1,1316 @@
+{
+  "scope": "Provider audio details are associated with an exact title URL and verified storefront when known. They do not establish account or playback access. Rows without matching track evidence remain unclassified.",
+  "existing_links_with_track_evidence": [
+    {
+      "id": 226,
+      "url": "https://www.zee5.com/movies/details/rrr/0-0-1z5145092",
+      "checked_date": "2026-12-03",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "field": "pageProps.contentLiteData.audio_languages",
+        "readback": [
+          "te"
+        ],
+        "page_creative_title": "RRR"
+      }
+    },
+    {
+      "id": 430,
+      "url": "https://www.zee5.com/movies/details/sankranthiki-vasthunam/0-0-1z5710014",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.zee5.com/movies/details/sankranthiki-vasthunam/0-0-1z5710014"
+        ],
+        "identity": "Venkatesh Daggubati, Aishwarya Rajesh and Meenakshi Chaudhary.",
+        "evidence": "The film page lists Telugu audio and displays Subscribe to watch. No play territory was verified.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 589,
+      "url": "https://www.netflix.com/in/title/81950906",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 589,
+      "url": "https://www.netflix.com/gb/title/81950906",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 589,
+      "url": "https://www.netflix.com/sg/title/81950906",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 590,
+      "url": "https://www.netflix.com/in/title/81784087",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 590,
+      "url": "https://www.netflix.com/gb/title/81784087",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 590,
+      "url": "https://www.netflix.com/sg/title/81784087",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 593,
+      "url": "https://www.netflix.com/in/title/81999621",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 593,
+      "url": "https://www.netflix.com/gb/title/81999621",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 593,
+      "url": "https://www.netflix.com/sg/title/81999621",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 596,
+      "url": "https://www.primevideo.com/detail/0H4F08S9TX79QMGPKI09RXMYXP",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.primevideo.com/detail/0H4F08S9TX79QMGPKI09RXMYXP?tr=in"
+        ],
+        "identity": "Dhanush, Nagarjuna Akkineni and Rashmika Mandanna.",
+        "evidence": "The linked ASIN lists Telugu audio and shows a Prime-membership CTA on the checked offer. The provider separately links a Tamil edition with its own title page.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1100,
+      "url": "https://www.netflix.com/in/title/81641433",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1100,
+      "url": "https://www.netflix.com/gb/title/81641433",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1100,
+      "url": "https://www.netflix.com/sg/title/81641433",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1101,
+      "url": "https://www.primevideo.com/detail/0PFHWA4V6C63PRNBDLNO1N3YDZ",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0PFHWA4V6C63PRNBDLNO1N3YDZ?tr=in",
+        "evidence": "The title card is branded Naari Naari Naduma Murari (2026) and credits Sharwanand, Samyuktha and Sakshi Vaidya. Audio lists తెలుగు. The checked presentation has a Prime membership CTA."
+      }
+    },
+    {
+      "id": 1102,
+      "url": "https://www.primevideo.com/detail/0GZG8X8UDN1GJT9HFB6KR07LCN",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0GZG8X8UDN1GJT9HFB6KR07LCN?tr=in",
+        "evidence": "The title card lists Sobhita Dhulipala and Viswadev Rachakonda. Audio lists తెలుగు. The checked presentation has a Prime membership CTA."
+      }
+    },
+    {
+      "id": 1121,
+      "url": "https://www.netflix.com/in/title/82673779",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1121,
+      "url": "https://www.netflix.com/gb/title/82673779",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1121,
+      "url": "https://www.netflix.com/sg/title/82673779",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1126,
+      "url": "https://www.zee5.com/movies/details/hey-balwanth/0-0-1z5934774",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.zee5.com/movies/details/hey-balwanth/0-0-1z5934774",
+        "evidence": "The official listing credits Suhas, lists Telugu audio and displays a subscription watch action."
+      }
+    },
+    {
+      "id": 1191,
+      "url": "https://www.netflix.com/in/title/81715676",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/81715676",
+        "identity": "Nandamuri Balakrishna, Bobby Deol and Pragya Jaiswal.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1243,
+      "url": "https://www.primevideo.com/detail/0IWHME9CNX10EIZ2HLFPVHZVU5",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0IWHME9CNX10EIZ2HLFPVHZVU5?tr=in",
+        "evidence": "The 2026 listing credits Sree Vishnu and Nayana Sarika; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    },
+    {
+      "id": 1247,
+      "url": "https://www.netflix.com/in/title/82735085",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/82735085",
+        "evidence": "The 2026 India-localized page credits Sri Vishnu and Reba Monica John and lists Telugu [Original] in Audio. The distributor's April 2026 release trailer corroborates the title match.",
+        "corroborating": "https://www.youtube.com/watch?v=GWerFdY8d7Q"
+      }
+    },
+    {
+      "id": 1253,
+      "url": "https://www.primevideo.com/detail/0UB3GUGE4ZC6H1Z9FN20H6PJ6P",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.primevideo.com/-/fil/detail/0UB3GUGE4ZC6H1Z9FN20H6PJ6P?tr=in"
+        ],
+        "identity": "Chaitanya Rao, Hebah Patel and Abhinav Gomatam.",
+        "evidence": "The localized offer lists Telugu audio and shows a Prime-membership CTA. The canonical title page was also observed showing an unavailable state.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1255,
+      "url": "https://www.netflix.com/in/title/82180524",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1255,
+      "url": "https://www.netflix.com/gb/title/82180524",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1255,
+      "url": "https://www.netflix.com/sg/title/82180524",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1257,
+      "url": "https://www.zee5.com/movies/details/band-melam/0-0-1z5947328",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.zee5.com/movies/details/band-melam/0-0-1z5947328",
+        "identity": "Harsh Roshan and Sridevi Appala.",
+        "audio": "The title page lists Telugu as the audio language.",
+        "access": "The title page offers a subscription to watch.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback."
+      }
+    },
+    {
+      "id": 1263,
+      "url": "https://www.netflix.com/in/title/82109243",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/82109243",
+        "evidence": "The 2026 India-localized page credits Sharwanand, Rajasekhar and Malavika Nair and lists Telugu [Original]. Older crawl variants reported country availability restrictions, so treat this as a provider listing only."
+      }
+    },
+    {
+      "id": 1265,
+      "url": "https://www.netflix.com/in/title/82180278",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/82180278",
+        "evidence": "The 2026 India-localized page credits Sangeeth Sobhan and Nayan Sarika and lists Telugu [Original]."
+      }
+    },
+    {
+      "id": 1280,
+      "url": "https://www.primevideo.com/detail/0HS46RM8GRJYREQO6B7XSVTLBQ",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed",
+        "ta": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0HS46RM8GRJYREQO6B7XSVTLBQ?tr=in",
+        "identity": "Anshuman, Chittibabu, Veda Jallandar, and producer Kiran Abbavaram.",
+        "audio": "The provider's audio details list Tamil and Telugu.",
+        "access": "One checked presentation shows a Prime membership option. Another marks the film unavailable. User location determines access.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/-/id/detail/0HS46RM8GRJYREQO6B7XSVTLBQ"
+      }
+    },
+    {
+      "id": 1284,
+      "url": "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T?tr=in",
+        "identity": "Raghu Kunche, Ravi Anand Chinnibilli and Teena Sravya.",
+        "audio": "The provider's audio details list Telugu.",
+        "access": "The offer page shows a Prime membership option, while one default canonical-page presentation marks the video unavailable.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T"
+      }
+    },
+    {
+      "id": 1293,
+      "url": "https://www.primevideo.com/detail/0RZ4FCNBIV63LML0A87CF5P99A",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0RZ4FCNBIV63LML0A87CF5P99A?tr=in",
+        "evidence": "The 2026 title card lists Tharun Bhascker and Sree Vishnu; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    },
+    {
+      "id": 1300,
+      "url": "https://www.primevideo.com/detail/0SLY2FQWF05TSA5H4POWC32OM6",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0SLY2FQWF05TSA5H4POWC32OM6?tr=in",
+        "evidence": "The 2026 title card lists Sumanth Prabhas and Nidhi Pradeep; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    },
+    {
+      "id": 1309,
+      "url": "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "url": "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC?tr=in",
+        "identity": "Lavanya Tripathi and Dev Mohan.",
+        "audio": "The provider lists Telugu among the audio choices for this ASIN.",
+        "access": "The offer page shows a Prime membership option, while one default canonical-page presentation marks the video unavailable.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC"
+      }
+    },
+    {
+      "id": 1330,
+      "url": "https://www.primevideo.com/detail/0LX9TVIJE3KM8X24ESECF8LNZ0",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.primevideo.com/detail/0LX9TVIJE3KM8X24ESECF8LNZ0?tr=in"
+        ],
+        "identity": "Pavan Kalyan Battula, Saptagiri and Rajkumar Kasireddy.",
+        "evidence": "Prime's audio list names Telugu. An offer presentation shows a Prime-membership CTA. Another presentation of the canonical title says it is currently unavailable.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1346,
+      "url": "https://www.netflix.com/in/title/83075036",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1346,
+      "url": "https://www.netflix.com/gb/title/83075036",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1346,
+      "url": "https://www.netflix.com/sg/title/83075036",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1348,
+      "url": "https://www.primevideo.com/detail/0QNBHVX9N19LTON75UF1AP3VP7",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.primevideo.com/-/es/detail/0QNBHVX9N19LTON75UF1AP3VP7?tr=in"
+        ],
+        "identity": "Akash Goparaju, Bhairavi Ardhya and Raghu Babu.",
+        "evidence": "The localized offer lists Telugu audio and shows a Prime-membership CTA. The canonical title page was also observed showing an unavailable state.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1362,
+      "url": "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37/",
+      "checked_date": "2026-12-02",
+      "storefront": null,
+      "tracks": {
+        "te": "listed"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37?tr=np",
+          "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37?tr=in"
+        ],
+        "identity": "Jai Krishna, Rasha Thadani and Manchu Mohan Babu.",
+        "evidence": "The first source lists Telugu audio. The second offers access with a Prime membership. No play territory was verified.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1639,
+      "url": "https://www.netflix.com/in/title/81678097",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "urls": [
+          "https://www.netflix.com/in/title/81678097"
+        ],
+        "identity": "Vijay Deverakonda, Satyadev and Bhagyashri Borse.",
+        "evidence": "Netflix lists Telugu [Original] on its India-localized title page. Account and playback access were not tested.",
+        "territory": "India-localized website. Territorial availability and exclusivity were not verified."
+      }
+    },
+    {
+      "id": 1751,
+      "url": "https://www.netflix.com/in/title/81902063",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1751,
+      "url": "https://www.netflix.com/gb/title/81902063",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1751,
+      "url": "https://www.netflix.com/sg/title/81902063",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1757,
+      "url": "https://www.netflix.com/in/title/82020122",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/82020122",
+        "identity": "Siddhu Jonnalagadda, Raashi Khanna and Srinidhi Shetty.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1773,
+      "url": "https://www.netflix.com/in/title/81678098",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/81678098",
+        "identity": "Ravi Teja, Rajendra Prasad and Sreeleela.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1992,
+      "url": "https://www.netflix.com/in/title/82180284",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1992,
+      "url": "https://www.netflix.com/gb/title/82180284",
+      "checked_date": "2026-12-03",
+      "storefront": "gb",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 1992,
+      "url": "https://www.netflix.com/sg/title/82180284",
+      "checked_date": "2026-12-03",
+      "storefront": "sg",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      }
+    },
+    {
+      "id": 2021,
+      "url": "https://www.netflix.com/in/title/81994053",
+      "checked_date": "2026-12-02",
+      "storefront": "in",
+      "tracks": {
+        "te": "original"
+      },
+      "source_observation": {
+        "url": "https://www.netflix.com/in/title/81994053",
+        "identity": "Roshan Meka, Anaswara Rajan and Kalyan Chakravarthy.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    }
+  ],
+  "new_links": [
+    {
+      "id": 236,
+      "slug": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/pushpa-2-the-rule-2024/",
+      "provider": "Netflix",
+      "provider_id": "82006666",
+      "provider_title": "Pushpa 2: The Rule (Reloaded Version)",
+      "url": "https://www.netflix.com/in/title/82006666",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Bengali",
+        "English",
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "bn",
+        "en",
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Bengali, English, Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "Allu Arjun, Rashmika Mandanna, Fahadh Faasil",
+      "playback_verified": false,
+      "note": "Reloaded Version. Audio and India storefront verified. Playback unverified.",
+      "tracks": {
+        "bn": "listed",
+        "en": "listed",
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      }
+    },
+    {
+      "id": 238,
+      "slug": "kalki-2898-ad-2024",
+      "title": "Kalki 2898 AD (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/kalki-2898-ad-2024/",
+      "provider": "Prime Video",
+      "provider_id": "0KQU5V0T0FGF8L5L368NKW6INT",
+      "provider_title": "Kalki 2898 AD",
+      "url": "https://www.primevideo.com/detail/0KQU5V0T0FGF8L5L368NKW6INT",
+      "checked_date": "2026-12-02",
+      "market": null,
+      "market_evidence": null,
+      "audio_languages": [
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam"
+      ],
+      "audio_language_codes": [
+        "ta",
+        "te",
+        "kn",
+        "ml"
+      ],
+      "original_audio": null,
+      "audio_evidence_label": "Audio languages",
+      "audio_evidence_text": "தமிழ், తెలుగు, తెలుగు, ಕನ್ನಡ, മലയാളം",
+      "identity_cast": "Amitabh Bachchan, Kamal Haasan, Prabhas, Deepika Padukone",
+      "playback_verified": false,
+      "note": "The Audio languages field repeats Telugu. English and Hindi appear in Subtitles. No storefront or playback verified.",
+      "tracks": {
+        "ta": "listed",
+        "te": "listed",
+        "kn": "listed",
+        "ml": "listed"
+      }
+    },
+    {
+      "id": 240,
+      "slug": "salaar-part-1-ceasefire-2023",
+      "title": "Salaar: Part 1 – Ceasefire (2023)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/salaar-part-1-ceasefire-2023/",
+      "provider": "Netflix",
+      "provider_id": "81727155",
+      "provider_title": "Salaar",
+      "url": "https://www.netflix.com/in/title/81727155",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Telugu [Original]",
+      "identity_cast": "Prabhas, Prithviraj Sukumaran, Shruthi Haasan",
+      "playback_verified": false,
+      "note": "This exact provider listing lists Telugu only. English appears in Subtitles.",
+      "tracks": {
+        "te": "original"
+      }
+    },
+    {
+      "id": 245,
+      "slug": "devara-part-1-2024",
+      "title": "Devara: Part 1 (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/devara-part-1-2024/",
+      "provider": "Netflix",
+      "provider_id": "81728598",
+      "provider_title": "Devara",
+      "url": "https://www.netflix.com/in/title/81728598",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "English",
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "en",
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "English, Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "NTR, Saif Ali Khan, Janhvi Kapoor",
+      "playback_verified": false,
+      "note": "One visitor-context response displayed a country-unavailable banner. India storefront and audio verified. Playback unverified.",
+      "tracks": {
+        "en": "listed",
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      },
+      "recheck": {
+        "date": "2026-12-03",
+        "details": "The exact India listing returned successfully and reported an en-IN locale with the same Audio section. No country warning was visible on that request. Playback remains unverified."
+      }
+    },
+    {
+      "id": 428,
+      "slug": "lucky-baskhar-2024",
+      "title": "Lucky Baskhar (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/lucky-baskhar-2024/",
+      "provider": "Netflix",
+      "provider_id": "81902035",
+      "provider_title": "Lucky Baskhar",
+      "url": "https://www.netflix.com/in/title/81902035",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "Dulquer Salmaan, Meenakshi Chaudhary",
+      "playback_verified": false,
+      "note": null,
+      "tracks": {
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      }
+    },
+    {
+      "id": 614,
+      "slug": "saripodhaa-sanivaaram-2024",
+      "title": "Saripodhaa Sanivaaram (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/saripodhaa-sanivaaram-2024/",
+      "provider": "Netflix",
+      "provider_id": "81770422",
+      "provider_title": "Saripodhaa Sanivaaram",
+      "url": "https://www.netflix.com/in/title/81770422",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "Nani, S.J. Suryah, Priyanka Arul Mohan",
+      "playback_verified": false,
+      "note": null,
+      "tracks": {
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      }
+    },
+    {
+      "id": 622,
+      "slug": "tillu-square-2024",
+      "title": "Tillu Square (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/tillu-square-2024/",
+      "provider": "Netflix",
+      "provider_id": "81671559",
+      "provider_title": "Tillu Square",
+      "url": "https://www.netflix.com/in/title/81671559",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "Siddhu Jonnalagadda, Anupama Parameswaran, Murli Sharma",
+      "playback_verified": false,
+      "note": null,
+      "tracks": {
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      }
+    },
+    {
+      "id": 1189,
+      "slug": "game-changer-2025",
+      "title": "Game Changer (2025)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/game-changer-2025/",
+      "provider": "Prime Video",
+      "provider_id": "0Q2NQ37JYS1O5F6NQYKYQGSWJP",
+      "provider_title": "Game Changer",
+      "url": "https://www.primevideo.com/detail/0Q2NQ37JYS1O5F6NQYKYQGSWJP",
+      "checked_date": "2026-12-02",
+      "market": null,
+      "market_evidence": null,
+      "audio_languages": [
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam"
+      ],
+      "audio_language_codes": [
+        "ta",
+        "te",
+        "kn",
+        "ml"
+      ],
+      "original_audio": null,
+      "audio_evidence_label": "Audio languages",
+      "audio_evidence_text": "தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+      "identity_cast": "Ram Charan, Kiara Advani, S J Surya",
+      "playback_verified": false,
+      "note": "English and Hindi appear in Subtitles. No storefront or playback verified.",
+      "tracks": {
+        "ta": "listed",
+        "te": "listed",
+        "kn": "listed",
+        "ml": "listed"
+      }
+    },
+    {
+      "id": 1232,
+      "slug": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram (2024)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/guntur-kaaram-2024/",
+      "provider": "Netflix",
+      "provider_id": "81637260",
+      "provider_title": "Guntur Kaaram",
+      "url": "https://www.netflix.com/in/title/81637260",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Telugu [Original]",
+      "identity_cast": "Mahesh Babu, Sreeleela, Meenakshi Chaudhary",
+      "playback_verified": false,
+      "note": "This exact provider listing lists Telugu only. English appears in Subtitles.",
+      "tracks": {
+        "te": "original"
+      }
+    },
+    {
+      "id": 1347,
+      "slug": "mad-square-2025",
+      "title": "Mad Square (2025)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/mad-square-2025/",
+      "provider": "Netflix",
+      "provider_id": "81902034",
+      "provider_title": "Mad Square",
+      "url": "https://www.netflix.com/in/title/81902034",
+      "checked_date": "2026-12-02",
+      "market": "in",
+      "market_evidence": "The official canonical title URL contains /in/title/. This identifies the India storefront.",
+      "audio_languages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "audio_language_codes": [
+        "hi",
+        "kn",
+        "ml",
+        "ta",
+        "te"
+      ],
+      "original_audio": "Telugu",
+      "audio_evidence_label": "Audio",
+      "audio_evidence_text": "Hindi, Kannada, Malayalam, Tamil, Telugu [Original]",
+      "identity_cast": "Ram Nithin, Narne Nithin, Sangeeth Sobhan",
+      "playback_verified": false,
+      "note": "This exact India listing does not show French, which is present in a different storefront’s listing.",
+      "tracks": {
+        "hi": "listed",
+        "kn": "listed",
+        "ml": "listed",
+        "ta": "listed",
+        "te": "original"
+      }
+    }
+  ]
+}

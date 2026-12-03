@@ -21,6 +21,41 @@ function tfbz_dossier_official_trailers() {
             'url' => 'https://www.youtube.com/watch?v=Oqvly3MvlXA',
             'publisher' => 'PrimeShow Entertainment',
         ],
+        240 => [
+            'slug' => 'salaar-part-1-ceasefire-2023',
+            'url' => 'https://www.youtube.com/watch?v=4GPvYMKtrtI',
+            'publisher' => 'Hombale Films',
+        ],
+        248 => [
+            'slug' => 'rangasthalam-2018',
+            'url' => 'https://www.youtube.com/watch?v=sueMmTm-M4Y',
+            'publisher' => 'Mythri Movie Makers',
+        ],
+        257 => [
+            'slug' => 'ala-vaikunthapurramuloo-2020',
+            'url' => 'https://www.youtube.com/watch?v=SkENAjfVoNI',
+            'publisher' => 'Haarika & Hassine Creations',
+        ],
+        265 => [
+            'slug' => 'jawan-2023',
+            'url' => 'https://www.youtube.com/watch?v=COv52Qyctws',
+            'publisher' => 'Red Chillies Entertainment',
+        ],
+        282 => [
+            'slug' => 'k-g-f-chapter-2-2022',
+            'url' => 'https://www.youtube.com/watch?v=jQsE85cI384',
+            'publisher' => 'Hombale Films',
+        ],
+        284 => [
+            'slug' => 'kantara-2022',
+            'url' => 'https://www.youtube.com/watch?v=8mrVmf239GU',
+            'publisher' => 'Hombale Films',
+        ],
+        404 => [
+            'slug' => 'arjun-reddy-2017',
+            'url' => 'https://www.youtube.com/watch?v=aozErj9NqeE',
+            'publisher' => 'Bhadrakali Pictures',
+        ],
         1098 => [
             'slug' => 'mana-shankara-vara-prasad-garu-2026',
             'url' => 'https://www.youtube.com/watch?v=UtVijamJJcg',

@@ -35,8 +35,8 @@ function wp_parse_url(string $url, int $part = -1) {
     return parse_url($url, $part);
 }
 
-function add_query_arg(string $key, string $value, string $url): string {
-    return $url.(strpos($url,'?') === false ? '?' : '&').rawurlencode($key).'='.rawurlencode($value);
+function add_query_arg(array $filters, string $url): string {
+    return $url.(strpos($url,'?') === false ? '?' : '&').http_build_query($filters);
 }
 
 function tfbz_dossier_meta(int $id, string $key): string {
@@ -153,7 +153,7 @@ $_GET = ['tfbz_watch_provider' => 'https://example.test', 'tfbz_watch_q' => ['Ke
 check_streaming(str_contains(tfbz_verified_streaming(), '3 films'), 'ignore invalid provider names and non-scalar search queries');
 $_GET = ['tfbz_watch_market' => 'in', 'tfbz_watch_provider' => 'netflix', 'tfbz_watch_q' => 'COURT'];
 $market_hub = tfbz_verified_streaming();
-check_streaming(str_contains($market_hub, '1 film with checked listings') && str_contains($market_hub, '/court-state-vs-a-nobody-2025/?tfbz_watch_market=in#cd-watch'), 'combine storefront, provider and title and pass the market to the film');
+check_streaming(str_contains($market_hub, '1 film with checked listings') && str_contains($market_hub, '/court-state-vs-a-nobody-2025/?tfbz_watch_market=in&amp;tfbz_watch_provider=netflix#cd-watch'), 'combine storefront, provider and title and pass the market and provider to the film');
 check_streaming(!str_contains($market_hub, 'www.aha.video') && !str_contains($market_hub, 'www.zee5.com'), 'keep unscoped listings out of selected storefronts');
 check_streaming(str_contains(tfbz_dossier_streaming(589), '/streaming-now/?tfbz_watch_market=in'), 'pass the market back to the streaming guide');
 check_streaming(!str_contains(tfbz_dossier_streaming(1629), 'www.aha.video'), 'keep an unscoped film listing out of a selected storefront');
@@ -162,6 +162,28 @@ check_streaming(str_contains(tfbz_verified_streaming(), 'No films match these fi
 $_GET = ['tfbz_watch_market' => ['in']];
 check_streaming(str_contains(tfbz_verified_streaming(), '3 films with checked listings'), 'ignore a non-scalar market parameter');
 check_streaming(tfbz_streaming_provider_links([['Netflix', 'https://www.netflix.com/in/title/81950906', '', '2026-12-02', 'us']]) === '', 'reject a Netflix market whose URL contradicts the declared storefront');
+check_streaming(tfbz_streaming_provider_links([['Netflix', 'https://www.netflix.com/sg/title/81950906', '', '2026-12-02']]) === '', 'reject a scoped Netflix URL without its storefront');
+
+$_GET = ['tfbz_watch_market' => 'in', 'tfbz_watch_provider' => 'netflix', 'tfbz_watch_audio' => 'te-original'];
+$query = 'tfbz_watch_market=in&amp;tfbz_watch_audio=te-original&amp;tfbz_watch_provider=netflix';
+$audio_hub = tfbz_verified_streaming();
+check_streaming(str_contains($audio_hub, '1 film with checked listings') && str_contains($audio_hub, 'Audio: Telugu (original)') && !str_contains($audio_hub, 'Keedaa Cola'), 'match sourced original audio independently of notes and the film language');
+check_streaming(str_contains($audio_hub, '?'.$query.'#cd-watch') && str_contains($audio_hub, 'value="te-original" selected'), 'pass all viewing filters to the film');
+$audio_dossier = tfbz_dossier_streaming(589);
+check_streaming(str_contains($audio_dossier, 'name="tfbz_watch_audio" value="te-original"') && str_contains($audio_dossier, 'name="tfbz_watch_provider" value="netflix"'), 'keep audio and provider during film storefront changes');
+check_streaming(str_contains($audio_dossier, '/streaming-now/?'.$query) && str_contains($audio_dossier, 'Show all checked listings'), 'return to the guides filters and let viewers reset');
+check_streaming(str_contains(esc_url(tfbz_streaming_guide_url($_GET)), '/streaming-now/?'.$query), 'keep filters on the trailer guide link');
+
+$multilingual = $bundle[1280]['providers'];
+check_streaming(str_contains(tfbz_streaming_provider_links($multilingual, '', 'Prime Video', 'ta'), 'Audio: Telugu, Tamil'), 'match and display an offer with multiple confirmed tracks');
+check_streaming(tfbz_streaming_provider_links($multilingual, '', 'Prime Video', 'te-original') === '', 'require an explicit original designation');
+check_streaming(tfbz_streaming_provider_links($bundle[596]['providers'], '', '', 'ta') === '', 'do not borrow a track from a separate provider edition');
+$offers = array_merge($bundle[589]['providers'], $multilingual);
+check_streaming(tfbz_streaming_provider_links($offers, 'in', '', 'ta') === '', 'match audio and storefront on the same offer');
+check_streaming(tfbz_streaming_provider_links($bundle[1629]['providers'], '', '', 'te') === '', 'exclude a title whose offer lacks audio evidence');
+check_streaming(str_contains(tfbz_streaming_provider_links($bundle[236]['providers'], 'in', 'Netflix', 'en'), 'Reloaded Version'), 'label a matching provider edition');
+$_GET = ['tfbz_watch_audio' => ['te']];
+check_streaming(str_contains(tfbz_verified_streaming(), '3 films with checked listings'), 'ignore a non-scalar audio parameter');
 $_GET = [];
 
 $GLOBALS['posts'][1629]->post_name = 'unrelated-record';

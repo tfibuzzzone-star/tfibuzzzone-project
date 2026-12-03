@@ -6,8 +6,8 @@
   "final_block_checks": {
     "rendered": 1698,
     "exact_synopsis": 1698,
-    "trailer_controls": 38,
-    "direct_streaming_listings": 44,
+    "trailer_controls": 45,
+    "direct_streaming_listings": 54,
     "linked_years": 1694,
     "with_structured_cast": 571,
     "with_structured_crew": 546,
@@ -115,5 +115,130 @@
     ],
     "scope": "Official provider page locality. Current playback, subscription eligibility and licensing territory remain unverified."
   },
-  "trailer_controls_note": "The 38 sourced trailer destinations include the RRR official link without an inline control after the observed error. The other 37 use an inline control where available. This is a markup count."
+  "trailer_controls_note": "Among the 45 sourced trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 44 render a locally tested inline control. The count describes markup independently of playback.",
+  "audio_and_storefront_filters": {
+    "browser_runs": [
+      {
+        "viewport_width": 320,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 375,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 768,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 1024,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 1440,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      }
+    ],
+    "trailer_and_accessibility": [
+      {
+        "viewport_width": 375,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      },
+      {
+        "viewport_width": 1440,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      }
+    ],
+    "scope": "Chromium checked real local form navigation without JavaScript and rendered source data. The keyboard check used a controlled trailer iframe. The automated accessibility scans used WCAG A and AA tags in the guide component only. Regional subscription access and playback were not verified.",
+    "lucky_baskhar_comparison": {
+      "film_id": 428,
+      "local_candidate": {
+        "viewport_widths_px": [
+          375,
+          1440
+        ],
+        "javascript_enabled": false,
+        "film_route": "/movies/lucky-baskhar-2024/?tfbz_watch_market=in&tfbz_watch_audio=te-original&tfbz_watch_provider=netflix#cd-watch",
+        "provider_destination": "https://www.netflix.com/in/title/81902035",
+        "visible_audio": "Hindi, Kannada, Malayalam, Tamil, Telugu (original)"
+      },
+      "signed_out_external_check": {
+        "justwatch_film_page": "https://www.justwatch.com/in/movie/lucky-baskhar",
+        "justwatch_provider_target": "https://www.netflix.com/title/81902035",
+        "netflix_final_url_from_justwatch": "https://www.netflix.com/sg/title/81902035",
+        "netflix_final_url_from_explicit_india_link": "https://www.netflix.com/sg/title/81902035",
+        "playback_verified": false,
+        "comparison_scope": "The video catalogue entry persisted. This signed-out browsing context localized both outbound links to Singapore. No same-market playback or overall comparison win was established."
+      }
+    }
+  }
 }

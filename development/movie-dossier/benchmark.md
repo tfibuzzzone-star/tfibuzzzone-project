@@ -25,6 +25,14 @@ Public reference passes on 2–3 December 2026 (Singapore). This comparison foll
 
 Evidence comes from public pages and platform help, with the official indexed title excerpt for HBO Max and official help for IMDb search controls when direct access was restricted. Logged-in playback, purchases, personalized rows, saved-list persistence and offer redemption were outside this pass. Hulu is a U.S. comparison. The two JustWatch storefronts are the cross-market comparison. Each provider’s current offers can change after the check.
 
+### Lucky Baskhar and Telugu audio
+
+The local TFIBuzzZone draft found *Lucky Baskhar* with India, Netflix and Telugu original audio selected. It carried those filters to the film page and showed the Netflix title URL for India, `81902035`. [Local replay](../../site/audits/2026-12-03-movies/candidate-replay.json)
+
+The signed-out browser pass found the same film on JustWatch India. Its public browse controls included provider and production country. No audio-track filter appeared in the controls checked. The film’s Watch Now link went through the country-neutral Netflix title URL and reached Netflix Singapore. Opening the explicit India URL in the same browser also reached Netflix Singapore. The Netflix title page listed Telugu original audio. Netflix’s Browse by Audio required sign-in in this pass. [JustWatch India browse](https://www.justwatch.com/in) · [JustWatch film page](https://www.justwatch.com/in/movie/lucky-baskhar) · [Netflix India title link](https://www.netflix.com/in/title/81902035) · [Observed Netflix Singapore page](https://www.netflix.com/sg/title/81902035) · [Netflix browsing help](https://help.netflix.com/en/node/47765)
+
+This establishes that the TFIBuzzZone draft carries the three filters through its own journey. The external destination test did not establish an India playback result or a comparative win.
+
 ## TFIBuzzZone public snapshot
 
 | Sample | Observed on 2 December 2026 |

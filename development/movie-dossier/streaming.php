@@ -48,13 +48,32 @@ function tfbz_streaming_selected_market(array $request): string {
     return is_string($value) && isset(tfbz_streaming_markets()[$value]) ? $value : '';
 }
 
-function tfbz_streaming_market_url(string $url, string $market): string {
-    return $market !== '' ? add_query_arg('tfbz_watch_market', $market, $url) : $url;
+function tfbz_streaming_audio_languages(): array {
+    return ['te' => 'Telugu', 'ta' => 'Tamil', 'hi' => 'Hindi', 'ml' => 'Malayalam', 'kn' => 'Kannada', 'bn' => 'Bengali', 'en' => 'English'];
 }
 
-function tfbz_streaming_provider_links(array $providers, string $selected_market = '', string $selected_provider = ''): string {
+function tfbz_streaming_audio_options(): array {
+    return ['te' => 'Telugu', 'te-original' => 'Telugu (original audio)'] + tfbz_streaming_audio_languages();
+}
+
+function tfbz_streaming_selected_audio(array $request): string {
+    $value = $request['tfbz_watch_audio'] ?? '';
+    return is_string($value) && isset(tfbz_streaming_audio_options()[$value]) ? $value : '';
+}
+
+function tfbz_streaming_list_url(string $url, string $market, string $audio, string $provider): string {
+    $filters = array_filter([
+        'tfbz_watch_market' => $market,
+        'tfbz_watch_audio' => $audio,
+        'tfbz_watch_provider' => $provider,
+    ]);
+    return $filters ? add_query_arg($filters, $url) : $url;
+}
+
+function tfbz_streaming_provider_links(array $providers, string $selected_market = '', string $selected_provider = '', string $selected_audio = ''): string {
     $links = '';
     $markets = tfbz_streaming_markets();
+    $languages = tfbz_streaming_audio_languages();
     foreach ($providers as $offer) {
         [$provider, $url, $details, $checked] = $offer;
         $market = $offer[4] ?? '';
@@ -63,14 +82,31 @@ function tfbz_streaming_provider_links(array $providers, string $selected_market
         if (!$date || $date->format('Y-m-d') !== $checked || !tfbz_streaming_official_url($provider, $url)) {
             continue;
         }
-        if (!is_string($market) || ($market !== '' && (!isset($markets[$market])
-            || ($provider === 'Netflix' && strpos(wp_parse_url($url, PHP_URL_PATH), '/'.$market.'/title/') !== 0)))) continue;
+        if (!is_string($market) || ($market !== '' && !isset($markets[$market]))) continue;
+        if ($provider === 'Netflix') {
+            preg_match('~^/([a-z]{2})/title/~', wp_parse_url($url, PHP_URL_PATH), $url_market);
+            if (($url_market[1] ?? '') !== $market) continue;
+        }
+
+        $tracks = $offer[5] ?? [];
+        $tracks = is_array($tracks) ? array_intersect_key($tracks, $languages) : [];
+        $tracks = array_filter($tracks, static fn($track) => in_array($track, ['original', 'listed'], true));
+        if ($selected_audio === 'te-original' && ($tracks['te'] ?? '') !== 'original') continue;
+        if ($selected_audio !== '' && $selected_audio !== 'te-original' && !isset($tracks[$selected_audio])) continue;
+
+        $audio_labels = [];
+        foreach ($tracks as $language => $track) {
+            $audio_labels[] = $languages[$language] . ($track === 'original' ? ' (original)' : '');
+        }
 
         $market_label = $market !== '' ? $markets[$market].' storefront' : 'Storefront unspecified';
         $link_label = $market !== '' ? ' aria-label="'.esc_attr($provider.' · '.$market_label).'"' : '';
         $links .= '<li><a href="' . esc_url($url) . '"' . $link_label . '>' . esc_html($provider) . '</a>';
         if ($details !== '') {
             $links .= ' <span>(' . esc_html($details) . ')</span>';
+        }
+        if ($audio_labels) {
+            $links .= ' <small class="tfbz-streaming-audio">Audio: ' . esc_html(implode(', ', $audio_labels)) . '</small>';
         }
         $links .= ' <small>' . esc_html($market_label) . ' · Link checked <time datetime="' . esc_attr($checked) . '">'
             . esc_html($date->format('j M Y')) . '</time></small></li>';
@@ -82,21 +118,40 @@ function tfbz_streaming_provider_links(array $providers, string $selected_market
 function tfbz_dossier_streaming(int $id): string {
     $listing = tfbz_streaming_catalog()[$id] ?? null;
     $post = $listing ? tfbz_streaming_public_movie($id, $listing['slug']) : null;
-    $market = tfbz_streaming_selected_market($_GET);
-    $providers = $post ? tfbz_streaming_provider_links($listing['providers'], $market) : '';
+    $services = tfbz_streaming_services();
+    [$selected, , $market, $audio] = tfbz_streaming_filters($_GET, $services);
+    $provider = $services[$selected][0] ?? '';
+    $providers = $post ? tfbz_streaming_provider_links($listing['providers'], $market, $provider, $audio) : '';
+    $filtered = $market !== '' || $audio !== '' || $selected !== '';
     $note = $providers === ''
-        ? '<p class="cd-note">' . ($market !== '' ? 'No verified listing for this film in the selected storefront.' : 'No verified streaming link is listed for this film.') . '</p>'
-        : '<p class="cd-note">Playback depends on your country and provider account.</p>';
+        ? '<p class="cd-note">' . ($filtered ? 'No checked listing for this film matches your filters.' : 'No verified streaming link is listed for this film.') . '</p>'
+        : '<p class="cd-note">Providers may switch storefronts. Playback depends on your location and account.</p>';
 
     $history = tfbz_dossier_meta($id, 'tfbz_ott_status');
     if ($history !== '' && $history !== 'Not yet independently verified') {
         $note .= '<details class="cd-watch-history"><summary>Previous streaming notes</summary><p>' . esc_html($history) . '</p></details>';
     }
 
-    $form = $post ? '<form class="tfbz-streaming-filters cd-streaming-market" method="get" action="'.esc_url(get_permalink($post)).'#cd-watch">'
-        . tfbz_streaming_market_field($market) . '<button type="submit">Show listings</button></form>' : '';
+    $form = '';
+    if ($post) {
+        $permalink = esc_url(get_permalink($post));
+        $form = '<form class="tfbz-streaming-filters cd-streaming-market" method="get" action="'.$permalink.'#cd-watch">'
+            . tfbz_streaming_market_field($market);
+        $active = [];
+        if ($audio !== '') {
+            $form .= '<input type="hidden" name="tfbz_watch_audio" value="'.esc_attr($audio).'">';
+            $active[] = tfbz_streaming_audio_options()[$audio];
+        }
+        if ($selected !== '') {
+            $form .= '<input type="hidden" name="tfbz_watch_provider" value="'.esc_attr($selected).'">';
+            $active[] = $provider;
+        }
+        $form .= '<button type="submit">Show listings</button></form>';
+        if ($active) $form .= '<p class="cd-note">Filtered by '.esc_html(implode(' · ', $active)).'</p>';
+        if ($filtered) $form .= '<p><a class="tfbz-streaming-clear" href="'.$permalink.'#cd-watch">Show all checked listings</a></p>';
+    }
 
-    return $form . $providers . $note . '<p><a class="tfbz-streaming-guide-link" href="' . esc_url(tfbz_streaming_market_url(home_url('/streaming-now/'), $market))
+    return $form . $providers . $note . '<p><a class="tfbz-streaming-guide-link" href="' . esc_url(tfbz_streaming_list_url(home_url('/streaming-now/'), $market, $audio, $selected))
         . '">Browse verified streaming links</a></p>';
 }
 
@@ -107,42 +162,46 @@ function tfbz_streaming_filters(array $request, array $services): array {
     return [
         is_string($provider) && isset($services[$provider]) ? $provider : '',
         is_string($title) && strlen($title) <= 480 ? sanitize_text_field(wp_unslash($title)) : '',
+        tfbz_streaming_selected_market($request),
+        tfbz_streaming_selected_audio($request),
     ];
 }
 
-function tfbz_streaming_market_field(string $selected): string {
-    $id = esc_attr(wp_unique_id('tfbz-streaming-market-'));
-    $options = '<option value="">All storefronts</option>';
-    foreach (tfbz_streaming_markets() as $key => $name) {
-        $options .= '<option value="'.esc_attr($key).'"'.($selected === $key ? ' selected' : '').'>'.esc_html($name).'</option>';
-    }
-    return '<div class="tfbz-streaming-field"><label for="'.$id.'">Storefront</label><select id="'.$id
-        .'" name="tfbz_watch_market">'.$options.'</select></div>';
+function tfbz_streaming_guide_url(array $request): string {
+    [$selected, , $market, $audio] = tfbz_streaming_filters($request, tfbz_streaming_services());
+    return tfbz_streaming_list_url(home_url('/streaming-now/'), $market, $audio, $selected);
 }
 
-function tfbz_streaming_filter_form(array $services, string $selected, string $title, string $market): string {
+function tfbz_streaming_market_field(string $selected): string {
+    return tfbz_streaming_select('tfbz_watch_market', 'Storefront', 'All storefronts', tfbz_streaming_markets(), $selected);
+}
+
+function tfbz_streaming_select(string $field, string $label, string $any, array $choices, string $selected): string {
+    $id = esc_attr(wp_unique_id($field . '-'));
+    $options = '<option value="">'.esc_html($any).'</option>';
+    foreach ($choices as $key => $name) {
+        $options .= '<option value="'.esc_attr($key).'"'.($selected === $key ? ' selected' : '').'>'.esc_html($name).'</option>';
+    }
+    return '<div class="tfbz-streaming-field"><label for="'.$id.'">'.esc_html($label).'</label><select id="'.$id
+        .'" name="'.esc_attr($field).'">'.$options.'</select></div>';
+}
+
+function tfbz_streaming_filter_form(array $services, string $selected, string $title, string $market, string $audio): string {
     $url = esc_url(home_url('/streaming-now/'));
     $filter_id = esc_attr(wp_unique_id('tfbz-streaming-filter-'));
-    $options = '<option value="">All providers</option>';
-    foreach ($services as $key => [$name]) {
-        $options .= '<option value="' . esc_attr($key) . '"' . ($key === $selected ? ' selected' : '')
-            . '>' . esc_html($name) . '</option>';
-    }
-
     return '<form class="tfbz-streaming-filters" method="get" action="' . $url . '" role="search" aria-label="Streaming titles">'
         . '<div class="tfbz-streaming-field"><label for="' . $filter_id . '-title">Film title</label><input id="' . $filter_id
         . '-title" type="search" name="tfbz_watch_q" value="' . esc_attr($title) . '" maxlength="120"></div>'
-        . '<div class="tfbz-streaming-field"><label for="' . $filter_id . '-provider">Provider</label><select id="' . $filter_id
-        . '-provider" name="tfbz_watch_provider">' . $options . '</select></div>'
+        . tfbz_streaming_select('tfbz_watch_provider', 'Provider', 'All providers', array_map(static fn($service) => $service[0], $services), $selected)
         . tfbz_streaming_market_field($market)
+        . tfbz_streaming_select('tfbz_watch_audio', 'Audio', 'All listings', tfbz_streaming_audio_options(), $audio)
         . '<button type="submit">Find films</button>'
-        . (($title !== '' || $selected !== '' || $market !== '') ? '<a href="' . $url . '">Clear filters</a>' : '') . '</form>';
+        . (($title !== '' || $selected !== '' || $market !== '' || $audio !== '') ? '<a href="' . $url . '">Clear filters</a>' : '') . '</form>';
 }
 
 function tfbz_verified_streaming(): string {
     $services = tfbz_streaming_services();
-    [$selected, $search] = tfbz_streaming_filters($_GET, $services);
-    $market = tfbz_streaming_selected_market($_GET);
+    [$selected, $search, $market, $audio] = tfbz_streaming_filters($_GET, $services);
     $provider = $services[$selected][0] ?? '';
     $movies = [];
     foreach (tfbz_streaming_catalog() as $id => $listing) {
@@ -155,21 +214,23 @@ function tfbz_verified_streaming(): string {
         if ($search !== '' && stripos(remove_accents($title), remove_accents($search)) === false) continue;
 
         $permalink = get_permalink($post);
-        $providers = tfbz_streaming_provider_links($listing['providers'], $market, $provider);
+        $providers = tfbz_streaming_provider_links($listing['providers'], $market, $provider, $audio);
         if ($permalink && $providers !== '') {
-            if ($market !== '') $permalink = tfbz_streaming_market_url($permalink, $market).'#cd-watch';
+            if ($market !== '' || $audio !== '' || $selected !== '') {
+                $permalink = tfbz_streaming_list_url($permalink, $market, $audio, $selected).'#cd-watch';
+            }
             $movies[] = '<li><a href="' . esc_url($permalink) . '">' . esc_html($title)
                 . '</a>' . $providers . '</li>';
         }
     }
 
     $count = count($movies);
-    $empty = ($selected !== '' || $search !== '' || $market !== '') ? 'No films match these filters.' : 'Verified streaming links will appear here as they are added.';
+    $empty = ($selected !== '' || $search !== '' || $market !== '' || $audio !== '') ? 'No films match these filters.' : 'Verified streaming links will appear here as they are added.';
     $content = $count ? '<p class="tfbz-streaming-count">' . $count . ($count === 1 ? ' film with checked listings' : ' films with checked listings') . '</p>'
         . '<ul class="tfbz-streaming-movies">' . implode('', $movies) . '</ul>' : '<p>' . $empty . '</p>';
     return '<section class="tfbz-verified-streaming" aria-label="Verified streaming links">'
-        . '<h2>Verified streaming links</h2><p>Choose a storefront to filter provider pages. Playback depends on your country and provider account.</p>'
-        . tfbz_streaming_filter_form($services, $selected, $search, $market) . $content
+        . '<h2>Verified streaming links</h2><p>Filter by audio listed on provider pages. Providers may switch storefronts based on your location.</p>'
+        . tfbz_streaming_filter_form($services, $selected, $search, $market, $audio) . $content
         . '<p><a href="' . esc_url(home_url('/ott/')) . '">Read OTT coverage</a></p></section>';
 }
 
