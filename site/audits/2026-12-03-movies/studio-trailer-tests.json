@@ -1,0 +1,59 @@
+{
+  "scope": "Read-only anonymous managed Chrome playback check on the local WordPress candidate. No sign-in, security warning override, or security setting change.",
+  "clock": "UTC minutes from managed Chrome's browser log timestamps during the corresponding trailer test.",
+  "verified_playable_count": 0,
+  "observations": [
+    {
+      "film": "RRR (2022)",
+      "page": "http://127.0.0.1:3001/movies/rrr-2022/",
+      "publisher": "DVV Entertainment",
+      "video_id": "NgBoMJy386M",
+      "official_trailer_url": "https://www.youtube.com/watch?v=NgBoMJy386M",
+      "observed_embed_url": "https://www.youtube-nocookie.com/embed/NgBoMJy386M?autoplay=1",
+      "observed_at_utc_minute": "2026-12-03T05:39Z",
+      "after_click": "The candidate opened its Official trailer dialog and loaded the YouTube Video Player. The embedded player displayed a visible availability error.",
+      "player_error_message": "This video is unavailable",
+      "playback_verified": false
+    },
+    {
+      "film": "Mana Shankara Vara Prasad Garu (2026)",
+      "page": "http://127.0.0.1:3001/movies/mana-shankara-vara-prasad-garu-2026/",
+      "publisher": "Shine Screens",
+      "video_id": "UtVijamJJcg",
+      "official_trailer_url": "https://www.youtube.com/watch?v=UtVijamJJcg",
+      "observed_embed_url": "https://www.youtube-nocookie.com/embed/UtVijamJJcg?autoplay=1",
+      "observed_at_utc_minute": "2026-12-03T05:40Z",
+      "after_click": "The iframe showed the exact trailer name, SHINE screens channel, and 2:41 duration. After pressing Play video, two separate readings stayed at zero seconds with readyState 0. The player did not expose a video error string.",
+      "player_error_message": null,
+      "media_readback": {
+        "currentTimeSeconds": 0,
+        "durationSeconds": 161,
+        "paused": false,
+        "readyState": 0,
+        "error": null
+      },
+      "official_fallback_browser_outcome": "Managed Chrome blocked navigation under its URL security policy. No workaround or alternate browser surface was attempted.",
+      "playback_verified": false
+    }
+  ],
+  "additional_context": "Previous standalone headless Chromium surfaced net::ERR_CERT_AUTHORITY_INVALID for the YouTube privacy-enhanced iframe. The system HTTPS client did fetch the RRR embed document with HTTP 200 under its normal TLS verification. Neither outcome establishes playable video.",
+  "studio_listing_readback": [
+    {
+      "id": 238,
+      "slug": "kalki-2898-ad-2024",
+      "publisher": "Vyjayanthi Network",
+      "wordpress_saved_url": "https://www.youtube.com/watch?v=-rTzyZZGJ84",
+      "publisher_evidence": "https://app.powster.com/prathyangira-cinemas/kalki-2898-ad/us/",
+      "playback": "Unverified"
+    },
+    {
+      "id": 243,
+      "slug": "hanu-man-2024",
+      "publisher": "PrimeShow Entertainment",
+      "wordpress_saved_url": "https://www.youtube.com/watch?v=Oqvly3MvlXA",
+      "publisher_evidence": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/teja-sajjas-hanu-man-trailer-launched-captivates-and-transports-audience-into-a-mythical-world/articleshow/106113375.cms",
+      "playback": "Unverified"
+    }
+  ],
+  "candidate_adjustment": "RRR keeps the official trailer page and omits the embedded player after the observed availability error. Kalki 2898 AD and Hanu-Man keep their exact saved studio URLs. No live records changed."
+}

@@ -63,6 +63,8 @@ check(strpos(tfbz_dossier_component('unexpected',226,'Not allowed'),'Not allowed
 
 check(tfbz_dossier_select_official_trailer('',226)==='https://www.youtube.com/watch?v=NgBoMJy386M','use exact studio upload');
 check(tfbz_dossier_select_official_trailer('',2324)==='https://www.youtube.com/watch?v=hvDDl1feEug','use exact theatrical trailer');
+check(tfbz_dossier_inline_trailer_id(226,'https://youtu.be/NgBoMJy386M')==='' && tfbz_dossier_select_official_trailer('',226)!=='','withhold the unavailable RRR embed and preserve the official link');
+check(tfbz_dossier_inline_trailer_id(2324,'https://www.youtube.com/watch?v=hvDDl1feEug')==='hvDDl1feEug','keep the inline control for other sourced trailers');
 check(tfbz_dossier_select_official_trailer('original',38)==='original','unknown film retains its existing trailer');
 check(!tfbz_dossier_media_approval(false,226,'poster','https://www.youtube.com/watch?v=NgBoMJy386M'),'official trailer does not clear a poster');
 check(tfbz_dossier_media_approval(false,226,'official_trailer','https://www.youtube.com/watch?v=NgBoMJy386M'),'exact verified source is eligible');

@@ -9,6 +9,17 @@ function tfbz_dossier_official_trailers() {
             'slug' => 'rrr-2022',
             'url' => 'https://www.youtube.com/watch?v=NgBoMJy386M',
             'publisher' => 'DVV Entertainment',
+            'inline' => false,
+        ],
+        238 => [
+            'slug' => 'kalki-2898-ad-2024',
+            'url' => 'https://www.youtube.com/watch?v=-rTzyZZGJ84',
+            'publisher' => 'Vyjayanthi Network',
+        ],
+        243 => [
+            'slug' => 'hanu-man-2024',
+            'url' => 'https://www.youtube.com/watch?v=Oqvly3MvlXA',
+            'publisher' => 'PrimeShow Entertainment',
         ],
         1098 => [
             'slug' => 'mana-shankara-vara-prasad-garu-2026',
@@ -202,6 +213,13 @@ function tfbz_dossier_media_approval($cleared, $id, $kind, $url) {
 
 function tfbz_dossier_select_official_trailer($url, $id) {
     return tfbz_dossier_official_trailer($id)['url'] ?? $url;
+}
+
+function tfbz_dossier_inline_trailer_id($id, $url) {
+    $video = tfbz_dossier_youtube_id($url);
+    $entry = tfbz_dossier_official_trailer($id);
+    if ($entry && ($entry['inline'] ?? true) === false && $video === tfbz_dossier_youtube_id($entry['url'])) return '';
+    return $video;
 }
 
 add_filter('tfbz_dossier_cleared_asset', 'tfbz_dossier_media_approval', 10, 4);

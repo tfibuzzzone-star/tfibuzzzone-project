@@ -6,7 +6,7 @@
   "final_block_checks": {
     "rendered": 1698,
     "exact_synopsis": 1698,
-    "trailer_controls": 36,
+    "trailer_controls": 38,
     "direct_streaming_listings": 44,
     "linked_years": 1694,
     "with_structured_cast": 571,
@@ -44,5 +44,76 @@
       375,
       1440
     ]
-  }
+  },
+  "storefront_filters": {
+    "browser_runs": [
+      {
+        "viewport_width": 320,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 375,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 768,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 1024,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 1440,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      }
+    ],
+    "scope": "Official provider page locality. Current playback, subscription eligibility and licensing territory remain unverified."
+  },
+  "trailer_controls_note": "The 38 sourced trailer destinations include the RRR official link without an inline control after the observed error. The other 37 use an inline control where available. This is a markup count."
 }

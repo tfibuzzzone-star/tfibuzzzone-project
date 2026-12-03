@@ -37,3 +37,7 @@ Ten priority films have [poster-source evidence](priority-poster-sources.json). 
 [Performance results](candidate-performance.json) record the local mobile and desktop medians and the five-profile SQL comparison. The updated replay checks the new streaming listings, a keyboard-accessible My list toggle, and filtered pagination while preserving legacy film notes.
 
 [Artwork rendering results](candidate-artwork.json) record responsive source selection, circular portraits, attribution and revocation using synthetic media. The current local replay includes the Keedaa Cola credit proposal and 44 title-level streaming listings. Actual artwork permissions and regional playback remain release tests.
+
+[Storefront evidence](streaming-storefront-evidence.json) records official title-page locale and canonical path for 36 checks on nine films. The candidate adds 18 United Kingdom and Singapore pages, for 62 provider destinations across 44 films. A selected storefront only shows listings with that recorded storefront. The title pages confirm catalogue listings. Playback, current subscription eligibility and licensing territories remain separate.
+
+[Studio trailer tests](studio-trailer-tests.json) document the exact RRR player error, the Mana Shankara Vara Prasad Garu player at 0:00, and the exact saved studio URLs for Hanu-Man and Kalki 2898 AD. The candidate keeps the RRR direct official trailer link and leaves its unreliable inline player out.

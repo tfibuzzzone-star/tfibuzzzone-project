@@ -4,7 +4,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-// Each listing links to the provider’s exact title page.
+// Provider, title URL, observed details, date checked, and verified storefront when known.
 return [
     226 => [
         'slug' => 'rrr-2022',
@@ -39,19 +39,25 @@ return [
     589 => [
         'slug' => 'court-state-vs-a-nobody-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81950906', 'India listing', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81950906', '', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/81950906', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/81950906', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     590 => [
         'slug' => 'thandel-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81784087', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81784087', 'Telugu original audio', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/81784087', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/81784087', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     593 => [
         'slug' => 'hit-the-third-case-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81999621', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81999621', 'Telugu original audio', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/81999621', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/81999621', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     596 => [
@@ -75,7 +81,9 @@ return [
     1100 => [
         'slug' => 'anaganaga-oka-raju-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81641433', 'India listing', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81641433', '', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/81641433', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/81641433', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     1101 => [
@@ -93,7 +101,9 @@ return [
     1121 => [
         'slug' => 'funky-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82673779', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82673779', 'Telugu original audio', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/82673779', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/82673779', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     1124 => [
@@ -111,7 +121,7 @@ return [
     1191 => [
         'slug' => 'daaku-maharaaj-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81715676', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81715676', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1243 => [
@@ -123,7 +133,7 @@ return [
     1247 => [
         'slug' => 'mrithyunjay-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82735085', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82735085', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1253 => [
@@ -135,7 +145,9 @@ return [
     1255 => [
         'slug' => 'ustaad-bhagat-singh-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82180524', 'India listing', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82180524', '', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/82180524', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/82180524', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     1257 => [
@@ -147,13 +159,13 @@ return [
     1263 => [
         'slug' => 'biker-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82109243', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82109243', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1265 => [
         'slug' => 'raakaasa-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82180278', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82180278', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1269 => [
@@ -201,7 +213,9 @@ return [
     1346 => [
         'slug' => 'peddi-2026',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/83075036', 'India listing', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/83075036', '', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/83075036', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/83075036', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     1348 => [
@@ -231,7 +245,7 @@ return [
     1639 => [
         'slug' => 'kingdom-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81678097', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81678097', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1732 => [
@@ -243,31 +257,35 @@ return [
     1751 => [
         'slug' => 'they-call-him-og-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81902063', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81902063', 'Telugu original audio', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/81902063', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/81902063', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     1757 => [
         'slug' => 'telusu-kada-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82020122', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82020122', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1773 => [
         'slug' => 'mass-jathara-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81678098', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81678098', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
     1992 => [
         'slug' => 'akhanda-2-thaandavam-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/82180284', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/82180284', 'Telugu original audio', '2026-12-02', 'in'],
+            ['Netflix', 'https://www.netflix.com/gb/title/82180284', 'Telugu original audio', '2026-12-03', 'gb'],
+            ['Netflix', 'https://www.netflix.com/sg/title/82180284', 'Telugu original audio', '2026-12-03', 'sg'],
         ],
     ],
     2021 => [
         'slug' => 'champion-2025',
         'providers' => [
-            ['Netflix', 'https://www.netflix.com/in/title/81994053', 'India listing · Telugu original audio', '2026-12-02'],
+            ['Netflix', 'https://www.netflix.com/in/title/81994053', 'Telugu original audio', '2026-12-02', 'in'],
         ],
     ],
 ];

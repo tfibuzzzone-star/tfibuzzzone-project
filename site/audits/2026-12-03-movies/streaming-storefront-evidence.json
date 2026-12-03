@@ -1,0 +1,1245 @@
+{
+  "checked_utc": "2026-12-03T05:40:28.623158+00:00",
+  "provider": "Netflix",
+  "wordpress_records": [
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/akhanda-2-thaandavam-2025/",
+      "title": "Akhanda 2: Thaandavam (2025)"
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/they-call-him-og-2025/",
+      "title": "They Call Him OG (2025)"
+    },
+    {
+      "id": 1346,
+      "slug": "peddi-2026",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/peddi-2026/",
+      "title": "Peddi (2026)"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/ustaad-bhagat-singh-2026/",
+      "title": "Ustaad Bhagat Singh (2026)"
+    },
+    {
+      "id": 1121,
+      "slug": "funky-2026",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/funky-2026/",
+      "title": "Funky (2026)"
+    },
+    {
+      "id": 1100,
+      "slug": "anaganaga-oka-raju-2026",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/anaganaga-oka-raju-2026/",
+      "title": "Anaganaga Oka Raju (2026)"
+    },
+    {
+      "id": 593,
+      "slug": "hit-the-third-case-2025",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/hit-the-third-case-2025/",
+      "title": "HIT: The Third Case (2025)"
+    },
+    {
+      "id": 590,
+      "slug": "thandel-2025",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/thandel-2025/",
+      "title": "Thandel (2025)"
+    },
+    {
+      "id": 589,
+      "slug": "court-state-vs-a-nobody-2025",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/court-state-vs-a-nobody-2025/",
+      "title": "Court: State vs a Nobody (2025)"
+    }
+  ],
+  "findings": [
+    {
+      "site_film_id": 589,
+      "provider_title_id": "81950906",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/81950906",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/81950906",
+      "canonical_url": "https://www.netflix.com/in/title/81950906",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 589,
+      "provider_title_id": "81950906",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/81950906",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/81950906",
+      "canonical_url": "https://www.netflix.com/title/81950906",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 589,
+      "provider_title_id": "81950906",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/81950906",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/81950906",
+      "canonical_url": "https://www.netflix.com/gb/title/81950906",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 589,
+      "provider_title_id": "81950906",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/81950906",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/81950906",
+      "canonical_url": "https://www.netflix.com/sg/title/81950906",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Court: State vs A Nobody | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 590,
+      "provider_title_id": "81784087",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/81784087",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/81784087",
+      "canonical_url": "https://www.netflix.com/in/title/81784087",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 590,
+      "provider_title_id": "81784087",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/81784087",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/81784087",
+      "canonical_url": "https://www.netflix.com/title/81784087",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 590,
+      "provider_title_id": "81784087",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/81784087",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/81784087",
+      "canonical_url": "https://www.netflix.com/gb/title/81784087",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 590,
+      "provider_title_id": "81784087",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/81784087",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/81784087",
+      "canonical_url": "https://www.netflix.com/sg/title/81784087",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Thandel | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 593,
+      "provider_title_id": "81999621",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/81999621",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/81999621",
+      "canonical_url": "https://www.netflix.com/in/title/81999621",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 593,
+      "provider_title_id": "81999621",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/81999621",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/81999621",
+      "canonical_url": "https://www.netflix.com/title/81999621",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 593,
+      "provider_title_id": "81999621",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/81999621",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/81999621",
+      "canonical_url": "https://www.netflix.com/gb/title/81999621",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 593,
+      "provider_title_id": "81999621",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/81999621",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/81999621",
+      "canonical_url": "https://www.netflix.com/sg/title/81999621",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch HIT: The Third Case | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1100,
+      "provider_title_id": "81641433",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/81641433",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/81641433",
+      "canonical_url": "https://www.netflix.com/in/title/81641433",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1100,
+      "provider_title_id": "81641433",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/81641433",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/81641433",
+      "canonical_url": "https://www.netflix.com/title/81641433",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1100,
+      "provider_title_id": "81641433",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/81641433",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/81641433",
+      "canonical_url": "https://www.netflix.com/gb/title/81641433",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1100,
+      "provider_title_id": "81641433",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/81641433",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/81641433",
+      "canonical_url": "https://www.netflix.com/sg/title/81641433",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Anaganaga Oka Raju | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1121,
+      "provider_title_id": "82673779",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/82673779",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/82673779",
+      "canonical_url": "https://www.netflix.com/in/title/82673779",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1121,
+      "provider_title_id": "82673779",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/82673779",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/82673779",
+      "canonical_url": "https://www.netflix.com/title/82673779",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1121,
+      "provider_title_id": "82673779",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/82673779",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/82673779",
+      "canonical_url": "https://www.netflix.com/gb/title/82673779",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1121,
+      "provider_title_id": "82673779",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/82673779",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/82673779",
+      "canonical_url": "https://www.netflix.com/sg/title/82673779",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Funky | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1255,
+      "provider_title_id": "82180524",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/82180524",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/82180524",
+      "canonical_url": "https://www.netflix.com/in/title/82180524",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1255,
+      "provider_title_id": "82180524",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/82180524",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/82180524",
+      "canonical_url": "https://www.netflix.com/title/82180524",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1255,
+      "provider_title_id": "82180524",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/82180524",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/82180524",
+      "canonical_url": "https://www.netflix.com/gb/title/82180524",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1255,
+      "provider_title_id": "82180524",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/82180524",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/82180524",
+      "canonical_url": "https://www.netflix.com/sg/title/82180524",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Ustaad Bhagat Singh | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1346,
+      "provider_title_id": "83075036",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/83075036",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/83075036",
+      "canonical_url": "https://www.netflix.com/in/title/83075036",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1346,
+      "provider_title_id": "83075036",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/83075036",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/83075036",
+      "canonical_url": "https://www.netflix.com/title/83075036",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1346,
+      "provider_title_id": "83075036",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/83075036",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/83075036",
+      "canonical_url": "https://www.netflix.com/gb/title/83075036",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1346,
+      "provider_title_id": "83075036",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/83075036",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/83075036",
+      "canonical_url": "https://www.netflix.com/sg/title/83075036",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Peddi | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1751,
+      "provider_title_id": "81902063",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/81902063",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/81902063",
+      "canonical_url": "https://www.netflix.com/in/title/81902063",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1751,
+      "provider_title_id": "81902063",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/81902063",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/81902063",
+      "canonical_url": "https://www.netflix.com/title/81902063",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1751,
+      "provider_title_id": "81902063",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/81902063",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/81902063",
+      "canonical_url": "https://www.netflix.com/gb/title/81902063",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1751,
+      "provider_title_id": "81902063",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/81902063",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/81902063",
+      "canonical_url": "https://www.netflix.com/sg/title/81902063",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch They Call Him OG | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1992,
+      "provider_title_id": "82180284",
+      "country_code": "IN",
+      "market": "India",
+      "requested_url": "https://www.netflix.com/in/title/82180284",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/in/title/82180284",
+      "canonical_url": "https://www.netflix.com/in/title/82180284",
+      "evidence": {
+        "og_locale": "en-IN",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1992,
+      "provider_title_id": "82180284",
+      "country_code": "US",
+      "market": "United States",
+      "requested_url": "https://www.netflix.com/us/title/82180284",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/title/82180284",
+      "canonical_url": "https://www.netflix.com/title/82180284",
+      "evidence": {
+        "og_locale": "en-US",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1992,
+      "provider_title_id": "82180284",
+      "country_code": "GB",
+      "market": "United Kingdom",
+      "requested_url": "https://www.netflix.com/gb/title/82180284",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/gb/title/82180284",
+      "canonical_url": "https://www.netflix.com/gb/title/82180284",
+      "evidence": {
+        "og_locale": "en-GB",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    },
+    {
+      "site_film_id": 1992,
+      "provider_title_id": "82180284",
+      "country_code": "SG",
+      "market": "Singapore",
+      "requested_url": "https://www.netflix.com/sg/title/82180284",
+      "verification": "official_localized_listing",
+      "http_status": 200,
+      "final_url": "https://www.netflix.com/sg/title/82180284",
+      "canonical_url": "https://www.netflix.com/sg/title/82180284",
+      "evidence": {
+        "og_locale": "en-SG",
+        "hreflang_self": null,
+        "title": "Watch Akhanda 2: Thaandavam | Netflix",
+        "telugu_original_audio_listed": true,
+        "signup_cta": [
+          "Join now"
+        ],
+        "matching_title_watch_link": false,
+        "explicit_unavailability_notice": null
+      },
+      "playback_status": "unverified"
+    }
+  ],
+  "historical_chart": {
+    "source_url": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
+    "downloaded": true,
+    "latest_match_by_title_and_market": [
+      {
+        "site_film_id": 589,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2025-06-29",
+        "rank": 9,
+        "chart_title": "Court: State vs A Nobody",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 589,
+        "market": "Singapore",
+        "country_code": "SG",
+        "week": "2025-04-20",
+        "rank": 2,
+        "chart_title": "Court: State vs A Nobody",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 590,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2025-03-30",
+        "rank": 6,
+        "chart_title": "Thandel",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 593,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2025-08-24",
+        "rank": 10,
+        "chart_title": "HIT: The Third Case",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 593,
+        "market": "Singapore",
+        "country_code": "SG",
+        "week": "2025-06-08",
+        "rank": 10,
+        "chart_title": "HIT: The Third Case",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1100,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2026-03-08",
+        "rank": 8,
+        "chart_title": "Anaganaga Oka Raju",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1121,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2026-03-22",
+        "rank": 6,
+        "chart_title": "Funky",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1255,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2026-05-10",
+        "rank": 9,
+        "chart_title": "Ustaad Bhagat Singh",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1255,
+        "market": "Singapore",
+        "country_code": "SG",
+        "week": "2026-04-19",
+        "rank": 10,
+        "chart_title": "Ustaad Bhagat Singh",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1346,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2026-08-23",
+        "rank": 7,
+        "chart_title": "Peddi",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1751,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2025-11-16",
+        "rank": 8,
+        "chart_title": "They Call Him OG",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      },
+      {
+        "site_film_id": 1992,
+        "market": "India",
+        "country_code": "IN",
+        "week": "2026-02-08",
+        "rank": 10,
+        "chart_title": "Akhanda 2: Thaandavam",
+        "evidence": "Historical Netflix Top 10 film chart appearance. Only supports viewing in this market in that published week. The chart has title text, no Netflix title ID; match exact title and plausible year.",
+        "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv"
+      }
+    ]
+  },
+  "limitations": "Localized pages, provider audio labels and visible access cues only. The same crawl egress is used for all markets. The Netflix interface can personalize country and account independently of URL locale. No playback, membership or licensing check. No region is independently assigned when canonical route and provider locale do not match.",
+  "implemented_listings": [
+    {
+      "id": 589,
+      "slug": "court-state-vs-a-nobody-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/81950906",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/81950906"
+    },
+    {
+      "id": 589,
+      "slug": "court-state-vs-a-nobody-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/81950906",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/81950906"
+    },
+    {
+      "id": 590,
+      "slug": "thandel-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/81784087",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/81784087"
+    },
+    {
+      "id": 590,
+      "slug": "thandel-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/81784087",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/81784087"
+    },
+    {
+      "id": 593,
+      "slug": "hit-the-third-case-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/81999621",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/81999621"
+    },
+    {
+      "id": 593,
+      "slug": "hit-the-third-case-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/81999621",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/81999621"
+    },
+    {
+      "id": 1100,
+      "slug": "anaganaga-oka-raju-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/81641433",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/81641433"
+    },
+    {
+      "id": 1100,
+      "slug": "anaganaga-oka-raju-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/81641433",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/81641433"
+    },
+    {
+      "id": 1121,
+      "slug": "funky-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/82673779",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/82673779"
+    },
+    {
+      "id": 1121,
+      "slug": "funky-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/82673779",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/82673779"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/82180524",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/82180524"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/82180524",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/82180524"
+    },
+    {
+      "id": 1346,
+      "slug": "peddi-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/83075036",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/83075036"
+    },
+    {
+      "id": 1346,
+      "slug": "peddi-2026",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/83075036",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/83075036"
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/81902063",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/81902063"
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/81902063",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/81902063"
+    },
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/gb/title/82180284",
+        "Telugu original audio",
+        "2026-12-03",
+        "gb"
+      ],
+      "source": "https://www.netflix.com/gb/title/82180284"
+    },
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "listing": [
+        "Netflix",
+        "https://www.netflix.com/sg/title/82180284",
+        "Telugu original audio",
+        "2026-12-03",
+        "sg"
+      ],
+      "source": "https://www.netflix.com/sg/title/82180284"
+    }
+  ],
+  "catalogue_scope": "18 United Kingdom and Singapore storefront pages entered. India storefront pages were in the existing registry. U.S. URLs redirect to an unscoped canonical path and are held as research evidence."
+}

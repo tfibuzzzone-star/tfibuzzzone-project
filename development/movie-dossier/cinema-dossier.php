@@ -162,7 +162,7 @@ function tfbz_dossier_render() {
     $trailer = tfbz_dossier_meta($id, 'tfbz_trailer_url');
     $trailer = apply_filters('tfbz_dossier_trailer_url', $trailer, $id);
     $trailer = is_string($trailer) && tfbz_dossier_cleared($id, 'official_trailer', $trailer) ? $trailer : '';
-    $video = $trailer ? tfbz_dossier_youtube_id($trailer) : '';
+    $video = $trailer ? tfbz_dossier_inline_trailer_id($id, $trailer) : '';
     $related = tfbz_dossier_related($id);
     [$hero_poster, $hero_credit] = tfbz_dossier_poster_content($id);
     $source = wp_http_validate_url(tfbz_dossier_meta($id, 'tfbz_source_url'));
@@ -189,7 +189,7 @@ function tfbz_dossier_render() {
           </ul>
           <?php if ($summary !== ''): ?><p class="cd-summary"><?php echo esc_html($summary); ?></p><?php else: echo tfbz_dossier_pending('A sourced short description is pending.'); endif; ?>
           <div class="cd-actions">
-            <?php if ($trailer): ?><a class="cd-button cd-trailer" href="<?php echo esc_url($trailer); ?>" <?php if ($video): ?>data-video="<?php echo esc_attr($video); ?>"<?php endif; ?>><span class="cd-play-icon" aria-hidden="true"></span>Play trailer</a><?php endif; ?>
+            <?php if ($trailer): ?><a class="cd-button cd-trailer" href="<?php echo esc_url($trailer); ?>" <?php if ($video): ?>data-video="<?php echo esc_attr($video); ?>"<?php endif; ?>><?php if ($video): ?><span class="cd-play-icon" aria-hidden="true"></span>Play trailer<?php else: ?>Open official trailer<?php endif; ?></a><?php endif; ?>
             <a class="cd-button<?php if ($trailer) echo ' cd-secondary'; ?>" href="#cd-watch">Where to watch</a>
             <button class="cd-button cd-secondary cd-save" type="button" aria-pressed="false" hidden><span class="cd-save-icon" aria-hidden="true">+</span>My list</button>
           </div>
@@ -238,7 +238,7 @@ function tfbz_dossier_render() {
   <?php if ($video): ?><dialog class="cd-dialog" aria-labelledby="cd-dialog-title">
     <div class="cd-dialog-top"><h2 id="cd-dialog-title">Official trailer</h2><form method="dialog"><button type="submit" class="cd-button cd-secondary">Close</button></form></div>
     <div class="cd-player"></div>
-    <p><a href="<?php echo esc_url($trailer); ?>"><?php echo esc_html($trailer_publisher !== '' ? 'Watch on '.$trailer_publisher : 'Open official video'); ?></a> · <a class="cd-watch-jump" href="#cd-watch">Where to watch</a> · <a href="<?php echo esc_url(home_url('/streaming-now/')); ?>">Streaming guide</a></p>
+    <p><a href="<?php echo esc_url($trailer); ?>"><?php echo esc_html($trailer_publisher !== '' ? 'Watch on '.$trailer_publisher : 'Open official video'); ?></a> · <a class="cd-watch-jump" href="#cd-watch">Where to watch</a> · <a href="<?php echo esc_url(tfbz_streaming_market_url(home_url('/streaming-now/'), tfbz_streaming_selected_market($_GET))); ?>">Streaming guide</a></p>
   </dialog><?php endif; ?>
 </main>
 <?php return ob_get_clean();

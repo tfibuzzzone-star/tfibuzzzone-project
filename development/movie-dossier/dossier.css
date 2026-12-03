@@ -543,7 +543,7 @@ a.cd-person:focus-visible {
 }
 
 .cd-panel .tfbz-streaming-providers a,
-.cd-panel a[href$="/streaming-now/"] {
+.cd-panel .tfbz-streaming-guide-link {
     display: inline-flex;
     min-height: 44px;
     align-items: center;

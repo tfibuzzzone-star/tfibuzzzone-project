@@ -31,8 +31,12 @@ function home_url(string $path): string {
     return 'https://fixture.test' . $path;
 }
 
-function wp_parse_url(string $url) {
-    return parse_url($url);
+function wp_parse_url(string $url, int $part = -1) {
+    return parse_url($url, $part);
+}
+
+function add_query_arg(string $key, string $value, string $url): string {
+    return $url.(strpos($url,'?') === false ? '?' : '&').rawurlencode($key).'='.rawurlencode($value);
 }
 
 function tfbz_dossier_meta(int $id, string $key): string {
@@ -122,7 +126,7 @@ $dossier = tfbz_dossier_streaming(1098);
 check_streaming(str_contains($dossier, 'https://www.zee5.com/movies/details/mana-shankara-vara-prasad-garu/0-0-1z5904059'), 'render the provider link for the matching film');
 check_streaming(str_contains($dossier, '<time datetime="2026-12-02">2 Dec 2026</time>'), 'render the source check date');
 check_streaming(str_contains($dossier, 'href="https://fixture.test/streaming-now/"'), 'link the dossier to the canonical hub');
-check_streaming(!str_contains($dossier, 'India listing'), 'do not infer country scope');
+check_streaming(str_contains($dossier, 'Storefront unspecified') && !str_contains($dossier, 'India storefront'), 'do not infer country scope');
 
 $empty = tfbz_dossier_streaming(999);
 check_streaming(str_contains($empty, 'No verified streaming link is listed for this film.'), 'describe missing evidence without claiming unavailability');
@@ -134,7 +138,7 @@ check_streaming(tfbz_streaming_provider_links([['aha', $bundle[1629]['providers'
 $hub = $GLOBALS['shortcodes']['tfbz_verified_streaming']();
 check_streaming(str_contains($hub, 'href="https://fixture.test/movies/keedaa-cola-2023/"'), 'link the hub to movie dossiers');
 check_streaming(str_contains($hub, 'Keedaa Cola &lt;2023&gt;'), 'escape titles rendered from WordPress');
-check_streaming(str_contains($hub, 'India listing'), 'label the explicitly localized provider page');
+check_streaming(str_contains($hub, 'India storefront'), 'label the explicitly localized provider page');
 check_streaming(!str_contains($hub, 'hanu-man-2024') && !str_contains($hub, 'sammathame-2022'), 'exclude draft and password-protected films');
 check_streaming(str_contains($hub, 'href="https://fixture.test/ott/"'), 'link the hub to OTT editorial coverage');
 
@@ -147,6 +151,17 @@ $_GET = ['tfbz_watch_provider' => 'netflix', 'tfbz_watch_q' => 'Keedaa'];
 check_streaming(str_contains(tfbz_verified_streaming(), 'No films match these filters.'), 'explain a valid combination with zero results');
 $_GET = ['tfbz_watch_provider' => 'https://example.test', 'tfbz_watch_q' => ['Keedaa']];
 check_streaming(str_contains(tfbz_verified_streaming(), '3 films'), 'ignore invalid provider names and non-scalar search queries');
+$_GET = ['tfbz_watch_market' => 'in', 'tfbz_watch_provider' => 'netflix', 'tfbz_watch_q' => 'COURT'];
+$market_hub = tfbz_verified_streaming();
+check_streaming(str_contains($market_hub, '1 film with checked listings') && str_contains($market_hub, '/court-state-vs-a-nobody-2025/?tfbz_watch_market=in#cd-watch'), 'combine storefront, provider and title and pass the market to the film');
+check_streaming(!str_contains($market_hub, 'www.aha.video') && !str_contains($market_hub, 'www.zee5.com'), 'keep unscoped listings out of selected storefronts');
+check_streaming(str_contains(tfbz_dossier_streaming(589), '/streaming-now/?tfbz_watch_market=in'), 'pass the market back to the streaming guide');
+check_streaming(!str_contains(tfbz_dossier_streaming(1629), 'www.aha.video'), 'keep an unscoped film listing out of a selected storefront');
+$_GET = ['tfbz_watch_market' => 'us'];
+check_streaming(str_contains(tfbz_verified_streaming(), 'No films match these filters.') && !str_contains(tfbz_dossier_streaming(589), '81950906'), 'never borrow an India listing for a United States request');
+$_GET = ['tfbz_watch_market' => ['in']];
+check_streaming(str_contains(tfbz_verified_streaming(), '3 films with checked listings'), 'ignore a non-scalar market parameter');
+check_streaming(tfbz_streaming_provider_links([['Netflix', 'https://www.netflix.com/in/title/81950906', '', '2026-12-02', 'us']]) === '', 'reject a Netflix market whose URL contradicts the declared storefront');
 $_GET = [];
 
 $GLOBALS['posts'][1629]->post_name = 'unrelated-record';
