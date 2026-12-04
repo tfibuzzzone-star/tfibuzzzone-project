@@ -3,39 +3,26 @@
   "nodes": [
     {
       "parameters": {
-        "rule": {
-          "interval": [
-            {
-              "field": "cronExpression",
-              "expression": "0 7-22 * * *"
-            }
-          ]
-        }
+        "httpMethod": "POST",
+        "path": "tfbz-approved-news",
+        "authentication": "jwtAuth",
+        "responseMode": "onReceived",
+        "options": {}
       },
-      "id": "73657ad8-ec35-41a0-94e0-53daf8cdfd99",
-      "name": "Hourly in IST",
-      "type": "n8n-nodes-base.scheduleTrigger",
-      "typeVersion": 1.2,
+      "id": "30c57971-db19-4856-9497-4684f805606d",
+      "name": "WordPress website trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
       "position": [
         0,
-        -100
-      ]
-    },
-    {
-      "parameters": {},
-      "id": "c60fa8c2-ebf5-4f17-811b-23326956aef8",
-      "name": "Manual test",
-      "type": "n8n-nodes-base.manualTrigger",
-      "typeVersion": 1,
-      "position": [
-        0,
-        100
-      ]
+        0
+      ],
+      "webhookId": "1a6b9760-4117-469c-a1ae-6ad5120cbd5d"
     },
     {
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "const wpBaseUrl = 'https://replace-with-staging-site.example';\nconst approvalTagId = 0;\nconst releaseAuthorId = 0;\nconst articlesPerRun = 3;\nconst dryRun = true;\n\nconst validSite = /^https:\\/\\/[a-z0-9.-]+(?::[0-9]+)?(?:\\/[a-z0-9._~-]+)*\\/?$/i;\nif (!validSite.test(wpBaseUrl) || wpBaseUrl.includes('.example')) {\n  throw new Error('Set wpBaseUrl to the verified HTTPS WordPress site in Settings.');\n}\nif (![approvalTagId, releaseAuthorId].every(id => Number.isSafeInteger(id) && id > 0)) {\n  throw new Error('Set approvalTagId and releaseAuthorId to positive WordPress IDs.');\n}\nif (![2, 3].includes(articlesPerRun) || typeof dryRun !== 'boolean') {\n  throw new Error('Set articlesPerRun to 2 or 3 and dryRun to true or false.');\n}\n\nconst postsUrl = wpBaseUrl.replace(/\\/$/, '') + '/wp-json/wp/v2/posts';\nconst filters = [\n  'context=edit',\n  'status=pending',\n  'author=' + releaseAuthorId,\n  'tags=' + approvalTagId,\n  'per_page=' + articlesPerRun,\n  'orderby=modified',\n  'order=asc',\n  '_fields=id,status,author,tags,modified_gmt',\n];\nreturn [{ json: {\n  postsUrl, queueUrl: postsUrl + '?' + filters.join('&'),\n  approvalTagId, releaseAuthorId, articlesPerRun, dryRun,\n} }];"
+        "jsCode": "const wpBaseUrl = 'https://replace-with-staging-site.example';\nconst approvalTagId = 0;\nconst releaseAuthorId = 0;\nconst articlesPerRun = 3;\nconst dryRun = true;\n\nconst validSite = /^https:\\/\\/[a-z0-9.-]+(?::[0-9]+)?(?:\\/[a-z0-9._~-]+)*\\/?$/i;\nif (!validSite.test(wpBaseUrl) || wpBaseUrl.includes('.example')) {\n  throw new Error('Set wpBaseUrl to the verified HTTPS WordPress site in Settings.');\n}\nif (![approvalTagId, releaseAuthorId].every(id => Number.isSafeInteger(id) && id > 0)) {\n  throw new Error('Set approvalTagId and releaseAuthorId to positive WordPress IDs.');\n}\nif (![2, 3].includes(articlesPerRun) || typeof dryRun !== 'boolean') {\n  throw new Error('Set articlesPerRun to 2 or 3 and dryRun to true or false.');\n}\n\nconst configuredSite = wpBaseUrl.replace(/\\/$/, '');\nconst request = $input.first().json.jwtPayload;\nif (typeof request?.siteUrl !== 'string'\n  || request.siteUrl.replace(/\\/$/, '') !== configuredSite\n  || typeof request.dryRun !== 'boolean') {\n  throw new Error('Expected a trigger from the configured WordPress site with a dry-run flag.');\n}\n\nconst postsUrl = configuredSite + '/wp-json/wp/v2/posts';\nconst filters = [\n  'context=edit',\n  'status=pending',\n  'author=' + releaseAuthorId,\n  'tags=' + approvalTagId,\n  'per_page=' + articlesPerRun,\n  'orderby=modified',\n  'order=asc',\n  '_fields=id,status,author,tags,modified_gmt',\n];\nreturn [{ json: {\n  postsUrl, queueUrl: postsUrl + '?' + filters.join('&'),\n  approvalTagId, releaseAuthorId, articlesPerRun, dryRun: dryRun || request.dryRun,\n} }];"
       },
       "id": "68390823-9ba1-4521-b2ce-d871ec894fe0",
       "name": "Settings",
@@ -250,6 +237,17 @@
   ],
   "pinData": {},
   "connections": {
+    "WordPress website trigger": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
     "Settings": {
       "main": [
         [
@@ -332,28 +330,6 @@
         [
           {
             "node": "Report publication",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Hourly in IST": {
-      "main": [
-        [
-          {
-            "node": "Settings",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Manual test": {
-      "main": [
-        [
-          {
-            "node": "Settings",
             "type": "main",
             "index": 0
           }
