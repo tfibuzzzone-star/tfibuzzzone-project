@@ -1,2 +1,7 @@
 # TFIBuzzZone shared agent instructions
+
+## Start each TFIBuzzZone task
+
+Read [`docs/ai/SYSTEM.md`](docs/ai/SYSTEM.md) first for the product goals. Then read the relevant feature prompt using the [prompt guide](docs/ai/README.md). For UI tasks, also read [`docs/ai/DESIGN-SYSTEM.md`](docs/ai/DESIGN-SYSTEM.md). Use these prompts to understand the goal before planning or making changes, alongside the approved project plans, source rules, and acceptance criteria below.
+
 Read GOAL.md, docs/plan/00-goal-card.md, 02 ownership, 03 workflow, 05 source rules, 13 acceptance, 15 cross-platform protocol and 16 drills; read assigned docs/teams file. This branch is an isolated n8n implementation candidate. Master remains authoritative until approved merge and migration. Identify actual platform/session/role, capability and task; read existing evidence before work; no duplicate ownership, no self-approval. Use immutable GitHub messages/checkpoints only under approved coordination design. Never invent scores, collection figures, data or reviewer results. Read WordPress register 939 before data use. No source bypass, live writes, release, public launch, votes or social posting from sandbox. Keep Coming Soon ON. Use role templates under agents/ and follow existing ownership. No new task register from this branch. Conditional owner exceptions must be explicit, scoped, evidenced and not misrepresented as 10/10. If tools absent, report BLOCKED.
