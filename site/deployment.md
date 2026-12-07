@@ -29,6 +29,8 @@ Apply the exact reviewed revision only after the release owner verifies staging 
 
 ## n8n
 
+The [separate n8n hosting package](../deploy/n8n/README.md) runs a scheduled, read-only WordPress monitor while the site remains on WordPress.com.
+
 The existing [n8n package](../orchestration/n8n/README.md) contains a Compose stack, a FastAPI control service backed by PostgreSQL and 15 inactive JSON workflows. The runtime flow in the sandbox is manual trigger → authenticated control API → deterministic rules or PostgreSQL state → workflow result. Deployment, editorial publishing, development execution and visual QA report blocked adapters. The production scheduler and any external n8n deployment still require a verified owner and inventory.
 
 Run static checks from the repository root.
