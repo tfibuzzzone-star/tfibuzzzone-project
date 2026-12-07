@@ -1,0 +1,126 @@
+<?php
+declare(strict_types=1);
+
+define( 'ABSPATH', __DIR__ );
+define( 'TFBZ_EDITORIAL_OPENAI_KEY', 'fixture-only' );
+define( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'fixture-model' );
+define( 'TFBZ_EDITORIAL_CLEARED_MEDIA', array( 70 ) );
+
+class WP_Error {
+	private $code;
+	public function __construct( $code ) { $this->code = $code; }
+	public function get_error_code() { return $this->code; }
+}
+function is_wp_error( $value ) { return $value instanceof WP_Error; }
+function wp_parse_url( $url, $component = -1 ) { return parse_url( $url, $component ); }
+function wp_strip_all_tags( $html ) { return strip_tags( $html ); }
+function wp_kses( $html, $tags ) { return strip_tags( $html, '<' . implode( '><', array_keys( $tags ) ) . '>' ); }
+function esc_html( $text ) { return htmlspecialchars( $text, ENT_QUOTES, 'UTF-8' ); }
+function esc_url( $url ) { return $url; }
+function wp_json_encode( $value ) { return json_encode( $value, JSON_THROW_ON_ERROR ); }
+function wp_remote_post( $url, $request ) {
+	$payload = json_decode( $request['body'], true );
+	$checking = false !== strpos( $payload['messages'][0]['content'], 'second editorial check' );
+	if ( ! $checking ) {
+		expect_editorial( true, false !== strpos( $payload['messages'][0]['content'], 'Senior Entertainment Editor at TFIBuzzZone' ), 'Canonical prompt loaded' );
+	}
+	expect_editorial( 'json_object', $payload['response_format']['type'], 'Model JSON output requested' );
+	return array( 'status' => 200, 'body' => wp_json_encode( array( 'choices' => array(
+		array( 'finish_reason' => 'stop', 'message' => array( 'content' => $checking ? $GLOBALS['verification_output'] : $GLOBALS['model_output'] ) ),
+	) ) ) );
+}
+function wp_remote_retrieve_response_code( $response ) { return $response['status']; }
+function wp_remote_retrieve_body( $response ) { return $response['body']; }
+function get_category_by_slug( $slug ) { return (object) array( 'term_id' => 31 ); }
+function user_can( $user, $capability ) { return 7 === $user && in_array( $capability, array( 'edit_posts', 'publish_posts' ), true ); }
+function get_post_type( $id ) { return 12 === $id ? 'tfbz_person' : 'post'; }
+function get_post_status( $id ) { return 12 === $id ? 'publish' : $GLOBALS['written']['post_status']; }
+function get_post_thumbnail_id( $id ) { return 12 === $id ? 70 : ( $GLOBALS['set_thumbnail'][1] ?? 0 ); }
+function wp_attachment_is_image( $id ) { return 70 === $id; }
+function get_post_meta() { return ''; }
+function add_option() { return true; }
+function delete_option() {}
+function get_current_user_id() { return 6; }
+function wp_set_current_user( $id ) { $GLOBALS['current'] = $id; }
+function get_posts() { return $GLOBALS['duplicates'] ?? array(); }
+function wp_slash( $post ) { return $post; }
+function wp_insert_post( $post ) { $GLOBALS['written'] = $post; return 55; }
+function set_post_thumbnail( $id, $media ) { $GLOBALS['set_thumbnail'] = array( $id, $media ); return true; }
+function get_post( $id ) { return (object) $GLOBALS['written']; }
+function wp_publish_post( $post ) { $GLOBALS['written']['post_status'] = 'publish'; }
+function get_permalink( $id ) { return 'https://example.test/?p=' . $id; }
+function get_preview_post_link( $id ) { return 'https://example.test/?p=' . $id . '&preview=true'; }
+
+require __DIR__ . '/tfbz-official-news/editorial.php';
+require __DIR__ . '/tfbz-official-news/artwork.php';
+require __DIR__ . '/tfbz-official-news/drafts.php';
+
+function expect_editorial( $expected, $actual, string $label ): void {
+	if ( $expected !== $actual ) {
+		throw new RuntimeException( $label . ': ' . var_export( $actual, true ) );
+	}
+}
+
+$brief = array(
+	'event_id' => 'editorial-fixture-2026', 'title' => 'Example Film', 'year' => 2026,
+	'category' => 'Telugu Cinema', 'media_type' => 'movie', 'is_second_hand' => true,
+	'newly_announced' => true, 'lead_person_id' => 12,
+	'evidence' => 'Example Film will open on 12 December 2026, with a Telugu theatrical launch, according to Example Trade.',
+	'sources' => array( array( 'name' => 'Example Trade', 'url' => 'https://example-trade.test/release' ) ),
+);
+$model = array(
+	'status' => 'PUBLISH', 'headline' => 'Example Film sets a December release',
+	'subheadline' => 'The film will reach cinemas in December with a Telugu theatrical launch set for the twelfth.',
+	'tmdb_search_query' => 'Example Film', 'media_type' => 'movie', 'category' => 'Telugu Cinema',
+	'is_second_hand' => true, 'sources' => $brief['sources'],
+	'article_body_html' => '<p>Example Film will open in Telugu cinemas on 12 December 2026.</p>',
+);
+
+$model_output = '{"status":"ABORT","reason":"Insufficient verified facts"}';
+expect_editorial( 'editorial_aborted', tfbz_editorial_run( $brief, 7, false )['status'], 'Abort parsed' );
+expect_editorial( false, isset( $GLOBALS['written'] ) || isset( $GLOBALS['set_thumbnail'] ), 'Abort touches neither posts nor media' );
+expect_editorial( 'editorial_invalid_json', tfbz_editorial_parse( ' `not JSON` ', $brief )->get_error_code(), 'JSON only' );
+expect_editorial( 'editorial_invalid_contract', tfbz_editorial_parse( wp_json_encode( array_diff_key( $model, array( 'media_type' => true ) ) ), $brief )->get_error_code(), 'Missing required field blocked' );
+$leak = array_replace( $model, array( 'article_body_html' => '<p>According to Example <em>Trade</em>, the film opens soon.</p>' ) );
+expect_editorial( 'editorial_source_in_copy', tfbz_editorial_parse( wp_json_encode( $leak ), $brief )->get_error_code(), 'Attribution hidden across tags blocked' );
+$false_date = array_replace( $model, array( 'article_body_html' => '<p>Example Film opens on 29 December 2026.</p>' ) );
+expect_editorial( 'editorial_unverified_number', tfbz_editorial_parse( wp_json_encode( $false_date ), $brief )->get_error_code(), 'Unsourced number blocked' );
+$forged = array_replace( $model, array( 'sources' => array( array( 'name' => 'Other', 'url' => 'https://other.test/' ) ) ) );
+expect_editorial( 'editorial_unverified_source', tfbz_editorial_parse( wp_json_encode( $forged ), $brief )->get_error_code(), 'Invented source blocked' );
+
+$match = array( 'title' => 'Example Film', 'release_date' => '2026-12-12', 'backdrop_path' => '/frame.jpg', 'poster_path' => '/poster.jpg' );
+expect_editorial( 'https://image.tmdb.org/t/p/w1280/frame.jpg', tfbz_editorial_select_image( array( $match ), $brief ), 'Backdrop preferred' );
+expect_editorial( 'https://image.tmdb.org/t/p/w780/poster.jpg', tfbz_editorial_select_image( array( array_replace( $match, array( 'backdrop_path' => '' ) ) ), $brief ), 'Poster fallback' );
+expect_editorial( null, tfbz_editorial_select_image( array( $match, $match ), $brief ), 'Ambiguity rejected' );
+expect_editorial( null, tfbz_editorial_select_image( array( array_replace( $match, array( 'release_date' => '2025-12-12' ) ) ), $brief ), 'Wrong-year movie rejected' );
+$tv = array_replace( $brief, array( 'media_type' => 'tv' ) );
+expect_editorial( 'https://image.tmdb.org/t/p/w780/series.jpg', tfbz_editorial_select_image( array( array( 'name' => 'Example Film', 'first_air_date' => '2026-01-02', 'poster_path' => '/series.jpg' ) ), $tv ), 'TV uses series date and names' );
+
+$model_output = wp_json_encode( $model );
+expect_editorial( 'would_create_draft', tfbz_editorial_run( $brief, 7, true )['status'], 'Preview succeeded' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Preview is read-only' );
+$outcome = tfbz_editorial_run( $brief, 7, false );
+expect_editorial( 'draft_created', $outcome['status'], 'Creates one draft' );
+expect_editorial( 'draft', $GLOBALS['written']['post_status'], 'Never promotes to public' );
+expect_editorial( array( 55, 70 ), $GLOBALS['set_thumbnail'], 'Cleared lead portrait reused' );
+expect_editorial( 6, $GLOBALS['current'], 'WordPress user restored' );
+expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '<summary style="cursor: pointer; font-weight: 600; list-style: none;">Source +</summary>' ), 'Collapsed Source + appended' );
+expect_editorial( false, false !== strpos( $GLOBALS['written']['post_content'], '<details open' ), 'Drawer stays collapsed' );
+$GLOBALS['duplicates'] = array( 55 );
+expect_editorial( 'already_covered', tfbz_editorial_run( $brief, 7, false )['status'], 'Already staged event skipped' );
+unset( $GLOBALS['duplicates'], $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
+$official_brief = array_replace( $brief, array( 'is_second_hand' => false ) );
+$model_output = wp_json_encode( array_replace( $model, array( 'is_second_hand' => false ) ) );
+$verification_output = '{"approved":false}';
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Unverified generated claims stop public release' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Rejected release creates no draft' );
+$verification_output = '{"approved":true}';
+expect_editorial( 'editorial_no_cleared_artwork', tfbz_editorial_run( array_replace( $official_brief, array( 'newly_announced' => false ) ), 7, false, true )['status'], 'Missing cleared artwork stops public release' );
+expect_editorial( 'would_publish', tfbz_editorial_run( $official_brief, 7, true, true )['status'], 'Public release preview verifies without writing' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Public release preview does not write' );
+expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Verified official revision publishes directly' );
+expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'WordPress post is public' );
+expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published story has a collapsed source drawer' );
+$model_output = wp_json_encode( $model );
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief cannot enter official release path' );
+echo "Editorial contract, abort, artwork selection, and draft checks passed.\n";
