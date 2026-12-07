@@ -47,7 +47,7 @@ The cron checks up to three unprocessed briefs per run. Before publication it ve
 ### Configure and test
 
 - Install the plugin on private staging. Build the ZIP from the repository root by copying `development/news-publisher/tfbz-official-news/` into a temporary package directory, and copy `prompts/editorial_master_prompt.md` into the plugin's `prompts/` folder before zipping. The generator also resolves the canonical prompt directly from a repository checkout.
-- Configure `TFBZ_EDITORIAL_OPENAI_KEY` and `TFBZ_EDITORIAL_OPENAI_MODEL` in **Settings → TFIBuzzZone Newsroom**. Use a Chat Completions model that supports JSON mode. Confirm the scoped author can edit posts and upload media. Keep cron disabled until the manual preview works.
+- For AI-assisted breaking news, configure `TFBZ_EDITORIAL_OPENAI_KEY` and `TFBZ_EDITORIAL_OPENAI_MODEL` in **Settings → TFIBuzzZone Newsroom**. Use a Chat Completions model that supports JSON mode. Confirm the scoped author can edit posts and upload media. Keep cron disabled until the manual preview works.
 - The site owner recorded clearance on 7 December 2026 for news poster and backdrop storage and display. Artwork is enabled by default on the official and editorial runners. Set `TFBZ_EDITORIAL_TMDB_ARTWORK` to `false` to disable it. Approved portraits may be identified by `TFBZ_EDITORIAL_CLEARED_MEDIA` (array of attachment IDs) or a media attachment clearance flag set by the editor.
 - Under **Settings → TFIBuzzZone Official News**, use **Check sources without publishing**, or run `wp tfbz editorial <verified-brief.json> --author=<id> --preview`. Without `--preview`, eligible second-hand briefs publish after the same checks as scheduled runs. The separate approved queue also handles ordinary editorial drafts. Existing photos and review or tracker data need their own recorded clearance.
 - Run `php test-editorial.php`, `php test-official-news.php` (requires SimpleXML), and `php test-queue.php` in this directory.
@@ -55,3 +55,5 @@ The cron checks up to three unprocessed briefs per run. Before publication it ve
 Disable the official ingestion option to pause scheduled drafting. Deactivation clears its cron hook. Existing drafts remain reviewable.
 
 See the [central catalog automation configuration](../central-catalog/README.md#automation-configuration) for the current WordPress settings, scheduler token and feed formats.
+
+The default Hybrid mode uses zero-token templates for TMDB catalog stories and for verified breaking news whenever the optional AI editor is unavailable. The model defaults to `gpt-4o-mini`.

@@ -110,7 +110,7 @@ expect_news( 'official-teaser-17', $brief['event_id'], 'Stable event identity' )
 expect_news( false, $brief['is_second_hand'], 'Official feed is first-hand evidence' );
 expect_news( $video_id, $brief['video_id'], 'Verified embed identity retained' );
 expect_news( 2027, $brief['year'], 'Catalog year retained for artwork matching' );
-expect_news( 'editorial_generation_unconfigured', tfbz_editorial_run( $brief, 7, false )['status'], 'Missing LLM credentials stops all writes' );
+expect_news( 'editorial_template_evidence_required', tfbz_editorial_run( $brief, 7, false )['status'], 'Arbitrary first-hand brief cannot bypass verified template input' );
 expect_news( false, isset( $GLOBALS['posted'] ), 'Unconfigured generator never creates or publishes a post' );
 
 $video['title'] = 'Different title';

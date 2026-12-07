@@ -21,6 +21,10 @@ function esc_html( $text ) { return htmlspecialchars( $text, ENT_QUOTES, 'UTF-8'
 function esc_url( $url ) { return $url; }
 function wp_json_encode( $value ) { return json_encode( $value, JSON_THROW_ON_ERROR ); }
 function wp_remote_post( $url, $request ) {
+	$GLOBALS['provider_calls'] = 1 + ( $GLOBALS['provider_calls'] ?? 0 );
+	if ( isset( $GLOBALS['provider_error'] ) ) {
+		return array( 'status' => $GLOBALS['provider_error'], 'body' => '{}' );
+	}
 	$payload = json_decode( $request['body'], true );
 	$checking = false !== strpos( $payload['messages'][0]['content'], 'second editorial check' );
 	if ( ! $checking ) {
@@ -59,6 +63,8 @@ require __DIR__ . '/tfbz-official-news/settings.php';
 require __DIR__ . '/tfbz-official-news/artwork.php';
 require __DIR__ . '/tfbz-official-news/drafts.php';
 require __DIR__ . '/tfbz-official-news/second-hand.php';
+require __DIR__ . '/tfbz-official-news/templates.php';
+require __DIR__ . '/tfbz-official-news/catalog-events.php';
 
 function expect_editorial( $expected, $actual, string $label ): void {
 	if ( $expected !== $actual ) {
@@ -172,3 +178,45 @@ if ( function_exists( 'simplexml_load_string' ) ) {
 }
 expect_editorial( array( 'status' => 'editorial_verified_feed_invalid' ), tfbz_editorial_parse_brief_feed( '<!DOCTYPE rss><rss/>', 'rss' ), 'RSS DTD rejected' );
 echo "Newsroom options, authenticated tokens, currency and feed tests passed.\n";
+
+$breaking = array_replace( $brief, array( 'category' => 'Box Office', 'evidence' => 'Example Film earned ₹42.5 Crore in India and $2.4 Million overseas.' ) );
+$breaking['verification_sources'][0]['quote'] = $breaking['evidence'];
+$GLOBALS['source_responses']['https://example-studio.test/announce']['body'] = '<p>' . $breaking['evidence'] . '</p>';
+$GLOBALS['source_responses']['https://example-trade.test/release'] = array( 'status' => 200, 'body' => '<p>' . $breaking['evidence'] . '</p>' );
+$GLOBALS['provider_error'] = 429;
+$outcome = tfbz_editorial_run( $breaking, 7, false, true );
+expect_editorial( 'published', $outcome['status'], 'Verified breaking story publishes after a provider error' );
+expect_editorial( 'template_fallback', $outcome['generation'], '429 routes to template' );
+expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '₹ 42.5 Crore' ) && false !== strpos( $GLOBALS['written']['post_content'], '$ 2.4 Million' ), 'Verified numbers rendered with required currency units' );
+expect_editorial( false, strpos( explode( '<details', $GLOBALS['written']['post_content'] )[0], 'Example Trade' ), 'Template keeps source out of article body' );
+unset( $GLOBALS['provider_error'] );
+$GLOBALS['newsroom_options']['tfbz_editorial_generation_mode'] = 'template';
+$calls = $GLOBALS['provider_calls'];
+$outcome = tfbz_editorial_run( $breaking, 7, false, true );
+expect_editorial( 'template', $outcome['generation'], 'Forced templates do not require the provider' );
+expect_editorial( $calls, $GLOBALS['provider_calls'], 'No AI call for a template' );
+$broken = $breaking;
+$broken['evidence'] = 'Example Film earned ₹ 45 Crore in India.';
+$GLOBALS['source_responses']['https://example-trade.test/release']['body'] = $broken['evidence'];
+expect_editorial( 'editorial_template_no_verified_figures', tfbz_editorial_run( $broken, 7, false, true )['status'], 'An independently disputed figure is withheld' );
+$GLOBALS['source_responses']['https://example-trade.test/release']['body'] = '<p>Unrelated text.</p>';
+expect_editorial( 'editorial_template_source_unverified', tfbz_editorial_run( $breaking, 7, false, true )['status'], 'Template checks the live first cited evidence' );
+unset( $GLOBALS['newsroom_options']['tfbz_editorial_generation_mode'] );
+$official_release = array( 'kind' => 'release', 'date' => '2026-12-12' );
+$GLOBALS['provider_error'] = 402;
+expect_editorial( 'template_fallback', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['generation'], 'Billing error falls back for verified studio news' );
+unset( $GLOBALS['provider_error'] );
+$model_output = '{"status":"ABORT","reason":"Insufficient verified facts"}';
+expect_editorial( 'editorial_aborted', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['status'], 'AI editorial abort never falls back' );
+
+$tmdb = array( 'release_dates' => array( 'results' => array(
+	array( 'iso_3166_1' => 'US', 'release_dates' => array( array( 'type' => 3, 'release_date' => '2026-12-08T00:00:00Z' ) ) ),
+	array( 'iso_3166_1' => 'IN', 'release_dates' => array(
+		array( 'type' => 3, 'release_date' => '2026-12-11T00:00:00Z' ), array( 'type' => 4, 'release_date' => '2026-12-15T00:00:00Z' ),
+	) ),
+) ) );
+$announcements = tfbz_newsroom_catalog_events( 'movie', $tmdb, 'IN', '2026-12-07', '2026-11-30', '2026-12-28' );
+expect_editorial( array( 'release', 'streaming' ), array_column( $announcements, 'kind' ), 'TMDB distinguishes Indian theatrical and digital dates' );
+expect_editorial( '2026-12-11', $announcements[0]['date'], 'International date does not override regional release' );
+expect_editorial( array(), tfbz_newsroom_catalog_events( 'tv', array( 'origin_country' => array( 'IN' ), 'first_air_date' => '2025-12-05' ), 'IN', '2026-12-07', '2026-11-30', '2026-12-28' ), 'An on-air older series is not presented as a new premiere' );
+echo "Hybrid routing, template verification, and regional release tests passed.\n";

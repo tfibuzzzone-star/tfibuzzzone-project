@@ -285,6 +285,7 @@ function tfbz_catalog_enrich( int $id, string $kind, array $data, string $name, 
 		$language = sanitize_text_field( $data['original_language'] ?? '' );
 		tfbz_catalog_fill( $id, 'tfbz_source_url', $url );
 		tfbz_catalog_fill( $id, 'tfbz_release_date', $date );
+		tfbz_catalog_fill( $id, 'tfbz_tmdb_synopsis', sanitize_textarea_field( $data['overview'] ?? '' ) );
 		tfbz_catalog_fill( $id, 'tfbz_original_language', 'te' === $language ? 'Telugu' : $language );
 		tfbz_catalog_fill( $id, 'tmdb_rating', ! empty( $data['vote_count'] ) ? (float) ( $data['vote_average'] ?? 0 ) : null );
 		$region = tfbz_catalog_config()['tmdb']['region'];

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.6.0
+ * Version: 1.7.0
  * Requires PHP: 7.4
  */
 
@@ -20,6 +20,8 @@ require_once __DIR__ . '/drafts.php';
 require_once __DIR__ . '/second-hand.php';
 require_once __DIR__ . '/settings.php';
 require_once __DIR__ . '/scheduler.php';
+require_once __DIR__ . '/templates.php';
+require_once __DIR__ . '/catalog-events.php';
 
 add_action( 'admin_menu', static function () {
 	add_options_page( 'TFIBuzzZone Newsroom', 'TFIBuzzZone Newsroom', 'manage_options', 'tfbz-official-news', 'tfbz_official_news_admin' );
@@ -328,14 +330,19 @@ function tfbz_official_news_run( $preview ) {
 			$report['results'][ $index ]['status'] = 'deferred_to_next_run';
 			continue;
 		}
+		$studio_event = array(
+			'kind' => $fact['release_date'] ? 'release' : $fact['type'],
+			'date' => $fact['release_date'] ?: wp_date( 'Y-m-d', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ),
+		);
 		$result = $fact['release_date'] && count( $release_dates[ $fact['subject_key'] ] ) > 1
 			? array( 'status' => 'conflicting_release_dates' )
-			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true );
+			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true, $studio_event );
 		$report['results'][ $index ] += $result;
 		if ( 'already_covered' !== $result['status'] ) {
 			++$processed;
 		}
 	}
 	$report['second_hand'] = tfbz_editorial_run_second_hand_feed( (int) $author->ID, $preview );
+	$report['catalog'] = tfbz_newsroom_run_catalog( (int) $author->ID, $preview );
 	return $report;
 }

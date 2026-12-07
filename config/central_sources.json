@@ -18,6 +18,7 @@
     "feeds": [],
     "citation_only": [{"name": "Sacnilk", "host": "sacnilk.com"}]
   },
+  "newsroom_catalog": {"languages": ["te", "hi", "ta", "ml", "kn", "bn", "mr", "pa"]},
   "approved_box_office_sources": [],
   "approved_critic_score_sources": [],
   "modules": {
