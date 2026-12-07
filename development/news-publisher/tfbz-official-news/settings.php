@@ -78,6 +78,7 @@ add_action( 'admin_post_tfbz_newsroom_save', static function () {
 	}
 	update_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_sanitize_sources( $submitted['official_sources'] ?? '' ), false );
 	update_option( TFBZ_OFFICIAL_NEWS_ENABLED, ! empty( $submitted['enabled'] ), false );
+	update_option( 'tfbz_editorial_generation_mode', 'template' === ( $submitted['generation_mode'] ?? '' ) ? 'template' : 'hybrid', false );
 	tfbz_official_news_schedule();
 	tfbz_editorial_settings_redirect();
 } );
@@ -104,6 +105,7 @@ function tfbz_official_news_admin() {
 	$preview = (array) get_option( 'tfbz_official_news_preview', array() );
 	$enabled = (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED );
 	$model = (string) get_option( 'TFBZ_EDITORIAL_OPENAI_MODEL', '' );
+	$mode = (string) get_option( 'tfbz_editorial_generation_mode', 'hybrid' );
 	$feed = (string) get_option( 'TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED', '' );
 	$config_feeds = function_exists( 'tfbz_catalog_config' ) ? (array) ( tfbz_catalog_config()['second_hand']['feeds'] ?? array() ) : array();
 	?>
@@ -118,7 +120,8 @@ function tfbz_official_news_admin() {
 			<dt><strong>Next WordPress backup run</strong></dt>
 			<dd><?php echo esc_html( tfbz_editorial_display_time( wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ) ?: '' ) ); ?></dd>
 		</dl>
-		<p>OpenAI model: <code><?php echo esc_html( tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o' ) ); ?></code>. Configured briefs feeds: <?php echo esc_html( (string) count( tfbz_editorial_feed_sources() ) ); ?>.</p>
+		<p>Active generation: <strong><?php echo esc_html( 'template' === tfbz_editorial_generation_mode() ? 'Template Mode' : 'Hybrid Mode' ); ?></strong>.</p>
+		<p>OpenAI model: <code><?php echo esc_html( tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o-mini' ) ); ?></code>. Configured briefs feeds: <?php echo esc_html( (string) count( tfbz_editorial_feed_sources() ) ); ?>.</p>
 		<?php if ( isset( $_GET['updated'] ) ) : ?><div class="notice notice-success is-dismissible"><p>Newsroom updated.</p></div><?php endif; ?>
 		<h2>Connections and publishing</h2>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
@@ -131,7 +134,8 @@ function tfbz_official_news_admin() {
 					( defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) && (bool) get_option( TFBZ_TMDB_CONNECTION_OPTION ) ) );
 				tfbz_editorial_secret_field( 'TFBZ_NEWS_CRON_TOKEN', 'GitHub Actions scheduler token', '' !== tfbz_editorial_token_digest() );
 				?>
-				<tr><th scope="row"><label for="TFBZ_EDITORIAL_OPENAI_MODEL">OpenAI model</label></th><td><input class="regular-text" id="TFBZ_EDITORIAL_OPENAI_MODEL" name="TFBZ_EDITORIAL_OPENAI_MODEL" type="text" placeholder="<?php echo esc_attr( tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o' ) ); ?>" value="<?php echo esc_attr( $model ); ?>"></td></tr>
+				<tr><th scope="row"><label for="tfbz-generation-mode">Generation Mode</label></th><td><select id="tfbz-generation-mode" name="generation_mode"><option value="hybrid" <?php selected( $mode, 'hybrid' ); ?>>Hybrid (Zero-LLM Templates + AI Breaking News when key is set)</option><option value="template" <?php selected( $mode, 'template' ); ?>>Template Mode (No AI Key Required — 100% Free)</option></select><p class="description">TMDB catalog stories always use templates. Verified news also uses templates if OpenAI is unavailable. An editorial rejection still stops publication.</p></td></tr>
+				<tr><th scope="row"><label for="TFBZ_EDITORIAL_OPENAI_MODEL">OpenAI model</label></th><td><input class="regular-text" id="TFBZ_EDITORIAL_OPENAI_MODEL" name="TFBZ_EDITORIAL_OPENAI_MODEL" type="text" placeholder="<?php echo esc_attr( tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o-mini' ) ); ?>" value="<?php echo esc_attr( $model ); ?>"></td></tr>
 				<tr><th scope="row"><label for="TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED">Verified briefs feed</label></th><td><input class="regular-text" id="TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED" name="TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED" type="url" value="<?php echo esc_attr( $feed ); ?>"><p class="description"><?php echo esc_html( (string) count( $config_feeds ) ); ?> additional RSS or JSON feed entries in central source configuration. This field also accepts a verified RSS feed.</p></td></tr>
 				<tr><th scope="row"><label for="tfbz-official-news-sources">Official studio channels</label></th><td><textarea id="tfbz-official-news-sources" name="official_sources" rows="4" class="large-text code"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea><p class="description">Use channels from the central source list. Format each line as <code>channel ID | @handle | studio name</code>.</p></td></tr>
 				<tr><th scope="row">Publishing</th><td><label><input type="checkbox" name="enabled" value="1" <?php checked( $enabled ); ?>> Automatically publish verified news</label></td></tr>
@@ -146,9 +150,21 @@ function tfbz_official_news_admin() {
 			<label><input type="checkbox" name="publish" value="1" <?php disabled( ! $enabled ); ?>> Publish approved stories on this run</label>
 			<?php submit_button( 'Run Editorial Sync Now', 'secondary' ); ?>
 		</form>
+		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+			<input type="hidden" name="action" value="tfbz_newsroom_catalog_sample">
+			<?php wp_nonce_field( 'tfbz_newsroom_catalog_sample' ); ?>
+			<p>Publish one eligible TMDB story in Template Mode, independently of the scheduled publishing switch.</p>
+			<?php submit_button( 'Publish One Verified TMDB Story', 'secondary' ); ?>
+		</form>
 		<?php if ( $manual ) : ?>
 			<h3>Latest manual run</h3>
 			<p><?php echo esc_html( $manual['status'] ?? 'Complete' ); ?> · <?php echo esc_html( tfbz_editorial_display_time( $manual['checked_at'] ?? '' ) ); ?></p>
+			<?php foreach ( $manual['catalog']['results'] ?? array() as $result ) : ?>
+				<p><?php echo esc_html( ( $result['candidate'] ?? '' ) . ' · ' . ( $result['status'] ?? '' ) ); ?>
+				<?php if ( 'published' === ( $result['status'] ?? '' ) && ! empty( $result['url'] ) ) : ?>
+					<a href="<?php echo esc_url( $result['url'] ); ?>">View published article</a>
+				<?php endif; ?></p>
+			<?php endforeach; ?>
 		<?php endif; ?>
 		<?php if ( $preview ) : ?>
 			<details><summary>Latest dry-run report</summary><pre><?php echo esc_html( wp_json_encode( $preview, JSON_PRETTY_PRINT ) ); ?></pre></details>

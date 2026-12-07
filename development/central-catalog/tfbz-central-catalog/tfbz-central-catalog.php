@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Central Catalog
  * Description: Shares the existing WordPress title, person and media records across TFIBuzzZone modules.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Requires PHP: 7.4
  */
 defined( 'ABSPATH' ) || exit;
