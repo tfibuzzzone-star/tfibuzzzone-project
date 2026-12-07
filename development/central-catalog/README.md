@@ -34,23 +34,29 @@ The catalog plugin exposes `/wp-json/wp/v2/tfi_title` and `/wp-json/wp/v2/tfi_pe
    printf '%s\n' "$build_dir"
    ```
 
-2. On staging, disable the Newsroom publish checkbox, pause any active historical import batch during cutover, and activate Central Catalog before upgrading Official News to 1.5.0. Preserve `tfbz_official_news_sources` and the existing TMDB connection. Compare sampled title and person IDs, media URLs, release dates, legacy endpoint responses and detail permalinks. Investigate 409s on ambiguous matches. Legacy records without a TMDB ID can still resolve by exact title and year.
+2. On staging, disable the Newsroom publish checkbox, pause any active historical import batch during cutover, and activate Central Catalog before upgrading Official News to 1.6.0. Preserve `tfbz_official_news_sources` and the existing TMDB connection. Compare sampled title and person IDs, media URLs, release dates, legacy endpoint responses and detail permalinks. Investigate 409s on ambiguous matches. Legacy records without a TMDB ID can still resolve by exact title and year.
 3. Explicitly enrich sampled older titles missing media with a verified ID. Run the same sync twice and confirm stable post and attachment IDs. Try one existing and one missing movie, series and person, and verify a second-hand preview leaves public content untouched. For report fixtures test a verified cumulative figure, an older update, a missing territory, withdrawal, conflicting units and a reviewer without score clearance. Refresh existing affected titles after approvals with `wp eval 'tfbz_catalog_refresh_metrics(123);'` using their WordPress IDs. Legacy values do not receive fabricated scope, currency, timestamps, or accreditation. If a worker dies while holding a `tfbz_catalog_lock_…` option, verify no worker or write is still active, then remove only that stranded lock and retry.
 4. Use the **TFIBuzzZone Central Catalog** module settings to turn on News Feed, Box Office Tracker, Critic Ratings, or OTT Originals. Check the site attribution and separately confirm catalog/profile image rights for any uses beyond matched news art. Set `TFBZ_CATALOG_PROFILE_ARTWORK=true` on the WordPress host only when covered. A title without eligible artwork remains ineligible for automated news publication until its assets are enriched or a cleared portrait is available.
-5. Enable the **Automatically publish verified news** WordPress option only after staging readbacks, source approvals, and a successful preview. Verify GitHub Actions reaches WordPress and WordPress records a scheduled result. A successful wake-up is not a publication check. For production rollback, disable that checkbox, restore Official News 1.4.0 and deactivate Central Catalog. The catalog posts, media attachments, relationships and identity options remain in WordPress for recovery.
+5. In **Settings → TFIBuzzZone Newsroom**, choose **Run Editorial Sync Now** for a dry run. Enable **Automatically publish verified news** after readbacks, source approvals, and a successful preview. Verify GitHub Actions reaches WordPress and WordPress records a scheduled result. A successful wake-up is not a publication check. For production rollback, disable that checkbox, restore Official News 1.4.0 and deactivate Central Catalog. The catalog posts, media attachments, relationships and identity options remain in WordPress for recovery.
 
 ## Automation configuration
 
 | Location | Exact key | Required value |
 | --- | --- | --- |
-| GitHub Actions repository variable | `TFBZ_NEWS_CRON_ENABLED` | `true` to wake WordPress at minutes 07 and 37 |
-| GitHub Actions repository secrets | None for `news-cron.yml` | This workflow only wakes WP-Cron |
-| WordPress host secret | `TFBZ_EDITORIAL_OPENAI_KEY` | OpenAI API key |
-| WordPress host configuration | `TFBZ_EDITORIAL_OPENAI_MODEL` | Chat Completions model supporting JSON mode |
-| WordPress host configuration | `TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED` | Trusted HTTPS JSON brief feed, required for scheduled second-hand intake |
-| WordPress Settings | `tfbz_official_news_enabled` | On after preview |
-| WordPress Settings | `tfbz_catalog_modules` | Desired module switches |
-| WordPress TMDB Connection settings | `TFBZ_TMDB_CONNECTION_OPTION` | Existing plugin-owned option containing the TMDB bearer token |
-| External writer, when used | WordPress application credential | Store with that writer. The GitHub wake-up workflow requires no WordPress credential. |
+| GitHub Actions repository variable | `TFBZ_NEWS_CRON_ENABLED` | `true` to request editorial intake every 30 minutes |
+| GitHub Actions repository secret | `TFBZ_NEWS_CRON_TOKEN` | Same random token as the WordPress Newsroom scheduler field, 32–256 characters |
+| WordPress → Settings → TFIBuzzZone Newsroom | `TFBZ_EDITORIAL_OPENAI_KEY` | OpenAI API key |
+| WordPress → Settings → TFIBuzzZone Newsroom | `TFBZ_EDITORIAL_OPENAI_MODEL` | Default `gpt-4o`; accepts a Chat Completions model supporting JSON mode |
+| WordPress → Settings → TFIBuzzZone Newsroom | `TFBZ_TMDB_API_KEY` | TMDB v3 API key or v4 read access token. Falls back to the existing TMDB Connection plugin token |
+| WordPress → Settings → TFIBuzzZone Newsroom | `TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED` | Trusted public HTTPS verified brief feed, with JSON or RSS autodetection |
+| WordPress → Settings → TFIBuzzZone Newsroom | `tfbz_official_news_enabled` | Enable live publication after a successful dry run |
+| WordPress → Settings → TFIBuzzZone Central Catalog | `tfbz_catalog_modules` | Desired module switches |
+| External writer, when used | WordPress application credential | Store with that writer |
+
+Saved Newsroom values take precedence over matching WordPress constants. Empty key inputs preserve saved values. Clearing a stored key restores its configured fallback. Password fields never render their saved values. WordPress stores only the scheduler token's SHA-256 digest. To set the matching GitHub secret, use **Settings → Secrets and variables → Actions → Secrets**. The variable belongs on the **Variables** tab.
+
+GitHub Actions sends an authenticated POST to `/wp-json/tfbz-newsroom/v1/intake`. HTTP `202` acknowledges a queued job. Read **Last scheduled run** in the Newsroom to verify that processing completed and **Latest publication or abort** for the latest editorial disposition. WordPress also runs an hourly backup event through WP-Cron. That backup relies on WordPress cron execution through site traffic or an existing host runner. Both schedulers share a half-hour claim and a publishing lock. The manual button runs a dry run by default and can publish only when both toggles are enabled.
+
+Set additional sources under `second_hand.feeds` in `config/central_sources.json` using objects with `url` and `format` (`json` or `rss`). JSON uses `{"briefs":[...]}`. Verified RSS 2.0 or Atom uses one structured JSON brief per item in a `brief` element in the `urn:tfibuzzzone:verified-briefs:v1` namespace. Ordinary feed items appear as discovery counts. Scheduled publication still requires a verified brief, a cleared source, evidence and independent corroboration.
 
 Box office and review record hooks run when a qualified record is saved. Separate, approved upstream publishers for those records are still needed for automatic ingestion. GitHub's scheduler does not discover or verify their sources.

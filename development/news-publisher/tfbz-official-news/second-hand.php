@@ -39,38 +39,95 @@ function tfbz_editorial_check_corroboration( array $brief ) {
 	return array_values( $proof );
 }
 
-function tfbz_editorial_run_second_hand_feed( int $author, bool $preview ): array {
-	$url = defined( 'TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED' ) ? TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED : '';
-	if ( ! is_string( $url ) || ! tfbz_editorial_url( $url ) ) {
-		return array( 'status' => 'editorial_verified_feed_unconfigured' );
+function tfbz_editorial_feed_sources(): array {
+	$configured = function_exists( 'tfbz_catalog_config' ) ? (array) ( tfbz_catalog_config()['second_hand']['feeds'] ?? array() ) : array();
+	$admin_url = tfbz_editorial_setting( 'TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED' );
+	if ( '' !== $admin_url ) {
+		array_unshift( $configured, array( 'url' => $admin_url, 'format' => 'auto' ) );
 	}
-	$response = wp_safe_remote_get( $url, array( 'timeout' => 10, 'redirection' => 0, 'limit_response_size' => 256 * 1024 ) );
-	if ( is_wp_error( $response ) || 200 !== wp_remote_retrieve_response_code( $response ) ) {
-		return array( 'status' => 'editorial_verified_feed_unavailable' );
-	}
-	try {
-		$payload = json_decode( wp_remote_retrieve_body( $response ), true, 25, JSON_THROW_ON_ERROR );
-	} catch ( JsonException $error ) {
-		return array( 'status' => 'editorial_verified_feed_invalid' );
-	}
-	if ( ! is_array( $payload['briefs'] ?? null ) || array_values( $payload['briefs'] ) !== $payload['briefs'] ) {
-		return array( 'status' => 'editorial_verified_feed_invalid' );
-	}
-	$results = array();
-	$already_covered = 0;
-	foreach ( $payload['briefs'] as $brief ) {
-		if ( count( $results ) >= 3 ) {
+	$feeds = array();
+	foreach ( $configured as $feed ) {
+		if ( ! is_array( $feed ) || ! is_string( $feed['url'] ?? null ) || ! tfbz_editorial_url( $feed['url'] ) ||
+			! in_array( $feed['format'] ?? '', array( 'json', 'rss', 'auto' ), true ) ) {
+			continue;
+		}
+		$feeds[ $feed['url'] ] = $feeds[ $feed['url'] ] ?? $feed;
+		if ( count( $feeds ) >= 8 ) {
 			break;
 		}
-		if ( ! is_array( $brief ) || true !== ( $brief['is_second_hand'] ?? null ) || ! tfbz_editorial_valid_brief( $brief ) ) {
-			continue;
-		}
-		$result = tfbz_editorial_run( $brief, $author, $preview, true );
-		if ( 'already_covered' === $result['status'] ) {
-			++$already_covered;
-			continue;
-		}
-		$results[] = array( 'event_id' => $brief['event_id'] ) + $result;
 	}
-	return array( 'status' => 'editorial_verified_feed_checked', 'already_covered' => $already_covered, 'results' => $results );
+	return array_values( $feeds );
+}
+
+function tfbz_editorial_parse_brief_feed( string $content, string $format ): array {
+	$content = ltrim( substr( $content, 0, 3 ) === "\xEF\xBB\xBF" ? substr( $content, 3 ) : $content );
+	if ( 'auto' === $format ) {
+		$format = '<' === substr( $content, 0, 1 ) ? 'rss' : 'json';
+	}
+	if ( 'json' === $format ) {
+		$payload = json_decode( $content, true, 25 );
+		$briefs = $payload['briefs'] ?? null;
+		return is_array( $briefs ) && array_values( $briefs ) === $briefs
+			? array( 'briefs' => $briefs, 'discovered' => 0 ) : array( 'status' => 'editorial_verified_feed_invalid' );
+	}
+	if ( 'rss' !== $format || ! function_exists( 'simplexml_load_string' ) || false !== stripos( $content, '<!DOCTYPE' ) ) {
+		return array( 'status' => 'editorial_verified_feed_invalid' );
+	}
+	$doc = simplexml_load_string( $content, 'SimpleXMLElement', LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING );
+	if ( false === $doc || ! in_array( $doc->getName(), array( 'rss', 'feed' ), true ) ) {
+		return array( 'status' => 'editorial_verified_feed_invalid' );
+	}
+	$items = 'rss' === $doc->getName() ? ( $doc->channel->item ?? array() ) : ( $doc->children( 'http://www.w3.org/2005/Atom' )->entry ?? array() );
+	$briefs = array();
+	$discovered = 0;
+	foreach ( $items as $item ) {
+		$encoded = (string) ( $item->children( 'urn:tfibuzzzone:verified-briefs:v1' )->brief ?? '' );
+		$brief = json_decode( $encoded, true, 25 );
+		if ( is_array( $brief ) ) {
+			$briefs[] = $brief;
+		} else {
+			++$discovered;
+		}
+	}
+	return array( 'briefs' => $briefs, 'discovered' => $discovered );
+}
+
+function tfbz_editorial_run_second_hand_feed( int $author, bool $preview ): array {
+	$feeds = tfbz_editorial_feed_sources();
+	if ( ! $feeds ) {
+		return array( 'status' => 'editorial_verified_feed_unconfigured' );
+	}
+	$results = array();
+	$feed_status = array();
+	$already_covered = 0;
+	$seen = array();
+	foreach ( $feeds as $index => $feed ) {
+		$response = wp_safe_remote_get( $feed['url'], array( 'timeout' => 6, 'redirection' => 0, 'limit_response_size' => 256 * 1024 ) );
+		if ( is_wp_error( $response ) || 200 !== wp_remote_retrieve_response_code( $response ) ) {
+			$feed_status[ $index ] = array( 'status' => 'editorial_verified_feed_unavailable' );
+			continue;
+		}
+		$payload = tfbz_editorial_parse_brief_feed( wp_remote_retrieve_body( $response ), $feed['format'] );
+		$feed_status[ $index ] = array(
+			'status' => $payload['status'] ?? 'editorial_verified_feed_checked',
+			'discovered' => $payload['discovered'] ?? 0,
+		);
+		foreach ( $payload['briefs'] ?? array() as $brief ) {
+			if ( ! is_array( $brief ) || true !== ( $brief['is_second_hand'] ?? null ) || ! tfbz_editorial_valid_brief( $brief ) ||
+				isset( $seen[ $brief['event_id'] ] ) ) {
+				continue;
+			}
+			$seen[ $brief['event_id'] ] = true;
+			$result = tfbz_editorial_run( $brief, $author, $preview, true );
+			if ( 'already_covered' === $result['status'] ) {
+				++$already_covered;
+				continue;
+			}
+			$results[] = array( 'event_id' => $brief['event_id'] ) + $result;
+			if ( count( $results ) >= 3 ) {
+				break 2;
+			}
+		}
+	}
+	return array( 'status' => 'editorial_verified_feed_checked', 'feeds' => $feed_status, 'already_covered' => $already_covered, 'results' => $results );
 }

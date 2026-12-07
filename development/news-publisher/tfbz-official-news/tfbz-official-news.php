@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.5.0
+ * Version: 1.6.0
  * Requires PHP: 7.4
  */
 
@@ -18,64 +18,12 @@ require_once __DIR__ . '/editorial.php';
 require_once __DIR__ . '/artwork.php';
 require_once __DIR__ . '/drafts.php';
 require_once __DIR__ . '/second-hand.php';
+require_once __DIR__ . '/settings.php';
+require_once __DIR__ . '/scheduler.php';
 
-add_filter( 'cron_schedules', function ( $schedules ) {
-	$schedules['tfbz_news_half_hour'] = array( 'interval' => TFBZ_OFFICIAL_NEWS_INTERVAL, 'display' => 'Every 30 minutes (TFIBuzzZone)' );
-	return $schedules;
+add_action( 'admin_menu', static function () {
+	add_options_page( 'TFIBuzzZone Newsroom', 'TFIBuzzZone Newsroom', 'manage_options', 'tfbz-official-news', 'tfbz_official_news_admin' );
 } );
-register_activation_hook( __FILE__, 'tfbz_official_news_schedule' );
-
-function tfbz_official_news_schedule() {
-	if ( 'tfbz_news_half_hour' === wp_get_schedule( TFBZ_OFFICIAL_NEWS_HOOK ) ) {
-		return;
-	}
-	wp_clear_scheduled_hook( TFBZ_OFFICIAL_NEWS_HOOK );
-	wp_schedule_event( time() + 60, 'tfbz_news_half_hour', TFBZ_OFFICIAL_NEWS_HOOK );
-}
-
-register_deactivation_hook( __FILE__, function () {
-	wp_clear_scheduled_hook( TFBZ_OFFICIAL_NEWS_HOOK );
-} );
-add_action( TFBZ_OFFICIAL_NEWS_HOOK, 'tfbz_official_news_cron' );
-add_action( 'admin_menu', function () {
-	add_options_page( 'TFIBuzzZone Official News', 'TFIBuzzZone Official News', 'manage_options', 'tfbz-official-news', 'tfbz_official_news_admin' );
-} );
-add_action( 'admin_init', function () {
-	tfbz_official_news_schedule();
-	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_ENABLED, array( 'type' => 'boolean' ) );
-	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_SOURCES, array(
-		'type' => 'string', 'sanitize_callback' => 'tfbz_official_news_sanitize_sources',
-	) );
-} );
-add_action( 'admin_post_tfbz_official_news_preview', function () {
-	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( 'Administrator access required.', '', array( 'response' => 403 ) );
-	}
-	check_admin_referer( 'tfbz_official_news_preview' );
-	update_option( 'tfbz_official_news_preview', tfbz_official_news_run( true ), false );
-	wp_safe_redirect( admin_url( 'options-general.php?page=tfbz-official-news' ) );
-	exit;
-} );
-
-function tfbz_official_news_cron() {
-	if ( ! get_option( TFBZ_OFFICIAL_NEWS_ENABLED, false ) ) {
-		return;
-	}
-	global $wpdb;
-	$slot = intdiv( time(), TFBZ_OFFICIAL_NEWS_INTERVAL );
-	$claimed = $wpdb->query( $wpdb->prepare(
-		"INSERT INTO {$wpdb->options} (option_name, option_value, autoload)
-		 VALUES ('tfbz_official_news_last_slot', %d, 'no')
-		 ON DUPLICATE KEY UPDATE option_value = GREATEST(CAST(option_value AS UNSIGNED), %d)",
-		$slot,
-		$slot
-	) );
-	if ( false === $claimed ) {
-		update_option( TFBZ_OFFICIAL_NEWS_LOG, array( 'checked_at' => gmdate( DATE_ATOM ), 'status' => 'claim_failed' ), false );
-	} elseif ( $claimed > 0 ) {
-		update_option( TFBZ_OFFICIAL_NEWS_LOG, tfbz_official_news_run( false ), false );
-	}
-}
 
 function tfbz_official_news_default_sources(): string {
 	if ( function_exists( 'tfbz_catalog_config' ) ) {
@@ -374,43 +322,20 @@ function tfbz_official_news_run( $preview ) {
 			}
 		}
 	}
+	$processed = 0;
 	foreach ( $verified as $index => $fact ) {
+		if ( $processed >= 3 ) {
+			$report['results'][ $index ]['status'] = 'deferred_to_next_run';
+			continue;
+		}
 		$result = $fact['release_date'] && count( $release_dates[ $fact['subject_key'] ] ) > 1
 			? array( 'status' => 'conflicting_release_dates' )
 			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true );
 		$report['results'][ $index ] += $result;
+		if ( 'already_covered' !== $result['status'] ) {
+			++$processed;
+		}
 	}
 	$report['second_hand'] = tfbz_editorial_run_second_hand_feed( (int) $author->ID, $preview );
 	return $report;
-}
-
-function tfbz_official_news_admin() {
-	?>
-	<div class="wrap">
-		<h1>TFIBuzzZone Official News</h1>
-		<p>WordPress checks configured sources every 30 minutes and publishes eligible news when enabled.</p>
-		<form method="post" action="options.php">
-			<?php settings_fields( 'tfbz_official_news' ); ?>
-			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Automatically publish verified news</label>
-			<h2><label for="tfbz-official-news-sources">Production house and distributor sources</label></h2>
-			<p id="tfbz-official-news-source-help">Enable a channel from the central source list using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. If the saved list is empty, intake pauses. Use the source preview to confirm changes.</p>
-			<textarea id="tfbz-official-news-sources" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_SOURCES ); ?>" rows="8" class="large-text code" aria-describedby="tfbz-official-news-source-help"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea>
-			<?php submit_button(); ?>
-		</form>
-		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
-			<input type="hidden" name="action" value="tfbz_official_news_preview">
-			<?php wp_nonce_field( 'tfbz_official_news_preview' ); ?>
-			<?php submit_button( 'Check sources without publishing', 'secondary' ); ?>
-		</form>
-		<h2>Connections</h2>
-		<p>OpenAI: <?php echo defined( 'TFBZ_EDITORIAL_OPENAI_KEY' ) && TFBZ_EDITORIAL_OPENAI_KEY && defined( 'TFBZ_EDITORIAL_OPENAI_MODEL' ) && TFBZ_EDITORIAL_OPENAI_MODEL ? 'Configured' : 'Key or model missing'; ?>.</p>
-		<p>Verified second-hand feed: <?php echo defined( 'TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED' ) && TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED ? 'Configured' : 'Feed URL missing'; ?>.</p>
-		<h2>Next scheduled check</h2>
-		<p><?php $next = wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ); echo $next ? esc_html( wp_date( 'j F Y H:i T', $next, new DateTimeZone( 'Asia/Kolkata' ) ) ) : 'Unscheduled'; ?></p>
-		<h2>Latest preview</h2>
-		<pre><?php echo esc_html( wp_json_encode( get_option( 'tfbz_official_news_preview' ), JSON_PRETTY_PRINT ) ); ?></pre>
-		<h2>Last scheduled run</h2>
-		<pre><?php echo esc_html( wp_json_encode( get_option( TFBZ_OFFICIAL_NEWS_LOG ), JSON_PRETTY_PRINT ) ); ?></pre>
-	</div>
-	<?php
 }

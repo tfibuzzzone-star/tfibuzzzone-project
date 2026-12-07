@@ -15,6 +15,7 @@
     "require_fact_check": true,
     "source_drawer": true,
     "approved_sources": [],
+    "feeds": [],
     "citation_only": [{"name": "Sacnilk", "host": "sacnilk.com"}]
   },
   "approved_box_office_sources": [],

@@ -20,13 +20,25 @@ function tfbz_catalog_lock( string $identity, callable $callback ) {
 
 function tfbz_catalog_tmdb( string $path, array $query = array() ) {
 	$api = tfbz_catalog_config()['tmdb'] ?? array();
-	$token = defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) ? get_option( TFBZ_TMDB_CONNECTION_OPTION, '' ) : '';
+	$token = get_option( 'TFBZ_TMDB_API_KEY', '' );
+	if ( ! $token && defined( 'TFBZ_TMDB_API_KEY' ) ) {
+		$token = TFBZ_TMDB_API_KEY;
+	}
+	if ( ! $token && defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) ) {
+		$token = get_option( TFBZ_TMDB_CONNECTION_OPTION, '' );
+	}
 	if ( empty( $api['api_endpoint'] ) || ! is_string( $token ) || ! $token ) {
 		return new WP_Error( 'catalog_tmdb_unconfigured' );
 	}
+	$headers = array( 'Accept' => 'application/json' );
+	if ( preg_match( '/^[a-f0-9]{32}$/iD', $token ) ) {
+		$query['api_key'] = $token;
+	} else {
+		$headers['Authorization'] = 'Bearer ' . $token;
+	}
 	$url = add_query_arg( $query, rtrim( $api['api_endpoint'], '/' ) . '/' . $path );
 	$response = wp_safe_remote_get( $url, array(
-		'headers' => array( 'Authorization' => 'Bearer ' . $token, 'Accept' => 'application/json' ),
+		'headers' => $headers,
 		'timeout' => 10, 'redirection' => 0, 'limit_response_size' => 2 * 1024 * 1024,
 	) );
 	$data = is_wp_error( $response ) ? null : json_decode( wp_remote_retrieve_body( $response ), true );

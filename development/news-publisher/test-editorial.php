@@ -11,6 +11,8 @@ class WP_Error {
 	public function __construct( $code ) { $this->code = $code; }
 	public function get_error_code() { return $this->code; }
 }
+function add_action() {}
+function get_option( $key, $default = false ) { return $GLOBALS['newsroom_options'][ $key ] ?? $default; }
 function is_wp_error( $value ) { return $value instanceof WP_Error; }
 function wp_parse_url( $url, $component = -1 ) { return parse_url( $url, $component ); }
 function wp_strip_all_tags( $html ) { return strip_tags( $html ); }
@@ -53,6 +55,7 @@ function get_permalink( $id ) { return 'https://example.test/?p=' . $id; }
 function get_preview_post_link( $id ) { return 'https://example.test/?p=' . $id . '&preview=true'; }
 
 require __DIR__ . '/tfbz-official-news/editorial.php';
+require __DIR__ . '/tfbz-official-news/settings.php';
 require __DIR__ . '/tfbz-official-news/artwork.php';
 require __DIR__ . '/tfbz-official-news/drafts.php';
 require __DIR__ . '/tfbz-official-news/second-hand.php';
@@ -122,7 +125,7 @@ expect_editorial( 'would_publish', tfbz_editorial_run( $official_brief, 7, true,
 expect_editorial( false, isset( $GLOBALS['written'] ), 'Public release preview does not write' );
 expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Verified official revision publishes directly' );
 expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'WordPress post is public' );
-expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published story has a collapsed source drawer' );
+expect_editorial( false, strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published first-hand story has direct attribution' );
 $model_output = wp_json_encode( $model );
 unset( $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
 expect_editorial( 'editorial_independent_sources_required', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief without independent proof stays unpublished' );
@@ -140,3 +143,32 @@ list( $copy, $drawer ) = explode( '<details class="tfi-source-drawer"', $GLOBALS
 expect_editorial( false, strpos( $copy, 'Example Trade' ), 'Third-party source absent from published main copy' );
 expect_editorial( true, false !== strpos( $drawer, 'Example Trade' ) && false !== strpos( $drawer, 'Example Studio' ), 'Collapsed drawer retains report and corroborating sources' );
 echo "Editorial contract, abort, artwork selection, and draft checks passed.\n";
+
+$currency = array(
+	'category' => 'Box Office', 'headline' => 'Example Film grosses ₹ 42.5 Crore',
+	'subheadline' => 'The film added $ 2.4 Million overseas.',
+	'article_body_html' => '<p>Example Film reached ₹ 42.5 Crore in India and $ 2.4 Million overseas.</p>',
+);
+expect_editorial( true, tfbz_editorial_currency_valid( $currency ), 'Exact crore and million formats pass' );
+expect_editorial( false, tfbz_editorial_currency_valid( array_replace( $currency, array( 'subheadline' => 'The film added $850K overseas.' ) ) ), 'USD shorthand is rejected' );
+expect_editorial( false, tfbz_editorial_currency_valid( array_replace( $currency, array( 'article_body_html' => '<p>The film reached INR 42.5 crore.</p>' ) ) ), 'INR aliases are rejected' );
+expect_editorial( false, tfbz_editorial_currency_valid( array_replace( $currency, array( 'headline' => 'Example Film grosses ₹ 42.5 Crores' ) ) ), 'Pluralized unit rejected' );
+expect_editorial( true, tfbz_editorial_currency_valid( array_replace( $currency, array( 'subheadline' => 'The film added $ 0.85 Million overseas.' ) ) ), 'Sub-million USD in decimal millions' );
+$first_hand = tfbz_editorial_prepare_draft( array_replace( $model, array( 'is_second_hand' => false ) ), $brief, 31, 7 );
+expect_editorial( false, strpos( $first_hand['post_content'], 'Source +</summary>' ), 'Official story uses a direct attribution link' );
+expect_editorial( true, false !== strpos( $first_hand['post_content'], 'Official source' ), 'Official attribution retained' );
+expect_editorial( 'fixture-model', tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o' ), 'Existing constants stay usable' );
+expect_editorial( 'gpt-4o', tfbz_editorial_setting( 'UNSET_FIXTURE_KEY', 'gpt-4o' ), 'Default model when unset' );
+$GLOBALS['newsroom_options']['TFBZ_EDITORIAL_OPENAI_MODEL'] = 'gpt-4o-mini';
+expect_editorial( 'gpt-4o-mini', tfbz_editorial_setting( 'TFBZ_EDITORIAL_OPENAI_MODEL', 'gpt-4o' ), 'Saved model takes precedence' );
+$test_token = str_repeat( 'token-', 8 );
+$GLOBALS['newsroom_options']['tfbz_news_cron_token_digest'] = hash( 'sha256', $test_token );
+expect_editorial( true, tfbz_editorial_schedule_authorized( $test_token ), 'Correct scheduler token authorized' );
+expect_editorial( false, tfbz_editorial_schedule_authorized( $test_token . 'incorrect' ), 'Invalid scheduler token denied' );
+expect_editorial( array( 'briefs' => array(), 'discovered' => 0 ), tfbz_editorial_parse_brief_feed( '{"briefs":[]}', 'auto' ), 'JSON brief feed parses' );
+$rss = '<rss version="2.0" xmlns:tfi="urn:tfibuzzzone:verified-briefs:v1"><channel><item><title>Discovery headline</title></item><item><tfi:brief><![CDATA[{"event_id":"fixture"}]]></tfi:brief></item></channel></rss>';
+if ( function_exists( 'simplexml_load_string' ) ) {
+	expect_editorial( array( 'briefs' => array( array( 'event_id' => 'fixture' ) ), 'discovered' => 1 ), tfbz_editorial_parse_brief_feed( $rss, 'auto' ), 'RSS discovery stays separate from a structured brief' );
+}
+expect_editorial( array( 'status' => 'editorial_verified_feed_invalid' ), tfbz_editorial_parse_brief_feed( '<!DOCTYPE rss><rss/>', 'rss' ), 'RSS DTD rejected' );
+echo "Newsroom options, authenticated tokens, currency and feed tests passed.\n";

@@ -28,15 +28,26 @@ function tfbz_editorial_select_image( array $results, array $brief ): ?string {
 }
 
 function tfbz_editorial_tmdb_image( array $brief, string $query ): ?string {
-	if ( ( defined( 'TFBZ_EDITORIAL_TMDB_ARTWORK' ) && ! TFBZ_EDITORIAL_TMDB_ARTWORK ) ||
-		! function_exists( 'tfbz_tmdb_request' ) || ! defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) ) {
+	if ( defined( 'TFBZ_EDITORIAL_TMDB_ARTWORK' ) && ! TFBZ_EDITORIAL_TMDB_ARTWORK ) {
 		return null;
 	}
-	$token = get_option( TFBZ_TMDB_CONNECTION_OPTION, '' );
-	if ( ! is_string( $token ) || '' === $token ) {
-		return null;
+	$args = array( 'query' => $query, 'include_adult' => 'false' );
+	if ( function_exists( 'tfbz_catalog_tmdb' ) ) {
+		$config = tfbz_catalog_config()['tmdb'];
+		$args['language'] = $config['languages'][0];
+		if ( 'movie' === $brief['media_type'] ) {
+			$args['region'] = $config['region'];
+		}
+		if ( ! empty( $brief['year'] ) ) {
+			$args[ 'movie' === $brief['media_type'] ? 'primary_release_year' : 'first_air_date_year' ] = $brief['year'];
+		}
+		$result = tfbz_catalog_tmdb( 'search/' . $brief['media_type'], $args );
+	} elseif ( function_exists( 'tfbz_tmdb_request' ) && defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) ) {
+		$token = get_option( TFBZ_TMDB_CONNECTION_OPTION, '' );
+		$result = is_string( $token ) && '' !== $token ? tfbz_tmdb_request( $token, 'search/' . $brief['media_type'], $args ) : null;
+	} else {
+		$result = null;
 	}
-	$result = tfbz_tmdb_request( $token, 'search/' . $brief['media_type'], array( 'query' => $query, 'include_adult' => 'false' ) );
 	if ( ! is_array( $result ) || ! is_array( $result['results'] ?? null ) || (int) ( $result['total_pages'] ?? 1 ) > 1 ) {
 		return null;
 	}

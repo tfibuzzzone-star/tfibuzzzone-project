@@ -40,7 +40,15 @@ function tfbz_editorial_prepare_draft( array $article, array $brief, int $catego
 			$sources[] = $reference;
 		}
 	}
-	$body .= "\n\n<!-- wp:html -->\n" . tfbz_editorial_drawer( $sources ) . "\n<!-- /wp:html -->";
+	if ( $article['is_second_hand'] ) {
+		$body .= "\n\n<!-- wp:html -->\n" . tfbz_editorial_drawer( $sources ) . "\n<!-- /wp:html -->";
+	} elseif ( $sources ) {
+		$links = array();
+		foreach ( $sources as $source ) {
+			$links[] = '<a href="' . esc_url( $source['url'] ) . '">' . esc_html( $source['name'] ) . '</a>';
+		}
+		$body .= "\n\n<!-- wp:paragraph --><p>Official source · " . implode( ', ', $links ) . '</p><!-- /wp:paragraph -->';
+	}
 	return array(
 		'post_type' => 'post', 'post_status' => 'draft', 'post_author' => $author,
 		'post_title' => $article['headline'], 'post_excerpt' => $article['subheadline'],
