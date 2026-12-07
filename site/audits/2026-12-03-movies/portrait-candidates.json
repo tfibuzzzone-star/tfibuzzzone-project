@@ -1,0 +1,258 @@
+[
+  {
+    "person_id": 469,
+    "slug": "satyadev",
+    "name": "Satyadev",
+    "profile": "https://tfibuzzzone.com/people/satyadev/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 1361,
+      "title": "Rao Bahadur (2026)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/rao-bahadur-2026/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Satyadev.jpg",
+    "file_title": "Satyadev.jpg",
+    "author": "Aytas ved",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_evidence": "Own-work licence declaration by the named uploader.",
+    "image_dimensions_px": {
+      "width": 1924,
+      "height": 2624
+    },
+    "max_4_to_5_crop_px": {
+      "width": 1924,
+      "height": 2405
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence. Release a derivative under the same or a compatible licence.",
+    "credit": "Satyadev by Aytas ved, CC BY-SA 4.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 422,
+    "slug": "tharun-bhascker",
+    "name": "Tharun Bhascker",
+    "profile": "https://tfibuzzzone.com/people/tharun-bhascker/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 392,
+      "title": "Pelli Choopulu (2016)",
+      "role": "Director",
+      "page": "https://tfibuzzzone.com/movies/pelli-choopulu-2016/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Tarun_Bhascar_in_Cinivaram.jpg",
+    "file_title": "Tarun Bhascar in Cinivaram.jpg",
+    "author": "Batthini Vinay Kumar Goud",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_evidence": "Own-work licence declaration by the named photographer.",
+    "image_dimensions_px": {
+      "width": 1998,
+      "height": 3056
+    },
+    "max_4_to_5_crop_px": {
+      "width": 1996,
+      "height": 2495
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence. Release a derivative under the same or a compatible licence.",
+    "credit": "Tarun Bhascar in Cinivaram by Batthini Vinay Kumar Goud, CC BY-SA 4.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 246,
+    "slug": "mrunal-thakur",
+    "name": "Mrunal Thakur",
+    "profile": "https://tfibuzzzone.com/people/mrunal-thakur/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 1269,
+      "title": "Dacoit: A Love Story (2026)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/dacoit-a-love-story-2026/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Mrunal_Thakur_during_promotion_of_Super_30.jpg",
+    "file_title": "Mrunal Thakur during promotion of Super 30.jpg",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_evidence": "Wikimedia VRT permission confirmed for the credited Bollywood Hungama source, ticket 2008030310010794.",
+    "image_dimensions_px": {
+      "width": 718,
+      "height": 900
+    },
+    "max_4_to_5_crop_px": {
+      "width": 716,
+      "height": 895
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence.",
+    "credit": "Mrunal Thakur during promotion of Super 30 by Bollywood Hungama, CC BY 3.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 3385,
+    "slug": "anurag-kashyap",
+    "name": "Anurag Kashyap",
+    "profile": "https://tfibuzzzone.com/people/anurag-kashyap/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 1269,
+      "title": "Dacoit: A Love Story (2026)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/dacoit-a-love-story-2026/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Anurag_Kashyap_02.jpg",
+    "file_title": "Anurag Kashyap 02.jpg",
+    "author": "Sanu N",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_evidence": "Own-work licence declaration by the named photographer.",
+    "image_dimensions_px": {
+      "width": 2448,
+      "height": 3248
+    },
+    "max_4_to_5_crop_px": {
+      "width": 2448,
+      "height": 3060
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence. Release a derivative under the same or a compatible licence.",
+    "credit": "Anurag Kashyap 02 by Sanu N, CC BY-SA 4.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 3277,
+    "slug": "sreeleela",
+    "name": "Sreeleela",
+    "profile": "https://tfibuzzzone.com/people/sreeleela/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 1255,
+      "title": "Ustaad Bhagat Singh (2026)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/ustaad-bhagat-singh-2026/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Sreeleela_in_2026.png",
+    "file_title": "Sreeleela in 2026.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_evidence": "Wikimedia VRT permission confirmed for the credited Bollywood Hungama source, ticket 2008030310010794.",
+    "image_dimensions_px": {
+      "width": 944,
+      "height": 1185
+    },
+    "max_4_to_5_crop_px": {
+      "width": 944,
+      "height": 1180
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence.",
+    "credit": "Sreeleela in 2026 by Bollywood Hungama, CC BY 3.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 224,
+    "slug": "n-t-rama-rao-jr",
+    "name": "N. T. Rama Rao Jr.",
+    "profile": "https://tfibuzzzone.com/people/n-t-rama-rao-jr/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 226,
+      "title": "RRR (2022)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/rrr-2022/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Jr-NTRspotted-promoting-RRR-on-sets-of-The-Kapil-Sharma-Show.jpg",
+    "file_title": "Jr-NTRspotted-promoting-RRR-on-sets-of-The-Kapil-Sharma-Show.jpg",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_evidence": "Wikimedia VRT permission confirmed for the credited Bollywood Hungama source, ticket 2008030310010794.",
+    "image_dimensions_px": {
+      "width": 585,
+      "height": 878
+    },
+    "max_4_to_5_crop_px": {
+      "width": 584,
+      "height": 730
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence.",
+    "credit": "Jr-NTRspotted-promoting-RRR-on-sets-of-The-Kapil-Sharma-Show by Bollywood Hungama, CC BY 3.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 225,
+    "slug": "ram-charan",
+    "name": "Ram Charan",
+    "profile": "https://tfibuzzzone.com/people/ram-charan/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 226,
+      "title": "RRR (2022)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/rrr-2022/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ram_Charan_2024.jpg",
+    "file_title": "Ram Charan 2024.jpg",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_evidence": "Wikimedia VRT permission confirmed for the credited Bollywood Hungama source, ticket 2008030310010794.",
+    "image_dimensions_px": {
+      "width": 936,
+      "height": 1285
+    },
+    "max_4_to_5_crop_px": {
+      "width": 936,
+      "height": 1170
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence.",
+    "credit": "Ram Charan 2024 by Bollywood Hungama, CC BY 3.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  },
+  {
+    "person_id": 228,
+    "slug": "rana-daggubati",
+    "name": "Rana Daggubati",
+    "profile": "https://tfibuzzzone.com/people/rana-daggubati/",
+    "current_featured_media": 0,
+    "current_portrait_url": "",
+    "profile_http_status": 200,
+    "linked_film": {
+      "id": 229,
+      "title": "Baahubali: The Beginning (2015)",
+      "role": "Lead actor",
+      "page": "https://tfibuzzzone.com/movies/baahubali-the-beginning-2015/"
+    },
+    "file_page": "https://commons.wikimedia.org/wiki/File:Rana_Daggubati_by_Gage_Skidmore.jpg",
+    "file_title": "Rana Daggubati by Gage Skidmore.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "license_evidence": "Own-work licence declaration by the named photographer, with attribution to Gage Skidmore explicitly requested.",
+    "image_dimensions_px": {
+      "width": 2892,
+      "height": 3834
+    },
+    "max_4_to_5_crop_px": {
+      "width": 2892,
+      "height": 3615
+    },
+    "crop_rule": "For a 4:5 portrait, place the face in the upper third, preserve the whole head and any existing credit, and label a crop as a change. Use the original framing where a crop would cut off the subject or credit. Link the Commons file and licence. Release a derivative under the same or a compatible licence.",
+    "credit": "Rana Daggubati by Gage Skidmore by Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons.",
+    "project_source_register_status": "Candidate. Record the documented file-level licence and credit in the project Source Register before publication."
+  }
+]

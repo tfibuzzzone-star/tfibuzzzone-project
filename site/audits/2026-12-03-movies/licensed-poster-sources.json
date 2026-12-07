@@ -1,0 +1,411 @@
+{
+  "scope": {
+    "valid_film_count": 1,
+    "valid_file_count": 2,
+    "project_writes": 0,
+    "catalogue_year_floor": 2005,
+    "register_id": 939,
+    "register_link": "https://tfibuzzzone.com/source-register/",
+    "finding": "The exact portrait original was downloaded and hashed after the provider retry window elapsed. The licensed landscape edition remains listed as a source."
+  },
+  "affirmative": [
+    {
+      "film": {
+        "id": 2237,
+        "slug": "rey-2015",
+        "status": "publish",
+        "link": "https://tfibuzzzone.com/movies/rey-2015/",
+        "featured_media": 0,
+        "title": "Rey (2015)"
+      },
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rey_film_poster_%281%29.jpg",
+      "direct_original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rey_film_poster_%281%29.jpg",
+      "dimensions_px": {
+        "width": 2400,
+        "height": 3400
+      },
+      "original_sha256": "2524db6c46d6a6e9fefc6829d8ee8447ddc049eb722006f0cd7a03dfbac9f3a4",
+      "placement": "Primary portrait-format poster",
+      "source_description": "Original film publicity file supplied by producer.",
+      "copyright_holder": "Yalamanchili Venkata Satyanarayana Chowdary",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "written_permission_evidence": {
+        "system": "Wikimedia VRT",
+        "ticket": "2019011910002621",
+        "reference": "https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&TicketNumber=2019011910002621",
+        "verification": "This exact file description records Wikimedia VRT review of the copyright holder’s written grant under the displayed licence."
+      },
+      "credit": "Rey film poster by Yalamanchili Venkata Satyanarayana Chowdary, CC BY-SA 4.0, via Wikimedia Commons.",
+      "reuse_terms": "Keep the credit and licence link. Identify alterations. Share a cropped or adapted version under CC BY-SA 4.0 or a compatible licence. Preserve the film title and producer credits when cropping.",
+      "project_status": "Source-verified. Record the exact file and VRT reference in the Project Source Register before production use.",
+      "original_download": {
+        "attempt_at_utc": "2026-12-03T06:13:54.000125Z",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rey_film_poster_%281%29.jpg",
+        "method": "single GET following the 600-second Retry-After",
+        "sha256": "2524db6c46d6a6e9fefc6829d8ee8447ddc049eb722006f0cd7a03dfbac9f3a4",
+        "http_status": 200,
+        "content_type": "image/jpeg",
+        "resolved_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Rey_film_poster_%281%29.jpg",
+        "bytes": 849624,
+        "dimensions_px": [
+          2400,
+          3400
+        ]
+      },
+      "local_browser_render": [
+        {
+          "viewport_px": 320,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 375,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 768,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        },
+        {
+          "viewport_px": 1440,
+          "original_dimensions_px": [
+            2400,
+            3400
+          ],
+          "attribution_passed": true,
+          "revocation_passed": true,
+          "synopsis_preserved": true
+        }
+      ]
+    },
+    {
+      "film": {
+        "id": 2237,
+        "slug": "rey-2015",
+        "status": "publish",
+        "link": "https://tfibuzzzone.com/movies/rey-2015/",
+        "featured_media": 0,
+        "title": "Rey (2015)"
+      },
+      "file_page": "https://commons.wikimedia.org/wiki/File:Rey_film_poster_%282%29.jpg",
+      "direct_original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Rey_film_poster_%282%29.jpg",
+      "dimensions_px": {
+        "width": 8925,
+        "height": 4200
+      },
+      "original_sha256": null,
+      "hash_status": "HTTP Error 429: Too Many Requests",
+      "placement": "Landscape poster variant",
+      "source_description": "Original film publicity file supplied by producer.",
+      "copyright_holder": "Yalamanchili Venkata Satyanarayana Chowdary",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "written_permission_evidence": {
+        "system": "Wikimedia VRT",
+        "ticket": "2019011910002621",
+        "reference": "https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&TicketNumber=2019011910002621",
+        "verification": "This exact file description records Wikimedia VRT review of the copyright holder’s written grant under the displayed licence."
+      },
+      "credit": "Rey film poster by Yalamanchili Venkata Satyanarayana Chowdary, CC BY-SA 4.0, via Wikimedia Commons.",
+      "reuse_terms": "Keep the credit and licence link. Identify alterations. Share a cropped or adapted version under CC BY-SA 4.0 or a compatible licence. Preserve the film title and producer credits when cropping.",
+      "project_status": "Source-verified. Record the exact file and VRT reference in the Project Source Register before production use."
+    }
+  ],
+  "excluded_license_leads": [
+    {
+      "film": {
+        "id": 2048,
+        "slug": "republic-2021",
+        "status": "publish",
+        "link": "https://tfibuzzzone.com/movies/republic-2021/",
+        "featured_media": 0,
+        "title": "Republic (2021)"
+      },
+      "file_page": "https://commons.wikimedia.org/wiki/File:Republic_2021_Telugu_film_poster.jpg",
+      "direct_original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Republic_2021_Telugu_film_poster.jpg",
+      "dimensions_px": {
+        "width": 3024,
+        "height": 3024
+      },
+      "original_sha256": null,
+      "hash_status": "HTTP Error 429: Too Many Requests",
+      "license_label": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence": "The own-work declaration names Rajasekhar1961, who uploaded a square photograph. The file page supplies no film producer, poster designer, or VRT permission evidence for the underlying artwork. Catalogue identity is confirmed. The underlying poster grant remains unproven."
+    },
+    {
+      "film": {
+        "id": 2703,
+        "slug": "gamanam-2021",
+        "status": "publish",
+        "link": "https://tfibuzzzone.com/movies/gamanam-2021/",
+        "featured_media": 0,
+        "title": "Gamanam (2021)"
+      },
+      "file_page": "https://commons.wikimedia.org/wiki/File:Gamanam_Telugu_movie_poster_01.jpg",
+      "direct_original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gamanam_Telugu_movie_poster_01.jpg",
+      "dimensions_px": {
+        "width": 3024,
+        "height": 3024
+      },
+      "original_sha256": null,
+      "hash_status": "HTTP Error 429: Too Many Requests",
+      "license_label": "CC BY-SA 4.0 on the photo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence": "The uploader describes a photograph of a poster displayed in Hyderabad. Aditya Music’s official trailer credits Graphixtron for poster design. Commons records a deletion case for this specific file. Holder permission for the underlying art remains unproven.",
+      "source_links": [
+        "https://commons.wikimedia.org/wiki/Commons:Deletion_requests/File:Gamanam_Telugu_movie_poster_01.jpg",
+        "https://www.youtube.com/watch?v=dqR-baGbTzU"
+      ]
+    },
+    {
+      "film": {
+        "id": 1291,
+        "slug": "sugriva-2026",
+        "status": "publish",
+        "link": "https://tfibuzzzone.com/movies/sugriva-2026/",
+        "featured_media": 0,
+        "title": "Sugriva (2026)"
+      },
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sugriva_Telugu_movie_poster_01.jpg",
+      "direct_original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sugriva_Telugu_movie_poster_01.jpg",
+      "dimensions_px": {
+        "width": 852,
+        "height": 1280
+      },
+      "original_sha256": null,
+      "hash_status": "HTTP Error 429: Too Many Requests",
+      "license_label": "CC0 1.0 public-domain dedication claim",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "evidence": "A third-party uploader says the owner supplied the file and lists lead performer Balu Charan as author. Film production is credited to SGSV Movies/Pavan Kumar. The file page gives no VRT ticket or other evidence linking the CC0 declaration to the underlying design copyright holder.",
+      "source_links": [
+        "https://www.teluguone.com/tmdb/news/sugriva-confirmed-to-release-on-april-24-en-217690c1.html"
+      ]
+    }
+  ],
+  "older_published_sample_with_provenance_only": [
+    {
+      "id": 582,
+      "slug": "athadu-2005",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/athadu-2005/",
+      "title": {
+        "rendered": "Athadu (2005)"
+      },
+      "featured_media": 651,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/athadu-2005-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Athadu",
+        "tfbz_official_media_page": ""
+      },
+      "attachment": {
+        "id": 651,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/athadu-2005-poster.jpg",
+        "post": 582,
+        "title": "Athadu (2005) — film poster",
+        "caption": "Promotional artwork for Athadu (2005).",
+        "description": "Poster source: https://www.imdb.com/title/tt0471571/mediaviewer/rm2743030016/",
+        "width": 1469,
+        "height": 2048,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 578,
+      "slug": "pokiri-2006",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/pokiri-2006/",
+      "title": {
+        "rendered": "Pokiri (2006)"
+      },
+      "featured_media": 658,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/pokiri-2006-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Pokiri",
+        "tfbz_official_media_page": ""
+      },
+      "attachment": {
+        "id": 658,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/pokiri-2006-poster.jpg",
+        "post": 578,
+        "title": "Pokiri (2006) — film poster",
+        "caption": "Promotional artwork for Pokiri (2006).",
+        "description": "Poster source: https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/will-mahesh-babus-pokiri-come-back-to-theatres-on-account-of-his-birthday/articleshow/92974205.cms",
+        "width": 1280,
+        "height": 720,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 577,
+      "slug": "magadheera-2009",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/magadheera-2009/",
+      "title": {
+        "rendered": "Magadheera (2009)"
+      },
+      "featured_media": 650,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/magadheera-2009-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Magadheera",
+        "tfbz_official_media_page": ""
+      },
+      "attachment": {
+        "id": 650,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/magadheera-2009-poster.jpg",
+        "post": 577,
+        "title": "Magadheera (2009) — film poster",
+        "caption": "Promotional artwork for Magadheera (2009).",
+        "description": "Poster source: https://www.imdb.com/title/tt1447500/mediaviewer/rm767596033/",
+        "width": 1000,
+        "height": 1248,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 327,
+      "slug": "maryada-ramanna-2010",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/maryada-ramanna-2010/",
+      "title": {
+        "rendered": "Maryada Ramanna (2010)"
+      },
+      "featured_media": 690,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/maryada-ramanna-2010-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Maryada_Ramanna",
+        "tfbz_official_media_page": "https://www.arkamediaworks.com/film/maryada-ramanna"
+      },
+      "attachment": {
+        "id": 690,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/maryada-ramanna-2010-poster.jpg",
+        "post": 327,
+        "title": "Maryada Ramanna (2010) — film poster",
+        "caption": "Promotional artwork for Maryada Ramanna (2010).",
+        "description": "Poster source: https://www.imdb.com/title/tt1582546/",
+        "width": 1414,
+        "height": 2000,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 305,
+      "slug": "vedam-2010",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/vedam-2010/",
+      "title": {
+        "rendered": "Vedam (2010)"
+      },
+      "featured_media": 709,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/vedam-2010-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Vedam_(film)",
+        "tfbz_official_media_page": "https://www.arkamediaworks.com/film/vedam"
+      },
+      "attachment": {
+        "id": 709,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/vedam-2010-poster.jpg",
+        "post": 305,
+        "title": "Vedam (2010) — film poster",
+        "caption": "Promotional artwork for Vedam (2010).",
+        "description": "Poster source: https://www.imdb.com/title/tt1649431/mediaviewer/rm1539413505/",
+        "width": 1600,
+        "height": 753,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 262,
+      "slug": "3-idiots-2009",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/3-idiots-2009/",
+      "title": {
+        "rendered": "3 Idiots (2009)"
+      },
+      "featured_media": 716,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/3-idiots-2009-poster.jpg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/3_Idiots",
+        "tfbz_official_media_page": ""
+      },
+      "attachment": {
+        "id": 716,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/3-idiots-2009-poster.jpg",
+        "post": 262,
+        "title": "3 Idiots (2009) — film poster",
+        "caption": "Promotional artwork for 3 Idiots (2009).",
+        "description": "Poster source: https://www.imdb.com/title/tt1187043/mediaviewer/rm1847834624/",
+        "width": 1445,
+        "height": 2048,
+        "credit": "",
+        "copyright": ""
+      }
+    },
+    {
+      "id": 232,
+      "slug": "eega-2012",
+      "status": "publish",
+      "link": "https://tfibuzzzone.com/movies/eega-2012/",
+      "title": {
+        "rendered": "Eega (2012)"
+      },
+      "featured_media": 733,
+      "meta": {
+        "tfbz_poster_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/eega-2012-poster.jpg.png",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/Eega",
+        "tfbz_official_media_page": ""
+      },
+      "attachment": {
+        "id": 733,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/eega-2012-poster.jpg.png",
+        "post": 232,
+        "title": "Eega (2012) — film poster",
+        "caption": "Promotional artwork for Eega (2012).",
+        "description": "Poster source: https://www.senscritique.com/film/eega/21983875/images",
+        "width": 1000,
+        "height": 1360,
+        "credit": "",
+        "copyright": ""
+      }
+    }
+  ],
+  "copyright_rules_source": "https://copyright.gov.in/Copyright_Act_1957/chapter_v.html",
+  "follow_up_screening": {
+    "commons_category": "https://commons.wikimedia.org/wiki/Category:Film_posters_of_India",
+    "indexed_filename_count": 328,
+    "catalogue_title_matches": [
+      [
+        2237,
+        "Rey (2015)",
+        [
+          "Rey film poster (1).jpg",
+          "Rey film poster (2).jpg"
+        ]
+      ]
+    ],
+    "method": "Title and any stated filename year screened against a 1,698-film catalogue snapshot. Targeted licensing searches and live connector checks followed."
+  }
+}

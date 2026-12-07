@@ -1,0 +1,213 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "taxonomy": "tfbz_film_genre",
+  "status": "candidate",
+  "checked_date": "2026-12-02",
+  "changes": [
+    {
+      "id": 1098,
+      "slug": "mana-shankara-vara-prasad-garu-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1391,
+        1437
+      ],
+      "terms": [
+        {
+          "id": 1391,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 1437,
+          "name": "Comedy",
+          "slug": "comedy"
+        }
+      ],
+      "source": "https://www.zee5.com/movies/details/mana-shankara-vara-prasad-garu/0-0-1z5904059",
+      "source_genres": "Genres: Action, Comedy"
+    },
+    {
+      "id": 1099,
+      "slug": "bhartha-mahasayulaku-wignyapthi-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1379,
+        1380,
+        1437
+      ],
+      "terms": [
+        {
+          "id": 1437,
+          "name": "Comedy",
+          "slug": "comedy"
+        },
+        {
+          "id": 1379,
+          "name": "Drama",
+          "slug": "drama"
+        },
+        {
+          "id": 1380,
+          "name": "Romance",
+          "slug": "romance"
+        }
+      ],
+      "source": "https://www.zee5.com/movies/details/bhartha-mahasayulaku-wignyapthi/0-0-1z5916299",
+      "source_genres": "Genres: Comedy, Drama, Romance"
+    },
+    {
+      "id": 1100,
+      "slug": "anaganaga-oka-raju-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1380,
+        1437
+      ],
+      "terms": [
+        {
+          "id": 1437,
+          "name": "Comedy",
+          "slug": "comedy"
+        },
+        {
+          "id": 1380,
+          "name": "Romance",
+          "slug": "romance"
+        }
+      ],
+      "source": "https://www.netflix.com/in/title/81641433",
+      "source_genres": "Genres: Romantic Comedies, Comedy Movies, Romantic Movies, Telugu-Language Movies"
+    },
+    {
+      "id": 1124,
+      "slug": "couple-friendly-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1379,
+        1380
+      ],
+      "terms": [
+        {
+          "id": 1380,
+          "name": "Romance",
+          "slug": "romance"
+        },
+        {
+          "id": 1379,
+          "name": "Drama",
+          "slug": "drama"
+        }
+      ],
+      "source": "https://www.primevideo.com/detail/0PZ8BT07CJIHUYCKBJ4HAJ8FL1",
+      "source_genres": "Title metadata: Romance, Drama"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1379,
+        1391,
+        1469
+      ],
+      "terms": [
+        {
+          "id": 1391,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 1469,
+          "name": "Crime",
+          "slug": "crime"
+        },
+        {
+          "id": 1379,
+          "name": "Drama",
+          "slug": "drama"
+        }
+      ],
+      "source": "https://www.netflix.com/in/title/82180524",
+      "source_genres": "Title: Action. Genres: Crime Movies, Drama Movies, Action & Adventure Movies, Social Issue Dramas, Telugu-Language Movies"
+    },
+    {
+      "id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1380,
+        1391
+      ],
+      "terms": [
+        {
+          "id": 1391,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 1380,
+          "name": "Romance",
+          "slug": "romance"
+        }
+      ],
+      "source": "https://www.primevideo.com/detail/0U1APLVDPHLV8AYRJ9QGKP7ORH",
+      "source_genres": "Title metadata: Action, Romance"
+    },
+    {
+      "id": 1346,
+      "slug": "peddi-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1379,
+        1423
+      ],
+      "terms": [
+        {
+          "id": 1379,
+          "name": "Drama",
+          "slug": "drama"
+        },
+        {
+          "id": 1423,
+          "name": "Sports",
+          "slug": "sports"
+        }
+      ],
+      "source": "https://www.netflix.com/in/title/83075036",
+      "source_genres": "Genres: Drama Movies, Social Issue Dramas, Sport, Telugu-Language Movies"
+    },
+    {
+      "id": 1363,
+      "slug": "lenin-2026",
+      "field": "film_genres",
+      "old": [],
+      "new": [
+        1379,
+        1391
+      ],
+      "terms": [
+        {
+          "id": 1391,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 1379,
+          "name": "Drama",
+          "slug": "drama"
+        }
+      ],
+      "source": "https://www.zee5.com/movies/details/lenin/0-0-1z51012712",
+      "source_genres": "Genres: Action, Drama"
+    }
+  ]
+}

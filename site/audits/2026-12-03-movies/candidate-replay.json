@@ -1,0 +1,428 @@
+{
+  "scope": "Local WordPress replay of all 1,698 public film IDs, exact live synopses, public snapshot taxonomy and sampled editorial content. The disposable fixture includes credit proposals, an installed repository credit plugin and explicitly approved local test assets. Media, exact deployed plugin version and editorial parity require a production-equivalent staging copy.",
+  "wordpress_engine": "WordPress with SQLite integration",
+  "http_checks": 1698,
+  "matched_live_synopses_on_http": 1698,
+  "final_block_checks": {
+    "rendered": 1698,
+    "exact_synopsis": 1698,
+    "trailer_controls": 59,
+    "direct_streaming_listings": 74,
+    "linked_years": 1694,
+    "with_structured_cast": 581,
+    "with_structured_crew": 556,
+    "with_both_structure_groups": 548,
+    "source_credits_fixture": 1,
+    "self_related": 0
+  },
+  "viewport_widths_px": [
+    320,
+    375,
+    768,
+    1024,
+    1440
+  ],
+  "automated_wcag_a_aa_component_violations": 0,
+  "live_rrr_player": "The T-Series Telugu player UI loaded. Playback stayed at 0:00 during the browser check.",
+  "streaming_filters": {
+    "widths_px": [
+      320,
+      375,
+      768,
+      1024,
+      1440
+    ],
+    "javascript_enabled": false,
+    "checks": [
+      "provider and film title filters",
+      "stable URL after reload",
+      "film-to-hub round trip",
+      "empty-state behavior",
+      "filter reset"
+    ],
+    "accessibility_checked_widths_px": [
+      375,
+      1440
+    ]
+  },
+  "storefront_filters": {
+    "browser_runs": [
+      {
+        "viewport_width": 320,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 375,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 768,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 1024,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      },
+      {
+        "viewport_width": 1440,
+        "films_default": 44,
+        "source_links_default": 62,
+        "market_counts": {
+          "India": 17,
+          "United Kingdom": 9,
+          "Singapore": 9,
+          "United States": 0
+        },
+        "javascript_enabled": false,
+        "round_trip_scope_preserved": true
+      }
+    ],
+    "scope": "Official provider page locality. Current playback, subscription eligibility and licensing territory remain unverified."
+  },
+  "trailer_controls_note": "Among 59 sourced official trailer destinations, RRR links to the official upload without an inline control after an observed player error. The other 58 render inline controls. Playback remains unverified.",
+  "audio_and_storefront_filters": {
+    "browser_runs": [
+      {
+        "viewport_width": 320,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 375,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 768,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 1024,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      },
+      {
+        "viewport_width": 1440,
+        "films_default": 54,
+        "links_default": 72,
+        "links_with_audio": 62,
+        "market_counts": {
+          "in": 25,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 3
+      }
+    ],
+    "trailer_and_accessibility": [
+      {
+        "viewport_width": 375,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      },
+      {
+        "viewport_width": 1440,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      }
+    ],
+    "scope": "Chromium checked real local form navigation without JavaScript and rendered source data. The keyboard check used a controlled trailer iframe. The automated accessibility scans used WCAG A and AA tags in the guide component only. Regional subscription access and playback were not verified.",
+    "lucky_baskhar_comparison": {
+      "film_id": 428,
+      "local_candidate": {
+        "viewport_widths_px": [
+          375,
+          1440
+        ],
+        "javascript_enabled": false,
+        "film_route": "/movies/lucky-baskhar-2024/?tfbz_watch_market=in&tfbz_watch_audio=te-original&tfbz_watch_provider=netflix#cd-watch",
+        "provider_destination": "https://www.netflix.com/in/title/81902035",
+        "visible_audio": "Hindi, Kannada, Malayalam, Tamil, Telugu (original)"
+      },
+      "signed_out_external_check": {
+        "justwatch_film_page": "https://www.justwatch.com/in/movie/lucky-baskhar",
+        "justwatch_provider_target": "https://www.netflix.com/title/81902035",
+        "netflix_final_url_from_justwatch": "https://www.netflix.com/sg/title/81902035",
+        "netflix_final_url_from_explicit_india_link": "https://www.netflix.com/sg/title/81902035",
+        "playback_verified": false,
+        "comparison_scope": "The video catalogue entry persisted. This signed-out browsing context localized both outbound links to Singapore. No same-market playback or overall comparison win was established."
+      }
+    }
+  },
+  "credits_2026_replay": {
+    "scope": "The film records and nine resolved public person IDs retain their live identities in the fixture. The other 36 credit assignments use temporary local person records until the real project profiles are independently resolved.",
+    "results": [
+      {
+        "viewport_px": 375,
+        "movie_id": 5141,
+        "rendered_roles": 17,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": []
+      },
+      {
+        "viewport_px": 375,
+        "movie_id": 5140,
+        "rendered_roles": 15,
+        "reciprocal_paths_checked": 8,
+        "linked_production_profile_count": 7,
+        "character_labels": [
+          "Actor as Garividi Lakshmi"
+        ]
+      },
+      {
+        "viewport_px": 375,
+        "movie_id": 5144,
+        "rendered_roles": 13,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": [
+          "Actor as Mayookha",
+          "Actor as Father"
+        ]
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5141,
+        "rendered_roles": 17,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": []
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5140,
+        "rendered_roles": 15,
+        "reciprocal_paths_checked": 8,
+        "linked_production_profile_count": 7,
+        "character_labels": [
+          "Actor as Garividi Lakshmi"
+        ]
+      },
+      {
+        "viewport_px": 1440,
+        "movie_id": 5144,
+        "rendered_roles": 13,
+        "reciprocal_paths_checked": 3,
+        "linked_production_profile_count": 1,
+        "character_labels": [
+          "Actor as Mayookha",
+          "Actor as Father"
+        ]
+      }
+    ]
+  },
+  "final_block_checks_scope": "Structured credit group counts measure the standalone structured-role renderer. The dossier also retains the separate installed credit renderer and all known attributions where the repository plugin is active.",
+  "wave6_streaming_filters": {
+    "browser_runs": [
+      {
+        "viewport_width": 320,
+        "films_default": 64,
+        "links_default": 82,
+        "links_with_audio": 72,
+        "market_counts": {
+          "in": 31,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 7
+      },
+      {
+        "viewport_width": 375,
+        "films_default": 64,
+        "links_default": 82,
+        "links_with_audio": 72,
+        "market_counts": {
+          "in": 31,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 7
+      },
+      {
+        "viewport_width": 768,
+        "films_default": 64,
+        "links_default": 82,
+        "links_with_audio": 72,
+        "market_counts": {
+          "in": 31,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 7
+      },
+      {
+        "viewport_width": 1024,
+        "films_default": 64,
+        "links_default": 82,
+        "links_with_audio": 72,
+        "market_counts": {
+          "in": 31,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 7
+      },
+      {
+        "viewport_width": 1440,
+        "films_default": 64,
+        "links_default": 82,
+        "links_with_audio": 72,
+        "market_counts": {
+          "in": 31,
+          "gb": 9,
+          "sg": 9,
+          "us": 0
+        },
+        "javascript_enabled": false,
+        "movie_round_trip_keeps_filters": true,
+        "india_english_matches": 2,
+        "india_bengali_matches": 1,
+        "unscoped_prime_tamil_matches": 7
+      }
+    ],
+    "trailer_and_accessibility": [
+      {
+        "viewport_width": 375,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      },
+      {
+        "viewport_width": 1440,
+        "controlled_trailer_embed": "4GPvYMKtrtI",
+        "trailer_guide_filters_preserved": true,
+        "axe_a_aa_violations": 0
+      }
+    ],
+    "scope": "Anonymous local guide without JavaScript for catalogue filters. Provider destinations, locale scopes and audio fields come from the recorded provider rows. The keyboard trailer test uses a controlled iframe and does not verify playback."
+  },
+  "wave7_streaming_totals": {
+    "films": 74,
+    "provider_destinations": 93,
+    "provider_destinations_with_audio": 79,
+    "browser_verified_widths_px": [
+      375,
+      1440
+    ],
+    "separate_offer_test": {
+      "film": "Nagabandham",
+      "provider": "Prime Video",
+      "hindi_edition": "https://www.primevideo.com/detail/0IOK4KKDTJJVFXVWFHF6FHYYAA",
+      "multilingual_edition": "https://www.primevideo.com/detail/0HXUQ2PMBPJS8BW7MLR3PDWCU3",
+      "filter_selection_and_movie_handoff_passed": true
+    }
+  }
+}

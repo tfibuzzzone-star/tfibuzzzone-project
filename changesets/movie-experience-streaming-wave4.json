@@ -1,0 +1,293 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "pull_request": 26,
+  "status": "candidate",
+  "checked_date": "2026-12-02",
+  "note": "Exact public title pages, film match, and listed audio were checked. Service offers and territory availability can change. No playback, account eligibility, exclusivity, or licensing rights were checked. The Prime Video tr parameter is used for source evidence only and is not a video territory signal.",
+  "records": [
+    {
+      "id": 1257,
+      "title": "Band Melam (2026)",
+      "slug": "band-melam-2026",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/band-melam-2026/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "ZEE5",
+          "https://www.zee5.com/movies/details/band-melam/0-0-1z5947328",
+          "Telugu audio · subscription shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.zee5.com/movies/details/band-melam/0-0-1z5947328",
+        "identity": "Harsh Roshan and Sridevi Appala.",
+        "audio": "The title page lists Telugu as the audio language.",
+        "access": "The title page offers a subscription to watch.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback."
+      }
+    },
+    {
+      "id": 1280,
+      "title": "Thimmarajupalli TV (2026)",
+      "slug": "thimmarajupalli-tv-2026",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/thimmarajupalli-tv-2026/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0HS46RM8GRJYREQO6B7XSVTLBQ",
+          "Telugu audio · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0HS46RM8GRJYREQO6B7XSVTLBQ?tr=in",
+        "identity": "Anshuman, Chittibabu, Veda Jallandar, and producer Kiran Abbavaram.",
+        "audio": "The provider's audio details list Tamil and Telugu.",
+        "access": "One checked presentation shows a Prime membership option. Another marks the film unavailable. User location determines access.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/-/id/detail/0HS46RM8GRJYREQO6B7XSVTLBQ"
+      }
+    },
+    {
+      "id": 1284,
+      "title": "Gedela Raju Kakinada Taluka (2026)",
+      "slug": "gedela-raju-kakinada-taluka-2026",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/gedela-raju-kakinada-taluka-2026/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T",
+          "Telugu audio · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T?tr=in",
+        "identity": "Raghu Kunche, Ravi Anand Chinnibilli and Teena Sravya.",
+        "audio": "The provider's audio details list Telugu.",
+        "access": "The offer page shows a Prime membership option, while one default canonical-page presentation marks the video unavailable.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/detail/0NOJKOXXUF7VYKNBF48I148N7T"
+      }
+    },
+    {
+      "id": 1309,
+      "title": "Sathi Leelavathi (2026)",
+      "slug": "sathi-leelavathi-2026",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/sathi-leelavathi-2026/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC",
+          "Telugu audio · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC?tr=in",
+        "identity": "Lavanya Tripathi and Dev Mohan.",
+        "audio": "The provider lists Telugu among the audio choices for this ASIN.",
+        "access": "The offer page shows a Prime membership option, while one default canonical-page presentation marks the video unavailable.",
+        "territory": "No territory verified; the URL or offer does not establish a country of playback.",
+        "restriction_url": "https://www.primevideo.com/detail/0QC82F2TRG3TTPSQ9NOCS0UXSC"
+      }
+    },
+    {
+      "id": 2021,
+      "title": "Champion (2025)",
+      "slug": "champion-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/champion-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81994053",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/81994053",
+        "identity": "Roshan Meka, Anaswara Rajan and Kalyan Chakravarthy.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1773,
+      "title": "Mass Jathara (2025)",
+      "slug": "mass-jathara-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/mass-jathara-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81678098",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/81678098",
+        "identity": "Ravi Teja, Rajendra Prasad and Sreeleela.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1757,
+      "title": "Telusu Kada (2025)",
+      "slug": "telusu-kada-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/telusu-kada-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82020122",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/82020122",
+        "identity": "Siddhu Jonnalagadda, Raashi Khanna and Srinidhi Shetty.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 590,
+      "title": "Thandel (2025)",
+      "slug": "thandel-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/thandel-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81784087",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/81784087",
+        "identity": "Naga Chaitanya Akkineni, Sai Pallavi and Prakash Belawadi.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 593,
+      "title": "HIT: The Third Case (2025)",
+      "slug": "hit-the-third-case-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/hit-the-third-case-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81999621",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/81999621",
+        "identity": "Nani, Srinidhi Shetty and Rao Ramesh.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    },
+    {
+      "id": 1191,
+      "title": "Daaku Maharaaj (2025)",
+      "slug": "daaku-maharaaj-2025",
+      "status": "publish",
+      "url": "https://tfibuzzzone.com/movies/daaku-maharaaj-2025/",
+      "password_protected": false,
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81715676",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/81715676",
+        "identity": "Nandamuri Balakrishna, Bobby Deol and Pragya Jaiswal.",
+        "audio": "Audio lists Telugu [Original].",
+        "access": "India-localized title listing. No account or playback check.",
+        "territory": "India locality of the public listing. The check does not establish India-exclusive or worldwide availability."
+      }
+    }
+  ]
+}

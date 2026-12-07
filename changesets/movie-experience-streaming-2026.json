@@ -1,0 +1,280 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "status": "candidate",
+  "checked_date": "2026-12-02",
+  "playback": "Provider page, film identity and listed audio verified. No playback, global availability, licensing or account eligibility assertion. India means localized Netflix listing. Prime membership was shown on the checked provider presentation and can vary. WordPress legacy OTT status is a read-only baseline; candidate changes are to the structured dossier provider registry.",
+  "records": [
+    {
+      "id": 1101,
+      "slug": "nari-nari-naduma-murari-2026",
+      "title": "Nari Nari Naduma Murari (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/nari-nari-naduma-murari-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=jPgqIuN73Vg",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0PFHWA4V6C63PRNBDLNO1N3YDZ",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0PFHWA4V6C63PRNBDLNO1N3YDZ?tr=in",
+        "evidence": "The title card is branded Naari Naari Naduma Murari (2026) and credits Sharwanand, Samyuktha and Sakshi Vaidya. Audio lists తెలుగు. The checked presentation has a Prime membership CTA."
+      }
+    },
+    {
+      "id": 1102,
+      "slug": "cheekatilo-2026",
+      "title": "Cheekatilo (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/cheekatilo-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=JICVtGTDQqI",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0GZG8X8UDN1GJT9HFB6KR07LCN",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0GZG8X8UDN1GJT9HFB6KR07LCN?tr=in",
+        "evidence": "The title card lists Sobhita Dhulipala and Viswadev Rachakonda. Audio lists తెలుగు. The checked presentation has a Prime membership CTA."
+      }
+    },
+    {
+      "id": 1121,
+      "slug": "funky-2026",
+      "title": "Funky (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/funky-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=m4hco660Ino",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82673779",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/82673779",
+        "evidence": "The 2026 India-localized page credits Vishwak Sen and Kayadu Lohar and explicitly lists Telugu [Original] in Audio."
+      }
+    },
+    {
+      "id": 1126,
+      "slug": "hey-balwanth-2026",
+      "title": "Hey Balwanth (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/hey-balwanth-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=foLOqUN4fnc",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "ZEE5",
+          "https://www.zee5.com/movies/details/hey-balwanth/0-0-1z5934774",
+          "Telugu audio · subscription shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.zee5.com/movies/details/hey-balwanth/0-0-1z5934774",
+        "evidence": "The official listing credits Suhas, lists Telugu audio and displays a subscription watch action."
+      }
+    },
+    {
+      "id": 1243,
+      "slug": "vishnu-vinyasam-2026",
+      "title": "Vishnu Vinyasam (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/vishnu-vinyasam-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=fUJYDjfrQ7k",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0IWHME9CNX10EIZ2HLFPVHZVU5",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0IWHME9CNX10EIZ2HLFPVHZVU5?tr=in",
+        "evidence": "The 2026 listing credits Sree Vishnu and Nayana Sarika; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    },
+    {
+      "id": 1247,
+      "slug": "mrithyunjay-2026",
+      "title": "Mrithyunjay (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/mrithyunjay-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=gvo59XR5cNc",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82735085",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/82735085",
+        "evidence": "The 2026 India-localized page credits Sri Vishnu and Reba Monica John and lists Telugu [Original] in Audio. The distributor's April 2026 release trailer corroborates the title match.",
+        "corroborating": "https://www.youtube.com/watch?v=GWerFdY8d7Q"
+      }
+    },
+    {
+      "id": 1263,
+      "slug": "biker-2026",
+      "title": "Biker (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/biker-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=IBl_MIY3l88",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82109243",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/82109243",
+        "evidence": "The 2026 India-localized page credits Sharwanand, Rajasekhar and Malavika Nair and lists Telugu [Original]. Older crawl variants reported country availability restrictions, so treat this as a provider listing only."
+      }
+    },
+    {
+      "id": 1265,
+      "slug": "raakaasa-2026",
+      "title": "Raakaasa (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/raakaasa-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=TJ5dpuZ1cAk",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82180278",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.netflix.com/in/title/82180278",
+        "evidence": "The 2026 India-localized page credits Sangeeth Sobhan and Nayan Sarika and lists Telugu [Original]."
+      }
+    },
+    {
+      "id": 1293,
+      "slug": "gaayapadda-simham-2026",
+      "title": "Gaayapadda Simham (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/gaayapadda-simham-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=wECp0mEK1Rs",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0RZ4FCNBIV63LML0A87CF5P99A",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0RZ4FCNBIV63LML0A87CF5P99A?tr=in",
+        "evidence": "The 2026 title card lists Tharun Bhascker and Sree Vishnu; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    },
+    {
+      "id": 1300,
+      "slug": "godari-gattupaina-2026",
+      "title": "Godari Gattupaina (2026)",
+      "wordpress_url": "https://tfibuzzzone.com/movies/godari-gattupaina-2026/",
+      "wordpress_status": "publish",
+      "wordpress_baseline": {
+        "tfbz_ott_status": "",
+        "tfbz_trailer_url": "https://www.youtube.com/watch?v=fuwCjRfDUFI",
+        "tfbz_source_url": "https://en.wikipedia.org/wiki/List_of_Telugu_films_of_2026",
+        "tfbz_original_language": "Telugu"
+      },
+      "field": "streaming_catalog.providers",
+      "old": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0SLY2FQWF05TSA5H4POWC32OM6",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "url": "https://www.primevideo.com/detail/0SLY2FQWF05TSA5H4POWC32OM6?tr=in",
+        "evidence": "The 2026 title card lists Sumanth Prabhas and Nidhi Pradeep; the checked presentation lists తెలుగు and a membership CTA."
+      }
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "status": "candidate",
+  "checked_date": "2026-12-03",
+  "playback": "Publisher identity checked. Regional playback is pending verification.",
+  "changes": [
+    {
+      "id": 1098,
+      "slug": "mana-shankara-vara-prasad-garu-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=UtVijamJJcg",
+      "source": "https://www.youtube.com/watch?v=UtVijamJJcg",
+      "publisher": "Shine Screens",
+      "publisher_evidence": "https://shinescreens.in/"
+    },
+    {
+      "id": 1103,
+      "slug": "devagudi-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=rX37hKrzaWY",
+      "source": "https://www.youtube.com/watch?v=rX37hKrzaWY",
+      "publisher": "Pushyami Filmmakers",
+      "publisher_evidence": "https://www.businessoftollywood.com/archive/devagudi-movie-trailer/"
+    },
+    {
+      "id": 1120,
+      "slug": "amaravathiki-aahvanam-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=WTlJQkqya4c",
+      "source": "https://www.youtube.com/watch?v=WTlJQkqya4c",
+      "publisher": "Light House Cine Magic",
+      "publisher_evidence": "https://www.sakshipost.com/amp/news/movies/video-amaravathiki-aahvanam-trailer-out-ester-dhanya-shine-horror-thriller-477274"
+    },
+    {
+      "id": 1123,
+      "slug": "sky-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=p3ze3r5AC5A",
+      "source": "https://www.youtube.com/watch?v=p3ze3r5AC5A",
+      "publisher": "Valour Entertainment Studios",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAzMTIyMDI1MDAwMTE%3D"
+    },
+    {
+      "id": 1191,
+      "slug": "daaku-maharaaj-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=fNDRSver0uM",
+      "source": "https://www.youtube.com/watch?v=fNDRSver0uM",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://www.hindustantimes.com/entertainment/telugu-cinema/daaku-maharaaj-trailer-bobby-deol-locks-horns-with-nandamuri-balakrishna-in-telugu-debut-watch-101736047736288.html"
+    },
+    {
+      "id": 1195,
+      "slug": "gandhi-tatha-chettu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=A1Xozp18TMM",
+      "source": "https://www.youtube.com/watch?v=A1Xozp18TMM",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzIzMTIyMDIzMDAwMjI%3D"
+    },
+    {
+      "id": 1211,
+      "slug": "brahma-anandam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=B2WVxBp0ngU",
+      "source": "https://www.youtube.com/watch?v=B2WVxBp0ngU",
+      "publisher": "Swadharm Entertainment",
+      "publisher_evidence": "https://www.youtube.com/@SwadharmEntertainment"
+    },
+    {
+      "id": 1222,
+      "slug": "mazaka-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=K8m3Ke1-fY4",
+      "source": "https://www.youtube.com/watch?v=K8m3Ke1-fY4",
+      "publisher": "AK Entertainments",
+      "publisher_evidence": "https://www.youtube.com/watch?v=K8m3Ke1-fY4"
+    },
+    {
+      "id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=MLU5ZEp9YDo",
+      "source": "https://www.youtube.com/watch?v=MLU5ZEp9YDo",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://indianexpress.com/article/entertainment/telugu/pawan-kalyan-promises-real-violence-in-ustaad-bhagat-singh-trailer-watch-video-10582633/lite/"
+    },
+    {
+      "id": 1257,
+      "slug": "band-melam-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=DHu2ZHqBJek",
+      "source": "https://www.youtube.com/watch?v=DHu2ZHqBJek",
+      "publisher": "Kona Venkat",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzE1MDQyMDI2MDAwMTY%3D"
+    },
+    {
+      "id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=8Y_D7-GCcxY",
+      "source": "https://www.youtube.com/watch?v=8Y_D7-GCcxY",
+      "publisher": "Annapurna Studios",
+      "publisher_evidence": "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+    },
+    {
+      "id": 1324,
+      "slug": "mr-work-from-home-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=X1OSaCIYA6c",
+      "source": "https://www.youtube.com/watch?v=X1OSaCIYA6c",
+      "publisher": "Lotus Creative Works Official",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzEyMDEyMDI2MDAwMTA%3D"
+    },
+    {
+      "id": 1343,
+      "slug": "sandigdham-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=p5bD4a_q9PE",
+      "source": "https://www.youtube.com/watch?v=p5bD4a_q9PE",
+      "publisher": "Thirdha Creations",
+      "publisher_evidence": "https://www.moviebuff.com/sandigdham"
+    },
+    {
+      "id": 1345,
+      "slug": "robinhood-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NfsTxYtBiWg",
+      "source": "https://www.youtube.com/watch?v=NfsTxYtBiWg",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://www.youtube.com/watch?v=NfsTxYtBiWg"
+    },
+    {
+      "id": 1347,
+      "slug": "mad-square-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc",
+      "source": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://www.youtube.com/watch?v=x9jlQ0_K5Zc"
+    },
+    {
+      "id": 1353,
+      "slug": "jack-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=orJ_CQ3VU28",
+      "source": "https://www.youtube.com/watch?v=orJ_CQ3VU28",
+      "publisher": "Sri Venkateswara Cine Chitra",
+      "publisher_evidence": "https://www.youtube.com/watch?v=orJ_CQ3VU28"
+    },
+    {
+      "id": 1360,
+      "slug": "nagabandham-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=4YkbZTSoG2g",
+      "source": "https://www.youtube.com/watch?v=4YkbZTSoG2g",
+      "publisher": "Abhishek Pictures",
+      "publisher_evidence": "https://redchilliesvfx.com/projects/N"
+    },
+    {
+      "id": 1403,
+      "slug": "arjun-son-of-vyjayanthi-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4",
+      "source": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4",
+      "publisher": "NTR Arts",
+      "publisher_evidence": "https://www.youtube.com/watch?v=hFNCZ_oVOZ4"
+    },
+    {
+      "id": 1405,
+      "slug": "samajavaragamana-2023",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NrRhdApPgmQ",
+      "source": "https://www.youtube.com/watch?v=NrRhdApPgmQ",
+      "publisher": "AK Entertainments",
+      "publisher_evidence": "https://www.classification.gov.au/titles/samajavaragamana"
+    },
+    {
+      "id": 1419,
+      "slug": "sarangapani-jathakam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=W0OqqkXP2_c",
+      "source": "https://www.youtube.com/watch?v=W0OqqkXP2_c",
+      "publisher": "Sridevi Movies",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI5MDMyMDI1MDAwNDU%3D"
+    },
+    {
+      "id": 1460,
+      "slug": "shashtipoorthi-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=_qb8UCGY6-g",
+      "source": "https://www.youtube.com/watch?v=_qb8UCGY6-g",
+      "publisher": "Maa Aaie Productions",
+      "publisher_evidence": "https://www.youtube.com/watch?v=_qb8UCGY6-g"
+    },
+    {
+      "id": 1631,
+      "slug": "hari-hara-veera-mallu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=Qv-NEQJehVU",
+      "source": "https://www.youtube.com/watch?v=Qv-NEQJehVU",
+      "publisher": "Mega Surya Production",
+      "publisher_evidence": "https://www.youtube.com/watch?v=Qv-NEQJehVU"
+    },
+    {
+      "id": 1747,
+      "slug": "mirai-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=ggJg6CcKtZE",
+      "source": "https://www.youtube.com/watch?v=ggJg6CcKtZE",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://www.youtube.com/watch?v=ggJg6CcKtZE"
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=_8J8LwoVH_0",
+      "source": "https://www.youtube.com/watch?v=_8J8LwoVH_0",
+      "publisher": "DVV Entertainment",
+      "publisher_evidence": "https://www.youtube.com/watch?v=_8J8LwoVH_0"
+    },
+    {
+      "id": 1757,
+      "slug": "telusu-kada-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=clB21Xnu_SU",
+      "source": "https://www.youtube.com/watch?v=clB21Xnu_SU",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://www.classification.gov.au/titles/telusu-kada"
+    },
+    {
+      "id": 1759,
+      "slug": "k-ramp-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=3dK_Qs_5Vv8",
+      "source": "https://www.youtube.com/watch?v=3dK_Qs_5Vv8",
+      "publisher": "Hasya Movies",
+      "publisher_evidence": "https://telugu.abplive.com/entertainment/cinema/kiran-abbavaram-yukti-thareja-starrer-k-ramp-movie-trailer-release-watch-here-223233"
+    },
+    {
+      "id": 1765,
+      "slug": "baahubali-the-epic-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=22oYiWnAcKM",
+      "source": "https://www.youtube.com/watch?v=22oYiWnAcKM",
+      "publisher": "Baahubali Movie",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzIzMDgyMDI1MDAwNDQ%3D"
+    },
+    {
+      "id": 1773,
+      "slug": "mass-jathara-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=Qm-wNxOcEL4",
+      "source": "https://www.youtube.com/watch?v=Qm-wNxOcEL4",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzE1MTAyMDI1MDAwNTY%3D"
+    },
+    {
+      "id": 1892,
+      "slug": "oke-oka-jeevitham-2022",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=8JdpwtkFML0",
+      "source": "https://www.youtube.com/watch?v=8JdpwtkFML0",
+      "publisher": "Dream Warrior Pictures",
+      "publisher_evidence": "https://www.dwp.in/video/oke-oka-jeevitham/"
+    },
+    {
+      "id": 1901,
+      "slug": "the-girlfriend-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=XgLlPN7oxwY",
+      "source": "https://www.youtube.com/watch?v=XgLlPN7oxwY",
+      "publisher": "Geetha Arts",
+      "publisher_evidence": "https://tfda.in/news/103-playing-the-role-of-durga-in-the-girlfriend-gave-me-immense-satisfaction-young-and-talented-actress-anu-emmanuel"
+    },
+    {
+      "id": 1986,
+      "slug": "andhra-king-taluka-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=oeY828c-AXo",
+      "source": "https://www.youtube.com/watch?v=oeY828c-AXo",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAxMTIyMDI1MDAwMzE%3D"
+    },
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=qlCBzdZSnlY",
+      "source": "https://www.youtube.com/watch?v=qlCBzdZSnlY",
+      "publisher": "14 Reels Plus",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI2MTEyMDI1MDAwNDE%3D"
+    },
+    {
+      "id": 1998,
+      "slug": "mowgli-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=gd3xol_YZyU",
+      "source": "https://www.youtube.com/watch?v=gd3xol_YZyU",
+      "publisher": "People Media Factory",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAyMTIyMDI1MDAwNDM%3D"
+    },
+    {
+      "id": 2021,
+      "slug": "champion-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5V9gNyaKpxg",
+      "source": "https://www.youtube.com/watch?v=5V9gNyaKpxg",
+      "publisher": "Vyjayanthi Network",
+      "publisher_evidence": "https://www.cinemaexpress.com/amp/story/telugu/news/2025/Dec/19/ram-charan-like-magadheera-for-me-i-hope-champion-becomes-a-big-success-for-roshan"
+    },
+    {
+      "id": 1253,
+      "slug": "repu-udayam-10-gantalaku-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "source": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "publisher": "Telugu Filmnagar",
+      "publisher_evidence": "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+      "publisher_relationship": "Verified outlet's trailer explicitly presented by the film's producer and production banner Mango Mass Media, naming Ram Veerapaneni as producer.",
+      "trailer_evidence": "The verified uploader identifies this release asset as Movie Trailer 4K. Its team interview also links to this exact trailer. A separate teaser URL was not relied on.",
+      "supporting_sources": [
+        "https://www.youtube.com/watch?v=HVHG_Q7PBQs",
+        "https://www.youtube.com/watch?v=USdUzZIvDIA",
+        "https://www.imdb.com/video/vi2529217305/",
+        "https://www.district.in/movies/repu-udayam-10-gantalaku-movie-tickets-in-hyderabad-MV216738"
+      ]
+    },
+    {
+      "id": 1350,
+      "slug": "police-complaint-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=fU1O5IZOMPM",
+      "source": "https://www.youtube.com/watch?v=fU1O5IZOMPM",
+      "publisher": "Anwika Audios",
+      "publisher_evidence": "https://tezflicks.com/titles/police-complaint/",
+      "publisher_relationship": "Film promotional audio label, not production banner MSK Pramidha Shee Films. Its trailer upload is the exact one the film's TezFlicks catalogue and ETimes embed.",
+      "trailer_evidence": "District labels the matching asset a 2:41 trailer; D1obzKy3BN4 is the separate video titled Police Complaint Movie Official Teaser on the same uploader's channel.",
+      "supporting_sources": [
+        "https://tezflicks.com/titles/police-complaint/",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/police-complaint-official-trailer/videoshow/131530840.cms",
+        "https://www.district.in/movies/police-complaint-movie-tickets-in-pen-MV223917",
+        "https://www.youtube.com/watch?v=D1obzKy3BN4",
+        "https://businessoftollywood.com/news/police-complaint-movie-trailer-songs-launched"
+      ]
+    },
+    {
+      "id": 2024,
+      "slug": "dhandoraa-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5P7pEqSTojo",
+      "source": "https://www.youtube.com/watch?v=5P7pEqSTojo",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://www.telugutimes.net/en/cinemas/cinema-news/dhandoraa-trailer-unleashes-the-drumbeat-of-a-raw-telangana-drama-on-caste-power-awakening-334519.html",
+      "publisher_relationship": "The official audio partner uploaded the Loukya Entertainments release asset. Telugu Times embeds the exact trailer and identifies T-Series as the film's audio rights partner; the Telugu Film Producers Council also credits T-Series.",
+      "trailer_evidence": "The matching release trailer is 2:23; the earlier 1:52 #DHANDORAA Teaser is 1q6E9RK0Aek.",
+      "supporting_sources": [
+        "https://www.telugutimes.net/en/cinemas/cinema-news/dhandoraa-trailer-unleashes-the-drumbeat-of-a-raw-telangana-drama-on-caste-power-awakening-334519.html",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/dhandoraa-official-trailer/videoshow/126135246.cms",
+        "https://www.district.in/movies/dhandoraa-movie-tickets-in-duggirala-MV209997",
+        "https://tfpc.in/2025/12/13/dhandora-title-song-release/",
+        "https://www.youtube.com/watch?v=1q6E9RK0Aek"
+      ]
+    },
+    {
+      "id": 2040,
+      "slug": "vrusshabha-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=HLNYbvGhklY",
+      "source": "https://www.youtube.com/watch?v=HLNYbvGhklY",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://urbanasian.com/featured/2025/12/mohanlal-returns-in-a-powerful-father-son-saga-this-christmas-with-vrusshabha-trailer-out-now/",
+      "publisher_relationship": "Official partner upload naming Telugu distributor Geetha Arts. Coverage of the producers' 16 December launch links this exact YouTube ID for the Telugu trailer.",
+      "trailer_evidence": "The trade/ticketing listing distinguishes this 1:47 Telugu trailer from the separate Hindi trailer. The producer launch coverage designates this exact ID as Telugu.",
+      "supporting_sources": [
+        "https://urbanasian.com/featured/2025/12/mohanlal-returns-in-a-powerful-father-son-saga-this-christmas-with-vrusshabha-trailer-out-now/",
+        "https://www.district.in/movies/vrusshabha-movie-tickets-in-devarakonda-MV164684"
+      ]
+    },
+    {
+      "id": 1741,
+      "slug": "ghaati-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=cHd-vTYZ87A",
+      "source": "https://www.youtube.com/watch?v=cHd-vTYZ87A",
+      "publisher": "UV Creations",
+      "publisher_evidence": "https://www.district.in/movies/ghaati-movie-tickets-MV182357",
+      "publisher_relationship": "The film’s presenting studio uploaded this theatrical release trailer on its own YouTube channel.",
+      "trailer_evidence": "The theatre listing identifies a 2:21 Telugu trailer; the separately reported release glimpse is a different promotional asset.",
+      "supporting_sources": [
+        "https://www.district.in/movies/ghaati-movie-tickets-MV182357",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/ghaati-official-telugu-trailer/videoshow/123143498.cms",
+        "https://www.123telugu.com/videos/videos/ghaati-movie-latest-videos.html"
+      ]
+    },
+    {
+      "id": 1441,
+      "slug": "subham-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=5pB51v3EpeQ",
+      "source": "https://www.youtube.com/watch?v=5pB51v3EpeQ",
+      "publisher": "Samantha",
+      "publisher_evidence": "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI4MDQyMDI1MDAwMTI%3D",
+      "publisher_relationship": "The certification identifies Samantha Ruth Prabhu as a trailer co-producer for Tra-la-la Moving Pictures; her official account uploaded the original theatrical trailer.",
+      "trailer_evidence": "District separately identifies the 1:56 official teaser and the 2:51 trailer.",
+      "supporting_sources": [
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzI4MDQyMDI1MDAwMTI%3D",
+        "https://theprint.in/feature/trailer-of-samantha-ruth-prabhus-debut-production-subham-out-now/2605892/",
+        "https://www.district.in/movies/subham-movie-tickets-MV196464"
+      ]
+    },
+    {
+      "id": 1108,
+      "slug": "zamana-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=NnXKG0Sdoj4",
+      "source": "https://www.youtube.com/watch?v=NnXKG0Sdoj4",
+      "publisher": "T-Series Telugu",
+      "publisher_evidence": "https://www.tseries.com/music/zamana",
+      "publisher_role": "Film music label",
+      "trailer_vs_teaser": "The upload labels the full promotion as a trailer. The separate T-Series theme video is not the trailer.",
+      "evidence_urls": [
+        "https://www.tseries.com/music/zamana",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/zamana-official-trailer/videoshow/127552210.cms",
+        "https://www.district.in/movies/zamana-movie-tickets-in-pen-MV213079"
+      ]
+    },
+    {
+      "id": 1109,
+      "slug": "barabar-premistha-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=rs5RDZjl0ps",
+      "source": "https://www.youtube.com/watch?v=rs5RDZjl0ps",
+      "publisher": "Nivriti Vibes",
+      "publisher_evidence": "https://www.district.in/movies/barabar-premistha-movie-tickets-MV214397",
+      "publisher_role": "Film music label",
+      "trailer_vs_teaser": "The theatrical 2:29 trailer is distinct from the teaser reported December 19, 2024.",
+      "evidence_urls": [
+        "https://www.district.in/movies/barabar-premistha-movie-tickets-MV214397",
+        "https://www.cinemaexpress.com/telugu/news/2026/Feb/02/aadi-saikumar-barabar-premistha-gives-chandra-hass-a-breakthrough",
+        "https://www.cinemaexpress.com/telugu/news/2024/Dec/19/barabar-premistha-teaser-a-love-story-set-against-a-tense-rural-backdrop"
+      ]
+    },
+    {
+      "id": 1119,
+      "slug": "1-1-offer-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=coHtT-iUxs4",
+      "source": "https://www.youtube.com/watch?v=coHtT-iUxs4",
+      "publisher": "TFPC",
+      "publisher_evidence": "https://www.district.in/movies/1-1-offer-movie-tickets-MV214460",
+      "publisher_role": "Telugu Film Producers Council official publicity channel",
+      "trailer_vs_teaser": "The exact 1:48 upload identifies itself as the official Telugu trailer and is also labeled the trailer by District. A separate teaser link was not established.",
+      "evidence_urls": [
+        "https://www.district.in/movies/1-1-offer-movie-tickets-MV214460",
+        "https://www.businessoftollywood.com/archive/1-1-offer-movie-trailer/",
+        "https://in.bookmyshow.com/movies/delhi-ncr/11-offer/ET00484595"
+      ]
+    },
+    {
+      "id": 1330,
+      "slug": "purushaha-2026",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=xs_NcJrsVy8",
+      "source": "https://www.youtube.com/watch?v=xs_NcJrsVy8",
+      "publisher": "Junglee Music Telugu",
+      "publisher_evidence": "https://www.district.in/movies/purushaha-movie-tickets-MV222419",
+      "publisher_role": "Official music publisher (Times Music)",
+      "trailer_vs_teaser": "District identifies a separate 1:38 teaser and the 2:44 trailer.",
+      "evidence_urls": [
+        "https://www.district.in/movies/purushaha-movie-tickets-MV222419",
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzA2MDUyMDI2MDAwMTA%3D",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/purushaha-official-trailer/videoshow/131222800.cms"
+      ]
+    },
+    {
+      "id": 1213,
+      "slug": "laila-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=FyhFBHpTh6Y",
+      "source": "https://www.youtube.com/watch?v=FyhFBHpTh6Y",
+      "publisher": "Junglee Music Telugu",
+      "publisher_evidence": "https://shinescreens.in/",
+      "publisher_role": "Producing studio’s linked music publisher",
+      "trailer_vs_teaser": "Junglee Music Telugu separately labels another upload Official Teaser.",
+      "evidence_urls": [
+        "https://shinescreens.in/",
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/laila-official-trailer/videoshow/117991371.cms",
+        "https://www.indiatoday.in/movies/regional-cinema/story/vishwak-sens-laila-teaser-out-film-to-release-in-march-2666473-2025-01-18"
+      ]
+    },
+    {
+      "id": 1481,
+      "slug": "8-vasantalu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=aPPME4nMcJI",
+      "source": "https://www.youtube.com/watch?v=aPPME4nMcJI",
+      "publisher": "Mythri Movie Makers",
+      "publisher_evidence": "https://www.cinemaexpress.com/telugu/news/2025/Jun/15/8-vasantalu-trailer-a-womans-fierce-journey-of-love-heartbreak-and-sacrifice",
+      "publisher_role": "Producing studio",
+      "trailer_vs_teaser": "The full 2:22 theatrical trailer has a separate 1:25 official teaser listing. The studio labels the linked other video Teaser 1.",
+      "evidence_urls": [
+        "https://www.cinemaexpress.com/telugu/news/2025/Jun/15/8-vasantalu-trailer-a-womans-fierce-journey-of-love-heartbreak-and-sacrifice",
+        "https://timesofindia.indiatimes.com/entertainment/Telugu/movie-details/8-Vasantalu/movieshow/121841766.cms"
+      ]
+    },
+    {
+      "id": 1490,
+      "slug": "uppu-kappurambu-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=nIiu4qqtJUk",
+      "source": "https://www.youtube.com/watch?v=nIiu4qqtJUk",
+      "publisher": "Prime Video India",
+      "publisher_evidence": "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+      "publisher_role": "Original releasing platform",
+      "trailer_vs_teaser": "Prime and the launch report identify this as the Telugu full trailer. A separate teaser link was not established.",
+      "evidence_urls": [
+        "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+        "https://www.deccanchronicle.com/amp/entertainment/prime-video-launches-the-trailer-of-suhas-and-keerthy-suresh-starrer-uppu-kappurambu-1886382",
+        "https://timesofindia.indiatimes.com/videos/entertainment/web-series/telugu/uppu-kappurambu-trailer-video-suhas-pagolu-and-keerthy-suresh-starrer-uppu-kappurambu-official-trailer-video/videoshow/122262810.cms"
+      ]
+    },
+    {
+      "id": 1639,
+      "slug": "kingdom-2025",
+      "field": "meta.tfbz_trailer_url",
+      "old": "",
+      "new": "https://www.youtube.com/watch?v=xqdXSA8hNI4",
+      "source": "https://www.youtube.com/watch?v=xqdXSA8hNI4",
+      "publisher": "Sithara Entertainments",
+      "publisher_evidence": "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/kingdom-official-telugu-trailer/videoshow/122970110.cms",
+      "publisher_role": "Producing studio",
+      "trailer_vs_teaser": "The same producing studio has a separate Official Teaser. The trailer link here is the Telugu upload.",
+      "evidence_urls": [
+        "https://timesofindia.indiatimes.com/videos/entertainment/regional/telugu/kingdom-official-telugu-trailer/videoshow/122970110.cms",
+        "https://www.cinemaexpress.com/telugu/news/2025/Jul/22/vijay-deverakondas-kingdom-trailer-dropping-on-this-date",
+        "https://tv9telugu.com/entertainment/tollywood/vijay-devarakonda-kingdom-movie-trailer-trending-with-record-million-views-1590860.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "pull_request": 26,
+  "status": "candidate evidence only",
+  "checked_utc": "2026-12-03T06:14:08.299754+00:00",
+  "registry_checked": {
+    "commit": "29765282c63c32f007b6f9232d96ae7f423f0ab2",
+    "path": "development/movie-dossier/streaming-catalog.php",
+    "id_count": 54
+  },
+  "wordpress_evidence": "WordPress connector list by exact slug, then get by ID. All 10 are published and have a blank tfbz_ott_status. No edits.",
+  "note": "Anonymous exact provider listing metadata and visible access cues only. No playback, account access, licensing, or present nationwide availability verified. India Netflix is a localized listing, not a viewing guarantee. Prime market remains unset because an optional tr query, browser locale or edge endpoint does not prove a market.",
+  "records": [
+    {
+      "id": 1353,
+      "slug": "jack-2025",
+      "title": "Jack (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/jack-2025/",
+      "old": {
+        "tfbz_release_date": "2025-04-10",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81680625",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/81680625"
+        ],
+        "identity": "Siddhu Jonnalagadda, Vaishnavi Chaitanya, Prakash Raj, Naresh, Brahmaji, and Ravi Prakash",
+        "provider_title": "Jack",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/81680625",
+        "canonical_url": "https://www.netflix.com/in/title/81680625",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi, Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/81680625?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/81680625?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only.",
+          "Different cached anonymous renderings surfaced an unavailability warning in search results. The exact en-IN canonical title and repeated query variants did not reproduce the warning in this HTTP session. No availability claim is supported."
+        ]
+      }
+    },
+    {
+      "id": 1439,
+      "slug": "single-2025",
+      "title": "Single (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/single-2025/",
+      "old": {
+        "tfbz_release_date": "2025-05-09",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0RYN3Z3S8BHERLMEK6EIE8COLT",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0RYN3Z3S8BHERLMEK6EIE8COLT"
+        ],
+        "identity": "Sree Vishnu, Ketika Sharma, Ivana",
+        "provider_title": "#Single",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0RYN3Z3S8BHERLMEK6EIE8COLT",
+        "canonical_url": "https://www.primevideo.com/detail/0RYN3Z3S8BHERLMEK6EIE8COLT",
+        "market_locale": null,
+        "audio_exact_row": "Audio languages5.1हिन्दी, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "evidence": [
+          "The exact edition returned a title-specific Prime signup/free-trial CTA. An anonymous signup prompt does not establish playback or Indian rights. Storefront stays unspecified."
+        ]
+      }
+    },
+    {
+      "id": 1481,
+      "slug": "8-vasantalu-2025",
+      "title": "8 Vasantalu (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/8-vasantalu-2025/",
+      "old": {
+        "tfbz_release_date": "2025-06-20",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82077136",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82077136"
+        ],
+        "identity": "Ananathika Sanilkumar, Hanu Reddy, Ravi Duggirala, Kanna, Swaraj Rebbapragada, Sanjana Hardageri, and Sameera Kishore",
+        "provider_title": "8 Vasantalu",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/82077136",
+        "canonical_url": "https://www.netflix.com/in/title/82077136",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/82077136?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/82077136?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only.",
+          "Different cached anonymous renderings surfaced an unavailability warning in search results. The exact en-IN canonical title and repeated query variants did not reproduce the warning in this HTTP session. No availability claim is supported."
+        ]
+      }
+    },
+    {
+      "id": 1487,
+      "slug": "thammudu-2025",
+      "title": "Thammudu (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/thammudu-2025/",
+      "old": {
+        "tfbz_release_date": "2025-07-04",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/83072495",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/83072495"
+        ],
+        "identity": "Nitin Reddy, Laya, Saurabh Sachdeva, Sapthami Gowda, Varsha Bollamma, Swasika, Temper Vamsi, and Chammak Chandra",
+        "provider_title": "Thammudu",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/83072495",
+        "canonical_url": "https://www.netflix.com/in/title/83072495",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/83072495?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/83072495?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only.",
+          "Nitin Reddy, Laya and Saurabh Sachdeva identify the 2025 film. Exclude Netflix 81643839, titled Thammudu but starring Pawan Kalyan and Preeti Jhangiani."
+        ]
+      }
+    },
+    {
+      "id": 1490,
+      "slug": "uppu-kappurambu-2025",
+      "title": "Uppu Kappurambu (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/uppu-kappurambu-2025/",
+      "old": {
+        "tfbz_release_date": "2025-07-04",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3"
+        ],
+        "identity": "SUHAS, KEERTHY SURESH, BABU MOHAN",
+        "provider_title": "UPPU KAPPURAMBU",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+        "canonical_url": "https://www.primevideo.com/detail/0PXAGGFPDD0IYFYPUPOY0P4DG3",
+        "market_locale": null,
+        "audio_exact_row": "Audio languagesDolby AtmosAudio Descriptionsहिन्दी, தமிழ், తెలుగు, తెలుగు, తెలుగు [ఆడియో వివరణ], ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "evidence": [
+          "The exact edition returned a title-specific Prime signup/free-trial CTA. An anonymous signup prompt does not establish playback or Indian rights. Storefront stays unspecified.",
+          "Provider separately lists Telugu audio description and duplicates standard Telugu in the raw row. The normalized map stores one Telugu language."
+        ]
+      }
+    },
+    {
+      "id": 1631,
+      "slug": "hari-hara-veera-mallu-2025",
+      "title": "Hari Hara Veera Mallu (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/hari-hara-veera-mallu-2025/",
+      "old": {
+        "tfbz_release_date": "2025-07-24",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0H8UM5BEBJ8UUF1N2QAOTDTPDX",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0H8UM5BEBJ8UUF1N2QAOTDTPDX"
+        ],
+        "identity": "Pawan Kalyan, Nidhhi Agerwal, Bobby Deol",
+        "provider_title": "Hari Hara Veera Mallu",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/region/fe/detail/0H8UM5BEBJ8UUF1N2QAOTDTPDX",
+        "canonical_url": "https://www.primevideo.com/detail/0H8UM5BEBJ8UUF1N2QAOTDTPDX",
+        "market_locale": null,
+        "audio_exact_row": "Audio languages5.1தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "evidence": [
+          "The exact edition returned a title-specific Prime signup/free-trial CTA. An anonymous signup prompt does not establish playback or Indian rights. Storefront stays unspecified.",
+          "Prime lists Hindi subtitles on this edition but names only Tamil, Telugu, Kannada and Malayalam audio. Do not infer Hindi audio."
+        ]
+      }
+    },
+    {
+      "id": 1635,
+      "slug": "mahavatar-narsimha-2025",
+      "title": "Mahavatar Narsimha (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/mahavatar-narsimha-2025/",
+      "old": {
+        "tfbz_release_date": "2025-07-25",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82131939",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "original",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82131939"
+        ],
+        "identity": "Aditya Raj Sharma, Haripriya Matta, Sanket Jaiswal, Priyanka Bhandari, Vasundhra Bose, Harjeet Walia, Sanchit Wartak, and Saanwari Yagnik",
+        "provider_title": "Mahavatar Narsimha",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/82131939",
+        "canonical_url": "https://www.netflix.com/in/title/82131939",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi - Audio Description, Hindi [Original], Kannada, Malayalam, Tamil, and Telugu",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/82131939?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/82131939?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only.",
+          "Netflix labels Hindi original and Telugu listed. The WordPress Telugu catalogue-language field must not override provider track labels.",
+          "Different cached anonymous renderings surfaced an unavailability warning in search results. The exact en-IN canonical title and repeated query variants did not reproduce the warning in this HTTP session. No availability claim is supported."
+        ]
+      }
+    },
+    {
+      "id": 1741,
+      "slug": "ghaati-2025",
+      "title": "Ghaati (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/ghaati-2025/",
+      "old": {
+        "tfbz_release_date": "2025-09-05",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0LWF4ZWEJ50MQIMUZE503J4HUO",
+          "Prime membership shown",
+          "2026-12-03",
+          "",
+          {
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "listed"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0LWF4ZWEJ50MQIMUZE503J4HUO",
+          "https://www.primevideo.com/-/en/detail/0LWF4ZWEJ50MQIMUZE503J4HUO?tr=in"
+        ],
+        "identity": "Anushka Shetty, Vikram Prabhu, Jagapathi Babu",
+        "provider_title": "Ghaati",
+        "http": 200,
+        "final_url": "https://www.primevideo.com/-/en/region/fe/detail/0LWF4ZWEJ50MQIMUZE503J4HUO?tr=in&language=en",
+        "canonical_url": "https://www.primevideo.com/detail/0LWF4ZWEJ50MQIMUZE503J4HUO?tr=in",
+        "market_locale": null,
+        "audio_exact_row": "Audio languages5.1தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം",
+        "territory": "Unspecified storefront",
+        "warning": null,
+        "visible_title_cta": "30-day free trial / Join Prime",
+        "evidence": [
+          "The exact edition returned a title-specific Prime signup/free-trial CTA. An anonymous signup prompt does not establish playback or Indian rights. Storefront stays unspecified.",
+          "The canonical handoff was intermittent (both 200 and 503 between attempts); the English-localized exact-ID rendition returned 200. The candidate URL below is the exact provider permalink with no routing parameters. A 503 is a fetch result, distinct from a provider unavailability message."
+        ]
+      }
+    },
+    {
+      "id": 1743,
+      "slug": "little-hearts-2025",
+      "title": "Little Hearts (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/little-hearts-2025/",
+      "old": {
+        "tfbz_release_date": "2025-09-05",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82640314",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82640314"
+        ],
+        "identity": "Mouli Tanuj Prasanth, Shivani Nagaram, Rajeev Kanakala, S.S. Kanchi, Sai Marthand, Jai Krishna, Nikhil Abburi, Harinath Raj, Anitha Chowdary, and Satya Krishnan",
+        "provider_title": "Little Hearts",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/82640314",
+        "canonical_url": "https://www.netflix.com/in/title/82640314",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi, Kannada, Malayalam, Tamil, and Telugu [Original]",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/82640314?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/82640314?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only."
+        ]
+      }
+    },
+    {
+      "id": 1901,
+      "slug": "the-girlfriend-2025",
+      "title": "The Girlfriend (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/the-girlfriend-2025/",
+      "old": {
+        "tfbz_release_date": "2025-11-07",
+        "tfbz_release_status": "released",
+        "tfbz_original_language": "Telugu",
+        "tfbz_ott_status": ""
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82050268",
+          "",
+          "2026-12-03",
+          "in",
+          {
+            "hi": "listed",
+            "kn": "listed",
+            "ml": "listed",
+            "ta": "listed",
+            "te": "original"
+          }
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82050268"
+        ],
+        "identity": "Rashmika Mandanna, Dheekshith Shetty, Anu Emmanuel, Rao Ramesh, Rohini, and Rahul Ravindran",
+        "provider_title": "The Girlfriend",
+        "http": 200,
+        "final_url": "https://www.netflix.com/in/title/82050268",
+        "canonical_url": "https://www.netflix.com/in/title/82050268",
+        "market_locale": "en-IN",
+        "audio_exact_row": "Hindi - Audio Description, Hindi, Kannada, Malayalam, Tamil, Telugu - Audio Description, and Telugu [Original]",
+        "territory": "India localized title listing only",
+        "warning": null,
+        "variant_observations": [
+          {
+            "url": "https://www.netflix.com/in/title/82050268?fromWatch=true&source=35",
+            "http": 200,
+            "warning": null
+          },
+          {
+            "url": "https://www.netflix.com/in/title/82050268?fromWatch=true&source=imdb",
+            "http": 200,
+            "warning": null
+          }
+        ],
+        "evidence": [
+          "India localized title page, canonical path /in/title and og:locale en-IN. Anonymous page displayed offline-download information. No unavailability banner was observed in the direct or repeated India-route checks. This documents the storefront listing only.",
+          "Hindi and Telugu audio-description tracks were independently named alongside standard tracks. The normalized per-language map records standard audio only."
+        ]
+      }
+    }
+  ],
+  "held": [
+    {
+      "id": 1272,
+      "title": "Bad Boy Karthik (2026)",
+      "urls": [
+        "https://www.primevideo.com/detail/0N8UOHATOFAE1G7A2U4LG4JM4H",
+        "https://www.primevideo.com/-/en/detail/0N8UOHATOFAE1G7A2U4LG4JM4H?tr=in"
+      ],
+      "reason": "Exact title and cast match. The anonymous editions displayed an unavailability warning and did not expose an audio section. No candidate row proposed."
+    },
+    {
+      "id": 1127,
+      "title": "Nawab Cafe (2026)",
+      "urls": [
+        "https://www.primevideo.com/detail/0SJBVFQLO126DSZBDON84JE4NY"
+      ],
+      "reason": "The Prime title presentation names Nawab’s Cafe – A story of Chaiwala. The anonymous response displayed an unavailability warning; a later fetch returned 503. No candidate row proposed."
+    },
+    {
+      "id": 1765,
+      "title": "Baahubali: The Epic (2025)",
+      "urls": [
+        "https://www.netflix.com/in/title/82663312",
+        "https://www.netflix.com/in/title/82663312?fromWatch=true&source=imdb"
+      ],
+      "reason": "Exact 2025 remaster and cast confirmed. The India edition lists Hindi original audio only and never named Telugu. Anonymous provider renderings indexed via search displayed an unavailability banner, while direct repeated GETs did not. With ten other verified listings, excluded from this batch."
+    }
+  ]
+}

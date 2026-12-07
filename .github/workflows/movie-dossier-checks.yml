@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'development/movie-dossier/**'
+      - 'development/movie-explorer/wordpress/**'
+      - 'site/audit-movie-pages.py'
+      - 'changesets/movie-experience-*.json'
       - '.github/workflows/movie-dossier-checks.yml'
 permissions:
   contents: read
@@ -11,6 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: php -l development/movie-dossier/cinema-dossier.php
-      - run: php development/movie-dossier/test.php
-      - run: node --check development/movie-dossier/dossier.js
+      - name: Lint and test movie and person rendering
+        run: |
+          find development/movie-dossier development/movie-explorer/wordpress -name '*.php' -print0 | xargs -0 -n1 php -l
+          php development/movie-dossier/test.php
+          php development/movie-dossier/credits.test.php
+          php development/movie-dossier/filmography.test.php
+          php development/movie-dossier/streaming.test.php
+          php development/movie-explorer/wordpress/test.php
+          node --check development/movie-dossier/dossier.js
+          node --check development/movie-dossier/editor.js
+          python3 -m py_compile site/audit-movie-pages.py

@@ -1,0 +1,563 @@
+{
+  "observed_at_utc": "2026-12-03T04:14:40+00:00",
+  "site": "https://tfibuzzzone.com",
+  "scope": "Read-only public HTTP and WordPress REST. The 54 marked entries exclude repeat and diagnostic requests. JavaScript behavior is based on inspection of the delivered script and homepage source, without a browser execution.",
+  "checked_url_count": 54,
+  "response_status_counts": {
+    "200": 53,
+    "404": 1
+  },
+  "section_checks": [
+    {
+      "url": "https://tfibuzzzone.com/",
+      "http": 200,
+      "heading": "Varanasi",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/blog/",
+      "http": 200,
+      "heading": "Newsroom",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1698,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/telugu/",
+      "http": 200,
+      "heading": "Telugu Cinema.",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/category/telugu/",
+      "http": 200,
+      "heading": "Telugu Cinema",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/people/",
+      "http": 200,
+      "heading": "Behind the frame.",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/reviews/",
+      "http": 200,
+      "heading": "The Movie Meter",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/box-office/",
+      "http": 200,
+      "heading": "Box Office",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/telugu/telugu-box-office/",
+      "http": 200,
+      "final_url": "https://tfibuzzzone.com/box-office/?industry=telugu",
+      "heading": "Box Office",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/telugu/telugu-box-office/aakasamlo-oka-tara-box-office/",
+      "http": 200,
+      "heading": "Aakasamlo Oka Tara",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/ott/",
+      "http": 200,
+      "heading": "OTT & streaming in focus.",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/in-cinemas/",
+      "http": 200,
+      "heading": "In cinemas now",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/streaming-now/",
+      "http": 200,
+      "heading": "New on streaming",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/coming-soon/",
+      "http": 200,
+      "heading": "Coming soon",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/varanasi/",
+      "http": 200,
+      "heading": "Varanasi (2027) — Glimpse, IMAX & Global Release",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/varanasi-2027/",
+      "http": 200,
+      "heading": "Varanasi (2027)",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-language/telugu/",
+      "http": 200,
+      "heading": "Telugu movies",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-genre/action/",
+      "http": 200,
+      "heading": "Action",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/film-year/2026/",
+      "http": 200,
+      "heading": "2026",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/film-year/2015/",
+      "http": 200,
+      "heading": "2015",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/page/2/",
+      "http": 404
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-language/telugu/page/2/",
+      "http": 200,
+      "heading": "Telugu movies",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-language/telugu/?query-83-page=2",
+      "http": 200,
+      "heading": "Telugu movies",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-genre/action/page/2/",
+      "http": 200,
+      "heading": "Action",
+      "film_cards": 14,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movie-genre/action/?query-83-page=2",
+      "http": 200,
+      "heading": "Action",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/film-year/2026/page/2/",
+      "http": 200,
+      "heading": "2026",
+      "film_cards": 30,
+      "robots": "noindex, nofollow"
+    }
+  ],
+  "catalogue_filter_checks": [
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=telugu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1684,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=hindi",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 5,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=tamil",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 4,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=malayalam",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 2,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=kannada",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 3,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=english",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2005",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2007",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2015",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 101,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2023",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 176,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2025",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 183,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2026",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 115,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2027",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 4,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2026&tfbz_language=telugu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 114,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2026&tfbz_language=tamil",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2015&tfbz_language=telugu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 101,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_q=Rowdy+Janardhana",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_q=Rowdy+Janardhana&tfbz_year=2026",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_q=Rowdy+Janardhana&tfbz_language=telugu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_year=2027&tfbz_q=Sambarala+Yeti+Gattu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_q=Sambarala+Yeti+Gattu",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=english&tfbz_year=2026",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_genre=action&tfbz_year=2026",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 0,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_release=upcoming",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 11,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_release=released",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 1687,
+      "robots": "noindex, nofollow"
+    },
+    {
+      "url": "https://tfibuzzzone.com/movies/?tfbz_language=telugu&tfbz_year=2026&tfbz_page=2",
+      "http": 200,
+      "heading": "Explore Indian cinema.",
+      "film_count": 114,
+      "robots": "noindex, nofollow"
+    }
+  ],
+  "taxonomy_endpoint_checks": [
+    {
+      "url": "https://tfibuzzzone.com/wp-json/wp/v2/film_languages?per_page=100&_fields=id,slug,count,link",
+      "http": 200
+    },
+    {
+      "url": "https://tfibuzzzone.com/wp-json/wp/v2/film_years?per_page=100&_fields=id,slug,count,link",
+      "http": 200
+    }
+  ],
+  "memberships": {
+    "catalogue_records": 1698,
+    "exactly_one_language": 1698,
+    "records_by_language": {
+      "english": 0,
+      "hindi": 5,
+      "kannada": 3,
+      "malayalam": 2,
+      "tamil": 4,
+      "telugu": 1684
+    },
+    "exactly_one_year": 1694,
+    "records_by_assigned_year": {
+      "2005": 1,
+      "2006": 1,
+      "2009": 2,
+      "2010": 5,
+      "2011": 3,
+      "2012": 4,
+      "2013": 3,
+      "2014": 4,
+      "2015": 101,
+      "2016": 115,
+      "2017": 156,
+      "2018": 140,
+      "2019": 145,
+      "2020": 66,
+      "2021": 114,
+      "2022": 103,
+      "2023": 176,
+      "2024": 253,
+      "2025": 183,
+      "2026": 115,
+      "2027": 4
+    },
+    "unassigned_years": [
+      {
+        "id": 2376,
+        "title": "Sambarala Yeti Gattu (2027)",
+        "url": "https://tfibuzzzone.com/movies/sambarala-yeti-gattu-2027/"
+      },
+      {
+        "id": 2377,
+        "title": "Dagudu Moothalu Dandakor (2027)",
+        "url": "https://tfibuzzzone.com/movies/dagudu-moothalu-dandakor-2027/"
+      },
+      {
+        "id": 2378,
+        "title": "George Krish (2027)",
+        "url": "https://tfibuzzzone.com/movies/george-krish-2027/"
+      },
+      {
+        "id": 5348,
+        "title": "Rowdy Janardhana (2026)",
+        "url": "https://tfibuzzzone.com/movies/rowdy-janardhana-2026/"
+      }
+    ],
+    "examples": [
+      "Rowdy Janardhana and Sambarala Yeti Gattu each return one match in title-only search. Their matching title year filters each return zero because their year terms are empty.",
+      "The 2026 filter returned 115 titles (114 Telugu and one Tamil). 2027 returned four. 2015 returned 101, all Telugu.",
+      "The 2026 Action filter returned zero. Bhogi’s short description calls it a period action drama, but its detail page Genres field is empty."
+    ]
+  },
+  "release_sections": {
+    "html": "Each main has an H1 and an empty #tfbz-browse mount, with no server-rendered titles or links.",
+    "normal_behavior": "Inline tfbz-browse-js fetches the homepage, parses only three named .dh-row sections, filters expired cards, inserts those cards, and enriches known movie slugs by issuing a WordPress REST request.",
+    "fallback": "If homepage fetch fails, JavaScript shows “Films could not be loaded.” and a “Try again” button that reloads the page. If REST enrichment fails, the parsed homepage cards remain and enrichment is cleared. No server-rendered movie navigation is present.",
+    "mode_counts": {
+      "/in-cinemas/": {
+        "html_movie_links": 0,
+        "homepage_row": "Now in Cinemas",
+        "source_cards": 6,
+        "eligible_at_capture": 6,
+        "cards": [
+          {
+            "title": "Bhogi",
+            "date": "2026-11-27",
+            "eligible": true
+          },
+          {
+            "title": "Sidhu Gadi Love Story",
+            "date": "2026-11-27",
+            "eligible": true
+          },
+          {
+            "title": "Modern Missamma",
+            "date": "2026-11-27",
+            "eligible": true
+          },
+          {
+            "title": "Aakasamlo Oka Tara",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "O.M Operation Mole",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "ENE Repeat",
+            "date": "2026-11-19",
+            "eligible": true
+          }
+        ]
+      },
+      "/streaming-now/": {
+        "html_movie_links": 0,
+        "homepage_row": "New on OTT",
+        "source_cards": 7,
+        "eligible_at_capture": 7,
+        "cards": [
+          {
+            "title": "AK 47",
+            "date": "2026-11-27",
+            "eligible": true
+          },
+          {
+            "title": "Garividi Lakshmi",
+            "date": "2026-11-27",
+            "eligible": true
+          },
+          {
+            "title": "418",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "Crazy Kalyanam",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "Anumana Pakshi",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "Mayookha",
+            "date": "2026-11-20",
+            "eligible": true
+          },
+          {
+            "title": "#Cult",
+            "date": "2026-11-19",
+            "eligible": true
+          }
+        ]
+      },
+      "/coming-soon/": {
+        "html_movie_links": 0,
+        "homepage_row": "Coming soon",
+        "source_cards": 5,
+        "eligible_at_capture": 5,
+        "cards": [
+          {
+            "title": "Vrushakarma",
+            "date": "2026-12-04",
+            "eligible": true
+          },
+          {
+            "title": "Alias Rukmini",
+            "date": "2026-12-04",
+            "eligible": true
+          },
+          {
+            "title": "January 12 Vidudala",
+            "date": "2027-01-12",
+            "eligible": true
+          },
+          {
+            "title": "Kaaka",
+            "date": "2027-01-13",
+            "eligible": true
+          },
+          {
+            "title": "King100",
+            "date": null,
+            "eligible": true
+          }
+        ]
+      }
+    },
+    "catalogue_upcoming_count": 11
+  },
+  "route_observations": [
+    "Catalogue pagination uses ?tfbz_page=2. /movies/page/2/ returns HTTP 404.",
+    "Telugu taxonomy pagination uses ?query-83-page=2. /movie-language/telugu/page/2/ returns HTTP 200 and repeats page 1. The Action and year taxonomy use /page/2/; passing ?query-83-page=2 to Action repeats page 1.",
+    "The primary header links to the Telugu editorial page (/telugu/) and the catalogue filter (/movies/?tfbz_language=telugu). The separate film taxonomy archive (/movie-language/telugu/) and editorial article category (/category/telugu/) also resolve.",
+    "The homepage “Browse by genre” link goes directly to the Action taxonomy.",
+    "The OTT editorial hub has two catalogue links and a coverage-pending state. The Varanasi editorial landing page has no link to its movie record."
+  ]
+}
