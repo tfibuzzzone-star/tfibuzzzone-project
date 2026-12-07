@@ -19,6 +19,7 @@ function tfbz_editorial_valid_brief( array $brief ): bool {
 	return ( ! isset( $brief['year'] ) || ( is_int( $brief['year'] ) && $brief['year'] >= 1900 && $brief['year'] <= 2100 ) )
 		&& ( ! isset( $brief['lead_person_id'] ) || ( is_int( $brief['lead_person_id'] ) && $brief['lead_person_id'] > 0 ) )
 		&& ( ! isset( $brief['newly_announced'] ) || is_bool( $brief['newly_announced'] ) )
+		&& ( ! isset( $brief['verification_sources'] ) || is_array( $brief['verification_sources'] ) )
 		&& ( ! isset( $brief['video_id'] ) || ( is_string( $brief['video_id'] ) && preg_match( '/^[A-Za-z0-9_-]{11}$/D', $brief['video_id'] ) ) );
 }
 
@@ -33,6 +34,11 @@ function tfbz_editorial_prepare_draft( array $article, array $brief, int $catego
 		}
 	}
 	$sources = $article['is_second_hand'] ? $article['sources'] : $brief['sources'];
+	foreach ( $brief['corroboration'] ?? array() as $reference ) {
+		if ( ! in_array( $reference['url'], array_column( $sources, 'url' ), true ) ) {
+			$sources[] = $reference;
+		}
+	}
 	$body .= "\n\n<!-- wp:html -->\n" . tfbz_editorial_drawer( $sources ) . "\n<!-- /wp:html -->";
 	return array(
 		'post_type' => 'post', 'post_status' => 'draft', 'post_author' => $author,
@@ -42,30 +48,64 @@ function tfbz_editorial_prepare_draft( array $article, array $brief, int $catego
 	);
 }
 
-function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $publish_official = false ): array {
+function tfbz_editorial_existing_event( array $brief ): bool {
+	$identity = array( array( 'key' => '_tfbz_editorial_event', 'value' => $brief['event_id'] ) );
+	if ( ! empty( $brief['video_id'] ) ) {
+		$identity['relation'] = 'OR';
+		$identity[] = array( 'key' => '_tfbz_news_official_video', 'value' => $brief['video_id'] );
+	}
+	$existing = get_posts( array(
+		'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
+		'numberposts' => 1, 'fields' => 'ids',
+		'meta_query' => $identity,
+	) );
+	$already_in_copy = ! empty( $brief['video_id'] ) && get_posts( array(
+		'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
+		's' => $brief['video_id'], 'search_columns' => array( 'post_content' ), 'numberposts' => 1, 'fields' => 'ids',
+	) );
+	$legacy_event = get_posts( array(
+		'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
+		'name' => $brief['event_id'], 'numberposts' => 1, 'fields' => 'ids',
+	) );
+	return $existing || $already_in_copy || $legacy_event;
+}
+
+function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $publish = false ): array {
 	if ( ! tfbz_editorial_valid_brief( $brief ) ) {
 		return array( 'status' => 'editorial_invalid_brief' );
 	}
+	if ( tfbz_editorial_existing_event( $brief ) ) {
+		return array( 'status' => 'already_covered' );
+	}
+	// Corroboration is an output of the live source check, never an input.
+	unset( $brief['corroboration'] );
 	$article = tfbz_editorial_generate( $brief );
 	// Fail closed before any media upload, post creation, or draft publication.
 	if ( is_wp_error( $article ) ) {
 		return array( 'status' => $article->get_error_code() );
 	}
-	if ( $publish_official && ( $article['is_second_hand'] || ! tfbz_editorial_verify_release( $article, $brief ) ) ) {
+	if ( $publish && $article['is_second_hand'] ) {
+		$proof = tfbz_editorial_check_corroboration( $brief );
+		if ( is_wp_error( $proof ) ) {
+			return array( 'status' => $proof->get_error_code() );
+		}
+		$brief['corroboration'] = $proof;
+	}
+	if ( $publish && ! tfbz_editorial_verify_release( $article, $brief ) ) {
 		return array( 'status' => 'editorial_release_not_verified' );
 	}
 	$category = get_category_by_slug( tfbz_editorial_categories()[ $article['category'] ] );
-	if ( ! $category || ! user_can( $author, $publish_official ? 'publish_posts' : 'edit_posts' ) ) {
+	if ( ! $category || ! user_can( $author, $publish ? 'publish_posts' : 'edit_posts' ) ) {
 		return array( 'status' => 'editorial_wordpress_unconfigured' );
 	}
 	$post = tfbz_editorial_prepare_draft( $article, $brief, (int) $category->term_id, $author );
 	$artwork = tfbz_editorial_tmdb_image( $brief, $article['tmdb_search_query'] );
 	$portrait = $artwork ? 0 : tfbz_editorial_portrait( $brief );
-	if ( $publish_official && ! $artwork && ! $portrait ) {
+	if ( $publish && ! $artwork && ! $portrait ) {
 		return array( 'status' => 'editorial_no_cleared_artwork' );
 	}
 	if ( $preview ) {
-		return array( 'status' => $publish_official ? 'would_publish' : 'would_create_draft', 'title' => $post['post_title'], 'artwork' => $artwork ?: ( $portrait ?: null ) );
+		return array( 'status' => $publish ? 'would_publish' : 'would_create_draft', 'title' => $post['post_title'], 'artwork' => $artwork ?: ( $portrait ?: null ) );
 	}
 
 	$lock = 'tfbz_editorial_' . hash( 'sha256', $brief['event_id'] );
@@ -75,25 +115,7 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 	$previous = get_current_user_id();
 	try {
 		wp_set_current_user( $author );
-		$identity = array( array( 'key' => '_tfbz_editorial_event', 'value' => $brief['event_id'] ) );
-		if ( ! empty( $brief['video_id'] ) ) {
-			$identity['relation'] = 'OR';
-			$identity[] = array( 'key' => '_tfbz_news_official_video', 'value' => $brief['video_id'] );
-		}
-		$existing = get_posts( array(
-			'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
-			'numberposts' => 1, 'fields' => 'ids',
-			'meta_query' => $identity,
-		) );
-		$already_in_copy = ! empty( $brief['video_id'] ) && get_posts( array(
-			'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
-			's' => $brief['video_id'], 'search_columns' => array( 'post_content' ), 'numberposts' => 1, 'fields' => 'ids',
-		) );
-		$legacy_event = get_posts( array(
-			'post_type' => 'post', 'post_status' => array( 'publish', 'draft', 'pending', 'future', 'private', 'trash' ),
-			'name' => $brief['event_id'], 'numberposts' => 1, 'fields' => 'ids',
-		) );
-		if ( $existing || $already_in_copy || $legacy_event ) {
+		if ( tfbz_editorial_existing_event( $brief ) ) {
 			return array( 'status' => 'already_covered' );
 		}
 		$featured_media = $artwork ? tfbz_editorial_upload_image( $artwork, $brief['title'] ) : $portrait;
@@ -110,7 +132,7 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 		if ( $featured_media && ! set_post_thumbnail( $id, $featured_media ) && (int) get_post_thumbnail_id( $id ) !== $featured_media ) {
 			return array( 'status' => 'draft_featured_media_failed', 'id' => $id );
 		}
-		if ( $publish_official ) {
+		if ( $publish ) {
 			$saved = get_post( $id );
 			if ( ! $saved || 'draft' !== $saved->post_status || $saved->post_title !== $post['post_title'] ||
 				$saved->post_excerpt !== $post['post_excerpt'] || $saved->post_content !== $post['post_content'] ||
@@ -143,6 +165,6 @@ if ( defined( 'WP_CLI' ) && WP_CLI ) {
 		if ( ! is_array( $brief ) ) {
 			WP_CLI::error( 'The brief must be a JSON object.' );
 		}
-		WP_CLI::line( wp_json_encode( tfbz_editorial_run( $brief, (int) $options['author'], isset( $options['preview'] ) ) ) );
+		WP_CLI::line( wp_json_encode( tfbz_editorial_run( $brief, (int) $options['author'], isset( $options['preview'] ), ! empty( $brief['is_second_hand'] ) ) ) );
 	} );
 }

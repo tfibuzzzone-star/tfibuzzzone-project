@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.3.0
+ * Version: 1.4.0
  * Requires PHP: 7.4
  */
 
@@ -17,6 +17,7 @@ const TFBZ_OFFICIAL_NEWS_SOURCES = 'tfbz_official_news_sources';
 require_once __DIR__ . '/editorial.php';
 require_once __DIR__ . '/artwork.php';
 require_once __DIR__ . '/drafts.php';
+require_once __DIR__ . '/second-hand.php';
 
 add_filter( 'cron_schedules', function ( $schedules ) {
 	$schedules['tfbz_news_half_hour'] = array( 'interval' => TFBZ_OFFICIAL_NEWS_INTERVAL, 'display' => 'Every 30 minutes (TFIBuzzZone)' );
@@ -302,7 +303,6 @@ function tfbz_official_news_run( $preview ) {
 	$channels = tfbz_official_news_channels();
 	if ( ! $channels ) {
 		$report['status'] = 'no_official_sources_configured';
-		return $report;
 	}
 	foreach ( $channels as $channel_id => $channel ) {
 		$body = tfbz_official_news_get( add_query_arg( 'channel_id', $channel_id, 'https://www.youtube.com/feeds/videos.xml' ) );
@@ -334,6 +334,7 @@ function tfbz_official_news_run( $preview ) {
 			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true );
 		$report['results'][ $index ] += $result;
 	}
+	$report['second_hand'] = tfbz_editorial_run_second_hand_feed( (int) $author->ID, $preview );
 	return $report;
 }
 
@@ -341,10 +342,10 @@ function tfbz_official_news_admin() {
 	?>
 	<div class="wrap">
 		<h1>TFIBuzzZone Official News</h1>
-		<p>WordPress checks verified studios every 30 minutes and publishes eligible official announcements when enabled.</p>
+		<p>WordPress checks configured sources every 30 minutes and publishes eligible news when enabled.</p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'tfbz_official_news' ); ?>
-			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Automatically publish verified official news</label>
+			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Automatically publish verified news</label>
 			<h2><label for="tfbz-official-news-sources">Production house and distributor sources</label></h2>
 			<p id="tfbz-official-news-source-help">Add one verified official YouTube channel per line using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. Use the source preview to confirm changes.</p>
 			<textarea id="tfbz-official-news-sources" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_SOURCES ); ?>" rows="8" class="large-text code" aria-describedby="tfbz-official-news-source-help"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea>
@@ -355,6 +356,9 @@ function tfbz_official_news_admin() {
 			<?php wp_nonce_field( 'tfbz_official_news_preview' ); ?>
 			<?php submit_button( 'Check sources without publishing', 'secondary' ); ?>
 		</form>
+		<h2>Connections</h2>
+		<p>OpenAI: <?php echo defined( 'TFBZ_EDITORIAL_OPENAI_KEY' ) && TFBZ_EDITORIAL_OPENAI_KEY && defined( 'TFBZ_EDITORIAL_OPENAI_MODEL' ) && TFBZ_EDITORIAL_OPENAI_MODEL ? 'Configured' : 'Key or model missing'; ?>.</p>
+		<p>Verified second-hand feed: <?php echo defined( 'TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED' ) && TFBZ_EDITORIAL_VERIFIED_BRIEFS_FEED ? 'Configured' : 'Feed URL missing'; ?>.</p>
 		<h2>Next scheduled check</h2>
 		<p><?php $next = wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ); echo $next ? esc_html( wp_date( 'j F Y H:i T', $next, new DateTimeZone( 'Asia/Kolkata' ) ) ) : 'Unscheduled'; ?></p>
 		<h2>Latest preview</h2>

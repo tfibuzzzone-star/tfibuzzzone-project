@@ -28,7 +28,7 @@ function tfbz_editorial_select_image( array $results, array $brief ): ?string {
 }
 
 function tfbz_editorial_tmdb_image( array $brief, string $query ): ?string {
-	if ( ! defined( 'TFBZ_EDITORIAL_TMDB_ARTWORK' ) || true !== TFBZ_EDITORIAL_TMDB_ARTWORK ||
+	if ( ( defined( 'TFBZ_EDITORIAL_TMDB_ARTWORK' ) && ! TFBZ_EDITORIAL_TMDB_ARTWORK ) ||
 		! function_exists( 'tfbz_tmdb_request' ) || ! defined( 'TFBZ_TMDB_CONNECTION_OPTION' ) ) {
 		return null;
 	}

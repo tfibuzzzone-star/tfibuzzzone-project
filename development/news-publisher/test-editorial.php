@@ -29,6 +29,7 @@ function wp_remote_post( $url, $request ) {
 		array( 'finish_reason' => 'stop', 'message' => array( 'content' => $checking ? $GLOBALS['verification_output'] : $GLOBALS['model_output'] ) ),
 	) ) ) );
 }
+function wp_safe_remote_get( $url ) { return $GLOBALS['source_responses'][ $url ] ?? array( 'status' => 404, 'body' => '' ); }
 function wp_remote_retrieve_response_code( $response ) { return $response['status']; }
 function wp_remote_retrieve_body( $response ) { return $response['body']; }
 function get_category_by_slug( $slug ) { return (object) array( 'term_id' => 31 ); }
@@ -54,6 +55,7 @@ function get_preview_post_link( $id ) { return 'https://example.test/?p=' . $id 
 require __DIR__ . '/tfbz-official-news/editorial.php';
 require __DIR__ . '/tfbz-official-news/artwork.php';
 require __DIR__ . '/tfbz-official-news/drafts.php';
+require __DIR__ . '/tfbz-official-news/second-hand.php';
 
 function expect_editorial( $expected, $actual, string $label ): void {
 	if ( $expected !== $actual ) {
@@ -122,5 +124,19 @@ expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, tr
 expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'WordPress post is public' );
 expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published story has a collapsed source drawer' );
 $model_output = wp_json_encode( $model );
-expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief cannot enter official release path' );
+unset( $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
+expect_editorial( 'editorial_independent_sources_required', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief without independent proof stays unpublished' );
+$quote = 'Example Film will open on 12 December 2026, with a Telugu theatrical launch.';
+$brief['verification_sources'] = array( array( 'name' => 'Example Studio', 'url' => 'https://example-studio.test/announce', 'quote' => $quote ) );
+expect_editorial( 'editorial_corroboration_unverified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Unreachable corroboration prevents publishing' );
+$GLOBALS['source_responses']['https://example-studio.test/announce'] = array( 'status' => 200, 'body' => '<p>' . $quote . '</p>' );
+$verification_output = '{"approved":false}';
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Corroborated report vetoed by fact check' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Vetoed report creates no draft' );
+$verification_output = '{"approved":true}';
+expect_editorial( 'published', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Verified second-hand story publishes directly' );
+expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'Second-hand story is public' );
+list( $copy, $drawer ) = explode( '<details class="tfi-source-drawer"', $GLOBALS['written']['post_content'], 2 );
+expect_editorial( false, strpos( $copy, 'Example Trade' ), 'Third-party source absent from published main copy' );
+expect_editorial( true, false !== strpos( $drawer, 'Example Trade' ) && false !== strpos( $drawer, 'Example Studio' ), 'Collapsed drawer retains report and corroborating sources' );
 echo "Editorial contract, abort, artwork selection, and draft checks passed.\n";
