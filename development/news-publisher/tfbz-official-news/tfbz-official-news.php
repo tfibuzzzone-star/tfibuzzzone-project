@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.4.0
+ * Version: 1.5.0
  * Requires PHP: 7.4
  */
 
@@ -78,6 +78,15 @@ function tfbz_official_news_cron() {
 }
 
 function tfbz_official_news_default_sources(): string {
+	if ( function_exists( 'tfbz_catalog_config' ) ) {
+		$lines = array();
+		foreach ( tfbz_catalog_config()['first_hand'] ?? array() as $source ) {
+			if ( ! empty( $source['auto_publish'] ) && isset( $source['channel_id'], $source['handle'], $source['name'] ) ) {
+				$lines[] = implode( ' | ', array( $source['channel_id'], $source['handle'], $source['name'] ) );
+			}
+		}
+		return implode( "\n", $lines );
+	}
 	return "UCKZSn5C-RzrLjuWJF8wWiDw | @mythrimoviemakers | Mythri Movie Makers\n"
 		. "UCiJfiEg1FImWsVuEu0L8X6Q | @geethaarts | Geetha Arts";
 }
@@ -122,8 +131,18 @@ function tfbz_official_news_sanitize_sources( $input ): string {
 }
 
 function tfbz_official_news_channels(): array {
-	$channels = tfbz_official_news_parse_sources( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) );
-	return is_wp_error( $channels ) ? array() : $channels;
+	$defaults = tfbz_official_news_default_sources();
+	$channels = tfbz_official_news_parse_sources( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, $defaults ) );
+	if ( is_wp_error( $channels ) || ! function_exists( 'tfbz_catalog_config' ) ) {
+		return is_wp_error( $channels ) ? array() : $channels;
+	}
+	$approved = tfbz_official_news_parse_sources( $defaults );
+	if ( is_wp_error( $approved ) ) {
+		return array();
+	}
+	return array_intersect_key( $approved, array_filter( $channels, static function ( $source, $id ) use ( $approved ) {
+		return ( $approved[ $id ]['handle'] ?? null ) === $source['handle'];
+	}, ARRAY_FILTER_USE_BOTH ) );
 }
 
 function tfbz_official_news_get( $url ) {
@@ -189,6 +208,11 @@ function tfbz_official_news_release_date( $value ) {
 }
 
 function tfbz_official_news_film( $title ) {
+	if ( function_exists( 'tfbz_catalog_find' ) ) {
+		$id = tfbz_catalog_find( 'movie', 0, $title );
+		return ! is_wp_error( $id ) && $id && 'publish' === get_post_status( $id ) && has_term( 'telugu', 'tfbz_film_language', $id )
+			? get_post( $id ) : null;
+	}
 	$films = get_posts( array(
 		'post_type' => 'tfbz_movie',
 		'post_status' => 'publish',
@@ -221,8 +245,7 @@ function tfbz_official_news_verify( $entry, $channel_id, $channel ) {
 		return new WP_Error( 'stale_or_unverified_upload' );
 	}
 	$subject = tfbz_official_news_subject( $entry['title'] );
-	$film = $subject ? tfbz_official_news_film( $subject['film'] ) : null;
-	if ( ! $film ) {
+	if ( ! $subject ) {
 		return new WP_Error( 'no_exact_telugu_announcement_match' );
 	}
 	$release_date = $subject['release_date'] ?? null;
@@ -243,13 +266,29 @@ function tfbz_official_news_verify( $entry, $channel_id, $channel ) {
 		return new WP_Error( 'official_video_not_verified' );
 	}
 
+	$film = tfbz_official_news_film( $subject['film'] );
+	$tmdb_id = 0;
+	if ( ! $film && function_exists( 'tfbz_catalog_find' ) &&
+		0 === tfbz_catalog_find( 'movie', 0, $subject['film'] ) ) {
+		$year = $release_date ? (int) substr( $release_date, 0, 4 ) : 0;
+		$match = tfbz_catalog_tmdb_find( 'movie', $subject['film'], $year );
+		$data = is_wp_error( $match ) ? null : tfbz_catalog_tmdb_details( 'movie', $match );
+		if ( is_array( $data ) && 'te' === ( $data['original_language'] ?? '' ) ) {
+			$tmdb_id = $match;
+		}
+	}
+	if ( ! $film && ! $tmdb_id ) {
+		return new WP_Error( 'no_exact_telugu_announcement_match' );
+	}
 	return array( 'video' => $entry['id'], 'film' => $film, 'type' => $subject['type'],
-		'studio' => $channel['name'], 'date' => $start, 'url' => $url, 'release_date' => $release_date );
+		'studio' => $channel['name'], 'date' => $start, 'url' => $url, 'release_date' => $release_date,
+		'catalog_title' => $subject['film'], 'tmdb_id' => $tmdb_id,
+		'subject_key' => $film ? (string) $film->ID : 'tmdb-' . $tmdb_id );
 }
 
 function tfbz_official_news_brief( $fact ): array {
 	$film = $fact['film'];
-	$title = wp_strip_all_tags( preg_replace( '/\s+\(\d{4}\)$/u', '', $film->post_title ) );
+	$title = wp_strip_all_tags( preg_replace( '/\s+\(\d{4}\)$/u', '', $film->post_title ?? $fact['catalog_title'] ) );
 	$evidence = sprintf( '%s posted the official %s for %s on %s.',
 		$fact['studio'], $fact['type'], $title, wp_date( 'j F Y', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ) );
 	if ( $fact['release_date'] ) {
@@ -257,7 +296,7 @@ function tfbz_official_news_brief( $fact ): array {
 			$fact['studio'], wp_date( 'j F Y', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ), $title, $fact['release_date'] );
 	}
 	$brief = array(
-		'event_id' => 'official-' . $fact['type'] . '-' . $film->ID,
+		'event_id' => 'official-' . $fact['type'] . '-' . ( $fact['subject_key'] ?? $film->ID ),
 		'title' => $title,
 		'media_type' => 'movie',
 		'category' => 'Telugu Cinema',
@@ -267,10 +306,13 @@ function tfbz_official_news_brief( $fact ): array {
 		'video_id' => $fact['video'],
 		'sources' => array( array( 'name' => $fact['studio'], 'url' => $fact['url'] ) ),
 	);
-	if ( preg_match( '/\((\d{4})\)$/u', $film->post_title, $year ) ) {
+	if ( ! empty( $fact['tmdb_id'] ) ) {
+		$brief['tmdb_id'] = $fact['tmdb_id'];
+	}
+	if ( $film && preg_match( '/\((\d{4})\)$/u', $film->post_title, $year ) ) {
 		$brief['year'] = (int) $year[1];
 	}
-	if ( $brief['newly_announced'] ) {
+	if ( $film && $brief['newly_announced'] ) {
 		$credits = json_decode( (string) get_post_meta( $film->ID, 'tfbz_credits', true ), true );
 		$leads = array();
 		foreach ( is_array( $credits ) ? $credits : array() as $credit ) {
@@ -288,6 +330,10 @@ function tfbz_official_news_brief( $fact ): array {
 
 function tfbz_official_news_run( $preview ) {
 	$report = array( 'checked_at' => gmdate( DATE_ATOM ), 'results' => array() );
+	if ( function_exists( 'tfbz_catalog_module' ) && ! tfbz_catalog_module( 'news_feed' ) ) {
+		$report['status'] = 'editorial_module_disabled';
+		return $report;
+	}
 	$verified = array();
 	$release_dates = array();
 	$category = get_category_by_slug( 'telugu' );
@@ -324,12 +370,12 @@ function tfbz_official_news_run( $preview ) {
 			}
 			$verified[ $index ] = $fact;
 			if ( $fact['release_date'] ) {
-				$release_dates[ $fact['film']->ID ][ $fact['release_date'] ] = true;
+				$release_dates[ $fact['subject_key'] ][ $fact['release_date'] ] = true;
 			}
 		}
 	}
 	foreach ( $verified as $index => $fact ) {
-		$result = $fact['release_date'] && count( $release_dates[ $fact['film']->ID ] ) > 1
+		$result = $fact['release_date'] && count( $release_dates[ $fact['subject_key'] ] ) > 1
 			? array( 'status' => 'conflicting_release_dates' )
 			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true );
 		$report['results'][ $index ] += $result;
@@ -347,7 +393,7 @@ function tfbz_official_news_admin() {
 			<?php settings_fields( 'tfbz_official_news' ); ?>
 			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Automatically publish verified news</label>
 			<h2><label for="tfbz-official-news-sources">Production house and distributor sources</label></h2>
-			<p id="tfbz-official-news-source-help">Add one verified official YouTube channel per line using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. Use the source preview to confirm changes.</p>
+			<p id="tfbz-official-news-source-help">Enable a channel from the central source list using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. If the saved list is empty, intake pauses. Use the source preview to confirm changes.</p>
 			<textarea id="tfbz-official-news-sources" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_SOURCES ); ?>" rows="8" class="large-text code" aria-describedby="tfbz-official-news-source-help"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea>
 			<?php submit_button(); ?>
 		</form>

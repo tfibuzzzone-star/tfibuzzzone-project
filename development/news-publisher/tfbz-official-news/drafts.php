@@ -17,6 +17,7 @@ function tfbz_editorial_valid_brief( array $brief ): bool {
 		}
 	}
 	return ( ! isset( $brief['year'] ) || ( is_int( $brief['year'] ) && $brief['year'] >= 1900 && $brief['year'] <= 2100 ) )
+		&& ( ! isset( $brief['tmdb_id'] ) || ( is_int( $brief['tmdb_id'] ) && $brief['tmdb_id'] > 0 ) )
 		&& ( ! isset( $brief['lead_person_id'] ) || ( is_int( $brief['lead_person_id'] ) && $brief['lead_person_id'] > 0 ) )
 		&& ( ! isset( $brief['newly_announced'] ) || is_bool( $brief['newly_announced'] ) )
 		&& ( ! isset( $brief['verification_sources'] ) || is_array( $brief['verification_sources'] ) )
@@ -74,6 +75,30 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 	if ( ! tfbz_editorial_valid_brief( $brief ) ) {
 		return array( 'status' => 'editorial_invalid_brief' );
 	}
+	if ( function_exists( 'tfbz_catalog_module' ) ) {
+		if ( ! tfbz_catalog_module( 'news_feed' ) ||
+			( 'tv' === $brief['media_type'] && ! tfbz_catalog_module( 'ott_originals' ) ) ||
+			( 'Box Office' === $brief['category'] && ! tfbz_catalog_module( 'box_office_tracker' ) ) ) {
+			return array( 'status' => 'editorial_module_disabled' );
+		}
+		if ( $publish && $brief['is_second_hand'] ) {
+			$policy = tfbz_catalog_config()['second_hand'] ?? array();
+			if ( empty( $policy['auto_publish'] ) || empty( $policy['require_fact_check'] ) || empty( $policy['source_drawer'] ) ) {
+				return array( 'status' => 'editorial_second_hand_disabled' );
+			}
+			foreach ( $brief['sources'] as $source ) {
+				if ( ! tfbz_catalog_approved_url( $source['url'], $policy['approved_sources'] ?? array() ) ) {
+					return array( 'status' => 'editorial_source_not_approved' );
+				}
+			}
+		}
+		if ( isset( $brief['box_office'] ) &&
+			( 'Box Office' !== $brief['category'] || ! is_array( $brief['box_office'] ) ||
+			  ! in_array( $brief['box_office']['source_url'] ?? null, array_column( $brief['sources'], 'url' ), true ) ||
+			  ! tfbz_catalog_box_observation( $brief['box_office'] ) ) ) {
+			return array( 'status' => 'editorial_invalid_box_office' );
+		}
+	}
 	if ( tfbz_editorial_existing_event( $brief ) ) {
 		return array( 'status' => 'already_covered' );
 	}
@@ -99,9 +124,21 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 		return array( 'status' => 'editorial_wordpress_unconfigured' );
 	}
 	$post = tfbz_editorial_prepare_draft( $article, $brief, (int) $category->term_id, $author );
-	$artwork = tfbz_editorial_tmdb_image( $brief, $article['tmdb_search_query'] );
-	$portrait = $artwork ? 0 : tfbz_editorial_portrait( $brief );
-	if ( $publish && ! $artwork && ! $portrait ) {
+	$central = function_exists( 'tfbz_catalog_find' );
+	$year = (int) ( $brief['year'] ?? 0 );
+	$lead = (int) ( $brief['lead_person_id'] ?? 0 );
+	$related = $central ? tfbz_catalog_find( $brief['media_type'], (int) ( $brief['tmdb_id'] ?? 0 ), $brief['title'], $year ) : 0;
+	if ( is_wp_error( $related ) ) {
+		return array( 'status' => $related->get_error_code() );
+	}
+	if ( $related && 'publish' !== get_post_status( $related ) && ! get_post_meta( $related, '_tfbz_catalog_sync_incomplete', true ) ) {
+		return array( 'status' => 'editorial_catalog_record_unpublished' );
+	}
+	$artwork = $central
+		? ( $preview && ! $related ? tfbz_editorial_tmdb_image( $brief, $article['tmdb_search_query'] ) : null )
+		: tfbz_editorial_tmdb_image( $brief, $article['tmdb_search_query'] );
+	$portrait = $central ? tfbz_catalog_featured_image( $related, $lead ) : ( $artwork ? 0 : tfbz_editorial_portrait( $brief ) );
+	if ( $publish && ! $artwork && ! $portrait && ( $preview || ! $central ) ) {
 		return array( 'status' => 'editorial_no_cleared_artwork' );
 	}
 	if ( $preview ) {
@@ -118,7 +155,25 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 		if ( tfbz_editorial_existing_event( $brief ) ) {
 			return array( 'status' => 'already_covered' );
 		}
-		$featured_media = $artwork ? tfbz_editorial_upload_image( $artwork, $brief['title'] ) : $portrait;
+		if ( $central ) {
+			$related = tfbz_catalog_sync( $brief['media_type'], (int) ( $brief['tmdb_id'] ?? 0 ), $brief['title'], $year );
+			if ( is_wp_error( $related ) ) {
+				return array( 'status' => $related->get_error_code() );
+			}
+			if ( 'publish' !== get_post_status( $related ) ) {
+				return array( 'status' => 'editorial_catalog_record_unpublished' );
+			}
+			$post['meta_input']['related_title_id'] = $related;
+			if ( $publish && isset( $brief['box_office'] ) ) {
+				$post['meta_input']['_tfbz_catalog_box_office'] = $brief['box_office'];
+			}
+			$featured_media = tfbz_catalog_featured_image( $related, $lead );
+			if ( $publish && ! $featured_media ) {
+				return array( 'status' => 'editorial_no_cleared_artwork' );
+			}
+		} else {
+			$featured_media = $artwork ? tfbz_editorial_upload_image( $artwork, $brief['title'] ) : $portrait;
+		}
 		if ( is_wp_error( $featured_media ) ) {
 			return array( 'status' => $featured_media->get_error_code() );
 		}
@@ -136,7 +191,8 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 			$saved = get_post( $id );
 			if ( ! $saved || 'draft' !== $saved->post_status || $saved->post_title !== $post['post_title'] ||
 				$saved->post_excerpt !== $post['post_excerpt'] || $saved->post_content !== $post['post_content'] ||
-				(int) get_post_thumbnail_id( $id ) !== $featured_media ) {
+				(int) get_post_thumbnail_id( $id ) !== $featured_media ||
+				( $central && (int) get_post_meta( $id, 'related_title_id', true ) !== $related ) ) {
 				return array( 'status' => 'editorial_saved_revision_mismatch', 'id' => $id );
 			}
 			wp_publish_post( $saved );
