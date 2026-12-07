@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.1.0
+ * Version: 1.2.0
  * Requires PHP: 7.4
  */
 
@@ -11,6 +11,7 @@ defined( 'ABSPATH' ) || exit;
 const TFBZ_OFFICIAL_NEWS_HOOK = 'tfbz_official_news_hourly';
 const TFBZ_OFFICIAL_NEWS_ENABLED = 'tfbz_official_news_enabled';
 const TFBZ_OFFICIAL_NEWS_LOG = 'tfbz_official_news_log';
+const TFBZ_OFFICIAL_NEWS_SOURCES = 'tfbz_official_news_sources';
 
 require_once __DIR__ . '/editorial.php';
 require_once __DIR__ . '/artwork.php';
@@ -30,6 +31,9 @@ add_action( 'admin_menu', function () {
 } );
 add_action( 'admin_init', function () {
 	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_ENABLED, array( 'type' => 'boolean' ) );
+	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_SOURCES, array(
+		'type' => 'string', 'sanitize_callback' => 'tfbz_official_news_sanitize_sources',
+	) );
 } );
 add_action( 'admin_post_tfbz_official_news_preview', function () {
 	if ( ! current_user_can( 'manage_options' ) ) {
@@ -65,11 +69,53 @@ function tfbz_official_news_cron() {
 	}
 }
 
-function tfbz_official_news_channels() {
-	return array(
-		'UCKZSn5C-RzrLjuWJF8wWiDw' => array( 'name' => 'Mythri Movie Makers', 'handle' => '@mythrimoviemakers' ),
-		'UCiJfiEg1FImWsVuEu0L8X6Q' => array( 'name' => 'Geetha Arts', 'handle' => '@geethaarts' ),
-	);
+function tfbz_official_news_default_sources(): string {
+	return "UCKZSn5C-RzrLjuWJF8wWiDw | @mythrimoviemakers | Mythri Movie Makers\n"
+		. "UCiJfiEg1FImWsVuEu0L8X6Q | @geethaarts | Geetha Arts";
+}
+
+function tfbz_official_news_parse_sources( string $input ) {
+	$channels = array();
+	$handles = array();
+	foreach ( preg_split( '/\R/u', $input ) ?: array() as $index => $line ) {
+		if ( '' === trim( $line ) ) {
+			continue;
+		}
+		$parts = array_map( 'trim', explode( '|', $line ) );
+		if ( 3 !== count( $parts ) ) {
+			return new WP_Error( 'news_source_format', sprintf( 'Source line %d needs a channel ID, @handle and studio name.', $index + 1 ) );
+		}
+		list( $channel_id, $handle, $name ) = $parts;
+		$handle = strtolower( $handle );
+		$name = sanitize_text_field( $name );
+		if ( ! preg_match( '/^UC[A-Za-z0-9_-]{22}$/D', $channel_id ) || ! preg_match( '/^@[a-z0-9._-]{3,30}$/D', $handle ) || '' === $name ) {
+			return new WP_Error( 'news_source_format', sprintf( 'Check the channel ID, @handle and studio name on source line %d.', $index + 1 ) );
+		}
+		if ( isset( $channels[ $channel_id ] ) || isset( $handles[ $handle ] ) ) {
+			return new WP_Error( 'news_source_duplicate', sprintf( 'Source line %d repeats a channel ID or handle.', $index + 1 ) );
+		}
+		$channels[ $channel_id ] = array( 'name' => $name, 'handle' => $handle );
+		$handles[ $handle ] = true;
+	}
+	return $channels;
+}
+
+function tfbz_official_news_sanitize_sources( $input ): string {
+	$channels = is_string( $input ) ? tfbz_official_news_parse_sources( $input ) : new WP_Error( 'news_source_format', 'The source list must be text.' );
+	if ( is_wp_error( $channels ) ) {
+		add_settings_error( TFBZ_OFFICIAL_NEWS_SOURCES, $channels->get_error_code(), $channels->get_error_message() );
+		return (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() );
+	}
+	$lines = array();
+	foreach ( $channels as $channel_id => $source ) {
+		$lines[] = implode( ' | ', array( $channel_id, $source['handle'], $source['name'] ) );
+	}
+	return implode( "\n", $lines );
+}
+
+function tfbz_official_news_channels(): array {
+	$channels = tfbz_official_news_parse_sources( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) );
+	return is_wp_error( $channels ) ? array() : $channels;
 }
 
 function tfbz_official_news_get( $url ) {
@@ -246,7 +292,12 @@ function tfbz_official_news_run( $preview ) {
 		$report['status'] = 'missing_newsroom_author';
 		return $report;
 	}
-	foreach ( tfbz_official_news_channels() as $channel_id => $channel ) {
+	$channels = tfbz_official_news_channels();
+	if ( ! $channels ) {
+		$report['status'] = 'no_official_sources_configured';
+		return $report;
+	}
+	foreach ( $channels as $channel_id => $channel ) {
 		$body = tfbz_official_news_get( add_query_arg( 'channel_id', $channel_id, 'https://www.youtube.com/feeds/videos.xml' ) );
 		$entries = is_wp_error( $body ) ? $body : tfbz_official_news_entries( $body, $channel_id );
 		if ( is_wp_error( $entries ) ) {
@@ -287,6 +338,9 @@ function tfbz_official_news_admin() {
 		<form method="post" action="options.php">
 			<?php settings_fields( 'tfbz_official_news' ); ?>
 			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Generate editorial drafts from verified official news</label>
+			<h2><label for="tfbz-official-news-sources">Production house and distributor sources</label></h2>
+			<p id="tfbz-official-news-source-help">Add one verified official YouTube channel per line using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. Use the source preview to confirm changes.</p>
+			<textarea id="tfbz-official-news-sources" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_SOURCES ); ?>" rows="8" class="large-text code" aria-describedby="tfbz-official-news-source-help"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea>
 			<?php submit_button(); ?>
 		</form>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">

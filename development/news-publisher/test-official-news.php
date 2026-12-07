@@ -6,15 +6,20 @@ define( 'DAY_IN_SECONDS', 86400 );
 class WP_Error {
 	private $code;
 
-	public function __construct( $code ) {
+	public function __construct( $code, $message = '' ) {
 		$this->code = $code;
 	}
+
+	public function get_error_message() { return $this->code; }
 
 	public function get_error_code() {
 		return $this->code;
 	}
 }
 
+function get_option( $key, $default ) { return $GLOBALS['option_fixtures'][ $key ] ?? $default; }
+function sanitize_text_field( $value ) { return trim( strip_tags( $value ) ); }
+function add_settings_error() {}
 function register_activation_hook() {}
 function register_deactivation_hook() {}
 function add_action() {}
@@ -52,6 +57,18 @@ function expect_news( $expected, $actual, $label ) {
 }
 
 $channels = tfbz_official_news_channels();
+expect_news( 2, count( $channels ), 'Existing sites load the original default sources' );
+$extra = "UCabcdefghijklmnopqrstuv | @ExampleStudio | Example Studio";
+$configured = tfbz_official_news_default_sources() . "\r\n" . $extra;
+$GLOBALS['option_fixtures'][ TFBZ_OFFICIAL_NEWS_SOURCES ] = tfbz_official_news_sanitize_sources( $configured );
+expect_news( 3, count( tfbz_official_news_channels() ), 'Additional verified channels are read from WordPress settings' );
+expect_news( '@examplestudio', tfbz_official_news_channels()['UCabcdefghijklmnopqrstuv']['handle'], 'Normalize handles for oEmbed comparison' );
+expect_news( 'news_source_duplicate', tfbz_official_news_parse_sources( $configured . "\n" . $extra )->get_error_code(), 'Duplicate source rejected' );
+expect_news( 'news_source_format', tfbz_official_news_parse_sources( 'https://example.test/feed | @studio | Studio' )->get_error_code(), 'Arbitrary feed URL rejected' );
+expect_news( $GLOBALS['option_fixtures'][ TFBZ_OFFICIAL_NEWS_SOURCES ], tfbz_official_news_sanitize_sources( 'bad input' ), 'Invalid edit preserves last valid list' );
+$GLOBALS['option_fixtures'][ TFBZ_OFFICIAL_NEWS_SOURCES ] = '';
+expect_news( array(), tfbz_official_news_channels(), 'Empty saved list disables intake' );
+unset( $GLOBALS['option_fixtures'] );
 $channel_id = array_key_first( $channels );
 $channel = $channels[ $channel_id ];
 $video_id = 'aBcDeFg1234';
