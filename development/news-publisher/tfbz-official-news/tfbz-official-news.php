@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: TFIBuzzZone Official News
- * Description: Verifies and publishes official Telugu cinema announcements from WordPress cron.
- * Version: 1.0.0
+ * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
+ * Version: 1.1.0
  * Requires PHP: 7.4
  */
 
@@ -11,6 +11,10 @@ defined( 'ABSPATH' ) || exit;
 const TFBZ_OFFICIAL_NEWS_HOOK = 'tfbz_official_news_hourly';
 const TFBZ_OFFICIAL_NEWS_ENABLED = 'tfbz_official_news_enabled';
 const TFBZ_OFFICIAL_NEWS_LOG = 'tfbz_official_news_log';
+
+require_once __DIR__ . '/editorial.php';
+require_once __DIR__ . '/artwork.php';
+require_once __DIR__ . '/drafts.php';
 
 register_activation_hook( __FILE__, function () {
 	if ( ! wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ) ) {
@@ -189,79 +193,43 @@ function tfbz_official_news_verify( $entry, $channel_id, $channel ) {
 		'studio' => $channel['name'], 'date' => $start, 'url' => $url, 'release_date' => $release_date );
 }
 
-function tfbz_official_news_post( $fact, $category, $author_id ) {
+function tfbz_official_news_brief( $fact ): array {
 	$film = $fact['film'];
-	$film_name = wp_strip_all_tags( preg_replace( '/\s+\(\d{4}\)$/u', '', $film->post_title ) );
-	$url = esc_url( $fact['url'] );
-	$film_url = esc_url( get_permalink( $film ) );
-	$date = wp_date( 'j F Y', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) );
-	$source_name = $fact['studio'] . ' official ' . $fact['type'];
-	$title = sprintf( '%s releases the official %s for %s', $fact['studio'], $fact['type'], $film_name );
-	$intro = sprintf( '%s released the official %s for <a href="%s">%s</a> on %s.',
-		esc_html( $fact['studio'] ), esc_html( $fact['type'] ), $film_url, esc_html( $film_name ), esc_html( $date ) );
+	$title = wp_strip_all_tags( preg_replace( '/\s+\(\d{4}\)$/u', '', $film->post_title ) );
+	$evidence = sprintf( '%s posted the official %s for %s on %s.',
+		$fact['studio'], $fact['type'], $title, wp_date( 'j F Y', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ) );
 	if ( $fact['release_date'] ) {
-		$release = ( new DateTimeImmutable( $fact['release_date'], new DateTimeZone( 'Asia/Kolkata' ) ) )->format( 'j F Y' );
-		$source_name = $fact['studio'] . ' official theatrical release announcement';
-		$title = sprintf( '%s announces a %s theatrical release for %s', $fact['studio'], $release, $film_name );
-		$intro = sprintf( '%s announced on %s that <a href="%s">%s</a> is scheduled to open in theatres on %s.',
-			esc_html( $fact['studio'] ), esc_html( $date ), $film_url, esc_html( $film_name ), esc_html( $release ) );
+		$evidence = sprintf( '%s announced on %s that %s is scheduled for a theatrical release on %s.',
+			$fact['studio'], wp_date( 'j F Y', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ), $title, $fact['release_date'] );
 	}
-	$body = sprintf(
-		"<!-- wp:paragraph --><p>%s</p><!-- /wp:paragraph -->\n\n" .
-		'<!-- wp:embed {"url":"%s","type":"video","providerNameSlug":"youtube"} -->' . "\n" .
-		'<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube"><div class="wp-block-embed__wrapper">' . "\n%s\n" .
-		'</div></figure><!-- /wp:embed -->' . "\n\n" .
-		'<!-- wp:details --><details class="wp-block-details"><summary>Sources</summary>' .
-		'<!-- wp:paragraph --><p><a href="%s">%s</a></p><!-- /wp:paragraph --></details><!-- /wp:details -->',
-		$intro, $url, $url, $url, esc_html( $source_name )
+	$brief = array(
+		'event_id' => 'official-' . $fact['type'] . '-' . $film->ID,
+		'title' => $title,
+		'media_type' => 'movie',
+		'category' => 'Telugu Cinema',
+		'is_second_hand' => false,
+		'newly_announced' => (bool) $fact['release_date'],
+		'evidence' => $evidence,
+		'video_id' => $fact['video'],
+		'sources' => array( array( 'name' => $fact['studio'], 'url' => $fact['url'] ) ),
 	);
-	return array(
-		'post_title' => $title,
-		'post_content' => $body,
-		'post_status' => 'draft',
-		'post_type' => 'post',
-		'post_author' => $author_id,
-		'post_name' => 'official-' . $fact['type'] . '-' . $film->ID,
-		'post_category' => array( $category ),
-		'meta_input' => array( '_tfbz_news_official_video' => $fact['video'], '_tfbz_news_source_url' => $fact['url'] ),
-	);
-}
-
-function tfbz_official_news_release( $data, $video, $preview ) {
-	$statuses = array( 'publish', 'draft', 'future', 'private', 'pending', 'trash' );
-	$existing = get_posts( array(
-		'post_status' => $statuses,
-		'name' => $data['post_name'],
-		'numberposts' => 1,
-		'fields' => 'ids',
-	) );
-	$related = get_posts( array(
-		'post_status' => $statuses,
-		's' => $video,
-		'search_columns' => array( 'post_content' ),
-		'numberposts' => 1,
-		'fields' => 'ids',
-	) );
-	if ( $existing || $related ) {
-		return array( 'status' => 'already_covered' );
+	if ( preg_match( '/\((\d{4})\)$/u', $film->post_title, $year ) ) {
+		$brief['year'] = (int) $year[1];
 	}
-	if ( $preview ) {
-		return array( 'status' => 'would_publish', 'title' => $data['post_title'] );
+	if ( $brief['newly_announced'] ) {
+		$credits = json_decode( (string) get_post_meta( $film->ID, 'tfbz_credits', true ), true );
+		$leads = array();
+		foreach ( is_array( $credits ) ? $credits : array() as $credit ) {
+			if ( preg_match( '/^lead(?: actor| actress| cast)?$/i', $credit['role'] ?? '' ) && ! empty( $credit['person_id'] ) ) {
+				$leads[] = (int) $credit['person_id'];
+			}
+		}
+		$leads = array_values( array_unique( $leads ) );
+		if ( 1 === count( $leads ) ) {
+			$brief['lead_person_id'] = $leads[0];
+		}
 	}
-	$id = wp_insert_post( wp_slash( $data ), true );
-	if ( is_wp_error( $id ) || ! $id ) {
-		return array( 'status' => 'draft_write_failed' );
-	}
-	$draft = get_post( $id );
-	if ( ! $draft || 'draft' !== $draft->post_status || $data['post_title'] !== $draft->post_title
-		|| $data['post_content'] !== $draft->post_content || has_post_thumbnail( $id ) ) {
-		return array( 'status' => 'draft_did_not_match', 'id' => $id );
-	}
-	wp_publish_post( $draft );
-	if ( 'publish' !== get_post_status( $id ) ) {
-		return array( 'status' => 'publish_failed', 'id' => $id );
-	}
-	return array( 'status' => 'published', 'id' => $id, 'url' => get_permalink( $id ) );
+	return $brief;
 }
 
 function tfbz_official_news_run( $preview ) {
@@ -274,7 +242,7 @@ function tfbz_official_news_run( $preview ) {
 		return $report;
 	}
 	$author = get_user_by( 'login', 'tfibuzzzone' );
-	if ( ! $author || ! user_can( $author, 'publish_posts' ) ) {
+	if ( ! $author || ! user_can( $author, 'edit_posts' ) ) {
 		$report['status'] = 'missing_newsroom_author';
 		return $report;
 	}
@@ -305,7 +273,7 @@ function tfbz_official_news_run( $preview ) {
 	foreach ( $verified as $index => $fact ) {
 		$result = $fact['release_date'] && count( $release_dates[ $fact['film']->ID ] ) > 1
 			? array( 'status' => 'conflicting_release_dates' )
-			: tfbz_official_news_release( tfbz_official_news_post( $fact, (int) $category->term_id, (int) $author->ID ), $fact['video'], $preview );
+			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview );
 		$report['results'][ $index ] += $result;
 	}
 	return $report;
@@ -318,13 +286,13 @@ function tfbz_official_news_admin() {
 		<p>WordPress checks verified studios hourly between 7 AM and 10 PM IST.</p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'tfbz_official_news' ); ?>
-			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Publish verified official news briefs</label>
+			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Generate editorial drafts from verified official news</label>
 			<?php submit_button(); ?>
 		</form>
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 			<input type="hidden" name="action" value="tfbz_official_news_preview">
 			<?php wp_nonce_field( 'tfbz_official_news_preview' ); ?>
-			<?php submit_button( 'Check sources without publishing', 'secondary' ); ?>
+			<?php submit_button( 'Check sources without creating drafts', 'secondary' ); ?>
 		</form>
 		<h2>Next scheduled check</h2>
 		<p><?php $next = wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ); echo $next ? esc_html( wp_date( 'j F Y H:i T', $next, new DateTimeZone( 'Asia/Kolkata' ) ) ) : 'Unscheduled'; ?></p>

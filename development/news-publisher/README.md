@@ -15,12 +15,35 @@ Approval applies to individual articles. Editors should remove the approval tag 
 
 Run `php -l tfbz-news-publisher/tfbz-news-publisher.php` and `php test-queue.php` from this directory. The queue test uses WordPress doubles. The host scheduler, database claim and production cache behavior require staging and live verification.
 
-## Unattended official news briefs
+## From sources to WordPress drafts
 
-The separate `tfbz-official-news` plugin reads the official YouTube feeds of Mythri Movie Makers and Geetha Arts. It checks the channel and upload identifiers, matches a single published Telugu film in the WordPress catalog and confirms the exact video and publisher through YouTube oEmbed. The second check builds a fact-only brief with an untouched standard YouTube embed and an expandable Sources section. It skips stale uploads, ambiguous titles, promotional coverage, duplicates and any saved draft that differs from the generated revision. It requires neither external AI nor an editor approval tag.
+The separate `tfbz-official-news` plugin reads the official Mythri Movie Makers and Geetha Arts YouTube Atom feeds. Its existing WordPress cron checks hourly from 7 AM to 10 PM IST when enabled. It verifies the studio, video, title and published date against the feed and YouTube oEmbed, requires a unique Telugu catalog match, and skips stale uploads, rumours and conflicting release dates. It gives the generation stage only the verified facts. WP-Cron timing depends on the host's cron runner.
 
-The plugin supports official trailers, teasers and theatrical release announcements with an explicit day, month and year in the verified upload title. It never infers a date from a release window or from the catalog. Conflicting dates from verified candidates in the same run stay unpublished. Release-date briefs report what the studio announced and do not overwrite catalog dates. Other stories follow their existing editorial process.
+An editor or an approved upstream integration can also supply a verified brief through WP-CLI. This accepts second-hand sources without scraping unapproved publications. The caller supplies an event ID, exact official title, media type, editorial category, source classification, evidence and source URLs. For a newly announced title, the caller can also supply the verified lead's WordPress person ID. Evidence must already be checked against sources permitted by the Source Register. The LLM's output is proposed editorial copy and still needs review for names, dates, rights and factual accuracy.
 
-On staging, install the `tfbz-official-news` directory as its own plugin, leave publishing disabled and select **Check sources without publishing** under **Settings → TFIBuzzZone Official News**. Verify that WordPress can reach both YouTube feeds and oEmbed, and that the Telugu category and newsroom author resolve. Compare any proposed post to the video and film record, then verify a scheduled run before enabling the production settings. The settings page shows the next cron check, most recent preview and most recent scheduled run. Check the resulting article, category and RSS feed for live verification. Disabling the checkbox pauses publication and deactivating the plugin removes its cron hook.
+```json
+{
+  "event_id": "film-title-official-trailer-2026",
+  "title": "Film Title",
+  "year": 2026,
+  "media_type": "movie",
+  "category": "Telugu Cinema",
+  "is_second_hand": false,
+  "evidence": "Verified factual text supplied by the editor",
+  "sources": [{"name": "Verified studio", "url": "https://example.test/source"}]
+}
+```
 
-Run `php test-official-news.php` for the fixture-based workflow checks.
+`editorial.php` loads the versioned [master prompt](../../prompts/editorial_master_prompt.md), requests JSON from the configured OpenAI Chat Completions model, and checks the exact fields, verified source links and numeric values before handing a result to the draft runner. An ABORT, invalid response, or failed generation exits before saving media or a post. The body uses a limited HTML allowlist. A second-hand article keeps the publisher names and citations in its collapsed **Source +** drawer. The official YouTube embed survives the upgrade. Event and video identities prevent duplicate draft creation.
+
+`artwork.php` reuses the server-side TFIBuzzZone TMDB Connection. It searches the requested API media type, requires one exact title match and checks the release year when supplied. It prefers a widescreen backdrop, then a poster, downloads only a validated TMDB image URL and uses WordPress's POST `/wp-json/wp/v2/media` controller. The media ID becomes the draft's featured image. No image generator runs here. When no TMDB image is available for a newly announced title, the verified lead's cleared WordPress profile photo is reused if available. Otherwise the draft has no featured image.
+
+### Configure and test
+
+- Install the plugin on private staging. Build the ZIP from the repository root by copying `development/news-publisher/tfbz-official-news/` into a temporary package directory, and copy `prompts/editorial_master_prompt.md` into the plugin's `prompts/` folder before zipping. The generator also resolves the canonical prompt directly from a repository checkout.
+- Configure `TFBZ_EDITORIAL_OPENAI_KEY` and `TFBZ_EDITORIAL_OPENAI_MODEL` in the host's secret-backed WordPress configuration. Use a Chat Completions model that supports JSON mode. Confirm the scoped author can edit posts and upload media. Keep cron disabled until the manual preview works.
+- The latest Source Register entry covers TMDB film metadata and calls for separate artwork review. Once image storage and editorial display are cleared and recorded there, enable `TFBZ_EDITORIAL_TMDB_ARTWORK` in WordPress configuration. Approved portraits may be identified by `TFBZ_EDITORIAL_CLEARED_MEDIA` (array of attachment IDs) or a media attachment clearance flag set by the editor.
+- Under **Settings → TFIBuzzZone Official News**, use **Check sources without creating drafts**, or run `wp tfbz editorial <verified-brief.json> --author=<id> --preview`. An explicit run without `--preview` can only create a draft. Public release remains in the separate approved-queue workflow. Existing photos and review or tracker data need their own recorded clearance.
+- Run `php test-editorial.php`, `php test-official-news.php` (requires SimpleXML), and `php test-queue.php` in this directory.
+
+Disable the official ingestion option to pause scheduled drafting. Deactivation clears its cron hook. Existing drafts remain reviewable.

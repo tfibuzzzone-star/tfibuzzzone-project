@@ -87,17 +87,13 @@ $GLOBALS['remote'] = array( 'status' => 200, 'body' => json_encode( $video ) );
 
 $fact = tfbz_official_news_verify( $entry, $channel_id, $channel );
 expect_news( 'teaser', $fact['type'], 'Verified upload classification' );
-$post = tfbz_official_news_post( $fact, 24, 7 );
-expect_news( 'official-teaser-17', $post['post_name'], 'Stable event identity' );
-expect_news( 7, $post['post_author'], 'Newsroom author' );
-expect_news( true, strpos( $post['post_content'], '<summary>Sources</summary>' ) !== false, 'Expandable source section' );
-expect_news( 'would_publish', tfbz_official_news_release( $post, $video_id, true )['status'], 'Preview result' );
-expect_news( false, isset( $GLOBALS['posted'] ), 'Preview performs no post writes' );
-
-$GLOBALS['duplicates'] = array( 5 );
-expect_news( 'already_covered', tfbz_official_news_release( $post, $video_id, false )['status'], 'Duplicate blocked' );
-$GLOBALS['duplicates'] = array();
-expect_news( 'published', tfbz_official_news_release( $post, $video_id, false )['status'], 'Valid draft released' );
+$brief = tfbz_official_news_brief( $fact );
+expect_news( 'official-teaser-17', $brief['event_id'], 'Stable event identity' );
+expect_news( false, $brief['is_second_hand'], 'Official feed is first-hand evidence' );
+expect_news( $video_id, $brief['video_id'], 'Verified embed identity retained' );
+expect_news( 2027, $brief['year'], 'Catalog year retained for artwork matching' );
+expect_news( 'editorial_generation_unconfigured', tfbz_editorial_run( $brief, 7, false )['status'], 'Missing LLM credentials stops all writes' );
+expect_news( false, isset( $GLOBALS['posted'] ), 'Unconfigured generator never creates or publishes a post' );
 
 $video['title'] = 'Different title';
 $GLOBALS['remote']['body'] = json_encode( $video );
