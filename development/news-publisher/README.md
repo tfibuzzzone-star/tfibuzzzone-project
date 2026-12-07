@@ -14,3 +14,13 @@ Approval applies to individual articles. Editors should remove the approval tag 
 ## Local checks
 
 Run `php -l tfbz-news-publisher/tfbz-news-publisher.php` and `php test-queue.php` from this directory. The queue test uses WordPress doubles. The host scheduler, database claim and production cache behavior require staging and live verification.
+
+## Unattended official news briefs
+
+The separate `tfbz-official-news` plugin reads the official YouTube feeds of Mythri Movie Makers and Geetha Arts. It checks the channel and upload identifiers, matches a single published Telugu film in the WordPress catalog and confirms the exact video and publisher through YouTube oEmbed. The second check builds a fact-only brief with an untouched standard YouTube embed and an expandable Sources section. It skips stale uploads, ambiguous titles, promotional coverage, duplicates and any saved draft that differs from the generated revision. It requires neither external AI nor an editor approval tag.
+
+The plugin supports official trailers, teasers and theatrical release announcements with an explicit day, month and year in the verified upload title. It never infers a date from a release window or from the catalog. Conflicting dates from verified candidates in the same run stay unpublished. Release-date briefs report what the studio announced and do not overwrite catalog dates. Other stories follow their existing editorial process.
+
+On staging, install the `tfbz-official-news` directory as its own plugin, leave publishing disabled and select **Check sources without publishing** under **Settings → TFIBuzzZone Official News**. Verify that WordPress can reach both YouTube feeds and oEmbed, and that the Telugu category and newsroom author resolve. Compare any proposed post to the video and film record, then verify a scheduled run before enabling the production settings. The settings page shows the next cron check, most recent preview and most recent scheduled run. Check the resulting article, category and RSS feed for live verification. Disabling the checkbox pauses publication and deactivating the plugin removes its cron hook.
+
+Run `php test-official-news.php` for the fixture-based workflow checks.
