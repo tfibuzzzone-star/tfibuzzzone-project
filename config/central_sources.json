@@ -1,0 +1,29 @@
+{
+  "tmdb": {
+    "api_endpoint": "https://api.themoviedb.org/3",
+    "image_endpoint": "https://image.tmdb.org/t/p",
+    "languages": ["te-IN", "en-US"],
+    "region": "IN",
+    "images": {"backdrop": ["w1280", "original"], "poster": ["w780"], "profile": ["w185"]}
+  },
+  "first_hand": [
+    {"name": "Mythri Movie Makers", "handle": "@mythrimoviemakers", "channel_id": "UCKZSn5C-RzrLjuWJF8wWiDw", "auto_publish": true},
+    {"name": "Geetha Arts", "handle": "@geethaarts", "channel_id": "UCiJfiEg1FImWsVuEu0L8X6Q", "auto_publish": true}
+  ],
+  "second_hand": {
+    "auto_publish": true,
+    "require_fact_check": true,
+    "source_drawer": true,
+    "approved_sources": [],
+    "feeds": [],
+    "citation_only": [{"name": "Sacnilk", "host": "sacnilk.com"}]
+  },
+  "approved_box_office_sources": [],
+  "approved_critic_score_sources": [],
+  "modules": {
+    "news_feed": true,
+    "box_office_tracker": true,
+    "critic_ratings": true,
+    "ott_originals": true
+  }
+}
