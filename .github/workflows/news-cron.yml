@@ -1,0 +1,19 @@
+name: TFIBuzzZone news cron
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: tfbz-news-cron
+  cancel-in-progress: false
+
+jobs:
+  wake-wordpress:
+    if: vars.TFBZ_NEWS_CRON_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Dispatch due WordPress jobs
+        run: curl --fail-with-body --silent --show-error --max-time 60 'https://tfibuzzzone.com/wp-cron.php'

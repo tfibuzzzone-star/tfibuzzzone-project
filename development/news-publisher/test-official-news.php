@@ -23,6 +23,7 @@ function add_settings_error() {}
 function register_activation_hook() {}
 function register_deactivation_hook() {}
 function add_action() {}
+function add_filter() {}
 function is_wp_error( $value ) { return $value instanceof WP_Error; }
 function wp_parse_url( $url ) { return parse_url( $url ); }
 function wp_strip_all_tags( $text ) { return strip_tags( $text ); }

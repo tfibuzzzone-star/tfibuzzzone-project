@@ -2,13 +2,14 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.2.0
+ * Version: 1.3.0
  * Requires PHP: 7.4
  */
 
 defined( 'ABSPATH' ) || exit;
 
 const TFBZ_OFFICIAL_NEWS_HOOK = 'tfbz_official_news_hourly';
+const TFBZ_OFFICIAL_NEWS_INTERVAL = 30 * 60;
 const TFBZ_OFFICIAL_NEWS_ENABLED = 'tfbz_official_news_enabled';
 const TFBZ_OFFICIAL_NEWS_LOG = 'tfbz_official_news_log';
 const TFBZ_OFFICIAL_NEWS_SOURCES = 'tfbz_official_news_sources';
@@ -17,11 +18,20 @@ require_once __DIR__ . '/editorial.php';
 require_once __DIR__ . '/artwork.php';
 require_once __DIR__ . '/drafts.php';
 
-register_activation_hook( __FILE__, function () {
-	if ( ! wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ) ) {
-		wp_schedule_event( time() + MINUTE_IN_SECONDS, 'hourly', TFBZ_OFFICIAL_NEWS_HOOK );
-	}
+add_filter( 'cron_schedules', function ( $schedules ) {
+	$schedules['tfbz_news_half_hour'] = array( 'interval' => TFBZ_OFFICIAL_NEWS_INTERVAL, 'display' => 'Every 30 minutes (TFIBuzzZone)' );
+	return $schedules;
 } );
+register_activation_hook( __FILE__, 'tfbz_official_news_schedule' );
+
+function tfbz_official_news_schedule() {
+	if ( 'tfbz_news_half_hour' === wp_get_schedule( TFBZ_OFFICIAL_NEWS_HOOK ) ) {
+		return;
+	}
+	wp_clear_scheduled_hook( TFBZ_OFFICIAL_NEWS_HOOK );
+	wp_schedule_event( time() + 60, 'tfbz_news_half_hour', TFBZ_OFFICIAL_NEWS_HOOK );
+}
+
 register_deactivation_hook( __FILE__, function () {
 	wp_clear_scheduled_hook( TFBZ_OFFICIAL_NEWS_HOOK );
 } );
@@ -30,6 +40,7 @@ add_action( 'admin_menu', function () {
 	add_options_page( 'TFIBuzzZone Official News', 'TFIBuzzZone Official News', 'manage_options', 'tfbz-official-news', 'tfbz_official_news_admin' );
 } );
 add_action( 'admin_init', function () {
+	tfbz_official_news_schedule();
 	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_ENABLED, array( 'type' => 'boolean' ) );
 	register_setting( 'tfbz_official_news', TFBZ_OFFICIAL_NEWS_SOURCES, array(
 		'type' => 'string', 'sanitize_callback' => 'tfbz_official_news_sanitize_sources',
@@ -49,12 +60,8 @@ function tfbz_official_news_cron() {
 	if ( ! get_option( TFBZ_OFFICIAL_NEWS_ENABLED, false ) ) {
 		return;
 	}
-	$hour = (int) current_datetime()->setTimezone( new DateTimeZone( 'Asia/Kolkata' ) )->format( 'G' );
-	if ( $hour < 7 || $hour > 22 ) {
-		return;
-	}
 	global $wpdb;
-	$slot = intdiv( time(), HOUR_IN_SECONDS );
+	$slot = intdiv( time(), TFBZ_OFFICIAL_NEWS_INTERVAL );
 	$claimed = $wpdb->query( $wpdb->prepare(
 		"INSERT INTO {$wpdb->options} (option_name, option_value, autoload)
 		 VALUES ('tfbz_official_news_last_slot', %d, 'no')
@@ -324,7 +331,7 @@ function tfbz_official_news_run( $preview ) {
 	foreach ( $verified as $index => $fact ) {
 		$result = $fact['release_date'] && count( $release_dates[ $fact['film']->ID ] ) > 1
 			? array( 'status' => 'conflicting_release_dates' )
-			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview );
+			: tfbz_editorial_run( tfbz_official_news_brief( $fact ), (int) $author->ID, $preview, true );
 		$report['results'][ $index ] += $result;
 	}
 	return $report;
@@ -334,10 +341,10 @@ function tfbz_official_news_admin() {
 	?>
 	<div class="wrap">
 		<h1>TFIBuzzZone Official News</h1>
-		<p>WordPress checks verified studios hourly between 7 AM and 10 PM IST.</p>
+		<p>WordPress checks verified studios every 30 minutes and publishes eligible official announcements when enabled.</p>
 		<form method="post" action="options.php">
 			<?php settings_fields( 'tfbz_official_news' ); ?>
-			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Generate editorial drafts from verified official news</label>
+			<label><input type="checkbox" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_ENABLED ); ?>" value="1" <?php checked( (bool) get_option( TFBZ_OFFICIAL_NEWS_ENABLED ) ); ?>> Automatically publish verified official news</label>
 			<h2><label for="tfbz-official-news-sources">Production house and distributor sources</label></h2>
 			<p id="tfbz-official-news-source-help">Add one verified official YouTube channel per line using <code>channel ID | @handle | studio name</code>. Remove a line to stop checking that channel. Use the source preview to confirm changes.</p>
 			<textarea id="tfbz-official-news-sources" name="<?php echo esc_attr( TFBZ_OFFICIAL_NEWS_SOURCES ); ?>" rows="8" class="large-text code" aria-describedby="tfbz-official-news-source-help"><?php echo esc_textarea( (string) get_option( TFBZ_OFFICIAL_NEWS_SOURCES, tfbz_official_news_default_sources() ) ); ?></textarea>
@@ -346,7 +353,7 @@ function tfbz_official_news_admin() {
 		<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 			<input type="hidden" name="action" value="tfbz_official_news_preview">
 			<?php wp_nonce_field( 'tfbz_official_news_preview' ); ?>
-			<?php submit_button( 'Check sources without creating drafts', 'secondary' ); ?>
+			<?php submit_button( 'Check sources without publishing', 'secondary' ); ?>
 		</form>
 		<h2>Next scheduled check</h2>
 		<p><?php $next = wp_next_scheduled( TFBZ_OFFICIAL_NEWS_HOOK ); echo $next ? esc_html( wp_date( 'j F Y H:i T', $next, new DateTimeZone( 'Asia/Kolkata' ) ) ) : 'Unscheduled'; ?></p>

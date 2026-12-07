@@ -32,24 +32,17 @@ function tfbz_editorial_prepare_draft( array $article, array $brief, int $catego
 				. '<div class="wp-block-embed__wrapper">' . "\n" . $video . "\n" . '</div></figure><!-- /wp:embed -->';
 		}
 	}
-	if ( $article['is_second_hand'] && $article['sources'] ) {
-		$body .= "\n\n<!-- wp:html -->\n" . tfbz_editorial_drawer( $article['sources'] ) . "\n<!-- /wp:html -->";
-	} elseif ( ! $article['is_second_hand'] ) {
-		$links = array();
-		foreach ( $brief['sources'] as $source ) {
-			$links[] = '<a href="' . esc_url( $source['url'] ) . '">' . esc_html( $source['name'] ) . '</a>';
-		}
-		$body .= "\n\n<!-- wp:paragraph --><p><strong>Sources</strong> " . implode( ' · ', $links ) . '</p><!-- /wp:paragraph -->';
-	}
+	$sources = $article['is_second_hand'] ? $article['sources'] : $brief['sources'];
+	$body .= "\n\n<!-- wp:html -->\n" . tfbz_editorial_drawer( $sources ) . "\n<!-- /wp:html -->";
 	return array(
 		'post_type' => 'post', 'post_status' => 'draft', 'post_author' => $author,
 		'post_title' => $article['headline'], 'post_excerpt' => $article['subheadline'],
 		'post_content' => $body, 'post_name' => $brief['event_id'], 'post_category' => array( $category ),
-		'meta_input' => array( '_tfbz_editorial_event' => $brief['event_id'], '_jetpack_dont_email_post_to_subs' => true, 'jetpack_publicize_feature_enabled' => false ),
+		'meta_input' => array( '_tfbz_editorial_event' => $brief['event_id'], '_jetpack_dont_email_post_to_subs' => true, 'jetpack_publicize_feature_enabled' => false, '_wpas_skip_all' => true ),
 	);
 }
 
-function tfbz_editorial_run( array $brief, int $author, bool $preview ): array {
+function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $publish_official = false ): array {
 	if ( ! tfbz_editorial_valid_brief( $brief ) ) {
 		return array( 'status' => 'editorial_invalid_brief' );
 	}
@@ -58,15 +51,21 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview ): array {
 	if ( is_wp_error( $article ) ) {
 		return array( 'status' => $article->get_error_code() );
 	}
+	if ( $publish_official && ( $article['is_second_hand'] || ! tfbz_editorial_verify_release( $article, $brief ) ) ) {
+		return array( 'status' => 'editorial_release_not_verified' );
+	}
 	$category = get_category_by_slug( tfbz_editorial_categories()[ $article['category'] ] );
-	if ( ! $category || ! user_can( $author, 'edit_posts' ) ) {
+	if ( ! $category || ! user_can( $author, $publish_official ? 'publish_posts' : 'edit_posts' ) ) {
 		return array( 'status' => 'editorial_wordpress_unconfigured' );
 	}
 	$post = tfbz_editorial_prepare_draft( $article, $brief, (int) $category->term_id, $author );
 	$artwork = tfbz_editorial_tmdb_image( $brief, $article['tmdb_search_query'] );
 	$portrait = $artwork ? 0 : tfbz_editorial_portrait( $brief );
+	if ( $publish_official && ! $artwork && ! $portrait ) {
+		return array( 'status' => 'editorial_no_cleared_artwork' );
+	}
 	if ( $preview ) {
-		return array( 'status' => 'would_create_draft', 'title' => $post['post_title'], 'artwork' => $artwork ?: ( $portrait ?: null ) );
+		return array( 'status' => $publish_official ? 'would_publish' : 'would_create_draft', 'title' => $post['post_title'], 'artwork' => $artwork ?: ( $portrait ?: null ) );
 	}
 
 	$lock = 'tfbz_editorial_' . hash( 'sha256', $brief['event_id'] );
@@ -110,6 +109,19 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview ): array {
 		}
 		if ( $featured_media && ! set_post_thumbnail( $id, $featured_media ) && (int) get_post_thumbnail_id( $id ) !== $featured_media ) {
 			return array( 'status' => 'draft_featured_media_failed', 'id' => $id );
+		}
+		if ( $publish_official ) {
+			$saved = get_post( $id );
+			if ( ! $saved || 'draft' !== $saved->post_status || $saved->post_title !== $post['post_title'] ||
+				$saved->post_excerpt !== $post['post_excerpt'] || $saved->post_content !== $post['post_content'] ||
+				(int) get_post_thumbnail_id( $id ) !== $featured_media ) {
+				return array( 'status' => 'editorial_saved_revision_mismatch', 'id' => $id );
+			}
+			wp_publish_post( $saved );
+			if ( 'publish' !== get_post_status( $id ) ) {
+				return array( 'status' => 'editorial_publish_failed', 'id' => $id );
+			}
+			return array( 'status' => 'published', 'id' => $id, 'featured_media' => $featured_media, 'url' => get_permalink( $id ) );
 		}
 		return array( 'status' => 'draft_created', 'id' => $id, 'featured_media' => $featured_media, 'preview' => get_preview_post_link( $id ) );
 	} finally {

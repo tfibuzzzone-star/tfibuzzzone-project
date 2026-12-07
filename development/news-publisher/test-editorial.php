@@ -20,19 +20,22 @@ function esc_url( $url ) { return $url; }
 function wp_json_encode( $value ) { return json_encode( $value, JSON_THROW_ON_ERROR ); }
 function wp_remote_post( $url, $request ) {
 	$payload = json_decode( $request['body'], true );
-	expect_editorial( true, false !== strpos( $payload['messages'][0]['content'], 'Senior Entertainment Editor at TFIBuzzZone' ), 'Canonical prompt loaded' );
+	$checking = false !== strpos( $payload['messages'][0]['content'], 'second editorial check' );
+	if ( ! $checking ) {
+		expect_editorial( true, false !== strpos( $payload['messages'][0]['content'], 'Senior Entertainment Editor at TFIBuzzZone' ), 'Canonical prompt loaded' );
+	}
 	expect_editorial( 'json_object', $payload['response_format']['type'], 'Model JSON output requested' );
 	return array( 'status' => 200, 'body' => wp_json_encode( array( 'choices' => array(
-		array( 'finish_reason' => 'stop', 'message' => array( 'content' => $GLOBALS['model_output'] ) ),
+		array( 'finish_reason' => 'stop', 'message' => array( 'content' => $checking ? $GLOBALS['verification_output'] : $GLOBALS['model_output'] ) ),
 	) ) ) );
 }
 function wp_remote_retrieve_response_code( $response ) { return $response['status']; }
 function wp_remote_retrieve_body( $response ) { return $response['body']; }
 function get_category_by_slug( $slug ) { return (object) array( 'term_id' => 31 ); }
-function user_can( $user, $capability ) { return 7 === $user && 'edit_posts' === $capability; }
+function user_can( $user, $capability ) { return 7 === $user && in_array( $capability, array( 'edit_posts', 'publish_posts' ), true ); }
 function get_post_type( $id ) { return 12 === $id ? 'tfbz_person' : 'post'; }
 function get_post_status( $id ) { return 12 === $id ? 'publish' : $GLOBALS['written']['post_status']; }
-function get_post_thumbnail_id( $id ) { return 12 === $id ? 70 : 0; }
+function get_post_thumbnail_id( $id ) { return 12 === $id ? 70 : ( $GLOBALS['set_thumbnail'][1] ?? 0 ); }
 function wp_attachment_is_image( $id ) { return 70 === $id; }
 function get_post_meta() { return ''; }
 function add_option() { return true; }
@@ -43,6 +46,9 @@ function get_posts() { return $GLOBALS['duplicates'] ?? array(); }
 function wp_slash( $post ) { return $post; }
 function wp_insert_post( $post ) { $GLOBALS['written'] = $post; return 55; }
 function set_post_thumbnail( $id, $media ) { $GLOBALS['set_thumbnail'] = array( $id, $media ); return true; }
+function get_post( $id ) { return (object) $GLOBALS['written']; }
+function wp_publish_post( $post ) { $GLOBALS['written']['post_status'] = 'publish'; }
+function get_permalink( $id ) { return 'https://example.test/?p=' . $id; }
 function get_preview_post_link( $id ) { return 'https://example.test/?p=' . $id . '&preview=true'; }
 
 require __DIR__ . '/tfbz-official-news/editorial.php';
@@ -102,4 +108,19 @@ expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '
 expect_editorial( false, false !== strpos( $GLOBALS['written']['post_content'], '<details open' ), 'Drawer stays collapsed' );
 $GLOBALS['duplicates'] = array( 55 );
 expect_editorial( 'already_covered', tfbz_editorial_run( $brief, 7, false )['status'], 'Already staged event skipped' );
+unset( $GLOBALS['duplicates'], $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
+$official_brief = array_replace( $brief, array( 'is_second_hand' => false ) );
+$model_output = wp_json_encode( array_replace( $model, array( 'is_second_hand' => false ) ) );
+$verification_output = '{"approved":false}';
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Unverified generated claims stop public release' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Rejected release creates no draft' );
+$verification_output = '{"approved":true}';
+expect_editorial( 'editorial_no_cleared_artwork', tfbz_editorial_run( array_replace( $official_brief, array( 'newly_announced' => false ) ), 7, false, true )['status'], 'Missing cleared artwork stops public release' );
+expect_editorial( 'would_publish', tfbz_editorial_run( $official_brief, 7, true, true )['status'], 'Public release preview verifies without writing' );
+expect_editorial( false, isset( $GLOBALS['written'] ), 'Public release preview does not write' );
+expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Verified official revision publishes directly' );
+expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'WordPress post is public' );
+expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published story has a collapsed source drawer' );
+$model_output = wp_json_encode( $model );
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief cannot enter official release path' );
 echo "Editorial contract, abort, artwork selection, and draft checks passed.\n";
