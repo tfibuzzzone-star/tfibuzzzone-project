@@ -18,7 +18,9 @@ function tfbz_catalog_box_observation( array $row, ?array $approved = null ): ar
 	$time = tfbz_catalog_instant( $row['cutoff'] ?? null );
 	$verified = tfbz_catalog_instant( $row['verified_at'] ?? null );
 	$source = $row['source_url'] ?? '';
-	if ( ! $time || ! $verified || $time > $verified || $verified > time() ||
+	$priorities = array( 'producer' => 3, 'distributor' => 2, 'licensed_provider' => 1 );
+	$priority = is_string( $row['source_type'] ?? null ) ? ( $priorities[ $row['source_type'] ] ?? 0 ) : 0;
+	if ( ! $priority || ! $time || ! $verified || $time > $verified || $verified > time() ||
 		'all_languages' !== ( $row['language_scope'] ?? '' ) || 'cumulative' !== ( $row['kind'] ?? '' ) ||
 		! is_string( $source ) || ! tfbz_catalog_approved_url( $source, $approved ) ) {
 		return array();
@@ -31,7 +33,7 @@ function tfbz_catalog_box_observation( array $row, ?array $approved = null ): ar
 			$result[ $field ] = (float) $amount;
 		}
 	}
-	return $result ? $result + array( 'cutoff' => $time, 'verified_at' => $verified, 'source_url' => $source ) : array();
+	return $result ? $result + array( 'cutoff' => $time, 'verified_at' => $verified, 'source_url' => $source, 'priority' => $priority ) : array();
 }
 
 function tfbz_catalog_report_title( int $id ): int {
@@ -54,6 +56,7 @@ function tfbz_catalog_report_snapshot( int $id ): array {
 		'cutoff' => $fields['tfbz_record_reporting_cutoff'][0] ?? null,
 		'verified_at' => $fields['tfbz_record_last_verified_at'][0] ?? null,
 		'source_url' => $fields['tfbz_record_source_url'][0] ?? '',
+		'source_type' => $fields['tfbz_record_source_type'][0] ?? '',
 		'language_scope' => $fields['tfbz_record_language_scope'][0] ?? '',
 		'kind' => $fields['tfbz_record_kind'][0] ?? '',
 	);
@@ -93,7 +96,7 @@ function tfbz_catalog_refresh_metrics( int $title ): void {
 						if ( ! isset( $row[ $metric ] ) ) {
 							continue;
 						}
-						$order = array( $row['cutoff'], $row['verified_at'], $id );
+						$order = array( $row['priority'], $row['cutoff'], $row['verified_at'], $id );
 						if ( ! isset( $latest[ $metric ] ) || $order > $latest[ $metric ]['order'] ) {
 							$latest[ $metric ] = array( 'order' => $order, 'value' => $row[ $metric ], 'report_id' => $id, 'source_url' => $row['source_url'] );
 						}

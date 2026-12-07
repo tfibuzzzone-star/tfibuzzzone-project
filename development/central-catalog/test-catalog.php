@@ -88,13 +88,15 @@ $rows[13] = array( 'type' => 'tfbz_movie', 'status' => 'draft', 'post_title' => 
 same( 'catalog_ambiguous_identity', tfbz_catalog_find( 'movie', 99 )->get_error_code() );
 
 $report = array( 'cutoff' => '2020-10-25T00:00:00Z', 'verified_at' => '2020-10-26T00:00:00Z',
-	'source_url' => 'https://www.example.com/box-office', 'language_scope' => 'all_languages', 'kind' => 'cumulative',
+	'source_url' => 'https://www.example.com/box-office', 'source_type' => 'producer', 'language_scope' => 'all_languages', 'kind' => 'cumulative',
 	'bo_india_net_cr' => '0', 'bo_overseas_usd_m' => '2.4', 'bo_worldwide_cr' => '-5' );
 $approved = array( array( 'host' => 'example.com', 'auto_publish' => true ) );
 same( array(), tfbz_catalog_box_observation( $report ) );
 $result = tfbz_catalog_box_observation( $report, $approved );
 same( 0.0, $result['bo_india_net_cr'] );
 same( 2.4, $result['bo_overseas_usd_m'] );
+same( 3, $result['priority'] );
+same( array(), tfbz_catalog_box_observation( array_replace( $report, array( 'source_type' => 'unlicensed' ) ), $approved ) );
 same( false, isset( $result['bo_worldwide_cr'] ) );
 same( array(), tfbz_catalog_box_observation( array_replace( $report, array( 'kind' => 'daily' ) ), $approved ) );
 same( array(), tfbz_catalog_box_observation( array_replace( $report, array( 'source_url' => 'https://example.com.evil.test/report' ) ), $approved ) );
