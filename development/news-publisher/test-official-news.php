@@ -82,6 +82,10 @@ $feed = '<?xml version="1.0"?>'
 	. '<title>' . $title . '</title><published>' . $published . '</published></entry></feed>';
 $entry = tfbz_official_news_entries( $feed, $channel_id )[0];
 expect_news( $video_id, $entry['id'], 'Atom feed video' );
+$short_header = preg_replace( '~<yt:channelId>UC~', '<yt:channelId>', $feed, 1 );
+expect_news( $video_id, tfbz_official_news_entries( $short_header, $channel_id )[0]['id'], 'Short feed ID with exact entry channel' );
+$foreign_entry = str_replace( '<yt:videoId>' . $video_id . '</yt:videoId><yt:channelId>' . $channel_id, '<yt:videoId>' . $video_id . '</yt:videoId><yt:channelId>UCforeign', $feed );
+expect_news( array(), tfbz_official_news_entries( $foreign_entry, $channel_id ), 'Foreign entry is never accepted from a verified feed' );
 expect_news( 'unverified_channel_feed', tfbz_official_news_entries( $feed, 'wrong-channel' )->get_error_code(), 'Wrong Atom feed channel' );
 expect_news( 'unsupported_feed', tfbz_official_news_entries( '<!DOCTYPE feed>' . $feed, $channel_id )->get_error_code(), 'DTD rejected' );
 expect_news( array( 'film' => 'Film Name', 'type' => 'teaser' ), tfbz_official_news_subject( $title ), 'Official teaser' );

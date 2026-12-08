@@ -12,6 +12,7 @@ class WP_Error {
 	public function get_error_code() { return $this->code; }
 }
 function add_action() {}
+function tfbz_official_news_film( $title ) { return 'Example Film' === $title; }
 function get_option( $key, $default = false ) { return $GLOBALS['newsroom_options'][ $key ] ?? $default; }
 function is_wp_error( $value ) { return $value instanceof WP_Error; }
 function wp_parse_url( $url, $component = -1 ) { return parse_url( $url, $component ); }
@@ -74,9 +75,9 @@ function expect_editorial( $expected, $actual, string $label ): void {
 
 $brief = array(
 	'event_id' => 'editorial-fixture-2026', 'title' => 'Example Film', 'year' => 2026,
-	'category' => 'Telugu Cinema', 'media_type' => 'movie', 'is_second_hand' => true,
+	'category' => 'Telugu Cinema', 'media_type' => 'movie', 'is_second_hand' => true, 'story_kind' => 'release',
 	'newly_announced' => true, 'lead_person_id' => 12,
-	'evidence' => 'Example Film will open on 12 December 2026, with a Telugu theatrical launch, according to Example Trade.',
+	'evidence' => 'Example Film will open on 12 December 2026, with a Telugu theatrical launch. The production team confirmed that the original Telugu audio will play at participating venues with English subtitles. Online ticket sales begin on 10 December, and evening screenings will include a short introduction from the director.',
 	'sources' => array( array( 'name' => 'Example Trade', 'url' => 'https://example-trade.test/release' ) ),
 );
 $model = array(
@@ -84,7 +85,7 @@ $model = array(
 	'subheadline' => 'The film will reach cinemas in December with a Telugu theatrical launch set for the twelfth.',
 	'tmdb_search_query' => 'Example Film', 'media_type' => 'movie', 'category' => 'Telugu Cinema',
 	'is_second_hand' => true, 'sources' => $brief['sources'],
-	'article_body_html' => '<p>Example Film will open in Telugu cinemas on 12 December 2026.</p>',
+	'article_body_html' => '<p>Example Film opens in cinemas on 12 December 2026. Participating venues will screen the original Telugu audio with English subtitles.</p><p>Online ticket sales start on 10 December. The director will introduce the film in a short segment before the evening screenings.</p>',
 );
 
 $model_output = '{"status":"ABORT","reason":"Insufficient verified facts"}';
@@ -121,21 +122,22 @@ $GLOBALS['duplicates'] = array( 55 );
 expect_editorial( 'already_covered', tfbz_editorial_run( $brief, 7, false )['status'], 'Already staged event skipped' );
 unset( $GLOBALS['duplicates'], $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
 $official_brief = array_replace( $brief, array( 'is_second_hand' => false ) );
+$official_release = array( 'kind' => 'release', 'date' => '2026-12-12', 'verified_official' => true );
 $model_output = wp_json_encode( array_replace( $model, array( 'is_second_hand' => false ) ) );
 $verification_output = '{"approved":false}';
-expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Unverified generated claims stop public release' );
+expect_editorial( 'editorial_release_not_verified', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['status'], 'Unverified generated claims stop public release' );
 expect_editorial( false, isset( $GLOBALS['written'] ), 'Rejected release creates no draft' );
 $verification_output = '{"approved":true}';
-expect_editorial( 'editorial_no_cleared_artwork', tfbz_editorial_run( array_replace( $official_brief, array( 'newly_announced' => false ) ), 7, false, true )['status'], 'Missing cleared artwork stops public release' );
-expect_editorial( 'would_publish', tfbz_editorial_run( $official_brief, 7, true, true )['status'], 'Public release preview verifies without writing' );
+expect_editorial( 'editorial_no_cleared_artwork', tfbz_editorial_run( array_replace( $official_brief, array( 'newly_announced' => false ) ), 7, false, true, $official_release )['status'], 'Missing cleared artwork stops public release' );
+expect_editorial( 'would_publish', tfbz_editorial_run( $official_brief, 7, true, true, $official_release )['status'], 'Public release preview verifies without writing' );
 expect_editorial( false, isset( $GLOBALS['written'] ), 'Public release preview does not write' );
-expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, true )['status'], 'Verified official revision publishes directly' );
+expect_editorial( 'published', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['status'], 'Verified official revision publishes directly' );
 expect_editorial( 'publish', $GLOBALS['written']['post_status'], 'WordPress post is public' );
 expect_editorial( false, strpos( $GLOBALS['written']['post_content'], '>Source +</summary>' ), 'Published first-hand story has direct attribution' );
 $model_output = wp_json_encode( $model );
 unset( $GLOBALS['written'], $GLOBALS['set_thumbnail'] );
 expect_editorial( 'editorial_independent_sources_required', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Second-hand brief without independent proof stays unpublished' );
-$quote = 'Example Film will open on 12 December 2026, with a Telugu theatrical launch.';
+$quote = $brief['evidence'];
 $brief['verification_sources'] = array( array( 'name' => 'Example Studio', 'url' => 'https://example-studio.test/announce', 'quote' => $quote ) );
 expect_editorial( 'editorial_corroboration_unverified', tfbz_editorial_run( $brief, 7, false, true )['status'], 'Unreachable corroboration prevents publishing' );
 $GLOBALS['source_responses']['https://example-studio.test/announce'] = array( 'status' => 200, 'body' => '<p>' . $quote . '</p>' );
@@ -179,32 +181,19 @@ if ( function_exists( 'simplexml_load_string' ) ) {
 expect_editorial( array( 'status' => 'editorial_verified_feed_invalid' ), tfbz_editorial_parse_brief_feed( '<!DOCTYPE rss><rss/>', 'rss' ), 'RSS DTD rejected' );
 echo "Newsroom options, authenticated tokens, currency and feed tests passed.\n";
 
-$breaking = array_replace( $brief, array( 'category' => 'Box Office', 'evidence' => 'Example Film earned ₹42.5 Crore in India and $2.4 Million overseas.' ) );
-$breaking['verification_sources'][0]['quote'] = $breaking['evidence'];
-$GLOBALS['source_responses']['https://example-studio.test/announce']['body'] = '<p>' . $breaking['evidence'] . '</p>';
-$GLOBALS['source_responses']['https://example-trade.test/release'] = array( 'status' => 200, 'body' => '<p>' . $breaking['evidence'] . '</p>' );
-$GLOBALS['provider_error'] = 429;
-$outcome = tfbz_editorial_run( $breaking, 7, false, true );
-expect_editorial( 'published', $outcome['status'], 'Verified breaking story publishes after a provider error' );
-expect_editorial( 'template_fallback', $outcome['generation'], '429 routes to template' );
-expect_editorial( true, false !== strpos( $GLOBALS['written']['post_content'], '₹ 42.5 Crore' ) && false !== strpos( $GLOBALS['written']['post_content'], '$ 2.4 Million' ), 'Verified numbers rendered with required currency units' );
-expect_editorial( false, strpos( explode( '<details', $GLOBALS['written']['post_content'] )[0], 'Example Trade' ), 'Template keeps source out of article body' );
-unset( $GLOBALS['provider_error'] );
-$GLOBALS['newsroom_options']['tfbz_editorial_generation_mode'] = 'template';
-$calls = $GLOBALS['provider_calls'];
-$outcome = tfbz_editorial_run( $breaking, 7, false, true );
-expect_editorial( 'template', $outcome['generation'], 'Forced templates do not require the provider' );
-expect_editorial( $calls, $GLOBALS['provider_calls'], 'No AI call for a template' );
-$broken = $breaking;
-$broken['evidence'] = 'Example Film earned ₹ 45 Crore in India.';
-$GLOBALS['source_responses']['https://example-trade.test/release']['body'] = $broken['evidence'];
-expect_editorial( 'editorial_template_no_verified_figures', tfbz_editorial_run( $broken, 7, false, true )['status'], 'An independently disputed figure is withheld' );
-$GLOBALS['source_responses']['https://example-trade.test/release']['body'] = '<p>Unrelated text.</p>';
-expect_editorial( 'editorial_template_source_unverified', tfbz_editorial_run( $breaking, 7, false, true )['status'], 'Template checks the live first cited evidence' );
-unset( $GLOBALS['newsroom_options']['tfbz_editorial_generation_mode'] );
-$official_release = array( 'kind' => 'release', 'date' => '2026-12-12' );
+$breaking = array_replace( $brief, array( 'category' => 'Box Office' ) );
+expect_editorial( 'editorial_story_out_of_scope', tfbz_editorial_run( $breaking, 7, false, true )['status'], 'Excluded category stays unpublished' );
+$tmdb_only = array_replace( $brief, array( 'sources' => array( array( 'name' => 'TMDB', 'url' => 'https://www.themoviedb.org/movie/17' ) ) ) );
+expect_editorial( 'editorial_primary_news_source_required', tfbz_editorial_run( $tmdb_only, 7, true, true )['status'], 'TMDB-only source is held' );
+$other_language = array_replace( $brief, array( 'title' => 'Unverified Film' ) );
+expect_editorial( 'editorial_telugu_title_unverified', tfbz_editorial_run( $other_language, 7, true, true )['status'], 'An unverified language is held' );
+expect_editorial( 'editorial_body_under_250_characters', tfbz_editorial_copy_error( '<p>' . str_repeat( 'a', 249 ) . '</p>' ), '249 characters are held' );
+expect_editorial( '', tfbz_editorial_copy_error( '<p>' . str_repeat( 'అ', 250 ) . '</p>' ), '250 Unicode characters pass' );
+expect_editorial( 'editorial_repeated_body', tfbz_editorial_copy_error( $model['article_body_html'] . '<p>The director will introduce the film in a short segment before the evening screenings.</p>' ), 'Repeated sentence is held' );
 $GLOBALS['provider_error'] = 402;
-expect_editorial( 'template_fallback', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['generation'], 'Billing error falls back for verified studio news' );
+$outcome = tfbz_editorial_run( $official_brief, 7, false, true, $official_release );
+expect_editorial( 'template_fallback', $outcome['generation'], 'Billing error falls back for studio news' );
+expect_editorial( 'editorial_body_under_250_characters', $outcome['status'], 'Short fallback is held' );
 unset( $GLOBALS['provider_error'] );
 $model_output = '{"status":"ABORT","reason":"Insufficient verified facts"}';
 expect_editorial( 'editorial_aborted', tfbz_editorial_run( $official_brief, 7, false, true, $official_release )['status'], 'AI editorial abort never falls back' );

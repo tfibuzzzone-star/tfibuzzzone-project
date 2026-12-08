@@ -79,6 +79,59 @@ function tfbz_editorial_existing_event( array $brief ): bool {
 	return $existing || $already_in_copy || $legacy_event;
 }
 
+function tfbz_editorial_is_telugu_title( array $brief ): bool {
+	if ( ! function_exists( 'tfbz_catalog_find' ) ) {
+		return 'movie' === $brief['media_type'] && function_exists( 'tfbz_official_news_film' )
+			&& (bool) tfbz_official_news_film( $brief['title'] );
+	}
+	$kind = $brief['media_type'];
+	$id = (int) ( $brief['tmdb_id'] ?? 0 );
+	$year = (int) ( $brief['year'] ?? 0 );
+	$local = tfbz_catalog_find( $kind, 0, $brief['title'], $year );
+	if ( is_wp_error( $local ) ) {
+		return false;
+	}
+	if ( $local ) {
+		if ( $id && $local !== tfbz_catalog_find( $kind, $id ) ) {
+			return false;
+		}
+		$language = tfbz_catalog_value( $local, 'original_language' );
+		return 'te' === $language || ( ! $language && has_term( 'telugu', 'tfbz_film_language', $local ) );
+	}
+	$matched = tfbz_catalog_tmdb_find( $kind, $brief['title'], $year );
+	if ( ! is_int( $matched ) || $matched < 1 || ( $id && $id !== $matched ) ) {
+		return false;
+	}
+	$detail = tfbz_catalog_tmdb_details( $kind, $matched );
+	return is_array( $detail ) && 'te' === ( $detail['original_language'] ?? '' );
+}
+
+function tfbz_editorial_publish_scope_error( array $brief, ?array $event ): string {
+	if ( ! empty( $event['catalog_sync'] ) ) {
+		return 'editorial_catalog_only';
+	}
+	$has_news_source = false;
+	foreach ( $brief['sources'] as $source ) {
+		$host = strtolower( (string) wp_parse_url( $source['url'], PHP_URL_HOST ) );
+		if ( ! preg_match( '/(?:^|\.)(?:themoviedb\.org|tmdb\.org)$/D', rtrim( $host, '.' ) ) ) {
+			$has_news_source = true;
+			break;
+		}
+	}
+	if ( ! $has_news_source || ( ! $brief['is_second_hand'] && empty( $event['verified_official'] ) ) ) {
+		return 'editorial_primary_news_source_required';
+	}
+	$kind = $event['kind'] ?? $brief['story_kind'] ?? '';
+	$allowed = array( 'release', 'released', 'streaming', 'premiere', 'teaser', 'trailer', 'glimpse', 'poster', 'cast', 'production', 'celebrity', 'ticket-pricing' );
+	if ( ! in_array( $kind, $allowed, true ) || in_array( $brief['category'], array( 'Box Office', 'Indian Cinema' ), true ) ) {
+		return 'editorial_story_out_of_scope';
+	}
+	if ( ! tfbz_editorial_is_telugu_title( $brief ) ) {
+		return 'editorial_telugu_title_unverified';
+	}
+	return '';
+}
+
 function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $publish = false, ?array $catalog = null ): array {
 	if ( ! tfbz_editorial_valid_brief( $brief ) ) {
 		return array( 'status' => 'editorial_invalid_brief' );
@@ -109,6 +162,12 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 	}
 	if ( tfbz_editorial_existing_event( $brief ) ) {
 		return array( 'status' => 'already_covered' );
+	}
+	if ( $publish && ( $scope_error = tfbz_editorial_publish_scope_error( $brief, $catalog ) ) ) {
+		return array( 'status' => $scope_error );
+	}
+	if ( ! empty( $catalog['verified_official'] ) ) {
+		$brief['story_kind'] = $catalog['kind'];
 	}
 	// Editorial rejections are final. Only availability errors route to a verified template.
 	unset( $brief['corroboration'] );
@@ -142,6 +201,9 @@ function tfbz_editorial_run( array $brief, int $author, bool $preview, bool $pub
 		if ( is_wp_error( $article ) ) {
 			return array( 'status' => $article->get_error_code(), 'generation' => $route );
 		}
+	}
+	if ( $publish && ( $copy_error = tfbz_editorial_copy_error( $article['article_body_html'] ) ) ) {
+		return array( 'status' => $copy_error, 'generation' => $route );
 	}
 	$category = get_category_by_slug( tfbz_editorial_categories()[ $article['category'] ] );
 	if ( ! $category && ! empty( $catalog['catalog_sync'] ) && 'Indian Cinema' === $article['category'] ) {

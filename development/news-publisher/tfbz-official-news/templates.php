@@ -28,6 +28,7 @@ function tfbz_template_deck( string $kind ): string {
 		'streaming' => 'The release listing gives the project a digital date, with Indian streaming availability shown separately where listed.',
 		'premiere' => 'The series listing includes its first air date and, where available, current streaming options for audiences in India.',
 		'teaser' => 'The first footage offers an official look at the production ahead of its next update for audiences.',
+		'glimpse' => 'The studio has released a short preview of the film through its official channel for viewers.',
 		'trailer' => 'The official footage offers a first look at the production ahead of its next update for audiences.',
 		'cast' => 'The announcement adds a new name to the cast, with further production details yet to be covered here.',
 	);
@@ -176,9 +177,13 @@ function tfbz_template_story( array $brief, ?array $catalog = null ) {
 			'streaming' => array( 'digital release date listed', 'is listed for a digital release in India on ' ),
 			'premiere' => array( 'series premiere date listed', 'has a listed series premiere date of ' ),
 			'teaser' => array( 'shares official teaser', 'has an official teaser dated ' ),
+			'glimpse' => array( 'shares an official glimpse', 'has an official glimpse dated ' ),
 			'trailer' => array( 'drops official trailer', 'has an official trailer dated ' ),
 			'cast' => array( 'shares official cast reveal', 'has an official cast reveal dated ' ),
 		);
+		if ( ! empty( $catalog['verified_official'] ) && 'release' === $kind ) {
+			$hooks['release'] = array( 'sets theatrical release date', 'is scheduled to open in cinemas on ' );
+		}
 		if ( ! $date || ! isset( $hooks[ $kind ] ) ) {
 			return new WP_Error( 'editorial_template_no_catalog_event' );
 		}

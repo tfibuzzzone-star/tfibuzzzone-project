@@ -31,7 +31,7 @@ function tfbz_newsroom_record_outcome( array $report ): void {
 
 function tfbz_newsroom_dispatch( string $trigger, bool $preview = false ): array {
 	$checked = array( 'checked_at' => gmdate( DATE_ATOM ), 'trigger' => $trigger );
-	if ( ! $preview && 'catalog_sample' !== $trigger && ! get_option( TFBZ_OFFICIAL_NEWS_ENABLED, false ) ) {
+	if ( ! $preview && ! get_option( TFBZ_OFFICIAL_NEWS_ENABLED, false ) ) {
 		return $checked + array( 'status' => 'publishing_paused' );
 	}
 	if ( $preview ) {
@@ -61,7 +61,7 @@ function tfbz_newsroom_dispatch( string $trigger, bool $preview = false ): array
 	};
 	register_shutdown_function( $release );
 	try {
-		if ( ! in_array( $trigger, array( 'manual', 'catalog_sample' ), true ) ) {
+		if ( 'manual' !== $trigger ) {
 			$slot = intdiv( time(), TFBZ_OFFICIAL_NEWS_INTERVAL );
 			$initialized = $wpdb->query(
 				"INSERT IGNORE INTO {$wpdb->options} (option_name, option_value, autoload)
@@ -77,15 +77,9 @@ function tfbz_newsroom_dispatch( string $trigger, bool $preview = false ): array
 			}
 			update_option( 'tfbz_newsroom_last_scheduled', $checked + array( 'status' => 'running' ), false );
 		}
-		if ( 'catalog_sample' === $trigger ) {
-			$author = get_user_by( 'login', 'tfibuzzzone' );
-			$catalog = $author ? tfbz_newsroom_run_catalog( (int) $author->ID, false, 1 ) : array( 'status' => 'missing_newsroom_author' );
-			$report = $checked + array( 'catalog' => $catalog, 'status' => $catalog['status'] );
-		} else {
-			$report = tfbz_official_news_run( false ) + $checked + array( 'status' => 'complete' );
-		}
+		$report = tfbz_official_news_run( false ) + $checked + array( 'status' => 'complete' );
 		tfbz_newsroom_record_outcome( $report );
-		if ( ! in_array( $trigger, array( 'manual', 'catalog_sample' ), true ) ) {
+		if ( 'manual' !== $trigger ) {
 			update_option( 'tfbz_newsroom_last_scheduled', $report, false );
 		}
 		return $report;
@@ -113,15 +107,6 @@ add_action( 'admin_post_tfbz_newsroom_run', static function () {
 		update_option( 'tfbz_official_news_preview', $report, false );
 	}
 	update_option( 'tfbz_newsroom_last_manual', $report, false );
-	tfbz_editorial_settings_redirect();
-} );
-
-add_action( 'admin_post_tfbz_newsroom_catalog_sample', static function () {
-	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( 'Administrator access required.', '', array( 'response' => 403 ) );
-	}
-	check_admin_referer( 'tfbz_newsroom_catalog_sample' );
-	update_option( 'tfbz_newsroom_last_manual', tfbz_newsroom_dispatch( 'catalog_sample' ), false );
 	tfbz_editorial_settings_redirect();
 } );
 

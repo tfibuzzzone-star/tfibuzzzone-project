@@ -21,6 +21,8 @@ The separate `tfbz-official-news` plugin starts with the official Mythri Movie M
 
 An editor or an approved upstream integration can also supply a verified brief through WP-CLI. This accepts second-hand sources without scraping unapproved publications. The caller supplies an event ID, exact official title, media type, editorial category, source classification, evidence and source URLs. For a newly announced title, the caller can also supply the verified lead's WordPress person ID. Evidence must already be checked against sources permitted by the Source Register. Official items and verified second-hand briefs receive a separate factual check against the evidence before unattended release. First-hand briefs supplied through WP-CLI remain drafts unless handled by the official-source scheduler.
 
+Automatic publishing is limited to Telugu movies, series and originals, including releases, official promotional material, professional cast and industry news, and verified ticket prices. Second-hand automated briefs must include `story_kind` set to one of `release`, `released`, `streaming`, `premiere`, `teaser`, `trailer`, `glimpse`, `poster`, `cast`, `production`, `celebrity` or `ticket-pricing`. The brief must match a Telugu title and cite a verified non-TMDB news source. TMDB remains available for title validation and cleared imagery. Each automated body must contain at least 250 characters of prose before the source drawer and reject repeated lines. Unsupported or thin stories stay unpublished.
+
 ```json
 {
   "event_id": "film-title-official-trailer-2026",
@@ -56,4 +58,4 @@ Disable the official ingestion option to pause scheduled drafting. Deactivation 
 
 See the [central catalog automation configuration](../central-catalog/README.md#automation-configuration) for the current WordPress settings, scheduler token and feed formats.
 
-The default Hybrid mode uses zero-token templates for TMDB catalog stories and for verified breaking news whenever the optional AI editor is unavailable. The model defaults to `gpt-4o-mini`.
+The default Hybrid mode can use zero-token templates for verified news whenever the optional AI editor is unavailable. A template that cannot meet the publication checks stays unpublished. The model defaults to `gpt-4o-mini`.

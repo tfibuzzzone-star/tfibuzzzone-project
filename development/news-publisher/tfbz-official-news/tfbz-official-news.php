@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TFIBuzzZone Official News
  * Description: Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.
- * Version: 1.7.0
+ * Version: 1.8.0
  * Requires PHP: 7.4
  */
 
@@ -111,12 +111,21 @@ function tfbz_official_news_entries( $body, $channel_id ) {
 	$feed = simplexml_load_string( $body, 'SimpleXMLElement', LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING );
 	$atom = 'http://www.w3.org/2005/Atom';
 	$yt = 'http://www.youtube.com/xml/schemas/2015';
-	if ( false === $feed || 'feed' !== $feed->getName() || $channel_id !== (string) ( $feed->children( $yt )->channelId ?? '' ) ) {
+	if ( false === $feed || 'feed' !== $feed->getName() ) {
+		return new WP_Error( 'unverified_channel_feed' );
+	}
+	$feed_channel = (string) ( $feed->children( $yt )->channelId ?? '' );
+	// Some channel feeds omit the UC prefix at the feed level. Keep exact entry
+	// channel and oEmbed verification before a video can qualify.
+	if ( ! in_array( $feed_channel, array( $channel_id, substr( $channel_id, 2 ) ), true ) ) {
 		return new WP_Error( 'unverified_channel_feed' );
 	}
 	$entries = array();
 	foreach ( $feed->children( $atom )->entry as $entry ) {
 		$data = $entry->children( $yt );
+		if ( $channel_id !== (string) $data->channelId ) {
+			continue;
+		}
 		$entries[] = array(
 			'id'        => (string) $data->videoId,
 			'channel'   => (string) $data->channelId,
@@ -130,14 +139,14 @@ function tfbz_official_news_entries( $body, $channel_id ) {
 function tfbz_official_news_subject( $title ) {
 	$parts = preg_split( '/\s*[|｜]\s*/u', trim( $title ), 2 );
 	$heading = $parts[0] ?? '';
-	if ( preg_match( '/\b(?:rumou?rs?|leak(?:ed)?|alleg(?:ed|ations?)|controversy|exposed|arrest(?:ed)?|affair|divorce|reaction|breakdown|launch event|glimpse|promo|fan\s*made|concept)\b/iu', $title ) ) {
+	if ( preg_match( '/\b(?:rumou?rs?|leak(?:ed)?|alleg(?:ed|ations?)|controversy|exposed|arrest(?:ed)?|affair|divorce|reaction|breakdown|launch event|promo|fan\s*made|concept)\b/iu', $title ) ) {
 		return null;
 	}
 	if ( preg_match( '/^(.+?)\s*(?:[–—:\-]\s*)?\s+(?:Official\s+Theatrical\s+Release\s+Date\s*[:–—-]\s*|In\s+(?:Theatres|Theaters|Cinemas)\s+(?:On|From)\s+)(\d{4}-\d{2}-\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]+\s+\d{4}|[A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4})$/iu', $heading, $matches ) ) {
 		$date = tfbz_official_news_release_date( $matches[2] );
 		return $date ? array( 'film' => trim( $matches[1], " -\t" ), 'type' => 'release-date', 'release_date' => $date ) : null;
 	}
-	if ( ! preg_match( '/^(.+?)\s*(?:[–—:\-]\s*)?\s+Official\s+(?:(?:Telugu|Theatrical)\s+)?(Trailer|Teaser)(?:\s*\(Telugu\))?$/iu', $heading, $matches ) ) {
+	if ( ! preg_match( '/^(.+?)\s*(?:[–—:\-]\s*)?\s+Official\s+(?:(?:Telugu|Theatrical)\s+)?(Trailer|Teaser|Glimpse)(?:\s*\(Telugu\))?$/iu', $heading, $matches ) ) {
 		return null;
 	}
 	return array( 'film' => trim( $matches[1], " -\t" ), 'type' => strtolower( $matches[2] ) );
@@ -331,6 +340,7 @@ function tfbz_official_news_run( $preview ) {
 			continue;
 		}
 		$studio_event = array(
+			'verified_official' => true,
 			'kind' => $fact['release_date'] ? 'release' : $fact['type'],
 			'date' => $fact['release_date'] ?: wp_date( 'Y-m-d', $fact['date'], new DateTimeZone( 'Asia/Kolkata' ) ),
 		);
@@ -343,6 +353,5 @@ function tfbz_official_news_run( $preview ) {
 		}
 	}
 	$report['second_hand'] = tfbz_editorial_run_second_hand_feed( (int) $author->ID, $preview );
-	$report['catalog'] = tfbz_newsroom_run_catalog( (int) $author->ID, $preview );
 	return $report;
 }
