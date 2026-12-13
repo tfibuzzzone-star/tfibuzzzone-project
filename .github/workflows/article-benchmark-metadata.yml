@@ -1,0 +1,32 @@
+name: Article benchmark metadata import
+on:
+  pull_request:
+    paths:
+      - 'metadata/article-benchmark/**'
+      - '.github/workflows/article-benchmark-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import twice and verify immutable snapshot
+        run: |
+          python - <<'PY'
+          import importlib.util, tempfile
+          from pathlib import Path
+          p = Path('metadata/article-benchmark/v1/load_metadata.py')
+          spec = importlib.util.spec_from_file_location('loader',p)
+          loader = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(loader)
+          with tempfile.TemporaryDirectory() as temp:
+              db = Path(temp)/'qa.sqlite'
+              first = loader.load(db)
+              second = loader.load(db)
+              assert not first['already_loaded'] and second['already_loaded']
+              assert first['snapshot_id'] == second['snapshot_id']
+              assert first['counts'] == second['counts']
+              print(first)
+          PY

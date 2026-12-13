@@ -1,0 +1,20 @@
+index,Reference,Evidence retrieved / limits,URL
+0,Variety Australia,Search excerpt: precise date/time; full article fetch cache miss; reference video hub only.,https://au.variety.com/2026/film/news/toni-collette-directorial-debut-best-of-screen-australia-41262/
+1,Deadline,Search attempted; article-level evidence not retrieved. Hub recording only.,https://deadline.com/
+2,IndieWire,Newsletter preferences accessible; article-level evidence not retrieved. Hub recording only.,https://preferences.mail.indiewire.com/preferences
+3,Rolling Stone Australia,Trailer article retrieved; layout and interaction not measured.,https://au.rollingstone.com/movies/movie-news/supergirl-blondie-teaser-trailer-88652/
+4,Vulture,Article text shows photo attribution and contextual review links. No computed CSS.,https://www.vulture.com/article/best-movies-2025-new-films.html
+5,Pitchfork,"Film scores feature: H1, deck, byline, date, visual credits, save control, interviews. No runtime test.",https://pitchfork.com/features/lists-and-guides/the-50-best-movie-scores-of-all-time/?page=1
+6,The A.V. Club,Search excerpt shows film review credits; opening current sample blocked 403. Previous audit text used narrowly.,https://www.avclub.com/hamlet-review
+7,Heavy,Search excerpt has updated time; article opening cache miss; previous audit policy used narrowly.,https://heavy.com/sports/nfl/denver-broncos/super-bowl-champions-movie-vernon-davis/
+8,Upworthy,Movies category retrieved in search; no individual article visual evidence.,https://www.upworthy.com/category/movies-pop-culture/
+9,Vibe,Search attempted; no comparable article retrieved.,https://www.vibe.com/
+10,WCAG 2.2,Official accessibility reference; no claim of full compliance.,https://www.w3.org/WAI/WCAG22/quickref/
+11,Core Web Vitals,Official LCP/INP/CLS reference; no performance trace collected.,https://web.dev/articles/vitals
+12,Google Search Central,Official Article structured data guide; no live schema validation.,https://developers.google.com/search/docs/appearance/structured-data/article
+13,Source register,Restricts reuse; no unapproved imagery or third-party embed.,https://tfibuzzzone.com/?page_id=939
+14,Candidate,Private page 5105 saved 13:28:39 SGT; original article 4523 and global template unchanged.,https://tfibuzzzone.com/?page_id=5105&preview=true
+15,Readback QA,JS syntax valid; one H1; all IDs unique; five TOC links resolve; 18 open/close divs; no iframe; Coming Soon on.,https://tfibuzzzone.com/?page_id=5105&preview=true
+16,Visual QA,390x844 screenshot service returned Coming Soon only. No independent acceptance.,https://tfibuzzzone.com/
+17,Selection policy,Ratings are subjective narrow-feature suitability scores; no fabricated 10/10 or all-publisher ranking. Missing evidence: no winner/no rating.,
+18,Release gate,"Full computed CSS, mobile/desktop interactions, performance, imagery rights, staged deployment and independent reviewers required.",https://github.com/tfibuzzzone-star/tfibuzzzone-project/blob/master/GOAL.md
