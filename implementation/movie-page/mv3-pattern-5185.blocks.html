@@ -1,6 +1,6 @@
 <!-- wp:html -->
 <script id="tfbz-mv3-js">
-/* mv3 (29 Nov): clean H1 (no "(YYYY)"), "More like this" from shared stars/director/genre. Remove this block to roll back. */
+/* mv3 (29 Nov): clean H1 (no "(YYYY)"), "More like this" from shared stars/director/genre. Runs only on film pages. Remove the footer reference to roll back. */
 (function(){
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function clean(s){return s.replace(/\s*\((19|20)\d\d\)\s*$/,'')}
@@ -34,6 +34,51 @@ function init(){
    if(window.tfbzPopScan)window.tfbzPopScan();
   });
  }).catch(function(){});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+<script id="tfbz-scale5-js">
+/* Score scale (owner decision 29 Nov 16:56): show every critic score out of 5. One place to change: TFBZ_SCALE. */
+(function(){
+var S=window.TFBZ_SCALE=5;if(S!==5)return;
+function f(v10){var v=Math.round(v10/2*100)/100;return String(v)}
+function conv(root){
+ root.querySelectorAll('.tfbz-meter-critic > p strong:not([data-s5])').forEach(function(st){var m=st.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*10$/);st.dataset.s5='1';if(m)st.textContent=f(+m[1])+' / 5'});
+ root.querySelectorAll('.tfbz-meter-critic > p:not([data-s5])').forEach(function(p){p.dataset.s5='1';if(/ten-point scale/.test(p.textContent))p.textContent=p.textContent.replace('ten-point scale','five-point scale')});
+ root.querySelectorAll('.mv-sc b:not([data-s5]),.tb-sc:not([data-s5]),.dh-pscore:not([data-s5])').forEach(function(b){var sm=b.querySelector('small');if(!sm||!/^\s*\/\s*10\s*$/.test(sm.textContent))return;var t=b.firstChild;var m=t&&t.nodeType===3&&t.textContent.match(/^(\D*?)(\d+(?:\.\d+)?)(\s*)$/);if(!m)return;b.dataset.s5='1';t.textContent=m[1]+f(+m[2])+m[3];sm.textContent='/5';var al=b.getAttribute('aria-label');if(al)b.setAttribute('aria-label',al.replace(/(\d+(?:\.\d+)?) out of 10/,function(_,x){return f(+x)+' out of 5'}))});
+ root.querySelectorAll('.tb-sheet label,.tb-chips button').forEach(function(l){[].forEach.call(l.childNodes,function(n){if(n.nodeType===3&&/7 and above/.test(n.textContent))n.textContent=n.textContent.replace('7 and above','3.5 and above')})});
+ root.querySelectorAll('.dh-psub:not([data-s5])').forEach(function(p){p.dataset.s5='1';p.textContent=p.textContent.replace('out of 10','out of 5')});
+ root.querySelectorAll('.dh-pick:not([data-s5])').forEach(function(a){var al=a.getAttribute('aria-label')||'';var m=al.match(/(\d+(?:\.\d+)?) out of 10/);a.dataset.s5='1';if(m)a.setAttribute('aria-label',al.replace(m[0],f(+m[1])+' out of 5'))});
+ root.querySelectorAll('.dh-score:not([data-s5])').forEach(function(b){var ti=b.getAttribute('title')||'';var m=ti.match(/(\d+(?:\.\d+)?)\/10/);if(!m)return;b.dataset.s5='1';var v=f(+m[1]);b.setAttribute('title',ti.replace(m[0],v+'/5'));var t=b.firstChild;if(t&&t.nodeType===3)t.textContent=t.textContent.replace(/\d+(?:\.\d+)?/,v)});
+}
+function run(){conv(document)}
+var q=false;var mo=new MutationObserver(function(){if(q)return;q=true;requestAnimationFrame(function(){q=false;run()})});
+function boot(){run();mo.observe(document.body,{childList:true,subtree:true})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+</script>
+<script id="tfbz-credits-js">
+/* credits v1 (29 Nov): when a film has no linked cast/director terms yet, show the names from its record (text only, no links) and hide empty Details rows. */
+(function(){
+function ini(n){var w=n.replace(/[^A-Za-z\s.]/g,' ').split(/[\s.]+/).filter(function(x){return x.length&&!/^(jr|sr)$/i.test(x)});return (w.length>1?w[0][0]+w[w.length-1][0]:(w[0]||'').slice(0,2)).toUpperCase()}
+function names(s){return s.replace(/\([^)]*\)/g,'').split(/,|\band\b|\bwith\b/).map(function(x){return x.trim().replace(/\.$/,'')}).filter(function(x){return x.length>1&&x.length<40})}
+function init(){var film=document.querySelector('.dz-film');if(!film||film.dataset.cr)return;film.dataset.cr='1';
+ var m=document.body.className.match(/postid-(\d+)/);if(!m)return;
+ var roles=[].slice.call(film.querySelectorAll('#dz-cast .dz-role'));var ppl=roles.map(function(r){var n=r.nextElementSibling;if(n&&n.classList.contains('dz-people'))return n;var d=document.createElement('div');d.className='wp-block-post-terms dz-people';r.after(d);return d});
+ var needCast=ppl[0]&&!ppl[0].querySelector('a'),needDir=ppl[1]&&!ppl[1].querySelector('a');
+ var rows=[].slice.call(film.querySelectorAll('.dz-row')).filter(function(r){var v=r.querySelector('.dz-v');return !v||!v.textContent.trim()});
+ if(!needCast&&!needDir&&!rows.length)return;
+ fetch('/wp-json/wp/v2/tfbz-movies/'+m[1]+'?_fields=content',{credentials:'same-origin'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+  var t=document.createElement('div');t.innerHTML=j&&j.content&&j.content.rendered||'';var txt=t.textContent.replace(/\s+/g,' ');
+  var cm=txt.match(/Cast:\s*(.+?)\.\s+(?=Director:|Producers?:|Music:|$)/),dm=txt.match(/Director:\s*([^.]+(?:\.[A-Z]\.?[^.]*)?)\./);
+  var cast=cm?names(cm[1]).slice(0,10):[],dir=dm?names(dm[1]).slice(0,3):[];
+  function fill(box,list){if(!box||!list.length)return false;list.forEach(function(n){var a=document.createElement('a');a.setAttribute('data-ini',ini(n));a.textContent=n;box.appendChild(a)});return true}
+  var hasCast=needCast?fill(ppl[0],cast):true,hasDir=needDir?fill(ppl[1],dir):true;
+  if(!hasCast&&ppl[0]){ppl[0].hidden=true;var l=ppl[0].previousElementSibling;if(l&&l.classList.contains('dz-role'))l.hidden=true}
+  if(!hasDir&&ppl[1]){ppl[1].hidden=true;var l2=ppl[1].previousElementSibling;if(l2&&l2.classList.contains('dz-role'))l2.hidden=true}
+  rows.forEach(function(r){var k=(r.querySelector('.dz-k')||{}).textContent||'';if(/^Director/i.test(k.trim())&&dir.length){var v=r.querySelector('.dz-v')||document.createElement('p');v.className='dz-v';v.textContent=dir.join(', ');if(!v.parentNode)r.appendChild(v)}else r.style.display='none'});
+ }).catch(function(){rows.forEach(function(r){r.style.display='none'})});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
