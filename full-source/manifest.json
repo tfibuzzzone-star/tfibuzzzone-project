@@ -2,9 +2,10 @@
  "captured": "2026-12-22",
  "site": "tfibuzzzone.com",
  "files": {
-  "LIFT-AND-SHIFT.md": "7e75b67f6765d34a851a13dfe87195ec0de158afbdf31a67078aab068cec8094",
+  "LIFT-AND-SHIFT.md": "b594ac13055ae0c1dc49a1ae69d40c7c090b3da58472f9e7eb0a730563c9bc6d",
   "PLUGIN-COVERAGE.md": "f1e8171560159f3fbe2cfc3b5ce4b7dac5740116b76011ab3fb79dfc8b61d15b",
-  "README.md": "884e17f097daacb0ae48a421e20aedcc977e09876e156115bdd6a091593cad1d",
+  "README.md": "8f3091d1c934455747f9fd72dd1202162068332f03c51d0a49071872343ba25b",
+  "STEP-BY-STEP.md": "582879863584cb495c9b3456e5c96c29b4a9cc97ff1f0c9d8f53340e2c404195",
   "apps/tbz_booking/.claude/agents/app-dev.md": "7dbd3c9df08bb0eb9bc67af5a798d21ae81c67e1d3fe69cbeabd2ffee680edce",
   "apps/tbz_booking/.claude/agents/backend-dev.md": "b665651ac6804526e70a5aa021924ef988b7f8f6c1057b2ddf063cdaebcdb8e4",
   "apps/tbz_booking/.claude/agents/data-researcher.md": "b622021063b076d3d1040d057a2045b63cc77e9635cc42658cf5b6d29108c1e2",

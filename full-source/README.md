@@ -1,6 +1,6 @@
 # TFIBuzzZone full source package
 
-This folder collects the source, design, configuration, published content and automation that could be read for tfibuzzzone.com on 22 December 2026. It is **not yet enough to rebuild the live site**: the PHP code of most custom plugins, the full database and the media files still have to be copied from the host. [LIFT-AND-SHIFT.md](LIFT-AND-SHIFT.md) gives the steps, and [PLUGIN-COVERAGE.md](PLUGIN-COVERAGE.md) lists every custom plugin.
+This folder collects the source, design, configuration, published content and automation that could be read for tfibuzzzone.com on 22 December 2026. It is **not yet enough to rebuild the live site**: the PHP code of most custom plugins, the full database and the media files still have to be copied from the host. [STEP-BY-STEP.md](STEP-BY-STEP.md) gives the full steps, and [PLUGIN-COVERAGE.md](PLUGIN-COVERAGE.md) lists every custom plugin.
 
 The rest of the branch is the same as `master`: plans, agent roles, design prototypes, component candidates, tests, CI workflows and the n8n sandbox.
 

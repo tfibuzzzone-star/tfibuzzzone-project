@@ -1,5 +1,7 @@
 # Lift and shift
 
+This is the short version. For every step from getting a server to switching the domain, use [STEP-BY-STEP.md](STEP-BY-STEP.md).
+
 Commands below that contact the host were written from the site's settings and have not been run. Rehearse on a private staging site first.
 
 ## 1. Copy what is missing from the host
