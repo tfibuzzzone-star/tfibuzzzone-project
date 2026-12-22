@@ -8462,21 +8462,46 @@ html body.tfbz-obsidian #tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh
   & .dh-imax .dh-imax-art img { transform: translateY(40px) !important; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 56px) !important; mask-image: linear-gradient(to bottom, transparent 0, #000 56px) !important; }
   & .dh-imax .dh-imax-art::before { border-radius: 0 !important; }
   & .dh-imax .dh-imax-art::after { border-radius: 0 !important; background: linear-gradient(to top, #06070a 0%, #06070a 13%, rgba(6,7,10,.8) 21%, rgba(6,7,10,.56) 31%, rgba(6,7,10,.2) 42%, transparent 52%) !important; }
-  & .dh-imax .dh-imax-info { inset: auto 20px 54px !important; width: auto !important; max-width: none !important; max-inline-size: none !important; margin: 0 !important; display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; transform: none !important; }
+  & .dh-imax .dh-imax-info { inset: auto 20px 42px !important; width: auto !important; max-width: none !important; max-inline-size: none !important; margin: 0 !important; display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; transform: none !important; }
   & .dh-imax .dh-acts { justify-content: center !important; }
   & .dh-imax .dh-acts > .tfbz-hero-play { min-width: 148px !important; }
   & .dh-imax .dh-acts > .dh-hwl { position: relative !important; display: grid !important; place-items: center !important; padding: 0 !important; }
   & .dh-imax .dh-acts > .dh-hwl::before { position: absolute !important; inset: 0 !important; inline-size: 100% !important; block-size: 100% !important; margin: 0 !important; transform: none !important; display: grid !important; place-items: center !important; line-height: 1 !important; }
-  & .dh-carousel-tools { background: none !important; border-color: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  & .dh-carousel-tools { bottom: 10px !important; background: none !important; border-color: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
   & .rx-section .tfbz-poster-shelf { gap: 11px !important; grid-auto-columns: calc((100vw - 53px) / 3.45) !important; grid-template-columns: none !important; padding-inline: 20px !important; scroll-padding-inline: 20px !important; margin-top: 0 !important; }
   & .rx-section .tfbz-poster-shelf > .tfbz-poster-card { flex: 0 0 calc((100vw - 53px) / 3.45) !important; width: calc((100vw - 53px) / 3.45) !important; min-width: 0 !important; border-radius: 10px !important; }
   & .rx-section h2:is(.dh-sh, #tfbz-stories-heading) { font-size: 19px !important; }
+  & #dh-sst-cards { grid-auto-columns: 84px !important; grid-template-columns: none !important; gap: 14px !important; }
+  & #dh-sst-cards > .dh-star { width: 84px !important; min-width: 0 !important; height: auto !important; }
+  & #dh-sst-cards > .dh-star .rx-tile { width: 84px !important; height: 84px !important; aspect-ratio: 1 !important; border-radius: 50% !important; overflow: hidden !important; }
+  & #dh-sst-cards > .dh-star .rx-tile > img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center 20% !important; }
+  & #dh-panel-0 .tfbz-cinema-toolbar { margin: 0 20px 12px !important; padding: 0 !important; }
+  & #dh-panel-0 .obsidian-media-title { white-space: normal !important; display: -webkit-box !important; -webkit-box-orient: vertical !important; -webkit-line-clamp: 2 !important; font-size: 13px !important; line-height: 1.25 !important; }
 }
 html body.tfbz-obsidian header#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav {
   background: linear-gradient(to bottom, rgba(6,7,10,.72), rgba(6,7,10,.34) 60%, transparent) !important; border: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
   &::before, &::after { display: none !important; }
 }
+html body.tfbz-obsidian[data-tbz-scrolled] header#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav { background: rgba(6,7,10,.96) !important; }
 }
 }
 </style>
+<script id="tbz-phone-header">
+(function(){
+/* Phone header: see-through over the hero, solid once the page scrolls, and level with the top when the admin bar scrolls away. */
+var nav=document.getElementById('tfbz-premium-nav'),bar=null,mq=matchMedia('(max-width: 767px)'),queued=false;
+if(!nav)return;
+function run(){
+ queued=false;
+ var phone=mq.matches;
+ document.body.toggleAttribute('data-tbz-scrolled',phone&&scrollY>24);
+ bar=bar||document.getElementById('wpadminbar');
+ if(!bar)return;
+ if(phone)nav.style.setProperty('top',Math.max(0,Math.round(bar.getBoundingClientRect().bottom))+'px','important');
+ else nav.style.removeProperty('top');
+}
+function ask(){if(!queued){queued=true;requestAnimationFrame(run)}}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);run();
+})();
+</script>
 <!-- /wp:html -->
