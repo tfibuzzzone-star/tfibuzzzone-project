@@ -1,0 +1,78 @@
+name: Booking QA
+on:
+  push:
+    branches-ignore: [main]
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exercise customer flow
+        run: node tests/ui-smoke.mjs
+      - name: Test WordPress and MariaDB
+        run: bash tests/integration/run.sh
+
+  # Plugin 0.7.12+: the release ZIP in wordpress-handoff/releases installed into a disposable WordPress + MariaDB,
+  # every tbz/v2 route, 100 simultaneous holds, expiry, idempotent confirm, the app at /tbz-app/ (Playwright),
+  # plain permalinks, rollback to 0.7.11. See tests/integration/platform-v2/run.sh and wordpress-handoff/TESTING.md.
+  wordpress-app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: platform/package-lock.json
+      - run: npm ci --no-audit --no-fund
+        working-directory: platform
+      # B-007: the committed latest ZIP must be the exact build of this checkout (plugin source AND app/).
+      # The build is reproducible (same source → same bytes), so any difference means a stale ZIP.
+      - name: Release ZIP is fresh (rebuild and compare SHA-256)
+        working-directory: platform
+        run: |
+          latest="$(ls ../wordpress-handoff/releases/TBZ-Booking-Preview-*.zip | sort -V | tail -1)"
+          version="$(basename "$latest" .zip)"; version="${version#TBZ-Booking-Preview-}"
+          out="$RUNNER_TEMP/wp-plugin"
+          npm run build:wp-plugin -- --version "$version" --out "$out"
+          committed="$(sha256sum "$latest" | cut -d' ' -f1)"
+          rebuilt="$(sha256sum "$out/$(basename "$latest")" | cut -d' ' -f1)"
+          echo "Committed $(basename "$latest"): $committed"
+          echo "Rebuilt from this checkout:     $rebuilt"
+          if [ "$committed" != "$rebuilt" ]; then
+            echo "::error file=wordpress-handoff/releases/$(basename "$latest")::Stale release ZIP: $(basename "$latest") does not match a rebuild of this checkout (app or plugin source changed). Run \`cd platform && npm run build:wp-plugin\` and commit the ZIP (then update its SHA-256 in wordpress-handoff/TESTING.md and the handoff checkpoint)."
+            exit 1
+          fi
+          echo "✓ $(basename "$latest") is the exact build of this checkout"
+      # B-008: shared hosts often have upload_max_filesize = 2M; WordPress rejects a larger plugin ZIP on upload.
+      - name: Release ZIP fits a 2 MB upload limit (≤ 1.9 MB)
+        run: |
+          latest="$(ls wordpress-handoff/releases/TBZ-Booking-Preview-*.zip | sort -V | tail -1)"
+          limit=1992294  # 1.9 MiB; owner staging: upload_max_filesize 2M = 2,097,152 bytes
+          bytes="$(stat -c %s "$latest")"
+          echo "$(basename "$latest"): $bytes bytes (limit $limit)"
+          if [ "$bytes" -gt "$limit" ]; then
+            echo "::error file=$latest::Release ZIP too large: $(basename "$latest") is $bytes bytes, the limit is $limit (1.9 MiB, so it uploads where upload_max_filesize = 2M = 2,097,152 bytes). List the biggest files with \`unzip -lv $latest | sort -k3 -n -r | head\` and see B-008 in docs/DEBUGGING.md."
+            exit 1
+          fi
+          echo "✓ $(basename "$latest") fits a 2 MB upload limit"
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+        working-directory: platform
+      - name: Seat layout parity (PHP port vs TypeScript)
+        run: node tests/integration/platform-v2/layout-parity.mjs
+      - name: Plugin release ZIP in WordPress (API, concurrency, app, browser)
+        run: bash tests/integration/platform-v2/run.sh
+      - name: Upload Playwright results
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wordpress-app-results
+          path: platform/test-results/wp/
+          retention-days: 14

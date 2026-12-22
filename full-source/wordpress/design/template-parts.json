@@ -1,0 +1,38 @@
+[
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//footer",
+    "slug": "footer",
+    "area": "footer",
+    "source": "custom",
+    "has_theme_file": true,
+    "title": "Footer",
+    "sha1": "a734703093a9bc18b45ff40033137653b0cf007e"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//header",
+    "slug": "header",
+    "area": "header",
+    "source": "custom",
+    "has_theme_file": true,
+    "title": "Header",
+    "sha1": "1a9793d30b8560f2583b524613a972d24214ba0a"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//the-cinema-draft-footer",
+    "slug": "the-cinema-draft-footer",
+    "area": "footer",
+    "source": "custom",
+    "has_theme_file": false,
+    "title": "THE CINEMA — Draft Footer",
+    "sha1": "3fb6b292868f7ad0e1f7fa5d131903bb54716a29"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//the-cinema-draft-header",
+    "slug": "the-cinema-draft-header",
+    "area": "header",
+    "source": "custom",
+    "has_theme_file": false,
+    "title": "THE CINEMA — Draft Header",
+    "sha1": "569eb73d99f2cacffdbd86e18f3b546a7137a4de"
+  }
+]

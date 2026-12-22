@@ -1,0 +1,8 @@
+{
+  "apiVersion": 3,
+  "name": "tfbz/cinema-dossier",
+  "title": "TFIBuzzZone Movie Dossier",
+  "category": "theme",
+  "editorScript": "tfbz-cinema-dossier-editor",
+  "supports": { "html": false, "multiple": false }
+}

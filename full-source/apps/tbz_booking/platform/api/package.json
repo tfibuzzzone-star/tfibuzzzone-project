@@ -1,0 +1,22 @@
+{
+  "name": "@tbz/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "start": "node src/main.ts",
+    "migrate": "node src/migrate.ts",
+    "seed": "node src/seed.ts",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@fastify/compress": "9.3.0",
+    "@tbz/shared": "*",
+    "fastify": "5.6.2",
+    "pg": "8.16.3"
+  },
+  "devDependencies": {
+    "@types/pg": "8.15.6"
+  }
+}

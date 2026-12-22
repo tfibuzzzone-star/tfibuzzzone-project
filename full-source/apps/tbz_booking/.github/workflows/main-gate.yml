@@ -1,0 +1,37 @@
+# Main gate: every pull request into main runs the full test suite.
+# When every check passes, the pull request is merged into main automatically (merge commit, history kept).
+# If a check fails or the branch conflicts with main, nothing is merged and the pull request stays open.
+# To stop an automatic merge, open the pull request as a draft.
+name: Main gate
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+concurrency:
+  group: main-gate-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  booking-qa:
+    uses: ./.github/workflows/booking-qa.yml
+  platform:
+    uses: ./.github/workflows/platform.yml
+  merge:
+    name: Merge into main
+    needs: [booking-qa, platform]
+    if: github.event_name == 'pull_request' && !github.event.pull_request.draft && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Merge the tested pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        # --match-head-commit: never merge a commit other than the one that was tested.
+        run: gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --merge --match-head-commit "$SHA"

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/
+media/hls/
+media/hls-building/

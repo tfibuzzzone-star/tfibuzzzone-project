@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+node_modules/
+__pycache__/
+*.pyc
+accounts.json
+.wp-cli/

@@ -1,0 +1,37 @@
+<!-- wp:html -->
+<section class="tfbz-find" aria-labelledby="tfbz-find-h">
+<style>
+.tfbz-find{max-width:960px;margin:0 auto;padding:48px 20px}
+.tfbz-find h2{font-size:clamp(2rem,6vw,3.5rem);line-height:1.05;margin:0 0 12px}
+.tfbz-find p{opacity:.8}
+.tfbz-find form{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.tfbz-find input[type=search]{flex:1 1 280px;min-height:52px;padding:0 16px;border-radius:10px;border:1px solid rgba(128,128,128,.4);font-size:16px}
+.tfbz-find button{min-height:52px;padding:0 28px;border-radius:10px;border:0;background:#D4AF37;color:#08090d;font-weight:700;font-size:15px;cursor:pointer}
+.tfbz-find .chips{display:flex;flex-wrap:wrap;gap:10px}
+.tfbz-find .chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(128,128,128,.4);font-size:13px;font-weight:600;text-decoration:none}
+</style>
+<p>SEARCH</p>
+<h2 id="tfbz-find-h">Search by movie or person</h2>
+<p>Choose a film or cast and crew search. Results open in the appropriate directory.</p>
+<h3>Find movies</h3>
+<form role="search" method="get" action="/movies/" aria-label="Search movies">
+<input type="search" name="tfbz_q" aria-label="Movie title" placeholder="Try RRR or Varanasi" required>
+<button type="submit">Find movies</button>
+</form>
+<h3>Find cast and crew</h3>
+<form role="search" method="get" action="/" aria-label="Search cast and crew">
+<input type="hidden" name="post_type" value="tfbz_person">
+<input type="search" name="s" aria-label="Person name" placeholder="Try Rajamouli or Mahesh Babu" required>
+<button type="submit">Find people</button>
+</form>
+<p>Browse instead:</p>
+<div class="chips">
+<a href="/movies/">All films</a>
+<a href="/people/">All people</a>
+<a href="/upcoming-releases/">Upcoming releases</a>
+<a href="/box-office-this-week/">Box office this week</a>
+<a href="/compare-films/">Compare two films</a>
+<a href="/telugu/telugu-box-office/">Telugu box office</a>
+</div>
+</section>
+<!-- /wp:html -->

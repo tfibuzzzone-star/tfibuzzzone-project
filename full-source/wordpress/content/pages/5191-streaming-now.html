@@ -1,0 +1,735 @@
+<!-- wp:html -->
+<div id="tfbz-browse" data-mode="streaming" data-init="1"></div>
+<!-- /wp:html -->
+
+<!-- wp:block {"ref":5189} /-->
+
+<!-- wp:html -->
+<style id="tfbz-wide-hub-5191">
+:root body:has(#tfbz-browse[data-streaming-ready]) .reading-frame .wp-block-group:has(> .wp-block-post-content),
+:root body:has(#tfbz-browse[data-streaming-ready]) .reading-frame .wp-block-post-content,
+:root body:has(#tfbz-browse[data-streaming-ready]) .reading-frame #tfbz-browse{
+  box-sizing:border-box;width:100%;max-width:1280px!important;padding-inline:0!important;margin-inline:auto!important;
+}
+:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-wrap{box-sizing:border-box;width:100%;max-width:1280px!important;padding-inline:clamp(16px,3vw,36px)!important}
+:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(min-width:600px){:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(min-width:840px){:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media(min-width:1100px){:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}}
+:root body:has(#tfbz-browse[data-streaming-ready]) #tfbz-browse .tb-bar{box-sizing:border-box;max-width:100%;margin-inline:0!important;padding-inline:0!important;flex-wrap:wrap}
+</style>
+<!-- /wp:html -->
+<!-- wp:html -->
+<style id="tfbz-streaming-css">
+#tfbz-browse[data-mode="streaming"] .ott-formats {
+  display: grid;
+  grid-template-columns: .78fr .94fr 1.24fr 1.04fr;
+  gap: 4px;
+  max-width: 580px;
+  min-width: 0;
+}
+#tfbz-browse .ott-formats button {
+  min-width: 0;
+  padding: 0 3px;
+  min-height: 42px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--mut);
+  font: 650 13px/1 Inter, system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#tfbz-browse .ott-formats button[aria-pressed="true"] { color: #0f1118; background: var(--ink); }
+#tfbz-browse .ott-platforms {
+  display: flex;
+  gap: 8px;
+  padding: 4px 3px 7px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+}
+#tfbz-browse .ott-platforms button {
+  flex: none;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #ffffff21;
+  border-radius: 999px;
+  background: #ffffff09;
+  color: var(--ink);
+  font: 600 13px/1 Inter, system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#tfbz-browse .ott-platforms button[aria-pressed="true"] { background: #f0d78a24; border-color: #f0d78a69; color: var(--gold); }
+#tfbz-browse .ott-sort-pill { position: relative; display: inline-flex; }
+#tfbz-browse .ott-sort-pill::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 13px;
+  top: calc(50% - 4px);
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+#tfbz-browse[data-mode="streaming"] .tb-bar > button { min-height: 44px; }
+#tfbz-browse .ott-sort {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 31px 0 14px;
+  border: 1px solid #ffffff2e;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 700 14px Inter, system-ui, sans-serif;
+  cursor: pointer;
+}
+#tfbz-browse .ott-sort option { color: #f9f9f9; background: #1a1d29; }
+#tfbz-browse :is(.ott-sort,.ott-card-link):focus-visible,
+#tfbz-browse :is(.ott-formats,.ott-platforms,.ott-filter-dialog) :is(button,select):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+#tfbz-browse[data-mode="streaming"] .tb-grid { gap: 24px 16px !important; }
+#tfbz-browse .ott-card-link { display: grid; min-width: 0; gap: 4px; border-radius: 14px; }
+#tfbz-browse .ott-art {
+  position: relative;
+  display: block;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #171a24;
+}
+#tfbz-browse .ott-art > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/* The catalogue has no alternate clean masters for these current listings. */
+#tfbz-browse .ott-art > img[src*="maha-sakthi-homepage-poster"] { transform: scale(1.42); transform-origin: 54% 26%; }
+#tfbz-browse .ott-art > img[src*="srimathi-homepage-poster"] { transform: scale(1.12); transform-origin: 50% 0; }
+#tfbz-browse .ott-art > img[src*="tmdb-A19f7lmCRkBc7SNxXUoAhXQTsnu"] { object-position: right center; }
+#tfbz-browse .ott-format {
+  position: absolute;
+  inset: 8px auto auto 8px;
+  padding: 4px 7px;
+  border-radius: 999px;
+  color: #fff;
+  background: #141418bd;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  font: 600 11px/1.15 Inter, system-ui, sans-serif;
+}
+#tfbz-browse[data-mode="streaming"] .ott-card-link .tb-t {
+  min-height: auto;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+  font-weight: 700;
+}
+#tfbz-browse .ott-meta {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--mut);
+  font: 500 11px/1.35 Inter, system-ui, sans-serif;
+}
+#tfbz-browse .ott-meta :is(time,.ott-score,.ott-meta-dot) { flex: none; }
+#tfbz-browse .ott-meta-dot { opacity: .75; }
+#tfbz-browse .ott-provider { min-width: 0; display: inline-flex; align-items: center; gap: 4px; }
+#tfbz-browse .ott-provider-name { overflow: hidden; text-overflow: ellipsis; }
+#tfbz-browse .ott-provider-icon {
+  display: inline-grid;
+  place-items: center;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 1px;
+  border-radius: 4px;
+  background: #ffffff19;
+  font-size: 8px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+#tfbz-browse .ott-provider-icon img { display: block; width: 12px; height: 12px; object-fit: contain; }
+#tfbz-browse .ott-filter-dialog {
+  width: min(420px,calc(100% - 32px));
+  margin: auto;
+  border: 1px solid #ffffff26;
+  border-radius: 18px;
+  padding: 22px;
+  color: var(--ink);
+  background: #1a1d29;
+}
+#tfbz-browse .ott-filter-dialog::backdrop { background: #000a; }
+#tfbz-browse .ott-filter-dialog form { display: grid; gap: 14px; }
+#tfbz-browse .ott-filter-dialog h2 { margin: 0; font-size: 22px; }
+#tfbz-browse .ott-filter-dialog label { display: grid; gap: 6px; font-size: 14px; }
+#tfbz-browse .ott-filter-dialog select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid #ffffff26;
+  color: var(--ink);
+  background: #0f1118;
+}
+#tfbz-browse .ott-dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+#tfbz-browse .ott-dialog-actions button {
+  min-height: 42px;
+  padding: 0 10px;
+  border-radius: 8px;
+  color: var(--ink);
+  border: 1px solid #ffffff26;
+  background: transparent;
+  cursor: pointer;
+}
+#tfbz-browse .ott-dialog-actions button[type="submit"] { color: #0f1118; background: var(--gold); }
+body:has(#tfbz-browse[data-streaming-ready]) #tfbz-drawer .ott-drawer-links {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+body:has(#tfbz-browse[data-streaming-ready]) #tfbz-drawer .ott-drawer-links > div { display: grid; align-content: start; }
+body:has(#tfbz-browse[data-streaming-ready]) #tfbz-drawer .ott-drawer-links strong { padding: 8px 8px 2px; color: #cfd0d8; font-size: 12px; }
+body:has(#tfbz-browse[data-streaming-ready]) #tfbz-drawer .ott-drawer-links a { overflow-wrap: break-word; }
+#tfbz-browse[data-mode="streaming"] .ott-formats {
+  grid-template-columns: none;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0,1fr);
+}
+#tfbz-browse .ott-formats button[hidden],
+#tfbz-browse .ott-platforms button[hidden],
+body:has(#tfbz-browse[data-streaming-ready]) #tfbz-drawer .ott-drawer-links a[hidden] { display: none !important; }
+#tfbz-browse .ott-provider { flex: none; white-space: nowrap; }
+#tfbz-browse .ott-provider-name { overflow: visible; text-overflow: clip; }
+#tfbz-browse .ott-score {
+  position: absolute;
+  inset: auto 8px 8px auto;
+  padding: 4px 7px;
+  color: #fff;
+  background: #141418bd;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  font: 650 11px/1.15 Inter, system-ui, sans-serif;
+}
+</style>
+<script id="tfbz-streaming-js">
+(() => {
+  const root = document.querySelector('#tfbz-browse[data-mode="streaming"]');
+  if (!root || root.dataset.streamingReady) return;
+  root.dataset.streamingReady = '1';
+  const hub = '/streaming/';
+  const formats = { all: 'All', movies: 'Movies', series: 'Web Series', originals: 'Originals' };
+  const providers = {
+    netflix: ['Netflix', 'N'], 'prime-video': ['Prime Video', 'P'], jiohotstar: ['JioHotstar', 'JH'],
+    aha: ['Aha', 'a'], zee5: ['Zee5', 'Z5'], 'sun-nxt': ['Sun NXT', 'S'], sonyliv: ['SonyLIV', 'LIV'],
+    'etv-win': ['ETV Win', 'WIN']
+  };
+  const quickPlatforms = ['jiohotstar','netflix','prime-video','aha','zee5','sun-nxt','sonyliv'];
+  const sorts = { newest:'Newest first', oldest:'Oldest first', title:'Title A–Z' };
+  const languageNames = { te:'Telugu', ta:'Tamil', ml:'Malayalam', kn:'Kannada', hi:'Hindi', en:'English', bn:'Bengali' };
+  const titleSlugs = {
+    'maha sakthi (mookuthi amman 2)':'maha-sakthi-mookuthi-amman-2-2026',
+    'garividi lakshmi':'garividi-lakshmi-2026', '418':'418-2026', 'crazy kalyanam':'crazy-kalyanam-2026',
+    'anumana pakshi':'anumana-pakshi-2026', mayookha:'mayookha-2026', '#cult':'cult-2026',
+    'melbourne mates':'tmdb-tv-344186'
+  };
+  const listingLanguages = {
+    'maha sakthi (mookuthi amman 2)':['Telugu','Tamil','Kannada','Malayalam','Hindi'],
+    'secret soldier':['Telugu','Tamil'], srimathi:['Telugu'], 'summer holidays':['Telugu'],
+    'melbourne mates':['Telugu'], scene:['Telugu','Tamil','Hindi','Kannada','Malayalam']
+  };
+  // Genre descriptors from the site's OTT coverage when the film record is untagged.
+  const listingGenres = {
+    'maha sakthi (mookuthi amman 2)':['Fantasy','Thriller'],
+    srimathi:['Drama'], 'summer holidays':['Family']
+  };
+  const today = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const parse = html => new DOMParser().parseFromString(html || '', 'text/html');
+  const clean = value => parse(value).body.textContent.trim();
+  const indexKey = value => value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'');
+  const t = (name, cls, text) => Object.assign(document.createElement(name), {className:cls || '', textContent:text || ''});
+  const distinct = values => [...new Set(values.filter(Boolean))];
+  const platformKey = value => {
+    const key = String(value || '').toLowerCase().replace(/[^a-z0-9]/g,'');
+    return ({amazonprimevideo:'prime-video',primevideo:'prime-video',sunnxt:'sun-nxt',etvwin:'etv-win',
+      hotstar:'jiohotstar',jiocinema:'jiohotstar',disneyhotstar:'jiohotstar',disneyplushotstar:'jiohotstar'})[key] || (providers[key] ? key : '');
+  };
+  function trustedUrl(value) {
+    if (!value) return '';
+    try { const u = new URL(value, location.origin); return /^https?:$/.test(u.protocol) ? u.href : ''; }
+    catch { return ''; }
+  }
+  function dateValue(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return '';
+    const result = new Date(value + 'T00:00:00Z');
+    return Number.isFinite(+result) && result.toISOString().startsWith(value) && value <= today ? value : '';
+  }
+  const formatter = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+  const compactDate = new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+  const formatDate = date => formatter.formatToParts(new Date(date + 'T00:00:00Z'))
+    .filter(part => date.slice(0,4) !== today.slice(0,4) || ['day','month'].includes(part.type))
+    .map(part => part.value).join(date.slice(0,4) === today.slice(0,4) ? ' ' : '');
+  let catalogueLoad;
+  async function get(url, type, signal) {
+    const response = await fetch(url,{credentials:'same-origin',signal});
+    if (!response.ok) throw new Error('Streaming source unavailable');
+    return response[type]();
+  }
+
+  function catalogueRecord(row) {
+    const title = clean(typeof row.title === 'object' ? row.title.rendered : row.title)
+      .replace(/\s+\(\d{4}\)$/u,'');
+    const date = dateValue(row.ott_release_date || (row.media_type === 'tv' ? row.release_date : ''));
+    const assigned = Array.isArray(row.ott_platforms) ? row.ott_platforms : (row.ott_platform || '').split(/[,;|]/);
+    const platforms = distinct(assigned.map(platformKey)).map(key => ({key}));
+    const link = trustedUrl(row.link);
+    if (!title || !link || !platforms.length || (row.ott_release_date && !date) ||
+        (row.media_type === 'tv' && row.release_date && !date)) return null;
+    const media = row._embedded?.['wp:featuredmedia']?.[0];
+    return {title, date, platforms, link, slug:row.slug,
+      poster:trustedUrl(row.poster || media?.media_details?.sizes?.medium?.source_url || media?.source_url),
+      kind:row.media_type === 'tv' ? 'series' : 'movies', original:row.ott_original === true, externalId:row.tmdb_id || null,
+      languages:distinct([...(row.languages || []),languageNames[row.original_language]]), genres:row.genres || [],
+      critic:typeof row.critic === 'number' && row.critic >= 0 && row.critic <= 5 ? row.critic : null};
+  }
+
+  async function cataloguePages(path, signal) {
+    const result = new Map();
+    let page = 1, last = 1;
+    do {
+      const response = await fetch(path + '&page=' + page,{credentials:'same-origin',signal});
+      if (!response.ok) {
+        const error = new Error('Catalogue feed unavailable');
+        error.status = response.status;
+        throw error;
+      }
+      last = Number(response.headers.get('X-WP-TotalPages') || 1);
+      for (const row of await response.json()) {
+        const record = catalogueRecord(row);
+        if (record) result.set(row.id,record);
+      }
+      page++;
+    } while (page <= last);
+    return [...result.values()];
+  }
+
+  function shelfRecords(html) {
+    const shelf = parse(html).querySelector('#tfbzdh .dh-row[aria-label="New on OTT"]');
+    return [...(shelf?.children || [])].flatMap(card => {
+      const caption = card.querySelector('.dh-cap');
+      const title = [...(caption?.childNodes || [])].filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim();
+      const date = dateValue(card.dataset.watchDate || caption?.querySelector('time')?.dateTime);
+      const poster = card.querySelector('.dh-f img');
+      const link = trustedUrl(caption?.getAttribute('href') || card.querySelector('.dh-f')?.getAttribute('href'));
+      const platforms = [];
+      for (const a of card.querySelectorAll('.tfbz-ott-provider,.dh-watchcta')) {
+        const icon = a.querySelector('img');
+        const key = platformKey(icon?.alt || a.className.match(/dh-logo-([a-z0-9]+)/)?.[1] || a.title);
+        if (key && !platforms.some(p => p.key === key)) platforms.push({key, icon:trustedUrl(icon?.getAttribute('src')), url:trustedUrl(a.getAttribute('href'))});
+      }
+      if (!title || !date || !link || !platforms.length) return [];
+      const detailSlug = titleSlugs[title.toLowerCase()];
+      const slug = new URL(link).pathname.match(/^\/movies\/([^/]+)\/?$/)?.[1] || detailSlug;
+      const detail = detailSlug ? trustedUrl('/movies/' + detailSlug + '/') : link;
+      return [{title,date,link:detail,platforms,slug,poster:trustedUrl(poster?.getAttribute('src')),
+        kind:card.dataset.format === 'series' ? 'series' : 'movies', original:card.dataset.original === 'true',
+        languages:listingLanguages[title.toLowerCase()] || [], genres:listingGenres[title.toLowerCase()] || []}];
+    });
+  }
+  function articleRecords(rows) {
+    return rows.flatMap(row => {
+      const slug = row.slug || '';
+      const premiere = slug.match(/^tmdb-(movie|tv)-(\d+)-(?:streaming|premiere)-(\d{4}-\d{2}-\d{2})$/);
+      const scene = slug === 'suriya-scene-netflix-telugu-december-4';
+      const date = dateValue(premiere?.[3] || (scene ? '2026-12-04' : ''));
+      if (!date) return [];
+      const doc = parse(row.content?.rendered);
+      const label = [...doc.querySelectorAll('h2,h3,p > strong')].find(h => h.textContent.trim() === 'Listed Indian streaming options');
+      const option = label?.matches('strong') ? label.parentElement : label?.nextElementSibling;
+      const platformNames = [...(option?.querySelectorAll('li') || [])].map(li => li.textContent);
+      if (!platformNames.length && option) platformNames.push(...option.textContent.replace(label.textContent,'').trim().split(/[,·]/));
+      const keys = scene ? ['netflix'] : distinct(platformNames.map(platformKey));
+      if (!keys.length) return [];
+      const title = scene ? 'Scene' : clean(row.title.rendered).replace(/\s+(?:series premiere date listed|digital release date listed)$/i,'');
+      const media = row._embedded?.['wp:featuredmedia']?.[0];
+      return [{title,date,link:trustedUrl(row.link),kind:premiere?.[1] === 'tv' ? 'series' : 'movies', externalId:premiere ? Number(premiere[2]) : null,
+        original:/\b(?:Netflix|Prime Video|JioHotstar|Aha|ZEE5|Sun NXT|SonyLIV) Original(?:s)?\b/i.test(doc.body.textContent),
+        slug:titleSlugs[title.toLowerCase()],poster:trustedUrl(media?.media_details?.sizes?.medium?.source_url || media?.source_url),
+        languages:listingLanguages[title.toLowerCase()] || [],genres:[],platforms:keys.map(key => ({key}))}];
+    });
+  }
+  async function enrich(list, signal) {
+    const slugs = distinct(list.map(f => f.slug));
+    if (!slugs.length) return;
+    const params = new URLSearchParams({per_page:100,slug:slugs.join(','),_fields:'slug,link,content,media_type,original_language,release_date,_links,_embedded',_embed:'wp:term,wp:featuredmedia'});
+    const bySlug = new Map((await get('/wp-json/wp/v2/tfbz-movies?' + params,'json',signal)).map(record => [record.slug,record]));
+    for (const f of list) {
+      const r = bySlug.get(f.slug);
+      if (!r) continue;
+      f.link = trustedUrl(r.link) || f.link;
+      const E = r._embedded || {};
+      const terms = (E['wp:term'] || []).flat().filter(Boolean);
+      f.genres = distinct([...f.genres,...terms.filter(term => term.taxonomy === 'tfbz_film_genre').map(term => term.name)]);
+      f.languages = distinct([...f.languages,languageNames[r.original_language],
+        ...terms.filter(term => term.taxonomy === 'tfbz_film_language').map(term => term.name)]);
+      if (r.media_type === 'tv') f.kind = 'series';
+      const media = E['wp:featuredmedia']?.[0];
+      const poster = trustedUrl(media?.media_details?.sizes?.medium_large?.source_url || media?.source_url);
+      if (poster) f.poster = poster;
+      const doc = parse(r.content?.rendered);
+      const critic = doc.querySelector('.tfbz-meter-critic');
+      const score = critic?.querySelector(':scope > p strong')?.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*(5|10)$/);
+      const reviews = +(critic?.textContent.match(/(\d+)\s+verified reviews?/i)?.[1] || 0);
+      if (score && reviews >= 5) f.critic = +score[1] / (score[2] === '10' ? 2 : 1);
+      const fan = doc.querySelector('.tfbz-meter-fan,.tfbz-meter-fans,.tfbz-meter-audience');
+      const fanScore = fan?.querySelector(':scope > p strong')?.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*(5|10)$/);
+      if (fanScore) f.fan = +fanScore[1] / (fanScore[2] === '10' ? 2 : 1);
+    }
+  }
+
+  const wrap = t('div','tb-wrap');
+  const heading = t('h1','tb-h1','New on streaming');
+  const subtitle = t('p','tb-sub','Browse movies and shows streaming in India. Availability can vary by country.');
+  const tabs = t('div','tb-tabs ott-formats');
+  tabs.setAttribute('role','group');
+  tabs.setAttribute('aria-label','Streaming format');
+  const search = t('input','tb-quick-search');
+  Object.assign(search,{type:'search',placeholder:'Search movies and shows'});
+  search.setAttribute('aria-label','Search movies and shows');
+  const platformBar = t('div','ott-platforms');
+  platformBar.setAttribute('role','group');
+  platformBar.setAttribute('aria-label','Streaming platforms');
+  const bar = t('div','tb-bar');
+  const filterButton = t('button','','Filters');
+  filterButton.type = 'button';
+  filterButton.setAttribute('aria-haspopup','dialog');
+  const sortPill = t('span','ott-sort-pill');
+  const sortControl = t('select','ott-sort');
+  sortControl.setAttribute('aria-label','Sort streaming titles');
+  for (const [value,label] of Object.entries(sorts)) sortControl.add(new Option(label,value));
+  sortPill.append(sortControl);
+  const count = t('span','tb-count');
+  count.setAttribute('aria-live','polite');
+  bar.append(filterButton,sortPill,count);
+  const grid = t('ul','tb-grid');
+  grid.setAttribute('aria-label','Streaming titles');
+  const notice = t('p','tb-load','Loading streaming titles…');
+  wrap.append(heading,subtitle,tabs,search,platformBar,bar,grid,notice);
+  root.append(wrap);
+  const dialog = t('dialog','ott-filter-dialog');
+  dialog.setAttribute('aria-label','Streaming filters');
+  const form = t('form');
+  form.method = 'dialog';
+  const filterTitle = t('h2','','Filters');
+  const controls = Object.fromEntries(['Language','Genre','Year'].map(label => {
+    const select = t('select');
+    const field = t('label','',label);
+    field.append(select);
+    return [label.toLowerCase(),{field,select}];
+  }));
+  const footer = t('div','ott-dialog-actions');
+  const clear = t('button','','Clear filters'); clear.type = 'button';
+  const cancel = t('button','','Cancel'); cancel.type = 'button';
+  const apply = t('button','','Apply filters'); apply.type = 'submit';
+  footer.append(clear,cancel,apply);
+  form.append(filterTitle,...Object.values(controls).map(c => c.field),footer);
+  dialog.append(form);
+  root.append(dialog);
+  cancel.addEventListener('click',() => dialog.close());
+  clear.addEventListener('click',() => Object.values(controls).forEach(({select}) => select.value = ''));
+
+  let records = [], loaded = false, failed = false;
+  const readState = () => {
+    const q = new URL(location.href).searchParams;
+    const format = q.get('format'), platform = platformKey(q.get('platform'));
+    const sort = q.get('sort');
+    return {format:Object.hasOwn(formats,format) ? format : 'all',platform,search:q.get('q') || '',
+      sort:Object.hasOwn(sorts,sort) ? sort : 'newest',
+      language:q.get('language') || '',genre:q.get('genre') || '',year:q.get('year') || ''};
+  };
+  let state = readState();
+  search.value = state.search;
+  function update(next, historyAction = 'pushState') {
+    state = {...state,...next};
+    const url = new URL(location.href);
+    for (const [key,value] of Object.entries({format:state.format === 'all' ? '' : state.format,
+      platform:state.platform,q:state.search,language:state.language,genre:state.genre,year:state.year,
+      sort:state.sort === 'newest' ? '' : state.sort})) {
+      if (value) url.searchParams.set(key,value); else url.searchParams.delete(key);
+    }
+    if (url.href !== location.href) history[historyAction](null,'',url);
+    render();
+  }
+  window.addEventListener('popstate',() => { state = readState(); search.value = state.search; render(); });
+  const buttons = (parent, entries, property) => new Map(entries.map(([value,label]) => {
+    const b = t('button','',label);
+    b.type = 'button';
+    b.addEventListener('click',() => update({[property]:value}));
+    parent.append(b);
+    return [value,b];
+  }));
+  const formatButtons = buttons(tabs,Object.entries(formats),'format');
+  const platformButtons = buttons(platformBar,[['','All'],...quickPlatforms.map(key => [key,providers[key][0]])],'platform');
+  search.addEventListener('input',() => update({search:search.value},'replaceState'));
+  sortControl.addEventListener('change',() => update({sort:sortControl.value}));
+
+  function filterValues(name) {
+    if (name === 'year') return distinct(records.map(f => f.date.slice(0,4))).sort().reverse();
+    return distinct(records.flatMap(f => name === 'language' ? f.languages : f.genres)).sort();
+  }
+  filterButton.addEventListener('click',() => {
+    for (const [name,{select}] of Object.entries(controls)) {
+      const selected = state[name];
+      select.replaceChildren(new Option('Any ' + name,''));
+      for (const value of distinct([...filterValues(name),selected])) select.add(new Option(value,value));
+      select.value = selected;
+    }
+    dialog.showModal();
+  });
+  form.addEventListener('submit',event => {
+    event.preventDefault();
+    update(Object.fromEntries(Object.entries(controls).map(([key,{select}]) => [key,select.value])));
+    dialog.close();
+  });
+
+  function card(f) {
+    const li = t('li','tb-card');
+    const link = t('a','ott-card-link');
+    link.href = f.link;
+    if (new URL(f.link).origin !== location.origin) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
+    const art = t('div','ott-art');
+    if (f.poster) {
+      const img = t('img');
+      Object.assign(img,{src:f.poster,alt:'',loading:'lazy',decoding:'async'});
+      art.append(img);
+    } else art.append(t('span','tb-art-fallback',f.title));
+    if (state.format === 'all') art.append(t('span','ott-format',f.kind === 'series' ? 'Series' : 'Movie'));
+
+    const title = t('h2','tb-t',f.title);
+    const details = t('div','ott-meta');
+    const date = f.date ? t('time','','') : null;
+    if (date) {
+      date.dateTime = f.date;
+      date.textContent = compactDate.format(new Date(f.date + 'T00:00:00Z'));
+      date.title = formatDate(f.date);
+    }
+    const active = f.platforms.find(p => p.key === state.platform) || f.platforms[0];
+    const name = providers[active.key][0];
+    const provider = t('span','ott-provider');
+    const icon = t('span','ott-provider-icon',providers[active.key][1]);
+    icon.setAttribute('aria-hidden','true');
+    if (active.icon) {
+      const image = t('img');
+      Object.assign(image,{src:active.icon,alt:'',decoding:'async'});
+      image.addEventListener('load',() => icon.replaceChildren(image),{once:true});
+    }
+    const others = f.platforms.filter(p => p !== active).map(p => providers[p.key][0]);
+    provider.append(icon,t('span','ott-provider-name',name + (others.length ? ' +' + others.length : '')));
+    provider.title = others.length ? name + ' · Also on ' + others.join(', ') : name;
+    const dot = () => t('span','ott-meta-dot','•');
+    details.append(provider);
+    if (date) details.append(dot(),date);
+    const rating = f.critic ?? f.fan;
+    if (rating != null) {
+      const score = t('span','ott-score','★ ' + Number(rating.toFixed(2)));
+      score.setAttribute('aria-label',(f.critic != null ? 'Critic score ' : 'Fan score ') + rating + ' out of 5');
+      art.append(score);
+    }
+
+    link.append(art,title,details);
+    li.append(link);
+    return li;
+  }
+  const hasFormat = (f, format) => format === 'all' || format === f.kind || (format === 'originals' && f.original);
+  const hasPlatform = (f, platform) => !platform || f.platforms.some(p => p.key === platform);
+  function render() {
+    if (loaded) {
+      if (state.format !== 'all' && !records.some(f => hasFormat(f,state.format))) {
+        update({format:'all'},'replaceState');
+        return;
+      }
+      if (state.platform && !records.some(f => hasFormat(f,state.format) && hasPlatform(f,state.platform))) {
+        update({platform:''},'replaceState');
+        return;
+      }
+    }
+    for (const [value,button] of formatButtons) {
+      button.hidden = value !== 'all' && (!loaded || !records.some(f => hasFormat(f,value) && hasPlatform(f,state.platform)));
+      button.setAttribute('aria-pressed',String(value === state.format));
+    }
+    for (const [value,button] of platformButtons) {
+      button.hidden = !!value && (!loaded || !records.some(f => hasFormat(f,state.format) && hasPlatform(f,value)));
+      button.setAttribute('aria-pressed',String(value === state.platform));
+    }
+    for (const link of document.querySelectorAll('.ott-drawer-links [data-ott-format],.ott-drawer-links [data-ott-platform]')) {
+      link.hidden = link.hasAttribute('data-ott-format')
+        ? !records.some(f => hasFormat(f,link.dataset.ottFormat))
+        : !records.some(f => hasPlatform(f,link.dataset.ottPlatform));
+    }
+    filterButton.textContent = 'Filters' + ([state.language,state.genre,state.year].filter(Boolean).length ? ' (' + [state.language,state.genre,state.year].filter(Boolean).length + ')' : '');
+    sortControl.value = state.sort;
+    if (!loaded) return;
+    const q = state.search.trim().normalize('NFKC').toLowerCase();
+    const matches = records.filter(f =>
+      hasFormat(f,state.format) && hasPlatform(f,state.platform) &&
+      (!state.language || f.languages.includes(state.language)) && (!state.genre || f.genres.includes(state.genre)) &&
+      (!state.year || f.date.startsWith(state.year + '-')) && (!q || f.title.normalize('NFKC').toLowerCase().includes(q)));
+    if (state.sort === 'oldest') matches.sort((a,b) => (a.date ? 0 : 1) - (b.date ? 0 : 1) || a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
+    if (state.sort === 'title') matches.sort((a,b) => a.title.localeCompare(b.title) || b.date.localeCompare(a.date));
+    count.textContent = matches.length ? matches.length + (matches.length === 1 ? ' title' : ' titles') : '';
+    grid.replaceChildren(...matches.map(card));
+    notice.hidden = matches.length > 0;
+    const filtered = state.format !== 'all' || state.platform || state.search || state.language || state.genre || state.year;
+    notice.textContent = failed ? 'Streaming titles are temporarily unavailable.' : filtered ? 'No streaming titles match these filters.' : 'No verified streaming titles are listed right now.';
+    if (failed || filtered) {
+      const reset = t('button','tb-reset',failed ? 'Try again' : 'Clear search and filters');
+      reset.addEventListener('click',() => {
+        if (failed) { location.reload(); return; }
+        search.value = '';
+        update({format:'all',platform:'',search:'',language:'',genre:'',year:''});
+        search.focus();
+      });
+      notice.append(reset);
+    }
+  }
+
+  function setupDrawer() {
+    const group = [...document.querySelectorAll('#tfbz-drawer .dr-body > details')].find(item =>
+      item.querySelector(':scope > summary')?.textContent.trim().endsWith('Streaming'));
+    const oldLinks = group?.querySelector(':scope > .dr-links');
+    if (!oldLinks) return false;
+    const links = t('div','dr-links ott-drawer-links');
+    function link(label,query) {
+      const a = t('a','',label);
+      const destination = new URL(hub,location.origin);
+      const params = new URL(location.href).searchParams;
+      if (params.get('preview') === 'true') {
+        destination.pathname = location.pathname;
+        for (const key of ['preview','page_id','p','preview_id','preview_nonce']) {
+          if (params.has(key)) destination.searchParams.set(key,params.get(key));
+        }
+      }
+      for (const [name,value] of Object.entries(query || {})) {
+        destination.searchParams.set(name,value);
+        a.dataset[name === 'format' ? 'ottFormat' : 'ottPlatform'] = value;
+        a.hidden = !records.some(f => name === 'format' ? hasFormat(f,value) : hasPlatform(f,value));
+      }
+      a.href = destination.href;
+      return a;
+    }
+    const byFormat = t('div');
+    byFormat.append(t('strong','','By Format'),...Object.entries(formats).map(([key,label]) => link(label,key === 'all' ? null : {format:key})));
+    const byPlatform = t('div');
+    byPlatform.append(t('strong','','By Platform'),...quickPlatforms.map(key => link(providers[key][0],{platform:key})));
+    links.append(byFormat,byPlatform);
+    oldLinks.replaceWith(links);
+    return true;
+  }
+  if (!setupDrawer()) {
+    const drawerObserver = new MutationObserver(() => { if (setupDrawer()) drawerObserver.disconnect(); });
+    drawerObserver.observe(document.body,{subtree:true,childList:true});
+    setTimeout(() => drawerObserver.disconnect(),5000);
+  }
+  render();
+
+  const articles = '/wp-json/wp/v2/posts?categories=1362&per_page=12&_fields=id,slug,link,title,content,featured_media,_links,_embedded&_embed=wp:featuredmedia';
+  async function legacyCatalogue(signal) {
+    const series = '/wp-json/wp/v2/tfi_title?media_type=tv&per_page=100&_fields=id,slug,link,title,release_date,ott_platform,media_type,tmdb_id,original_language,_embedded,_links&_embed=wp:featuredmedia';
+    const results = await Promise.allSettled([get('/','text',signal).then(shelfRecords),get(articles,'json',signal).then(articleRecords),cataloguePages(series,signal)]);
+    if (results.every(result => result.status === 'rejected')) throw new Error('Streaming sources unavailable');
+    const byIdentity = new Map();
+    const byTitleDate = new Map();
+    const merged = [];
+    for (const result of results) {
+      for (const f of result.value || []) {
+        const identity = f.externalId ? f.kind + ':' + f.externalId + ':' + f.date : '';
+        const titleDate = f.kind + ':' + indexKey(f.title) + ':' + f.date;
+        const sameTitle = byTitleDate.get(titleDate);
+        const existing = (identity && byIdentity.get(identity)) ||
+          (sameTitle && (!sameTitle.externalId || !f.externalId || sameTitle.externalId === f.externalId) ? sameTitle : null);
+        if (existing) {
+          existing.externalId ||= f.externalId;
+          existing.original ||= f.original;
+          existing.languages = distinct([...existing.languages,...f.languages]);
+          existing.genres = distinct([...existing.genres,...f.genres]);
+          existing.platforms.push(...f.platforms.filter(p => !existing.platforms.some(e => e.key === p.key)));
+          if (identity) byIdentity.set(identity,existing);
+        } else {
+          merged.push(f);
+          byTitleDate.set(titleDate,f);
+          if (identity) byIdentity.set(identity,f);
+        }
+      }
+    }
+    try { await enrich(merged,signal); } catch { /* Keep verified listings if score enrichment is unavailable. */ }
+    return merged;
+  }
+  function mergeCatalogue(primary, editorial) {
+    const identity = item => {
+      if (item.externalId) return item.kind + ':' + item.externalId;
+      const path = new URL(item.link).pathname;
+      return /^\/movies\/[^/]+/.test(path) ? path.replace(/\/$/,'') : '';
+    };
+    const editorialByTitle = new Map(editorial.map(item => [indexKey(item.title),item]));
+    const editorialByPath = new Map(editorial.filter(identity).map(item => [identity(item),item]));
+    const consumed = new Set();
+    const unified = primary.map(item => {
+      const previous = editorialByPath.get(identity(item)) || editorialByTitle.get(indexKey(item.title));
+      if (!previous) return item;
+      consumed.add(previous);
+      const oldProviders = new Map(previous.platforms.map(provider => [provider.key,provider]));
+      return {...previous,...item,title:previous.title,date:previous.date || item.date,
+        poster:previous.poster || item.poster,critic:item.critic ?? previous.critic,
+        fan:item.fan ?? previous.fan,original:item.original || previous.original,
+        languages:distinct([...previous.languages,...item.languages]),genres:distinct([...previous.genres,...item.genres]),
+        platforms:[...item.platforms.map(provider => oldProviders.get(provider.key) || provider),
+          ...previous.platforms.filter(provider => !item.platforms.some(current => current.key === provider.key))]};
+    });
+    return [...unified,...editorial.filter(item => !consumed.has(item))];
+  }
+  async function loadCatalogue() {
+    catalogueLoad?.abort();
+    const controller = new AbortController();
+    catalogueLoad = controller;
+    const timeout = setTimeout(() => controller.abort(),12000);
+    try {
+      const [canonical,editorial] = await Promise.allSettled([
+        cataloguePages('/wp-json/tfbz-catalog/v1/ott-catalog?per_page=100',controller.signal),
+        legacyCatalogue(controller.signal)
+      ]);
+      if (canonical.status === 'rejected' && editorial.status === 'rejected') throw new Error('Streaming catalogue unavailable');
+      const snapshot = mergeCatalogue(canonical.value || [],editorial.value || []);
+      if (catalogueLoad !== controller) return;
+      records = snapshot.sort((a,b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+      failed = false;
+    } catch {
+      if (catalogueLoad !== controller) return;
+      failed = true;
+    } finally {
+      clearTimeout(timeout);
+      if (catalogueLoad === controller) {
+        loaded = true;
+        render();
+      }
+    }
+  }
+  loadCatalogue();
+})();
+</script>
+<!-- /wp:html -->

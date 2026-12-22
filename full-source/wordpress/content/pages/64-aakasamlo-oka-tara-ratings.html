@@ -1,0 +1,53 @@
+<!-- wp:html --><style>
+.tfbz-ratings-page{max-width:1180px!important;margin:auto;padding:clamp(24px,5vw,64px) clamp(16px,4vw,36px);color:var(--wp--preset--color--ink);font-family:var(--wp--preset--font-family--body)}
+.tfbz-ratings-page .tfbz-ratings-kicker{color:var(--wp--preset--color--accent);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.tfbz-ratings-page h1{font-family:var(--wp--preset--font-family--display);font-size:clamp(40px,6vw,76px);line-height:1.05;letter-spacing:-.025em;margin:16px 0 24px}
+.tfbz-ratings-page h2{font-size:clamp(24px,3vw,36px);line-height:1.15;margin-top:0}
+.tfbz-ratings-page p{font-size:16px;line-height:1.75;color:var(--wp--preset--color--muted);max-width:78ch}
+.tfbz-ratings-page .tfbz-rating-card{padding:clamp(20px,3vw,32px);border:1px solid #383841;border-radius:18px;background:var(--wp--preset--color--surface);margin-block:24px}
+.tfbz-ratings-page .tfbz-rating-card h3{font-size:24px;margin:0 0 12px;color:var(--wp--preset--color--ink)}
+.tfbz-ratings-page .tfbz-rating-number{font-size:clamp(30px,5vw,48px);line-height:1.1;color:var(--wp--preset--color--accent);font-weight:700;margin-block:16px}
+.tfbz-ratings-page .tfbz-rating-number small{font-size:16px;color:var(--wp--preset--color--muted)}
+.tfbz-ratings-page a{color:var(--wp--preset--color--accent);text-underline-offset:4px}
+.tfbz-ratings-page a:focus-visible,.tfbz-ratings-page summary:focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:5px;border-radius:3px}
+.tfbz-ratings-page .tfbz-ratings-rule{padding:20px 24px;border-left:3px solid var(--wp--preset--color--accent);background:var(--wp--preset--color--surface);border-radius:0 12px 12px 0;margin-block:28px}
+.tfbz-ratings-page .tfbz-ratings-note{font-size:13px;color:var(--wp--preset--color--muted)}
+.tfbz-ratings-page .wp-block-columns{gap:24px}.tfbz-ratings-page .wp-block-column{min-width:0}
+.tfbz-ratings-page .tfbzfu-dir-hero,.tfbz-ratings-page .tfbzfu-dir-mini{display:none}
+.tfbz-ratings-page .tfbzfu-card-grid{gap:20px}
+.tfbz-ratings-page .tfbzfu-card{border-radius:14px;overflow:hidden}
+@media(max-width:600px){.tfbz-ratings-page .wp-block-columns{gap:0}.tfbz-ratings-page .tfbz-rating-card{margin-block:12px}.tfbz-ratings-page .tfbzfu-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tfbz-ratings-page .tfbzfu-card-title{font-size:16px}.tfbz-ratings-page .tfbzfu-filter-form{grid-template-columns:1fr!important}}
+
+.tfbz-meter-critic{--tfbz-meter-color:#f4c65d}
+.tfbz-meter-audience{--tfbz-meter-color:#79bdff}
+.tfbz-ratings-page .tfbz-rating-card[class*="tfbz-meter-"]{border-top:3px solid var(--tfbz-meter-color)}
+.tfbz-ratings-page [class*="tfbz-meter-"] h2,.tfbz-ratings-page [class*="tfbz-meter-"] .tfbz-rating-number{color:var(--tfbz-meter-color)}
+.tfbz-score-track{height:.55rem;background:#343945;border-radius:999px;overflow:hidden;margin:.65rem 0 1rem}
+.tfbz-score-track span{display:block;height:100%;background:var(--tfbz-meter-color);border-radius:inherit}
+.tfbz-score-pending{border:1px dashed #666e7a;background:transparent}
+
+.tfbz-ratings-page{box-sizing:border-box;min-width:0}
+.tfbz-ratings-page *{box-sizing:border-box}
+.tfbz-ratings-page :where(h1,h2,h3,p,li,a){overflow-wrap:anywhere}
+.tfbz-ratings-page .tfbz-meter-critic{--tfbz-meter-color:#f4c65d}
+.tfbz-ratings-page .tfbz-meter-audience{--tfbz-meter-color:#79bdff}
+.tfbz-ratings-page .tfbz-meter-audience a{color:#9bcfff}
+.tfbz-ratings-page .tfbz-rating-number{display:inline-block;font-variant-numeric:tabular-nums}
+.tfbz-ratings-page .tfbz-cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tfbz-ratings-page .tfbz-cat-card{min-width:0;border:1px solid #383841;border-radius:14px;overflow:hidden;background:var(--wp--preset--color--surface)}
+.tfbz-ratings-page .tfbz-cat-card-link{text-decoration:none;display:block;height:100%;color:var(--wp--preset--color--ink)}
+.tfbz-ratings-page .tfbz-cat-card h3{font-family:var(--wp--preset--font-family--body);font-size:17px;line-height:1.35;letter-spacing:0;margin:0 0 8px;overflow-wrap:normal}
+.tfbz-ratings-page .tfbz-cat-card p{font-size:13px;line-height:1.5;margin:0;overflow-wrap:normal}
+.tfbz-ratings-page .tfbz-cat-card-copy{padding:16px}
+.tfbz-ratings-page .tfbz-cat-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;min-width:0}
+.tfbz-ratings-page .tfbz-cat-field{min-width:0}
+.tfbz-ratings-page .tfbz-cat-filters :where(input,select,button){width:100%;min-width:0;min-height:48px;font:inherit}
+.tfbz-ratings-page .tfbz-cat-controls{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.tfbz-ratings-page .tfbz-cat-controls a{display:inline-flex;align-items:center;min-height:44px}
+.tfbz-ratings-page :where(input,select,button):focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.tfbz-ratings-page .tfbz-cat-summary{font-size:14px;margin-block:24px}
+@media(max-width:900px){.tfbz-ratings-page .tfbz-cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tfbz-ratings-page .tfbz-cat-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tfbz-ratings-page{padding-inline:16px}.tfbz-ratings-page .tfbz-rating-card{padding:22px 20px}.tfbz-ratings-page .tfbz-cat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tfbz-ratings-page .tfbz-cat-filters{grid-template-columns:1fr}.tfbz-ratings-page .tfbz-cat-card-copy{padding:13px}.tfbz-ratings-page .tfbz-cat-card h3{font-size:15px;line-height:1.4}.tfbz-ratings-page .tfbz-cat-card p{font-size:12px}.tfbz-ratings-page .tfbz-cat-controls{display:grid;grid-template-columns:1fr 1fr}.tfbz-ratings-page .tfbz-cat-controls a{justify-content:center}.tfbz-ratings-page p{font-size:15px;line-height:1.65}}
+@media(max-width:359px){.tfbz-ratings-page .tfbz-cat-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.tfbz-ratings-page *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style><!-- /wp:html --><!-- wp:group {"className":"tfbz-ratings-page","layout":{"type":"constrained"}} --><div class="wp-block-group tfbz-ratings-page"><!-- wp:paragraph --><p><span class="tfbz-ratings-kicker">TFIBuzzZone / Movie Meter</span></p><!-- /wp:paragraph --><!-- wp:heading {"level":1} --><h1 class="wp-block-heading">Aakasamlo Oka Tara</h1><!-- /wp:heading --><!-- wp:block {"ref":782} /--><!-- wp:paragraph --><p><a href="/movies/aakasamlo-oka-tara-2026/">Film profile and voting status</a></p><!-- /wp:paragraph --><!-- wp:details --><details class="wp-block-details"><summary>How the Critic Meter works</summary><!-- wp:paragraph --><p>Once five independent critics have published verified numerical ratings, the gauge shows their equal-weighted average out of five. Every additional verified critic counts. Only eligible, cleared reviews are counted. Until the threshold is reached, the meter remains Pending.</p><!-- /wp:paragraph --></details><!-- /wp:details --><!-- wp:paragraph --><p><a href="/editorial-standards/">Editorial standards &amp; corrections</a></p><!-- /wp:paragraph --></div><!-- /wp:group -->

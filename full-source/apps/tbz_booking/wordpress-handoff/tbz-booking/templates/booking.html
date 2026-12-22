@@ -1,0 +1,177 @@
+<div class="tbz-app" data-tbz-app id="tbz-top">
+  <header class="tbz-header">
+    <div class="tbz-wrap tbz-nav">
+      <a class="tbz-brand" href="#tbz-top" aria-label="TBZ Cinema home"><span class="tbz-brand-mark" aria-hidden="true">TBZ</span><span>Cinema</span></a>
+      <nav class="tbz-links" aria-label="Booking navigation">
+        <a href="#tbz-films">Movies</a>
+        <a href="#tbz-theatres">Theatres</a>
+      </nav>
+      <a class="tbz-nav-action" href="#tbz-theatres"><span class="tbz-pin" aria-hidden="true"></span> Find a theatre</a>
+    </div>
+  </header>
+
+  <main class="tbz-wrap tbz-main">
+    <section class="tbz-hero" aria-labelledby="tbz-heading">
+      <div class="tbz-hero-content">
+        <p class="tbz-kicker">Featured demo film</p>
+        <h1 id="tbz-heading">The Last<br>Frame<span>.</span></h1>
+        <p class="tbz-film-meta">Telugu <span>·</span> Action thriller</p>
+        <p class="tbz-hero-description">One frame survived the blackout. Now everyone in the city wants it.</p>
+        <div class="tbz-hero-actions">
+          <button class="tbz-button tbz-primary" type="button" data-open-demo>Try booking demo <span class="tbz-arrow" aria-hidden="true"></span></button>
+          <a class="tbz-button tbz-secondary" href="#tbz-films">Explore films</a>
+        </div>
+        <p class="tbz-locked" data-demo-locked hidden>Open the WordPress draft preview to try booking.</p>
+      </div>
+    </section>
+
+    <section class="tbz-booking" id="tbz-booking" aria-labelledby="tbz-booking-heading" data-booking hidden>
+      <div class="tbz-section-head">
+        <div>
+          <p class="tbz-kicker">Demo checkout</p>
+          <h2 id="tbz-booking-heading" tabindex="-1">Choose your seats</h2>
+          <p data-show-info></p>
+        </div>
+        <button class="tbz-button tbz-secondary" type="button" data-close-demo>Close demo</button>
+      </div>
+      <fieldset class="tbz-shows">
+        <legend>Choose a showtime <span>· IST</span></legend>
+        <div data-shows></div>
+      </fieldset>
+      <div class="tbz-booking-grid">
+        <div class="tbz-map">
+          <div class="tbz-screen">Screen</div>
+          <div class="tbz-seat-grid" data-seat-grid aria-label="Seating chart"></div>
+          <ul class="tbz-legend" aria-label="Seat key">
+            <li><i></i> Available</li>
+            <li><i class="selected"></i> Selected</li>
+            <li><i class="unavailable"></i> Unavailable</li>
+            <li><i class="space"></i> Wheelchair space</li>
+          </ul>
+          <button class="tbz-button tbz-secondary tbz-seat-view-trigger" type="button" data-view-toggle aria-expanded="false" aria-controls="tbz-seat-perspective" disabled>View from seat</button>
+          <section class="tbz-seat-perspective" id="tbz-seat-perspective" data-seat-view aria-label="Simulated seat views" hidden>
+            <div class="tbz-view-toolbar">
+              <p>Simulated auditorium · Illustrative views</p>
+              <button class="tbz-button tbz-tertiary" type="button" data-compare aria-controls="tbz-seat-comparison" aria-expanded="false" hidden>Compare two seats</button>
+            </div>
+            <div class="tbz-view-grid" data-view-grid>
+              <figure class="tbz-seat-view" data-primary-view>
+                <figcaption class="tbz-seat-view-caption"><strong data-view-title></strong></figcaption>
+                <canvas width="960" height="510" data-view-canvas aria-hidden="true"></canvas>
+                <p class="tbz-view-description" data-view-description aria-live="polite"></p>
+              </figure>
+              <figure class="tbz-seat-view" id="tbz-seat-comparison" data-secondary-view hidden>
+                <figcaption class="tbz-seat-view-caption">
+                  <label>Seat to compare <select data-compare-seat></select></label>
+                  <strong data-view-title></strong>
+                </figcaption>
+                <canvas width="960" height="510" data-view-canvas aria-hidden="true"></canvas>
+                <p class="tbz-view-description" data-view-description aria-live="polite"></p>
+              </figure>
+            </div>
+          </section>
+        </div>
+        <div class="tbz-summary">
+          <h3>Your selection</h3>
+          <p class="tbz-selection" data-selection aria-live="polite"></p>
+          <button class="tbz-button tbz-secondary tbz-suggest" type="button" data-suggest>Find 4 together</button>
+          <div class="tbz-total"><span>Demo total</span><strong data-total>₹0</strong></div>
+          <button class="tbz-button tbz-primary" type="button" data-hold disabled>Hold demo seats</button>
+          <div class="tbz-checkout" data-checkout hidden>
+            <p>Time remaining <strong data-countdown></strong></p>
+            <button class="tbz-button tbz-primary" type="button" data-confirm>Confirm demo booking</button>
+            <button class="tbz-button tbz-secondary" type="button" data-release>Release seats</button>
+          </div>
+          <button class="tbz-button tbz-tertiary tbz-refresh" type="button" data-refresh hidden>Refresh availability</button>
+          <p class="tbz-message" data-message role="status"></p>
+          <button class="tbz-button tbz-tertiary tbz-reset" type="button" data-reset hidden>Reset demo bookings for this show</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tbz-films" id="tbz-films" aria-labelledby="tbz-films-heading">
+      <div class="tbz-section-head">
+        <div>
+          <h2 id="tbz-films-heading">Explore films</h2>
+          <p>Fictional titles for the booking preview.</p>
+        </div>
+      </div>
+      <div class="tbz-film-grid">
+        <article class="tbz-film">
+          <div class="tbz-film-art tbz-film-frame" aria-hidden="true"></div>
+          <div class="tbz-film-copy">
+            <h3>The Last Frame</h3>
+            <p>Telugu · Action thriller</p>
+            <button class="tbz-button tbz-tertiary" type="button" data-film-demo>Choose demo show <span class="tbz-arrow" aria-hidden="true"></span></button>
+          </div>
+        </article>
+        <article class="tbz-film">
+          <div class="tbz-film-art tbz-film-monsoon" aria-hidden="true"></div>
+          <div class="tbz-film-copy">
+            <h3>Monsoon Letters</h3>
+            <p>Telugu · Romantic drama</p>
+            <span class="tbz-film-status">Preview only</span>
+          </div>
+        </article>
+        <article class="tbz-film">
+          <div class="tbz-film-art tbz-film-oasis" aria-hidden="true"></div>
+          <div class="tbz-film-copy">
+            <h3>Beyond the Dunes</h3>
+            <p>Telugu · Adventure</p>
+            <span class="tbz-film-status">Preview only</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tbz-directory" id="tbz-theatres" aria-labelledby="tbz-directory-heading">
+      <div class="tbz-section-head">
+        <div>
+          <h2 id="tbz-directory-heading">Find a theatre</h2>
+          <p>Browse Andhra Pradesh and Telangana cinema listings.</p>
+        </div>
+      </div>
+      <div class="tbz-filters">
+        <label class="tbz-search">
+          <span class="tbz-sr-only">Search theatres</span>
+          <span class="tbz-search-icon" aria-hidden="true"></span>
+          <input type="search" data-search placeholder="Theatre, city or PIN code">
+        </label>
+        <label class="tbz-select">
+          <span class="tbz-sr-only">State</span>
+          <select data-state>
+            <option value="">All states</option>
+            <option>Andhra Pradesh</option>
+            <option>Telangana</option>
+          </select>
+        </label>
+        <label class="tbz-select">
+          <span class="tbz-sr-only">Directory area</span>
+          <select data-district><option value="">All areas</option></select>
+        </label>
+      </div>
+      <div class="tbz-listing-meta">
+        <p class="tbz-result-count" data-result-count aria-live="polite"></p>
+        <p>Public-source listings · Operator verification pending</p>
+      </div>
+      <div class="tbz-results" data-results></div>
+      <nav class="tbz-pagination" aria-label="Theatre listing pages" data-pagination hidden>
+        <button class="tbz-button tbz-secondary" type="button" data-previous>Previous</button>
+        <span data-page-label></span>
+        <button class="tbz-button tbz-secondary" type="button" data-next>Next</button>
+      </nav>
+    </section>
+  </main>
+
+  <dialog class="tbz-dialog" data-venue-dialog aria-labelledby="tbz-venue-title">
+    <form method="dialog"><button class="tbz-dialog-close" aria-label="Close theatre details">×</button></form>
+    <h2 id="tbz-venue-title" data-venue-title></h2>
+    <p class="tbz-dialog-location" data-venue-location></p>
+    <div class="tbz-venue-facts" data-venue-facts></div>
+    <div class="tbz-venue-status"><strong>Seat selection unavailable</strong><p>We’re waiting for a verified seating chart and confirmed showtimes.</p></div>
+  </dialog>
+
+  <footer class="tbz-footer">
+    <div class="tbz-wrap"><strong>TBZ Cinema</strong><span>Booking preview · No live ticket sales</span></div>
+  </footer>
+</div>

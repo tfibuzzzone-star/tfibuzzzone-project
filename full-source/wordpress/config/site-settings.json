@@ -1,0 +1,109 @@
+{
+  "success": true,
+  "site_info": {
+    "blog_id": 258869191,
+    "site_url": "https://tfibuzzzone.com",
+    "site_name": "Tfibuzzzone — Telugu Cinema. Global Spotlight."
+  },
+  "general": {
+    "blogdescription": "Telugu cinema news, box office and reviews",
+    "blogname": "Tfibuzzzone — Telugu Cinema. Global Spotlight.",
+    "comment_registration": false,
+    "date_format": "F j, Y",
+    "default_role": "subscriber",
+    "gmt_offset": 5.5,
+    "home": "https://tfibuzzzone.com",
+    "language": "en_US",
+    "siteurl": "https://tfibuzzzone.com",
+    "start_of_week": 1,
+    "time_format": "g:i a",
+    "timezone_string": "Asia/Kolkata",
+    "users_can_register": false
+  },
+  "writing": {
+    "default_category": 1,
+    "default_email_category": 1,
+    "default_link_category": 2,
+    "enable_app": true,
+    "enable_xmlrpc": true,
+    "use_balanceTags": false,
+    "use_smilies": true
+  },
+  "reading": {
+    "blog_charset": "UTF-8",
+    "gzipcompression": false,
+    "page_on_front": 22267,
+    "page_for_posts": 15,
+    "posts_per_page": 12,
+    "posts_per_rss": 10,
+    "rss_language": "en",
+    "rss_use_excerpt": false,
+    "show_on_front": "page",
+    "advanced_seo_front_page_description": "TFIBuzzZone brings Telugu cinema and global films together with movie profiles, year-wise discovery, sourced box-office reporting, critic reviews and audience perspectives."
+  },
+  "discussion": {
+    "avatar_default": "identicon",
+    "avatar_rating": "G",
+    "disallowed_keys": "",
+    "close_comments_days_old": 14,
+    "close_comments_for_old_posts": false,
+    "comment_max_links": 2,
+    "comment_moderation": true,
+    "comment_order": "asc",
+    "comment_previously_approved": true,
+    "comments_notify": true,
+    "comments_per_page": 50,
+    "default_comment_status": "open",
+    "default_comments_page": "newest",
+    "default_ping_status": "open",
+    "default_pingback_flag": true,
+    "moderation_keys": "",
+    "moderation_notify": true,
+    "page_comments": true,
+    "require_name_email": true,
+    "show_avatars": true,
+    "show_comments_cookies_opt_in": true,
+    "thread_comments": true,
+    "thread_comments_depth": 3
+  },
+  "media": {
+    "embed_autourls": true,
+    "embed_size_h": 600,
+    "embed_size_w": 0,
+    "large_size_h": 1024,
+    "large_size_w": 1024,
+    "medium_size_h": 300,
+    "medium_size_w": 300,
+    "thumbnail_crop": false,
+    "thumbnail_size_h": 150,
+    "thumbnail_size_w": 150
+  },
+  "permalinks": {
+    "category_base": "",
+    "permalink_structure": "/%year%/%monthnum%/%day%/%postname%/",
+    "tag_base": ""
+  },
+  "identity": {
+    "site_icon": 31,
+    "site_logo": 0
+  },
+  "seo": {
+    "status": "available",
+    "seo_tools_enabled": true,
+    "advanced_seo_front_page_description": "TFIBuzzZone brings Telugu cinema and global films together with movie profiles, year-wise discovery, sourced box-office reporting, critic reviews and audience perspectives.",
+    "advanced_seo_title_formats": {
+      "front_page": [],
+      "posts": [],
+      "pages": [],
+      "groups": [],
+      "archives": []
+    },
+    "verification_services_codes": {
+      "google": "",
+      "bing": "",
+      "pinterest": "",
+      "yandex": "",
+      "facebook": ""
+    }
+  }
+}

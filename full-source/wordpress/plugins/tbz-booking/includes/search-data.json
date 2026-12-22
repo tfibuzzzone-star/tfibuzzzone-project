@@ -1,0 +1,129 @@
+{
+  "comment": "Search vocabulary shared by platform/shared/src/search.ts and the WordPress port (wordpress-handoff/tbz-booking/includes/platform-search.php reads its own byte-identical copy, search-data.json). Every word is compared through the same key(): Telugu script is transliterated to Latin, then spelling is normalised (aspirates, doubled letters, ee/oo, w/v, z/j, c/k).",
+  "telugu": {
+    "vowels": { "అ": "a", "ఆ": "aa", "ఇ": "i", "ఈ": "ii", "ఉ": "u", "ఊ": "uu", "ఋ": "ru", "ౠ": "ruu", "ఎ": "e", "ఏ": "e", "ఐ": "ai", "ఒ": "o", "ఓ": "o", "ఔ": "au" },
+    "signs": { "ా": "aa", "ి": "i", "ీ": "ii", "ు": "u", "ూ": "uu", "ృ": "ru", "ౄ": "ruu", "ె": "e", "ే": "e", "ై": "ai", "ొ": "o", "ో": "o", "ౌ": "au" },
+    "consonants": {
+      "క": "k", "ఖ": "kh", "గ": "g", "ఘ": "gh", "ఙ": "n", "చ": "ch", "ఛ": "chh", "జ": "j", "ఝ": "jh", "ఞ": "n",
+      "ట": "t", "ఠ": "th", "డ": "d", "ఢ": "dh", "ణ": "n", "త": "t", "థ": "th", "ద": "d", "ధ": "dh", "న": "n",
+      "ప": "p", "ఫ": "ph", "బ": "b", "భ": "bh", "మ": "m", "య": "y", "ర": "r", "ఱ": "r", "ల": "l", "ళ": "l",
+      "వ": "v", "శ": "sh", "ష": "sh", "స": "s", "హ": "h"
+    },
+    "labial": ["ప", "ఫ", "బ", "భ", "మ", "వ"],
+    "virama": "్",
+    "anusvara": "ం",
+    "visarga": "ః",
+    "digits": { "౦": "0", "౧": "1", "౨": "2", "౩": "3", "౪": "4", "౫": "5", "౬": "6", "౭": "7", "౮": "8", "౯": "9" }
+  },
+  "stopwords": [
+    "the", "a", "an", "in", "at", "near", "nearby", "around", "for", "of", "on", "to", "and", "with", "from", "me", "my", "please", "pls", "plz", "i", "want", "need",
+    "show", "shows", "showtimes", "showtime", "timings", "movie", "movies", "film", "films", "cinema", "cinemas", "theatre", "theater", "theatres", "theaters", "theatr", "theator", "thetre", "theature",
+    "hall", "halls", "screen", "screens", "talkies", "multiplex", "ticket", "tickets", "book", "booking", "seat", "seats", "watch", "today's",
+    "ac", "a/c", "dts", "digital", "dolby", "atmos", "laser", "4k", "sri", "shri", "sree", "mall", "picture", "palace", "complex",
+    "సినిమా", "సినిమాలు", "థియేటర్", "థియేటర్లు", "టికెట్", "టికెట్లు", "షో", "షోలు", "లో", "దగ్గర", "శ్రీ", "సీట్లు", "సీటు",
+    "lo", "daggara", "dhaggara", "cinemalu", "sinima", "sinema", "sinemalu"
+  ],
+  "dates": {
+    "today": ["today", "tdy", "now", "ivala", "ivvala", "eeroju", "iroju", "ee roju", "ఈరోజు", "ఈ రోజు", "ఇవాళ", "ఇవ్వాళ", "నేడు"],
+    "tonight": ["tonight", "tonite", "ee rathri", "ఈ రాత్రి", "ఈరాత్రి"],
+    "tomorrow": ["tomorrow", "tmrw", "tmr", "tomo", "tommorow", "tomorow", "2moro", "repu", "రేపు"],
+    "dayafter": ["day after tomorrow", "day after", "dayafter", "overmorrow", "ellundi", "ఎల్లుండి"],
+    "weekend": ["weekend", "this weekend", "వీకెండ్", "వారాంతం"],
+    "weekdays": [
+      ["sunday", "sun", "adivaram", "aadivaram", "ఆదివారం", "ఆదివారము"],
+      ["monday", "mon", "somavaram", "సోమవారం"],
+      ["tuesday", "tue", "tues", "mangalavaram", "మంగళవారం"],
+      ["wednesday", "wed", "budhavaram", "budavaram", "బుధవారం"],
+      ["thursday", "thu", "thur", "thurs", "guruvaram", "గురువారం"],
+      ["friday", "fri", "sukravaram", "shukravaram", "శుక్రవారం"],
+      ["saturday", "sat", "sanivaram", "shanivaram", "శనివారం"]
+    ],
+    "next": ["next", "coming", "vache", "వచ్చే"],
+    "this": ["this", "ee", "ఈ"],
+    "months": [
+      ["january", "jan"], ["february", "feb"], ["march", "mar"], ["april", "apr"], ["may"], ["june", "jun"],
+      ["july", "jul"], ["august", "aug"], ["september", "sep", "sept"], ["october", "oct"], ["november", "nov"], ["december", "dec"]
+    ],
+    "ordinal": ["st", "nd", "rd", "th"]
+  },
+  "times": {
+    "periods": {
+      "morning": { "from": 300, "to": 719, "words": ["morning", "mrng", "morn", "am show", "udayam", "ఉదయం", "పొద్దున", "poddhuna", "podduna", "early"] },
+      "afternoon": { "from": 720, "to": 959, "words": ["afternoon", "noon", "madhyahnam", "madhyanam", "మధ్యాహ్నం", "lunch"] },
+      "evening": { "from": 960, "to": 1199, "words": ["evening", "eve", "evng", "saayantram", "sayantram", "sayankalam", "సాయంత్రం", "సాయంకాలం", "first show", "fs"] },
+      "night": { "from": 1200, "to": 1439, "words": ["night", "nite", "late", "late night", "rathri", "ratri", "రాత్రి", "second show", "ss"] }
+    },
+    "after": ["after", "aftr", "from", "post", "since", "past", "later than", "tarvata", "taruvata", "tharvatha", "taruvaata", "తర్వాత", "తరువాత", "నుండి"],
+    "before": ["before", "by", "till", "until", "upto", "earlier than", "mundu", "ముందు", "లోపల"],
+    "at": ["at", "around", "@", "ki", "కి"],
+    "am": ["am", "a.m.", "a.m", "ఉదయం"],
+    "pm": ["pm", "p.m.", "p.m", "o'clock", "oclock", "hrs"]
+  },
+  "formats": [
+    { "value": "IMAX", "words": ["imax", "imx", "imaks", "i-max", "ఐమ్యాక్స్", "ఐమాక్స్"] },
+    { "value": "3D", "words": ["3d", "3-d", "3డి", "త్రీడీ"] },
+    { "value": "2D", "words": ["2d", "2-d", "2డి", "టూడీ"] },
+    { "value": "4DX", "words": ["4dx", "4-dx"] }
+  ],
+  "languages": [
+    { "value": "Telugu", "te": "తెలుగు", "words": ["telugu", "telgu", "telegu", "thelugu", "tel", "తెలుగు"] },
+    { "value": "English", "te": "ఇంగ్లీష్", "words": ["english", "eng", "inglish", "engilsh", "hollywood", "ఇంగ్లీష్", "ఆంగ్లం", "ఇంగ్లిష్"] },
+    { "value": "Hindi", "te": "హిందీ", "words": ["hindi", "bollywood", "హిందీ"] },
+    { "value": "Tamil", "te": "తమిళం", "words": ["tamil", "తమిళం", "తమిళ్"] },
+    { "value": "Kannada", "te": "కన్నడ", "words": ["kannada", "కన్నడ"] },
+    { "value": "Malayalam", "te": "మలయాళం", "words": ["malayalam", "మలయాళం"] }
+  ],
+  "price": {
+    "under": ["under", "below", "less than", "lessthan", "upto", "up to", "within", "max", "maximum", "cheaper than", "<", "<=", "lopu", "loopu", "లోపు", "లోపల", "kante takkuva"],
+    "currency": ["rs", "rs.", "inr", "rupees", "rupee", "₹", "/-", "రూపాయలు", "రూ"],
+    "cheap": ["cheap", "cheapest", "budget", "low price", "affordable", "takkuva dhara", "తక్కువ ధర"],
+    "cheapMax": 150
+  },
+  "seats": {
+    "words": ["seats", "seat", "tickets", "ticket", "people", "persons", "members", "pax", "friends", "of us", "మంది", "సీట్లు", "టికెట్లు", "mandi", "seetlu", "tikkets"],
+    "for": ["for", "family of", "group of"],
+    "together": ["together", "side by side", "adjacent", "next to each other", "in a row", "pakkapakkana", "pakka pakkana", "kalisi", "పక్కపక్కనే", "పక్కపక్కన", "కలిసి"],
+    "couple": ["couple", "date night", "jodi", "జంట"],
+    "family": ["family"],
+    "numbers": {
+      "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
+      "okati": 1, "rendu": 2, "moodu": 3, "mudu": 3, "naalugu": 4, "nalugu": 4, "aidu": 5, "ఒకటి": 1, "రెండు": 2, "మూడు": 3, "నాలుగు": 4, "ఐదు": 5
+    }
+  },
+  "placeStop": ["ysr", "west", "east", "north", "south", "urban", "rural", "sri", "potti", "sriramulu", "dist", "district", "mandal", "rly", "city", "town", "nagar"],
+  "places": [
+    { "name": "Hyderabad", "te": "హైదరాబాద్", "aliases": ["hyd", "hyderbad", "hydrabad", "hyderabaad", "haidarabad", "bhagyanagar", "secunderabad", "secbad", "cyberabad", "hitech city", "hitec city", "హైదరాబాదు", "హైద్రాబాద్"] },
+    { "name": "Visakhapatnam", "te": "విశాఖపట్నం", "aliases": ["vizag", "vizagapatam", "vskp", "visakha", "vishakha", "waltair", "vizak", "vishakapatnam", "visakapatnam", "visakhapatanam", "విశాఖ", "వైజాగ్"] },
+    { "name": "Vijayawada", "te": "విజయవాడ", "aliases": ["bza", "bezawada", "bejawada", "vjw", "vijaywada", "vijayvada", "బెజవాడ"] },
+    { "name": "Kadapa", "te": "కడప", "aliases": ["cuddapah", "cudapah", "kadappa", "kadapah", "ysr", "ysr kadapa", "kdp", "gadapa"] },
+    { "name": "Tirupati", "te": "తిరుపతి", "aliases": ["tirupathi", "thirupathi", "tirupathy", "tpt", "tirumala"] },
+    { "name": "Rajahmundry", "te": "రాజమండ్రి", "aliases": ["rajamahendravaram", "rajamundry", "rajahmahendravaram", "rjy", "రాజమహేంద్రవరం"] },
+    { "name": "Warangal", "te": "వరంగల్", "aliases": ["orugallu", "wgl", "hanamkonda", "hanumakonda", "ఓరుగల్లు"] },
+    { "name": "Guntur", "te": "గుంటూరు", "aliases": ["gunturu", "gnt"] },
+    { "name": "Nellore", "te": "నెల్లూరు", "aliases": ["nelluru", "nlr", "vikrama simhapuri"] },
+    { "name": "Kurnool", "te": "కర్నూలు", "aliases": ["karnool", "kurnul", "karnulu", "knl"] },
+    { "name": "Anantapur", "te": "అనంతపురం", "aliases": ["ananthapur", "anantapuram", "ananthapuram", "atp"] },
+    { "name": "Kakinada", "te": "కాకినాడ", "aliases": ["cocanada", "kkd"] },
+    { "name": "Karimnagar", "te": "కరీంనగర్", "aliases": ["karimnagr", "knr"] },
+    { "name": "Khammam", "te": "ఖమ్మం", "aliases": ["kammam"] },
+    { "name": "Nizamabad", "te": "నిజామాబాద్", "aliases": ["indur", "nzb"] },
+    { "name": "Ongole", "te": "ఒంగోలు", "aliases": ["ongolu"] },
+    { "name": "Eluru", "te": "ఏలూరు", "aliases": ["ellore", "elluru"] },
+    { "name": "Chittoor", "te": "చిత్తూరు", "aliases": ["chittur", "chitoor", "chittoru"] },
+    { "name": "Srikakulam", "te": "శ్రీకాకుళం", "aliases": ["sklm", "chicacole"] },
+    { "name": "Vizianagaram", "te": "విజయనగరం", "aliases": ["vizianagram", "vijayanagaram", "vzm"] },
+    { "name": "Machilipatnam", "te": "మచిలీపట్నం", "aliases": ["masulipatnam", "bandar"] },
+    { "name": "Bhimavaram", "te": "భీమవరం", "aliases": ["bvrm"] },
+    { "name": "Proddatur", "te": "ప్రొద్దుటూరు", "aliases": ["proddatoor", "proddutur", "proddaturu"] },
+    { "name": "Nandyal", "te": "నంద్యాల", "aliases": ["nandyala"] },
+    { "name": "Mahabubnagar", "te": "మహబూబ్‌నగర్", "aliases": ["mbnr", "palamuru", "mahbubnagar"] },
+    { "name": "Nalgonda", "te": "నల్గొండ", "aliases": ["nalagonda", "nlg"] },
+    { "name": "Adilabad", "te": "ఆదిలాబాద్", "aliases": [] },
+    { "name": "Tenali", "te": "తెనాలి", "aliases": [] },
+    { "name": "Madanapalle", "te": "మదనపల్లె", "aliases": ["madanapalli"] },
+    { "name": "Hindupur", "te": "హిందూపురం", "aliases": ["hindupuram"] },
+    { "name": "Krishna", "te": "కృష్ణా", "aliases": [] },
+    { "name": "Godavari", "te": "గోదావరి", "aliases": ["godari", "godavari districts"] },
+    { "name": "Prakasam", "te": "ప్రకాశం", "aliases": ["prakasham"] }
+  ]
+}

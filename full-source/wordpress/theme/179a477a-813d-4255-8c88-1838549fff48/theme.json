@@ -1,0 +1,427 @@
+{
+    "version": 3,
+    "settings": {
+        "layout": {
+            "contentSize": "720px",
+            "wideSize": "1440px"
+        },
+        "color": {
+            "custom": false,
+            "defaultPalette": false,
+            "palette": [
+                {
+                    "slug": "ink",
+                    "name": "ink",
+                    "color": "#F5F5F0"
+                },
+                {
+                    "slug": "paper",
+                    "name": "paper",
+                    "color": "#08090D"
+                },
+                {
+                    "slug": "accent",
+                    "name": "accent",
+                    "color": "#D4AF37"
+                },
+                {
+                    "slug": "surface",
+                    "name": "surface",
+                    "color": "#14161D"
+                },
+                {
+                    "slug": "muted",
+                    "name": "muted",
+                    "color": "#B5B5BD"
+                },
+                {
+                    "slug": "on-accent",
+                    "name": "On accent",
+                    "color": "#000000"
+                },
+                {
+                    "slug": "transparent",
+                    "name": "Transparent",
+                    "color": "#00000000"
+                }
+            ]
+        },
+        "typography": {
+            "customFontSize": false,
+            "defaultFontSizes": false,
+            "fontFamilies": [
+                {
+                    "slug": "display",
+                    "name": "Oswald",
+                    "fontFamily": "\"Oswald\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Oswald",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/oswald-400.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Oswald",
+                            "fontStyle": "normal",
+                            "fontWeight": "600",
+                            "src": [
+                                "file:./assets/fonts/oswald-600.woff2"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "slug": "body",
+                    "name": "Inter",
+                    "fontFamily": "\"Inter\", sans-serif",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/inter-400.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "normal",
+                            "fontWeight": "600",
+                            "src": [
+                                "file:./assets/fonts/inter-600.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "normal",
+                            "fontWeight": "700",
+                            "src": [
+                                "file:./assets/fonts/inter-700.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "italic",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/inter-400-italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "italic",
+                            "fontWeight": "600",
+                            "src": [
+                                "file:./assets/fonts/inter-600-italic.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Inter",
+                            "fontStyle": "italic",
+                            "fontWeight": "700",
+                            "src": [
+                                "file:./assets/fonts/inter-700-italic.woff2"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "fontSizes": [
+                {
+                    "slug": "display",
+                    "name": "display",
+                    "size": "clamp(52px, 6vw, 80px)"
+                },
+                {
+                    "slug": "heading",
+                    "name": "heading",
+                    "size": "clamp(34px, 4vw, 52px)"
+                },
+                {
+                    "slug": "subheading",
+                    "name": "subheading",
+                    "size": "26px"
+                },
+                {
+                    "slug": "lead",
+                    "name": "lead",
+                    "size": "21px"
+                },
+                {
+                    "slug": "body",
+                    "name": "body",
+                    "size": "17px"
+                },
+                {
+                    "slug": "small",
+                    "name": "small",
+                    "size": "14px"
+                }
+            ]
+        },
+        "spacing": {
+            "units": [
+                "px",
+                "rem",
+                "em",
+                "vw",
+                "vh",
+                "%"
+            ],
+            "blockGap": true,
+            "defaultSpacingSizes": false,
+            "customSpacingSize": false,
+            "spacingSizes": [
+                {
+                    "slug": "none",
+                    "name": "none",
+                    "size": "0px"
+                },
+                {
+                    "slug": "tiny",
+                    "name": "tiny",
+                    "size": "8px"
+                },
+                {
+                    "slug": "tight",
+                    "name": "tight",
+                    "size": "8px"
+                },
+                {
+                    "slug": "small",
+                    "name": "small",
+                    "size": "16px"
+                },
+                {
+                    "slug": "medium",
+                    "name": "medium",
+                    "size": "24px"
+                },
+                {
+                    "slug": "large",
+                    "name": "large",
+                    "size": "48px"
+                },
+                {
+                    "slug": "section",
+                    "name": "section",
+                    "size": "80px"
+                }
+            ]
+        },
+        "custom": {
+            "borderWidth": {
+                "none": "0",
+                "hairline": "1px",
+                "regular": "2px",
+                "strong": "4px"
+            },
+            "button": {
+                "hoverBackground": "#b6972f",
+                "hoverText": "#000000"
+            }
+        },
+        "appearanceTools": true,
+        "useRootPaddingAwareAlignments": true
+    },
+    "styles": {
+        "spacing": {
+            "blockGap": "var:preset|spacing|medium",
+            "padding": {
+                "top": "0",
+                "right": "1.5rem",
+                "bottom": "0",
+                "left": "1.5rem"
+            }
+        },
+        "color": {
+            "text": "var:preset|color|ink",
+            "background": "var:preset|color|paper"
+        },
+        "typography": {
+            "fontFamily": "var:preset|font-family|body",
+            "fontSize": "var:preset|font-size|body",
+            "lineHeight": "1.5"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontFamily": "var:preset|font-family|display",
+                    "fontWeight": "600",
+                    "lineHeight": "1.1"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var:preset|font-size|display",
+                    "letterSpacing": "-0.025em"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "var:preset|font-size|heading",
+                    "letterSpacing": "-0.025em"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "var:preset|font-size|subheading",
+                    "letterSpacing": "-0.025em"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var:preset|color|ink"
+                }
+            },
+            "button": {
+                "color": {
+                    "background": "var:preset|color|accent",
+                    "text": "var:preset|color|on-accent"
+                },
+                "typography": {
+                    "fontFamily": "inherit",
+                    "fontSize": "inherit",
+                    "lineHeight": "1.2",
+                    "textDecoration": "none"
+                },
+                "border": {
+                    "width": "1px",
+                    "style": "solid",
+                    "color": "var:preset|color|accent",
+                    "radius": "2px"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "24px",
+                        "right": "24px"
+                    }
+                },
+                ":hover": {
+                    "color": {
+                        "background": "#b6972f",
+                        "text": "#000000"
+                    }
+                }
+            }
+        },
+        "blocks": {
+            "core/paragraph": {
+                "variations": {
+                    "eyebrow": {
+                        "typography": {
+                            "fontSize": "var:preset|font-size|small",
+                            "fontWeight": "600",
+                            "letterSpacing": "0.1em",
+                            "textTransform": "uppercase"
+                        }
+                    },
+                    "lead": {
+                        "typography": {
+                            "fontSize": "var:preset|font-size|lead"
+                        }
+                    },
+                    "caption": {
+                        "typography": {
+                            "fontSize": "var:preset|font-size|small"
+                        }
+                    }
+                }
+            },
+            "core/heading": {
+                "variations": {
+                    "display": {
+                        "typography": {
+                            "fontSize": "var:preset|font-size|display"
+                        }
+                    },
+                    "editorial": {
+                        "typography": {
+                            "fontStyle": "italic"
+                        }
+                    }
+                }
+            },
+            "core/button": {
+                "variations": {
+                    "fill": [],
+                    "outline": {
+                        "spacing": {
+                            "padding": {
+                                "top": "12px",
+                                "bottom": "12px",
+                                "left": "24px",
+                                "right": "24px"
+                            }
+                        },
+                        "color": {
+                            "text": "var:preset|color|accent",
+                            "background": "transparent"
+                        },
+                        "border": {
+                            "width": "1px",
+                            "style": "solid",
+                            "color": "currentColor"
+                        }
+                    },
+                    "link": {
+                        "color": {
+                            "text": "var:preset|color|ink",
+                            "background": "transparent"
+                        },
+                        "border": {
+                            "width": "0",
+                            "style": "solid",
+                            "radius": "0"
+                        },
+                        "spacing": {
+                            "padding": {
+                                "top": "0.25rem",
+                                "bottom": "0.25rem",
+                                "left": "0",
+                                "right": "0"
+                            }
+                        },
+                        "typography": {
+                            "textDecoration": "underline"
+                        }
+                    }
+                }
+            },
+            "core/template-part": {
+                "spacing": {
+                    "margin": {
+                        "top": "0"
+                    }
+                }
+            }
+        }
+    },
+    "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+    "customTemplates": [
+        {
+            "name": "page-no-title",
+            "title": "Page without title",
+            "postTypes": [
+                "page"
+            ]
+        }
+    ],
+    "templateParts": [
+        {
+            "name": "header",
+            "title": "Header",
+            "area": "header"
+        },
+        {
+            "name": "footer",
+            "title": "Footer",
+            "area": "footer"
+        }
+    ]
+}

@@ -1,0 +1,272 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "pull_request": 26,
+  "status": "candidate",
+  "checked_date": "2026-12-02",
+  "note": "Movie resolution, public provider title page, offered audio and visible access labels were checked. No playback, account eligibility, global availability, or licensing rights were checked. Prime Video locale and tr parameters are source evidence only and do not prove territory.",
+  "records": [
+    {
+      "id": 1330,
+      "slug": "purushaha-2026",
+      "title": "Purushaha (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/purushaha-2026/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0LX9TVIJE3KM8X24ESECF8LNZ0",
+          "Telugu audio listed · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0LX9TVIJE3KM8X24ESECF8LNZ0?tr=in"
+        ],
+        "identity": "Pavan Kalyan Battula, Saptagiri and Rajkumar Kasireddy.",
+        "evidence": "Prime's audio list names Telugu. An offer presentation shows a Prime-membership CTA. Another presentation of the canonical title says it is currently unavailable.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1362,
+      "slug": "srinivasa-mangapuram-2026",
+      "title": "Srinivasa Mangapuram (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/srinivasa-mangapuram-2026/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37/",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37?tr=np",
+          "https://www.primevideo.com/detail/0OSP4ZJPUFA4UTOXAQR641UJ37?tr=in"
+        ],
+        "identity": "Jai Krishna, Rasha Thadani and Manchu Mohan Babu.",
+        "evidence": "The first source lists Telugu audio. The second offers access with a Prime membership. No play territory was verified.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1348,
+      "slug": "kotha-malupu-2026",
+      "title": "Kotha Malupu (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/kotha-malupu-2026/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0QNBHVX9N19LTON75UF1AP3VP7",
+          "Telugu audio listed · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/-/es/detail/0QNBHVX9N19LTON75UF1AP3VP7?tr=in"
+        ],
+        "identity": "Akash Goparaju, Bhairavi Ardhya and Raghu Babu.",
+        "evidence": "The localized offer lists Telugu audio and shows a Prime-membership CTA. The canonical title page was also observed showing an unavailable state.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1253,
+      "slug": "repu-udayam-10-gantalaku-2026",
+      "title": "Repu Udayam 10 Gantalaku (2026)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/repu-udayam-10-gantalaku-2026/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0UB3GUGE4ZC6H1Z9FN20H6PJ6P",
+          "Telugu audio listed · check regional access",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/-/fil/detail/0UB3GUGE4ZC6H1Z9FN20H6PJ6P?tr=in"
+        ],
+        "identity": "Chaitanya Rao, Hebah Patel and Abhinav Gomatam.",
+        "evidence": "The localized offer lists Telugu audio and shows a Prime-membership CTA. The canonical title page was also observed showing an unavailable state.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 430,
+      "slug": "sankranthiki-vasthunam-2025",
+      "title": "Sankranthiki Vasthunam (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/sankranthiki-vasthunam-2025/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "ZEE5",
+          "https://www.zee5.com/movies/details/sankranthiki-vasthunam/0-0-1z5710014",
+          "Telugu audio · subscription shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.zee5.com/movies/details/sankranthiki-vasthunam/0-0-1z5710014"
+        ],
+        "identity": "Venkatesh Daggubati, Aishwarya Rajesh and Meenakshi Chaudhary.",
+        "evidence": "The film page lists Telugu audio and displays Subscribe to watch. No play territory was verified.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 596,
+      "slug": "kuberaa-2025",
+      "title": "Kuberaa (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/kuberaa-2025/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Prime Video",
+          "https://www.primevideo.com/detail/0H4F08S9TX79QMGPKI09RXMYXP",
+          "Telugu audio · Prime membership shown",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.primevideo.com/detail/0H4F08S9TX79QMGPKI09RXMYXP?tr=in"
+        ],
+        "identity": "Dhanush, Nagarjuna Akkineni and Rashmika Mandanna.",
+        "evidence": "The linked ASIN lists Telugu audio and shows a Prime-membership CTA on the checked offer. The provider separately links a Tamil edition with its own title page.",
+        "territory": "No territory of playback verified."
+      }
+    },
+    {
+      "id": 1751,
+      "slug": "they-call-him-og-2025",
+      "title": "They Call Him OG (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/they-call-him-og-2025/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81902063",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/81902063"
+        ],
+        "identity": "Pawan Kalyan, Prakash Raj and Emraan Hashmi.",
+        "evidence": "Netflix lists Telugu [Original] on its India-localized title page. Account and playback access were not tested.",
+        "territory": "India-localized website. Territorial availability and exclusivity were not verified."
+      }
+    },
+    {
+      "id": 1639,
+      "slug": "kingdom-2025",
+      "title": "Kingdom (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/kingdom-2025/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/81678097",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/81678097"
+        ],
+        "identity": "Vijay Deverakonda, Satyadev and Bhagyashri Borse.",
+        "evidence": "Netflix lists Telugu [Original] on its India-localized title page. Account and playback access were not tested.",
+        "territory": "India-localized website. Territorial availability and exclusivity were not verified."
+      }
+    },
+    {
+      "id": 1992,
+      "slug": "akhanda-2-thaandavam-2025",
+      "title": "Akhanda 2: Thaandavam (2025)",
+      "status": "publish",
+      "password_protected": false,
+      "wordpress_url": "https://tfibuzzzone.com/movies/akhanda-2-thaandavam-2025/",
+      "old": {
+        "tfbz_ott_status": "",
+        "tfbz_original_language": "Telugu"
+      },
+      "registry_prior": [],
+      "proposed": [
+        [
+          "Netflix",
+          "https://www.netflix.com/in/title/82180284",
+          "India listing · Telugu original audio",
+          "2026-12-02"
+        ]
+      ],
+      "source": {
+        "urls": [
+          "https://www.netflix.com/in/title/82180284"
+        ],
+        "identity": "Nandamuri Balakrishna, Aadhi Pinisetty and Samyuktha Menon.",
+        "evidence": "Netflix lists Telugu [Original] on its India-localized title page. Earlier localized variants showed a country restriction. Account and playback access were not tested.",
+        "territory": "India-localized website. Territorial availability and exclusivity were not verified."
+      }
+    }
+  ]
+}

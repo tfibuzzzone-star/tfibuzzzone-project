@@ -1,0 +1,15 @@
+*.log
+.env*
+.expo/
+dist/
+expo-env.d.ts
+node_modules/
+web-build/
+test-results/
+playwright-report/
+app/dist-e2e/
+load/results/
+.wp-plugin-build/
+app/dist-perf/
+app/dist-realhall/
+perf/results/

@@ -1,0 +1,24 @@
+# English Telugu entertainment news publisher
+
+**WordPress starts each batch.** The website's cron job sends an authenticated POST to the n8n webhook on the hour from 7 AM through 10 PM IST, every day. Import [workflow.json](workflow.json) and install the [WordPress trigger plugin ZIP](wordpress/tfbz-news-trigger.zip). The workflow starts inactive with `dryRun = true`.
+
+Each of the 16 runs selects the longest-waiting approved posts, ordered by their last modification. The default batch is three posts if three are ready, or two if two are ready. If fewer than two qualify, the execution records the shortfall and publishes zero. Set `articlesPerRun` to 2 for a fixed target of two articles. Keep 32–48 approved posts ready per day to fill the schedule.
+
+## Editorial approval in WordPress
+
+1. Reserve a WordPress author account for the English Telugu entertainment release queue and a dedicated approval tag, such as `publish-approved-telugu-news-en`. Keep the release account under editorial control. Confirm that untrusted writers cannot edit its posts or assign articles to it.
+2. Editors review original English-language articles covering Telugu films, trailers, theatrical releases, box office, OTT, glimpses, posters, muhurats, and entertainment celebrity news. Verify sources against the site's Source Register, fact-check the copy, and clear media rights under the [editorial rules](../../../../docs/plan/10-newsroom-editorial-design.md).
+3. After approval, the editor routes the post to the release account, sets its status to **Pending Review**, and applies the approval tag. Editors should remove the approval tag before editing or withdrawing a queued post, then reapply it after reviewing the final version. The workflow uses the release account and tag together as the approval signal, including editorial confirmation of the language and topic.
+
+## Configure and test on staging
+
+1. Import the workflow. In **Settings**, set `wpBaseUrl` to the staging site's canonical HTTPS home URL and fill in the numeric `releaseAuthorId` and `approvalTagId`. Keep `dryRun = true`.
+2. Bind a **Basic Auth** credential to **Read approval queue**, **Recheck WordPress post**, and **Publish existing WordPress post**. Use the WordPress integration username and a [WordPress Application Password](https://developer.wordpress.org/rest-api/using-the-rest-api/authentication/#basic-authentication-with-application-passwords). The user needs permission to read and publish the release account's posts on the target site's `/wp-json/wp/v2/posts` endpoint.
+3. Generate a per-site signing secret with `openssl rand -hex 32`. Configure the **WordPress website trigger** credential as **JWT Auth**, **Passphrase**, **HS256**, with that secret. WordPress signs a token that identifies the calling site and expires after two minutes.
+4. Publish the workflow in your staging n8n instance to enable its **Production URL**. In staging WordPress, upload and activate the [trigger ZIP](wordpress/tfbz-news-trigger.zip). Under **Settings → TFIBuzzZone News Trigger**, enter that webhook URL and the same signing secret. The webhook needs a reachable public HTTPS URL.
+5. Click **Send dry-run test** in WordPress. In n8n, confirm the execution was started by the website and inspect **Select approved articles** for `would_publish` or `insufficient_approved_posts`. This test always requests a dry run. To test writes on staging, set `dryRun = false`, publish that workflow version, and allow a scheduled run. Verify the returned post IDs and links in WordPress. Test batches of one, two, and three approved articles and withdrawal of approval.
+6. Confirm that the hosting platform processes due WordPress cron jobs continuously. Standard WP-Cron is traffic-driven and can run late on a quiet site. If the host supports a cron runner, configure it to process due events frequently and verify timing in the WordPress status panel and n8n execution log. [WordPress cron documentation](https://developer.wordpress.org/plugins/cron/)
+
+Before production activation, obtain the project release owner's approval, configure separate production credentials, and repeat the WordPress dry run. If the previous n8n schedule version was deployed, deactivate it before enabling the website trigger. To pause website dispatch, clear the webhook URL in the plugin settings or deactivate the plugin.
+
+The workflow rechecks status, author, approval tag, and last modification before issuing updates. It updates existing post IDs and skips published posts on future runs. WordPress updates posts individually. If a request fails mid-batch, check the execution and WordPress for the actual statuses before any manual retry. The two-article minimum applies to eligibility before writing. A partial WordPress failure can leave fewer than two newly published articles. The WordPress status panel reports whether n8n accepted the trigger. Article results are recorded in n8n.

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "hallId": "sample",
+  "name": "Development sample: living room with a virtual screening layout",
+  "status": "sample",
+  "illustrative": true,
+  "notes": "Not a cinema. A CC-BY-4.0 apartment living-room splat used to build and test the Real Hall View pipeline. The screen, rows and seats are virtual: the screen is centred on the room's wall TV and the seats are placed where the seated eye position is clear of furniture. See halls/sample/SOURCE.md.",
+  "units": "metres",
+  "axes": {
+    "hall": "X right when facing the screen, Y up, Z from the screen plane towards the seats. Origin: floor at the screen base, on the hall centre line (screen centre). Same frame as platform/shared/src/layout.ts: X = seat x, Y = height, Z = row distance.",
+    "file": "RDF (PLY convention: X right, Y down, Z forward), in the capture's own origin. Both .spz files keep these axes: platform/scripts/splat/prepare-hall-splat.mjs writes SPZ with no axis conversion."
+  },
+  "capture": {
+    "date": null,
+    "method": "Third-party Gaussian splat (see source). Not captured with docs/CAPTURE-GUIDE.md.",
+    "app": null,
+    "appVersion": null,
+    "device": null,
+    "lidar": null,
+    "capturedBy": "Stephane Agullo (https://sa3d.fr)",
+    "consent": {
+      "grantedBy": null,
+      "role": null,
+      "date": null,
+      "evidence": "Not needed: published by the author under CC-BY-4.0."
+    }
+  },
+  "source": {
+    "title": "SA3D_R&D_XP47",
+    "author": "Stephane Agullo (https://sa3d.fr)",
+    "url": "https://superspl.at/view?id=cdcec084",
+    "obtainedFrom": "https://github.com/playcanvas/engine/blob/main/examples/assets/splats/apartment.sog",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "\"SA3D_R&D_XP47\" by Stephane Agullo (https://sa3d.fr), CC BY 4.0. Cropped, re-encoded to SPZ and given a virtual screen and seats by TBZ.",
+    "changes": "Cropped to the living room, decimated for the coarse preview, re-encoded from SOG to SPZ v3, virtual screen and seats added."
+  },
+  "fullUrl": "https://github.com/tfibuzzzone-star/tbz_booking/releases/download/<HALLS_RELEASE_TAG>/sample-full.spz",
+  "coarseUrl": "https://github.com/tfibuzzzone-star/tbz_booking/releases/download/<HALLS_RELEASE_TAG>/sample-coarse.spz",
+  "stillUrlPattern": null,
+  "files": {
+    "full": {
+      "name": "sample-full.spz",
+      "format": "spz",
+      "spzVersion": 3,
+      "bytes": 4511265,
+      "sha256": "e0ffbf48c36efedde6f8fa385700cc7457e12091da0d1605b073df3e5faa8fc5",
+      "splats": 296472,
+      "shDegree": 0
+    },
+    "coarse": {
+      "name": "sample-coarse.spz",
+      "format": "spz",
+      "spzVersion": 3,
+      "bytes": 1150426,
+      "sha256": "2550b09229e4ad4bc8fe61d7061c91f765b04271ac0acba48da4d58a5071a4dc",
+      "splats": 70000,
+      "shDegree": 0
+    }
+  },
+  "transform": {
+    "fileToHall": {
+      "rowMajor": [
+        -1, 0, 0, -9.4,
+        0, -1, 0, -0.01,
+        0, 0, 1, 8.06,
+        0, 0, 0, 1
+      ],
+      "note": "hall = M x [file x, y, z, 1]. Row-major: three.js new Matrix4().set(...rowMajor). Here a 180 degree turn about Z plus a shift: the TV centre (file x -9.4) becomes X 0, the floor (file y -0.01) becomes Y 0, the TV wall (file z -8.06) becomes Z 0. Scale 1: the source is already close to metric (ceiling 3.3 m, door 2.0 m high)."
+    },
+    "method": "Hand-fitted for the sample from the splat's floor, wall and TV planes (density peaks). Real halls: best fit to the five reference points.",
+    "fitResidualMetres": null
+  },
+  "screen": {
+    "width": 2.6,
+    "height": 1.09,
+    "bottom": 0.7,
+    "aspect": 2.39,
+    "corners": {
+      "bottomLeft": [-1.3, 0.7, 0],
+      "bottomRight": [1.3, 0.7, 0],
+      "topRight": [1.3, 1.79, 0],
+      "topLeft": [-1.3, 1.79, 0]
+    },
+    "maskCapturedScreen": true,
+    "virtual": true
+  },
+  "seatedEyeHeight": 1.12,
+  "rows": [
+    {
+      "label": "A",
+      "distance": 3.5,
+      "floorHeight": 0.0,
+      "seats": [
+        { "key": "A1", "label": "1", "x": -1.1 },
+        { "key": "A2", "label": "2", "x": -0.55 },
+        { "key": "A3", "label": "3", "x": 0 },
+        { "key": "A4", "label": "4", "x": 0.55 },
+        { "key": "A5", "label": "5", "x": 1.1 }
+      ]
+    },
+    {
+      "label": "B",
+      "distance": 4.5,
+      "floorHeight": 0.0,
+      "seats": [
+        { "key": "B1", "label": "1", "x": -1.1 },
+        { "key": "B2", "label": "2", "x": -0.55 },
+        { "key": "B3", "label": "3", "x": 0 },
+        { "key": "B4", "label": "4", "x": 0.55 },
+        { "key": "B5", "label": "5", "x": 1.1 }
+      ]
+    },
+    {
+      "label": "C",
+      "distance": 5.5,
+      "floorHeight": 0.0,
+      "seats": [
+        { "key": "C1", "label": "1", "x": -1.1 },
+        { "key": "C2", "label": "2", "x": -0.55 },
+        { "key": "C3", "label": "3", "x": 0 },
+        { "key": "C4", "label": "4", "x": 0.55 },
+        { "key": "C5", "label": "5", "x": 1.1 }
+      ]
+    }
+  ],
+  "rowsNote": "distance = metres from the screen plane to the seat back (top centre of the backrest); the plan puts the eye at distance - 0.10 and at floorHeight + seatedEyeHeight. floorHeight measured from the splat's floor (flat room, within 0.03 m).",
+  "referencePoints": [
+    { "id": "screen-bottom-left", "hall": [-1.3, 0.7, 0], "file": [-8.1, -0.71, -8.06], "measuredWith": "virtual" },
+    { "id": "screen-bottom-right", "hall": [1.3, 0.7, 0], "file": [-10.7, -0.71, -8.06], "measuredWith": "virtual" },
+    { "id": "screen-top-right", "hall": [1.3, 1.79, 0], "file": [-10.7, -1.8, -8.06], "measuredWith": "virtual" },
+    { "id": "screen-top-left", "hall": [-1.3, 1.79, 0], "file": [-8.1, -1.8, -8.06], "measuredWith": "virtual" },
+    { "id": "seat-front-left", "seat": "A1", "hall": [-1.1, 0.95, 3.5], "file": [-8.3, -0.96, -4.56], "measuredWith": "virtual (backrest top 0.95 m)" },
+    { "id": "seat-middle-right", "seat": "B5", "hall": [1.1, 0.95, 4.5], "file": [-10.5, -0.96, -3.56], "measuredWith": "virtual (backrest top 0.95 m)" },
+    { "id": "seat-back-centre", "seat": "C3", "hall": [0, 0.95, 5.5], "file": [-9.4, -0.96, -2.56], "measuredWith": "virtual (backrest top 0.95 m)" }
+  ],
+  "referencePhotos": [
+    { "row": "front", "seat": "A3", "file": null, "lens": "1x", "takenAt": null },
+    { "row": "middle", "seat": "B3", "file": null, "lens": "1x", "takenAt": null },
+    { "row": "back", "seat": "C3", "file": null, "lens": "1x", "takenAt": null }
+  ],
+  "emitters": [
+    { "kind": "exit-sign", "position": [-1.9, 2.2, 0.03], "size": [0.35, 0.15], "color": "#18c050", "note": "Virtual: above the room's door, left of the screen." }
+  ],
+  "room": {
+    "boundsHall": { "min": [-4.0, 0.0, -0.1], "max": [5.0, 3.3, 7.5] },
+    "note": "Screen wall X -4.0 to 1.8; open kitchen beyond X 1.8; back wall at Z 7.46; ceiling 3.3 m."
+  },
+  "accuracy": {
+    "badge": "approximate",
+    "screenAngleErrorPct": null,
+    "checkedAt": null,
+    "notes": "No reference photos: the sample is not a cinema, so it can never earn the Verified view badge."
+  }
+}

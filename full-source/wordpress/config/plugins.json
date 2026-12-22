@@ -1,0 +1,488 @@
+[
+  {
+    "name": "Activity Log – Monitor User and Agent Changes",
+    "version": "2.19.0",
+    "status": "active",
+    "plugin_file": "aryo-activity-log/aryo-activity-log",
+    "plugin_uri": "https://activitylog.io/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash",
+    "description": "This top rated Activity Log plugin helps you monitor & log all changes and actions on your WordPress site, so you can remain secure and organized.",
+    "author": "Activity Log Team"
+  },
+  {
+    "name": "AI",
+    "version": "1.6.0",
+    "status": "active",
+    "plugin_file": "ai/ai",
+    "plugin_uri": "https://github.com/WordPress/ai",
+    "description": "Opt-in AI features and experiments for WordPress. Experiments may change or be removed in any release, so try them on a staging site first. Requires an AI Connector plugin.",
+    "author": "WordPress.org Contributors"
+  },
+  {
+    "name": "AI Provider for Google",
+    "version": "1.3.1",
+    "status": "active",
+    "plugin_file": "ai-provider-for-google/plugin",
+    "plugin_uri": "https://github.com/WordPress/ai-provider-for-google",
+    "description": "AI Provider for Google for the WordPress AI Client.",
+    "author": "WordPress AI Team"
+  },
+  {
+    "name": "Akismet Anti-spam: Spam Protection",
+    "version": "5.7.2",
+    "status": "active",
+    "plugin_file": "akismet/akismet",
+    "plugin_uri": "https://akismet.com/",
+    "description": "Used by millions, Akismet is quite possibly the best way in the world to <strong>protect your blog from spam</strong>. Akismet Anti-spam keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key.",
+    "author": "Automattic - Anti-spam Team"
+  },
+  {
+    "name": "Blogger Importer",
+    "version": "0.9.3",
+    "status": "active",
+    "plugin_file": "blogger-importer/blogger-importer",
+    "plugin_uri": "http://wordpress.org/extend/plugins/blogger-importer/",
+    "description": "Import posts, comments, and categories from a Blogger blog and migrate authors to WordPress users.",
+    "author": "wordpressdotorg"
+  },
+  {
+    "name": "Classic Editor",
+    "version": "1.7.0",
+    "status": "inactive",
+    "plugin_file": "classic-editor/classic-editor",
+    "plugin_uri": "https://wordpress.org/plugins/classic-editor/",
+    "description": "Enables the WordPress classic editor and the old-style Edit Post screen with TinyMCE, Meta Boxes, etc. Supports the older plugins that extend this screen.",
+    "author": "WordPress Contributors"
+  },
+  {
+    "name": "Crowdsignal Dashboard - Polls, Surveys & more",
+    "version": "3.1.8",
+    "status": "inactive",
+    "plugin_file": "polldaddy/polldaddy",
+    "plugin_uri": "https://wordpress.org/plugins/polldaddy/",
+    "description": "Create and manage Crowdsignal polls and ratings in WordPress",
+    "author": "Automattic, Inc."
+  },
+  {
+    "name": "Crowdsignal Forms",
+    "version": "1.8.3",
+    "status": "inactive",
+    "plugin_file": "crowdsignal-forms/crowdsignal-forms",
+    "plugin_uri": "https://crowdsignal.com/crowdsignal-forms/",
+    "description": "Crowdsignal Form Blocks",
+    "author": "Automattic"
+  },
+  {
+    "name": "Easy MCP AI - Connector for Claude, ChatGPT & SEO Data",
+    "version": "2.8.0",
+    "status": "active",
+    "plugin_file": "easy-mcp-ai/easy-mcp-ai",
+    "plugin_uri": "https://easymcpai.com",
+    "description": "Connect Claude, ChatGPT & any AI to WordPress. Manage your entire site by chat: content, media, GA4, Search Console, SEO & more. 450+ tools. Free.",
+    "author": "EasyMCPAI"
+  },
+  {
+    "name": "Gravatar Enhanced",
+    "version": "0.15.0",
+    "status": "active",
+    "plugin_file": "gravatar-enhanced/gravatar-enhanced",
+    "plugin_uri": "https://wordpress.org/extend/plugins/gravatar-enhanced/",
+    "description": "Enhanced functionality for Gravatar-ifying your WordPress site. Once you've enabled the plugin, go to the \"Avatars\" section on the <a href=\"options-discussion.php\">Discussion Settings page</a> to get started.",
+    "author": "Automattic"
+  },
+  {
+    "name": "Gutenberg",
+    "version": "24.6.0",
+    "status": "active",
+    "plugin_file": "gutenberg/gutenberg",
+    "plugin_uri": "https://github.com/WordPress/gutenberg",
+    "description": "Printing since 1440. This is the development plugin for the block editor, site editor, and other future WordPress core functionality.",
+    "author": "Gutenberg Team"
+  },
+  {
+    "name": "Image Optimization - Optimize Images and Convert to WebP or AVIF",
+    "version": "1.7.9",
+    "status": "active",
+    "plugin_file": "image-optimization/image-optimization",
+    "plugin_uri": "https://go.elementor.com/wp-repo-description-tab-io-product-page/",
+    "description": "Automatically resize, optimize, and convert images to WebP and AVIF. Compress images in bulk or on upload to boost your WordPress site performance.",
+    "author": "Elementor.com"
+  },
+  {
+    "name": "Jetpack",
+    "version": "16.5.2",
+    "status": "active",
+    "plugin_file": "jetpack/jetpack",
+    "plugin_uri": "https://jetpack.com",
+    "description": "Security, performance, and marketing tools made by WordPress experts. Jetpack keeps your site protected so you can focus on more important things.",
+    "author": "Automattic"
+  },
+  {
+    "name": "Layout Grid",
+    "version": "1.8.5",
+    "status": "inactive",
+    "plugin_file": "layout-grid/index",
+    "plugin_uri": "",
+    "description": "Let any blocks align to a global grid",
+    "author": "Automattic"
+  },
+  {
+    "name": "Page Optimize",
+    "version": "0.6.5",
+    "status": "active",
+    "plugin_file": "page-optimize/page-optimize",
+    "plugin_uri": "https://wordpress.org/plugins/page-optimize/",
+    "description": "Optimizes JS and CSS for faster page load and render in the browser.",
+    "author": "Automattic"
+  },
+  {
+    "name": "RSS Importer",
+    "version": "0.3.2",
+    "status": "active",
+    "plugin_file": "rss-importer/rss-importer",
+    "plugin_uri": "https://wordpress.org/extend/plugins/rss-importer/",
+    "description": "Import posts from an RSS feed.",
+    "author": "wordpressdotorg"
+  },
+  {
+    "name": "TBZ Booking Demo Hall",
+    "version": "0.7.18",
+    "status": "active",
+    "plugin_file": "tbz-booking-demo-hall/tbz-booking-demo-hall",
+    "plugin_uri": "",
+    "description": "Synthetic 2DGS hall assets for the TBZ Booking 0.7.18 staging preview.",
+    "author": ""
+  },
+  {
+    "name": "TBZ Cinema Booking Preview",
+    "version": "0.7.19",
+    "status": "active",
+    "plugin_file": "tbz-booking/tbz-booking",
+    "plugin_uri": "",
+    "description": "Displays a theatre directory and a fictional booking demo via [tbz_booking], and runs the new TBZ booking app (demo, no payment) at /tbz-app/ and via [tbz_booking_app].",
+    "author": "TFI Buzz Zone"
+  },
+  {
+    "name": "TBZ OTT",
+    "version": "1.0.1",
+    "status": "active",
+    "plugin_file": "tbz-ott/tbz-ott",
+    "plugin_uri": "",
+    "description": "Serves the standalone TBZ OTT application on the /ott routes.",
+    "author": ""
+  },
+  {
+    "name": "TBZ Player",
+    "version": "1.4.9",
+    "status": "active",
+    "plugin_file": "tbz-player/tbz-player",
+    "plugin_uri": "",
+    "description": "TFIBuzzZone cinema playback, editorial metadata and resume.",
+    "author": ""
+  },
+  {
+    "name": "TBZ Theater Catalog",
+    "version": "1.0.0",
+    "status": "active",
+    "plugin_file": "tbz-theater-catalog/tbz-theater-catalog",
+    "plugin_uri": "",
+    "description": "Private theater and screen inventory for TBZ test development.",
+    "author": ""
+  },
+  {
+    "name": "TBZ TMDB Artwork",
+    "version": "0.4.0",
+    "status": "active",
+    "plugin_file": "tbz-tmdb-artwork/tbz-tmdb-artwork",
+    "plugin_uri": "",
+    "description": "Gives every film page its own TMDB poster and backdrop, in background batches, using the site's existing TMDB connection. Never replaces existing art and never borrows another film's image.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Breadcrumb Navigation",
+    "version": "1.1.1",
+    "status": "active",
+    "plugin_file": "tfibz-breadcrumb-navigation/tfibz-breadcrumb-navigation",
+    "plugin_uri": "",
+    "description": "Responsive, accessible, automatic Home › Parent › Current navigation for TFIBuzzZone pages and stories.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Browser Audit",
+    "version": "1.0.0",
+    "status": "active",
+    "plugin_file": "tfibuzzzone-audit/tfibuzzzone-audit",
+    "plugin_uri": "",
+    "description": "Dispatches a browser audit every six hours and emails its completed report.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Catalog Foundation",
+    "version": "1.0.3",
+    "status": "active",
+    "plugin_file": "tfbz-catalog-foundation/tfbz-catalog-foundation",
+    "plugin_uri": "",
+    "description": "Extends the existing TFIBuzzZone Movie and People post types with film-year/cast/director taxonomies, searchable film catalog and structured reporting records without replacing Film Universe.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Central Catalog",
+    "version": "1.3.5",
+    "status": "active",
+    "plugin_file": "tfbz-central-catalog/tfbz-central-catalog",
+    "plugin_uri": "",
+    "description": "Shares the existing WordPress title, person and media records across TFIBuzzZone modules.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Cinema Arcade",
+    "version": "1.0.1",
+    "status": "active",
+    "plugin_file": "tfbz-cinema-arcade/tfbz-cinema-arcade",
+    "plugin_uri": "",
+    "description": "Fast film trivia, emoji movie puzzles, director challenges and a daily cinema quiz. Free to play, privacy-first, no login.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Cinema Studio",
+    "version": "1.0.4",
+    "status": "active",
+    "plugin_file": "tfbz-cinema-studio/tfbz-cinema-studio",
+    "plugin_uri": "",
+    "description": "Curated 29-film starter catalog, accessible cinematic home intro and source-validated box office CSV staging tools. Extends, never replaces, the existing Film Universe and Reporting Records plugins.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Critic Bridge",
+    "version": "1.0.0",
+    "status": "inactive",
+    "plugin_file": "tfbz-critic-bridge/tfbz-critic-bridge",
+    "plugin_uri": "",
+    "description": "Reads eligible linked critic records and renders the independent Critic Meter without exposing private posts.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Critic Coverage",
+    "version": "0.3.1",
+    "status": "active",
+    "plugin_file": "tfibz-critic-coverage/tfibz-critic-coverage",
+    "plugin_uri": "",
+    "description": "A source-attributed, deduplicated critic-rating registry with hourly RSS candidate discovery and a transparent coverage queue. Does not claim worldwide completeness.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Film Credits",
+    "version": "1.3.0",
+    "status": "active",
+    "plugin_file": "tfbz-film-credits/tfbz-film-credits",
+    "plugin_uri": "",
+    "description": "Displays the film's linked people, cast and crew, credited sources and poster attribution in the movie template.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Film Reporting Panels",
+    "version": "1.7.0",
+    "status": "active",
+    "plugin_file": "tfbz-film-reporting/tfbz-film-reporting",
+    "plugin_uri": "",
+    "description": "Displays attributed cumulative reports for the current film and refreshes the film and collection caches when source records change.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Film Universe",
+    "version": "1.1.2",
+    "status": "active",
+    "plugin_file": "tfbz-film-universe/tfbz-film-universe",
+    "plugin_uri": "",
+    "description": "Canonical movie and person records, film-year discovery, credits, source-linked ratings and box office panels.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone FRAMEBREAK Chase",
+    "version": "0.1.0",
+    "status": "active",
+    "plugin_file": "tfbz-framebreak/tfbz-framebreak",
+    "plugin_uri": "",
+    "description": "Original free-to-play cinematic horse-to-bike browser chase, embedded on its own Games page. Early access.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Homepage",
+    "version": "1.2.5",
+    "status": "active",
+    "plugin_file": "tfbz-homepage/tfbz-homepage",
+    "plugin_uri": "",
+    "description": "Image selection and cinematic presentation for the TFIBuzzZone static homepage.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Hourly Source Sync",
+    "version": "0.5.1",
+    "status": "active",
+    "plugin_file": "tfbz-hourly-source-sync/tfbz-hourly-source-sync",
+    "plugin_uri": "",
+    "description": "Hourly multi-film approved JSON imports plus free public publisher-hosted daily box office embeds and attributed review RSS headlines. No paid API or scraping required.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Linked Critic Reviews",
+    "version": "1.0.0",
+    "status": "active",
+    "plugin_file": "tfbz-linked-critics/tfbz-linked-critics",
+    "plugin_uri": "",
+    "description": "Links catalog review records to the private critic directory and imports editor-verified critic scores through private WordPress batches.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Live Reporting",
+    "version": "1.1.0",
+    "status": "active",
+    "plugin_file": "tfbz-live-records/tfbz-live-records",
+    "plugin_uri": "",
+    "description": "Source-record displays and hourly publisher RSS review staging.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Movie Grid Standard",
+    "version": "1.0.0",
+    "status": "active",
+    "plugin_file": "tfbz-movie-grid-standard/tfbz-movie-grid-standard",
+    "plugin_uri": "",
+    "description": "Sets 30 records per page for movie-only taxonomy archives and movie archive/search, without changing news pagination.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Movie Reconciliation",
+    "version": "0.3.0",
+    "status": "active",
+    "plugin_file": "tfbz-movie-reconciliation/tfbz-movie-reconciliation",
+    "plugin_uri": "",
+    "description": "Reconciles verified Telugu TMDB matches in batches and renders the site's shared Kalki layout.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Navigation and Search",
+    "version": "1.0.2",
+    "status": "active",
+    "plugin_file": "tfbz-navigation-search/tfbz-navigation-search",
+    "plugin_uri": "",
+    "description": "Previews mobile shortcuts and grouped site search in the Homepage UX Draft.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Obsidian",
+    "version": "0.3.0",
+    "status": "active",
+    "plugin_file": "tfbz-obsidian/tfbz-obsidian",
+    "plugin_uri": "",
+    "description": "The Theater Obsidian visual system for the existing TFIBuzzZone templates.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Official News",
+    "version": "2.7.0",
+    "status": "active",
+    "plugin_file": "tfbz-official-news/tfbz-official-news",
+    "plugin_uri": "",
+    "description": "Verifies official Telugu cinema announcements and generates editorial drafts from WordPress cron.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Optional Cinema Intro",
+    "version": "1.0.1",
+    "status": "active",
+    "plugin_file": "tfbz-optional-intro/tfbz-optional-intro",
+    "plugin_uri": "",
+    "description": "Makes the Cinema Studio intro opt-in on the TFIBuzzZone homepage.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Reporting Records",
+    "version": "1.0.6",
+    "status": "active",
+    "plugin_file": "tfbz-reporting-records/tfbz-reporting-records",
+    "plugin_uri": "",
+    "description": "Structured movie box office and sourced critic records, plus moderated first-party reader ratings/reviews. Complements TFIBuzzZone Film Universe without replacing external platform scores.",
+    "author": "TFIBuzzZone"
+  },
+  {
+    "name": "TFIBuzzZone Spatial Cinema",
+    "version": "0.4.0",
+    "status": "active",
+    "plugin_file": "tfibuzzzone-spatial-cinema/tfibuzzzone-spatial-cinema",
+    "plugin_uri": "",
+    "description": "Desktop homepage presentation for TFIBuzzZone's existing cinema shelves.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone TMDB Connection",
+    "version": "1.2.0",
+    "status": "active",
+    "plugin_file": "tfibuzzzone-tmdb/tfibuzzzone-tmdb",
+    "plugin_uri": "",
+    "description": "Verify and manage the server-side TMDB connection for TFIBuzzZone.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone TMDB Historical Backfill",
+    "version": "0.1.4",
+    "status": "active",
+    "plugin_file": "tmdb-backfill/tmdb-backfill",
+    "plugin_uri": "",
+    "description": "Preview historical Telugu movie batches and stage missing records as catalog drafts.",
+    "author": ""
+  },
+  {
+    "name": "TFIBuzzZone Tools",
+    "version": "0.1.0",
+    "status": "active",
+    "plugin_file": "tbz-tools/tbz-tools",
+    "plugin_uri": "",
+    "description": "Adds the Tools page and the browser-based TBZ Scanner.",
+    "author": ""
+  },
+  {
+    "name": "Tfibuzzzone — The Global Cinema Edit Content",
+    "version": "1.0.0",
+    "status": "active",
+    "plugin_file": "179a477a-813d-4255-8c88-1838549fff48-content/site-content",
+    "plugin_uri": "",
+    "description": "Installs the site's starter content on activation.",
+    "author": ""
+  },
+  {
+    "name": "Uncanny Automator",
+    "version": "8.3.0",
+    "status": "active",
+    "plugin_file": "uncanny-automator/uncanny-automator",
+    "plugin_uri": "https://automatorplugin.com/",
+    "description": "Connect your WordPress plugins, sites and apps together with powerful automations. Save time and money with the #1 automation plugin for WordPress!",
+    "author": "Uncanny Automator, Uncanny Owl"
+  },
+  {
+    "name": "Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents",
+    "version": "1.25.2",
+    "status": "active",
+    "plugin_file": "vibe-ai/vibe-ai",
+    "plugin_uri": "",
+    "description": "Connect any AI assistant to your WordPress site. Manage content, edit themes, and automate site tasks with Claude, ChatGPT, Cursor & more via MCP.",
+    "author": "SeedProd"
+  },
+  {
+    "name": "WordPress Agent",
+    "version": "7.9.24",
+    "status": "active",
+    "plugin_file": "big-sky/big-sky",
+    "plugin_uri": "https://wordpress.com/support/ai/wordpress-agent/",
+    "description": "Your WordPress.com AI agent that helps with site setup, content, design, and more.",
+    "author": "Automattic, Inc."
+  },
+  {
+    "name": "WordPress Importer",
+    "version": "0.9.7",
+    "status": "active",
+    "plugin_file": "wordpress-importer/wordpress-importer",
+    "plugin_uri": "https://wordpress.org/plugins/wordpress-importer/",
+    "description": "Import posts, pages, comments, custom fields, categories, tags and more from a WordPress export file.",
+    "author": "wordpressdotorg"
+  }
+]

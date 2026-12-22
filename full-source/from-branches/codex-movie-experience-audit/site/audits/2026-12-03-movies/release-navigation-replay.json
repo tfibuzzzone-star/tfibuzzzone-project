@@ -1,0 +1,294 @@
+{
+  "runs": [
+    {
+      "route": "in-cinemas",
+      "width": 320,
+      "film_links": 6,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "streaming-now",
+      "width": 320,
+      "film_links": 7,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "coming-soon",
+      "width": 320,
+      "film_links": 5,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "in-cinemas",
+      "width": 375,
+      "film_links": 6,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "streaming-now",
+      "width": 375,
+      "film_links": 7,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "coming-soon",
+      "width": 375,
+      "film_links": 5,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "/film-language/telugu/",
+      "width": 375,
+      "filter": {
+        "tfbz_language": [
+          "telugu"
+        ],
+        "tfbz_genre": [
+          "action"
+        ]
+      },
+      "opened_film": "/movies/saripodhaa-sanivaaram-2024/"
+    },
+    {
+      "route": "/film-genre/action/",
+      "width": 375,
+      "filter": {
+        "tfbz_genre": [
+          "action"
+        ],
+        "tfbz_language": [
+          "telugu"
+        ]
+      },
+      "opened_film": "/movies/saripodhaa-sanivaaram-2024/"
+    },
+    {
+      "route": "/film-year/2026/",
+      "width": 375,
+      "filter": {
+        "tfbz_year": [
+          "2026"
+        ],
+        "tfbz_language": [
+          "telugu"
+        ]
+      },
+      "opened_film": "/movies/cult-2026/"
+    },
+    {
+      "route": "in-cinemas",
+      "width": 768,
+      "film_links": 6,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "streaming-now",
+      "width": 768,
+      "film_links": 7,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "coming-soon",
+      "width": 768,
+      "film_links": 5,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "in-cinemas",
+      "width": 1440,
+      "film_links": 6,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "streaming-now",
+      "width": 1440,
+      "film_links": 7,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "coming-soon",
+      "width": 1440,
+      "film_links": 5,
+      "release_filters_without_js": true
+    },
+    {
+      "route": "/film-language/telugu/",
+      "width": 1440,
+      "filter": {
+        "tfbz_language": [
+          "telugu"
+        ],
+        "tfbz_genre": [
+          "action"
+        ]
+      },
+      "opened_film": "/movies/saripodhaa-sanivaaram-2024/"
+    },
+    {
+      "route": "/film-genre/action/",
+      "width": 1440,
+      "filter": {
+        "tfbz_genre": [
+          "action"
+        ],
+        "tfbz_language": [
+          "telugu"
+        ]
+      },
+      "opened_film": "/movies/saripodhaa-sanivaaram-2024/"
+    },
+    {
+      "route": "/film-year/2026/",
+      "width": 1440,
+      "filter": {
+        "tfbz_year": [
+          "2026"
+        ],
+        "tfbz_language": [
+          "telugu"
+        ]
+      },
+      "opened_film": "/movies/cult-2026/"
+    },
+    {
+      "interactive_mode": "homepage_failure",
+      "fallback_expected_visible": true,
+      "passed": true
+    },
+    {
+      "interactive_mode": "rest_failure",
+      "fallback_expected_visible": true,
+      "passed": true
+    },
+    {
+      "interactive_mode": "interactive_success",
+      "fallback_expected_visible": false,
+      "passed": true
+    }
+  ],
+  "opened_all_server_film_links_at_375px": [
+    {
+      "from": "in-cinemas",
+      "path": "/movies/bhogi-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "in-cinemas",
+      "path": "/movies/sidhu-gaadi-love-story-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "in-cinemas",
+      "path": "/movies/modern-missamma-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "in-cinemas",
+      "path": "/movies/aakasamlo-oka-tara-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "in-cinemas",
+      "path": "/movies/om-operation-mole-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "in-cinemas",
+      "path": "/movies/ene-repeat-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/aadarsha-kutumbam-house-no-47-ak-47-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/garividi-lakshmi-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/418-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/crazy-kalyanam-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/anumana-pakshi-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/mayookha-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "streaming-now",
+      "path": "/movies/cult-2026/",
+      "fragment": "cd-watch"
+    },
+    {
+      "from": "coming-soon",
+      "path": "/movies/vrushakarma-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "coming-soon",
+      "path": "/movies/alias-rukmini-2026/",
+      "fragment": ""
+    },
+    {
+      "from": "coming-soon",
+      "path": "/movies/january-12-vidudala-2027/",
+      "fragment": ""
+    },
+    {
+      "from": "coming-soon",
+      "path": "/movies/kaaka-2027/",
+      "fragment": ""
+    },
+    {
+      "from": "coming-soon",
+      "path": "/movies/king100-2026/",
+      "fragment": ""
+    }
+  ],
+  "scope": "Local WordPress with the versioned homepage snapshot and the same release widget script served on all three live URLs. The test opened every server-rendered film link without JavaScript, used native archive and directory filters, and simulated failure of the homepage and film-enrichment requests separately.",
+  "browser_source_script": {
+    "reference_pattern": 5189,
+    "source_sha256": "2cbf5547f1fd9e1f8df472886c3b34633df8d340218a201a1c206e1c401d638c",
+    "live_scripts": [
+      {
+        "path": "/in-cinemas/",
+        "sha256": "2cbf5547f1fd9e1f8df472886c3b34633df8d340218a201a1c206e1c401d638c"
+      },
+      {
+        "path": "/streaming-now/",
+        "sha256": "2cbf5547f1fd9e1f8df472886c3b34633df8d340218a201a1c206e1c401d638c"
+      },
+      {
+        "path": "/coming-soon/",
+        "sha256": "2cbf5547f1fd9e1f8df472886c3b34633df8d340218a201a1c206e1c401d638c"
+      }
+    ]
+  },
+  "component_accessibility": [
+    {
+      "width_px": 375,
+      "route": "/coming-soon/",
+      "homepage_request_forced_failure": true,
+      "wcag_a_aa_violations": 0
+    },
+    {
+      "width_px": 1440,
+      "route": "/coming-soon/",
+      "homepage_request_forced_failure": true,
+      "wcag_a_aa_violations": 0
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": 22438,
+    "title": "TFIBuzzZone film page: own backdrop on phones (22 Dec)",
+    "status": "publish",
+    "date": "2026-12-21T23:21:42",
+    "modified": "2026-12-21T23:21:42",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 7587,
+    "title": "TFIBuzzZone extras v1 (headline weight by line count, 2 Dec)",
+    "status": "publish",
+    "date": "2026-12-01T23:34:33",
+    "modified": "2026-12-01T23:55:50",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 7490,
+    "title": "TFIBuzzZone listen to this article v1 + photo credit + black ink (2 Dec)",
+    "status": "publish",
+    "date": "2026-12-01T22:30:28",
+    "modified": "2026-12-01T22:52:35",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 7003,
+    "title": "TFIBuzzZone search v2 + newsroom v1 + article typography (1 Dec)",
+    "status": "publish",
+    "date": "2026-12-01T17:13:37",
+    "modified": "2026-12-01T17:39:48",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 6904,
+    "title": "TFIBuzzZone UI v2 — image resizing + clean empty states (1 Dec)",
+    "status": "publish",
+    "date": "2026-12-01T06:29:36",
+    "modified": "2026-12-01T18:14:19",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 6656,
+    "title": "TFIBuzzZone title cards v1 + synopsis cleanup + publisher score hiding (30 Nov)",
+    "status": "publish",
+    "date": "2026-11-30T19:53:36",
+    "modified": "2026-11-30T20:26:26",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 5189,
+    "title": "TFIBuzzZone browse pages v1 (cinemas / streaming / coming soon)",
+    "status": "publish",
+    "date": "2026-11-29T16:32:18",
+    "modified": "2026-12-04T14:58:08",
+    "captured_from": "live 2026-12-22"
+  },
+  {
+    "id": 5185,
+    "title": "TFIBuzzZone film page mv3 + site-wide score scale (out of 5)",
+    "status": "publish",
+    "date": "2026-11-29T16:29:14",
+    "modified": "2026-11-29T23:09:30",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 5183,
+    "title": "TFIBuzzZone site menu v2 (nav2) + 3D pop engine",
+    "status": "publish",
+    "date": "2026-11-29T16:28:03",
+    "modified": "2026-11-29T22:46:11",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 5114,
+    "title": "Movie page v2 — shared design (draft preview, 29 Nov)",
+    "status": "publish",
+    "date": "2026-11-29T13:50:56",
+    "modified": "2026-11-29T13:50:56",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 785,
+    "title": "Movie Meter — Tillu Square (2024)",
+    "status": "publish",
+    "date": "2026-11-24T19:25:12",
+    "modified": "2026-11-27T16:15:25",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 784,
+    "title": "Movie Meter — 1: Nenokkadine (2014)",
+    "status": "publish",
+    "date": "2026-11-24T19:25:07",
+    "modified": "2026-11-27T16:15:19",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 783,
+    "title": "Movie Meter — RRR (2022)",
+    "status": "publish",
+    "date": "2026-11-24T19:25:00",
+    "modified": "2026-11-27T18:29:16",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  },
+  {
+    "id": 782,
+    "title": "Movie Meter — Aakasamlo Oka Tara (2026)",
+    "status": "publish",
+    "date": "2026-11-24T19:24:54",
+    "modified": "2026-11-27T14:52:29",
+    "captured_from": "site/snapshot (1 Dec capture; pattern last modified before that)"
+  }
+]

@@ -1,0 +1,1240 @@
+{
+  "scope": "Public evidence for four additional 2026 theatrical records missing normalized cast and crew credits. Three Telugu originals and one Tamil original with official Telugu release. No changes to WordPress or repository.",
+  "site_id": 258869191,
+  "checked_utc": "2026-12-03T06:28:57+00:00",
+  "person_lookup_method": "Public REST verified candidate IDs, and exact-slug groups included spelling variants. Canonical movie links, cross-film credits and exact names support the identity assignments.",
+  "films": [
+    {
+      "wp_id": 5137,
+      "slug": "om-operation-mole-2026",
+      "title": "OM: Operation Mole (2026)",
+      "url": "https://tfibuzzzone.com/movies/om-operation-mole-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-11-20",
+      "wp_original_language": "Tamil",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5137",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Dhanush",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/dhanush/",
+            "portraits": []
+          },
+          {
+            "name": "Mammootty",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/mammootty/",
+            "portraits": []
+          },
+          {
+            "name": "Rajkumar Periasamy",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Sai Pallavi",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/sai-pallavi/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/saipallavi.webp"
+            ]
+          },
+          {
+            "name": "Sreeleela",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/sreeleela/",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=oxd6CbMoK6s": "Sithara Entertainments Telugu distribution trailer and on-upload credit slate.",
+        "https://www.youtube.com/channel/UC2woPAI_KMAR25R_oezEQqw": "Official Andhra Pradesh and Telangana distributor channel verifies the exact site trailer and Telugu release.",
+        "https://www.youtube.com/watch?v=gHoJSbBNtYQ": "Divo Music official Telugu trailer with full production credits.",
+        "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5": "Public reproduction of the official Divo Music production slate, including producer and co-producer assignments.",
+        "https://www.cinemaexpress.com/tamil/news/2026/Nov/14/om-chapter-1-trailer-dhanush-sai-pallavi-lead-a-mission-against-mammoottys-red-sandalwood-smuggling-network": "Wunderbar Films launch post embedded by Cinema Express, naming supporting cast and confirming the producers and key crew.",
+        "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits": "Plex direct film credit listing, used for explicit actor-to-character names and Dhanush’s production credit.",
+        "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1": "NDTV Profit film coverage separately confirms names and core production assignments."
+      },
+      "cast": [
+        {
+          "name": "Dhanush",
+          "role": "Actor",
+          "character": "Pazhanivel / Thirukumaran",
+          "character_source_url": "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": 613,
+          "person_profile": {
+            "id": 613,
+            "slug": "dhanush",
+            "title": "Dhanush",
+            "url": "https://tfibuzzzone.com/people/dhanush/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Mammootty",
+          "role": "Actor",
+          "character": "Burma Karthikeyan (Siya)",
+          "character_source_url": "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": 4266,
+          "person_profile": {
+            "id": 4266,
+            "slug": "mammootty",
+            "title": "Mammootty",
+            "url": "https://tfibuzzzone.com/people/mammootty/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Sai Pallavi",
+          "role": "Actor",
+          "character": "ASP Nithya Reddy IPS",
+          "character_source_url": "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": 442,
+          "person_profile": {
+            "id": 442,
+            "slug": "sai-pallavi",
+            "title": "Sai Pallavi",
+            "url": "https://tfibuzzzone.com/people/sai-pallavi/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Sreeleela",
+          "role": "Actor",
+          "character": "Roja",
+          "character_source_url": "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": 3277,
+          "person_profile": {
+            "id": 3277,
+            "slug": "sreeleela",
+            "title": "Sreeleela",
+            "url": "https://tfibuzzzone.com/people/sreeleela/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Naseeruddin Shah",
+          "role": "Actor",
+          "character": "Abdul Hameed",
+          "character_source_url": "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+          "source_urls": [
+            "https://www.cinemaexpress.com/tamil/news/2026/Nov/14/om-chapter-1-trailer-dhanush-sai-pallavi-lead-a-mission-against-mammoottys-red-sandalwood-smuggling-network",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Indrans",
+          "role": "Actor",
+          "character": "M. Shanmugam",
+          "character_source_url": "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+          "source_urls": [
+            "https://www.cinemaexpress.com/tamil/news/2026/Nov/14/om-chapter-1-trailer-dhanush-sai-pallavi-lead-a-mission-against-mammoottys-red-sandalwood-smuggling-network",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Rajkumar Periasamy",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shraddha Agrawal",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Dhanush",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://watch.plex.tv/en-GB/movie/o-m-operation-mole-2026/credits"
+          ],
+          "person_id": 613,
+          "person_profile": {
+            "id": 613,
+            "slug": "dhanush",
+            "title": "Dhanush",
+            "url": "https://tfibuzzzone.com/people/dhanush/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The same individual is credited for acting and producing in the label slate and Plex credit detail."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Azmat Jagmag",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sai Abhyankkar",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ezhil Arasu K",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "NDTV Profit": "K. Ezhil Arasu"
+          }
+        },
+        {
+          "name": "R. Kalaivanan",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5",
+            "https://www.ndtvprofit.com/entertainment/dhanush-mammootty-in-operation-mole-cast-crew-release-date-and-all-you-need-to-know-12336876/amp/1"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sreyas Srinivasan",
+          "role": "Co-producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sandesh Agrawal",
+          "role": "Co-producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=oxd6CbMoK6s",
+            "https://ijr.com/discover/video/o-m-trailer-dhanush-mammootty-sai-pallavi-sreeleela-rajkumar-222ef6a9-a3f7-5c0f-bfa0-34f0369146f5"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "This is a Tamil original included for its official Telugu-dubbed theatrical release. Use the official slate for job labels and the direct film credit page for characters."
+      ]
+    },
+    {
+      "wp_id": 5138,
+      "slug": "modern-missamma-2026",
+      "title": "Modern Missamma (2026)",
+      "url": "https://tfibuzzzone.com/movies/modern-missamma-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-11-27",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5138",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Harsha Narra",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/harsha-narra/",
+            "portraits": []
+          },
+          {
+            "name": "Tanmai Kushi",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "M Sai Baba",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=YbklIy2qM3o": "Verified Lahari Music soundtrack upload, with a full Laasya And Midhuna Creations movie credit slate.",
+        "https://www.youtube.com/watch?v=uz2bfosI8mM": "Lahari Music official theatrical trailer, identifying Harsha Narra, Tanmai Kushi, Gopi Sundar and Sai Baba.",
+        "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423": "Exact BookMyShow movie listing confirms lead cast, supporting cast and the core crew.",
+        "https://timesofindia.indiatimes.com/entertainment/telugu/movie-details/modern-missamma/amp_movieshow/136183400.cms": "Exact ETimes film page confirms the expanded identities Pramodini Pammi and Sivannarayana Naripeddi.",
+        "https://www.district.in/movies/23-iravai-moodu-movie-tickets-MV197357": "District exhibitor listing identifies Tanmai Kushi in the same earlier film that links to this TFIBuzzZone person profile.",
+        "https://tfibuzzzone.com/movies/23-iravai-moodu-2025/": "Published catalogue record for 23 Iravai Moodu, which stores the structured actor person ID 3548."
+      },
+      "cast": [
+        {
+          "name": "Harsha Narra",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://www.youtube.com/watch?v=uz2bfosI8mM",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": 2917,
+          "person_profile": {
+            "id": 2917,
+            "slug": "harsha-narra",
+            "title": "Harsha Narra",
+            "url": "https://tfibuzzzone.com/people/harsha-narra/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Tanmai Kushi",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423",
+            "https://www.district.in/movies/23-iravai-moodu-movie-tickets-MV197357",
+            "https://tfibuzzzone.com/movies/23-iravai-moodu-2025/"
+          ],
+          "person_id": 3548,
+          "person_profile": {
+            "id": 3548,
+            "slug": "tanmai",
+            "title": "Tanmai",
+            "url": "https://tfibuzzzone.com/people/tanmai/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The TFIBuzzZone Tanmai profile is linked as actor for 23 Iravai Moodu. The exhibitor for that exact film identifies her as Tanmai Kushi."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "TFIBuzzZone published profile": "Tanmai"
+          }
+        },
+        {
+          "name": "Siju A. R.",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Lahari Music": "Siju AR",
+            "BookMyShow": "Shiju Abdul Rasheed"
+          }
+        },
+        {
+          "name": "Pramodini",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-details/modern-missamma/amp_movieshow/136183400.cms"
+          ],
+          "person_id": 3702,
+          "person_profile": {
+            "id": 3702,
+            "slug": "pramodini",
+            "title": "Pramodini",
+            "url": "https://tfibuzzzone.com/people/pramodini/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact screen credit Pramodini in the audio-label slate and a unique published Telugu actor profile. The film’s press credits expand the name Pramodini Pammi."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Harika",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Bhadram",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": 3597,
+          "person_profile": {
+            "id": 3597,
+            "slug": "bhadram",
+            "title": "Bhadram",
+            "url": "https://tfibuzzzone.com/people/bhadram/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Unique exact actor profile and credited screen name on the exhibitor listing. The label transliterates the same doctor and performer as Dr. Badhram."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Lahari Music": "Dr. Badhram"
+          }
+        },
+        {
+          "name": "Sivannarayana",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-details/modern-missamma/amp_movieshow/136183400.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "ETimes": "Sivannarayana Naripeddi"
+          }
+        },
+        {
+          "name": "Raakesh Rachakonda",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Sai Baba",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "TFIBuzzZone legacy display": "M Sai Baba"
+          }
+        },
+        {
+          "name": "Chiranjeevi Pamidi",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Siva Pamidi",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Kiran Kumar Nalluri",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sravanthi Namburi",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Gopi Sundar",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o",
+            "https://in.bookmyshow.com/movies/viza/modern-missamma/ET00526423"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Seshu Raj Daddala",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Vijay Pidapa",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Aditya Papisetty",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=YbklIy2qM3o"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Uses Sai Baba as credited by the verified audio label and BookMyShow. District’s separate Pardu Sai credit was not used as a profile alias.",
+        "The public synopsis identifies Gowtham and Viha but the source cards do not explicitly connect each name to a cast member, so character fields are empty. The audio label lists Siva Pamidi and the exhibitor lists Sivanjaneyulu Pamidi. No alias is asserted."
+      ]
+    },
+    {
+      "wp_id": 5139,
+      "slug": "sidhu-gaadi-love-story-2026",
+      "title": "Sidhu Gaadi Love Story (2026)",
+      "url": "https://tfibuzzzone.com/movies/sidhu-gaadi-love-story-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-11-27",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5139",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Mahan",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Shruthi",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Ramesh",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Mohana Sidhi",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=mvQ-t_lfTrI": "Mango Telugu Cinema official teaser, exact video and uploader also corroborated by exhibition listing.",
+        "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494": "District public cinema listing supplies the release and exact full names of the leads and references Mango Telugu Cinema as the official teaser publisher.",
+        "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer": "Contemporaneous release-trailer article embeds a 62-second trailer and supplies its cast and technical credits.",
+        "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love": "Release-eve production press meet and technical credit list. Records Manoj personally confirming the character Siddu.",
+        "https://www.telugubulletin.com/siddu-gadi-love-story-makers-reveal-films-storyline-238950": "Independent report of the release-eve press meet corroborates the leads and character assigned by Manoj.",
+        "https://www.teluguvox.com/movies/movie-news/11540-first-look-of-%E2%80%98sidhu-gaadi-love-story%E2%80%99-unveiled-in-hyderabad.html": "First-look event from the prior year used different shorthand names and names Adhirav Krishna. The later release slate identifies C. N. Aditya.",
+        "https://in.bookmyshow.com/amp/person/suman/5614": "BookMyShow uses Suman as screen name, identifies the actor as Suman Talwar, and lists his Ghantasala: The Great credit.",
+        "https://tfibuzzzone.com/movies/ghantasala-the-great-2026/": "Published TFIBuzzZone film shares that actor and provides local identity corroboration."
+      },
+      "cast": [
+        {
+          "name": "Manoj Kumar Mahan",
+          "role": "Actor",
+          "character": "Siddu",
+          "character_source_url": "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=mvQ-t_lfTrI",
+            "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love",
+            "https://www.telugubulletin.com/siddu-gadi-love-story-makers-reveal-films-storyline-238950"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Mango Telugu Cinema": "Manoj",
+            "TFIBuzzZone legacy display": "Mahan"
+          }
+        },
+        {
+          "name": "Shruthi Shankar",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=mvQ-t_lfTrI",
+            "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Mango Telugu Cinema": "Shruthi"
+          }
+        },
+        {
+          "name": "Mohana Siddhi",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love",
+            "https://www.telugubulletin.com/siddu-gadi-love-story-makers-reveal-films-storyline-238950"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "TFIBuzzZone legacy display": "Mohana Sidhi"
+          }
+        },
+        {
+          "name": "Suman",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=mvQ-t_lfTrI",
+            "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love",
+            "https://in.bookmyshow.com/amp/person/suman/5614",
+            "https://tfibuzzzone.com/movies/ghantasala-the-great-2026/"
+          ],
+          "person_id": 2833,
+          "person_profile": {
+            "id": 2833,
+            "slug": "suman",
+            "title": "Suman",
+            "url": "https://tfibuzzzone.com/people/suman/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exhibitor identifies veteran Suman, whose exact published TFIBuzzZone actor profile is linked to Ghantasala: The Great, also listed on the exhibitor’s Suman Talwar filmography."
+          },
+          "profile_match_status": "verified"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Ramesh Babu Cherukuri",
+          "role": "Director",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer",
+            "https://www.district.in/movies/sidhu-gadi-love-story-movie-tickets-in-kulithalai-MV240494",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "District": "Ramesh Cherukuru",
+            "TFIBuzzZone legacy display": "Ramesh"
+          }
+        },
+        {
+          "name": "Savithramma Cherukuri",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Telugu Cinema Charitra": "Savitramma Cherukuri"
+          }
+        },
+        {
+          "name": "C. N. Aditya",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Dosada Yadagiri",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Lucky Ekkari",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://businessoftollywood.com/news/%20Siddu%20Gaadi%20Love%20Story%20Movie%20Trailer",
+            "https://telugucinemacharitra.com/stories/siddu-gadi-love-story-promises-to-impress-youth-with-all-the-elements-they-love"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "The initial first-look event and release-eve credit slate disagree on the music credit. Prefer the later C. N. Aditya production slate.",
+        "Mango’s teaser title says Mayukha. The official exhibitor and release-eve production press materials independently credit Mohana Siddhi. Do not use Mayukha as a person alias on this evidence."
+      ]
+    },
+    {
+      "wp_id": 5145,
+      "slug": "cult-2026",
+      "title": "#Cult (2026)",
+      "url": "https://tfibuzzzone.com/movies/cult-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-09-18",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5145",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Vishwak Sen",
+            "roles": "Cast · Director",
+            "person_url": "https://tfibuzzzone.com/people/vishwak-sen/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/vishwaksen.webp"
+            ]
+          },
+          {
+            "name": "Gayatri Bharadwaj",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Tarak Ponnappa",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Murali Sharma",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/murali-sharma/",
+            "portraits": []
+          },
+          {
+            "name": "Srikanth Iyengar",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=MDv5HHUNsbE": "Aditya Music official Tarak Cinemas trailer with cast and technical slate, and October 30 theatrical date.",
+        "https://www.youtube.com/watch?v=iUqp_VJAFZ8": "Aditya Music official release trailer independently repeats the October 30 slate and editor spelling.",
+        "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP": "Prime Video direct regional listing confirms the studio, leading cast, director and producer.",
+        "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP?tr=in": "Prime Video India snapshot sometimes additionally names Karate Raju. Held out pending agreement with the official production slate.",
+        "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6": "Public reproduction of the official Aditya Music trailer slate with exact main technical credits and cast spellings.",
+        "https://www.filmibeat.com/telugu/movies/vishwak-sen-cult/cast-crew.html": "Filmibeat actor-to-character listing independently identifies Vishwak Sen as DSP Sankalp Nayak.",
+        "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/cult-release-date-out-find-out-when-is-vishwak-sens-upcoming-action-thriller-releasing-in-theatres/articleshow/134364730.cms": "Contemporaneous reporting corroborates the film’s October 30 theatrical release announcement."
+      },
+      "cast": [
+        {
+          "name": "Vishwak Sen",
+          "role": "Actor",
+          "character": "DSP Sankalp Nayak",
+          "character_source_url": "https://www.filmibeat.com/telugu/movies/vishwak-sen-cult/cast-crew.html",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+            "https://www.filmibeat.com/telugu/movies/vishwak-sen-cult/cast-crew.html"
+          ],
+          "person_id": 483,
+          "person_profile": {
+            "id": 483,
+            "slug": "vishwak-sen",
+            "title": "Vishwak Sen",
+            "url": "https://tfibuzzzone.com/people/vishwak-sen/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Gayatri Bharadwaj",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Tarak Ponnappa",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Aditya Music": "Tarak Ponnapa"
+          }
+        },
+        {
+          "name": "Vivek Chepuri",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Aditya Music": "Chepuri Vivek"
+          }
+        },
+        {
+          "name": "Murali Sharma",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": 4129,
+          "person_profile": {
+            "id": 4129,
+            "slug": "murali-sharma",
+            "title": "Murali Sharma",
+            "url": "https://tfibuzzzone.com/people/murali-sharma/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "The identical actor name links to this published profile from the legacy render of the same film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Srikanth Ayyangar",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Aditya Music": "Srikanth Iyenger"
+          }
+        },
+        {
+          "name": "Ezy",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Anirudh Bhaskar",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Prime Video": "Anirudh"
+          }
+        },
+        {
+          "name": "Karthikeya",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Yagnya Turlapati",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Prime Video": "Yagna"
+          }
+        },
+        {
+          "name": "Kabeer Bhartiya",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Vishak Nair",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Vishwak Sen",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": 483,
+          "person_profile": {
+            "id": 483,
+            "slug": "vishwak-sen",
+            "title": "Vishwak Sen",
+            "url": "https://tfibuzzzone.com/people/vishwak-sen/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=442%2C483%2C613%2C2833%2C2917%2C3277&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Same filmmaker as the Prime Video director and the same-film legacy link."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Sandeep Kakarala",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ravi Basrur",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Tharun Bhascker",
+          "role": "Dialogue Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": 422,
+          "person_profile": {
+            "id": 422,
+            "slug": "tharun-bhascker",
+            "title": "Tharun Bhascker",
+            "url": "https://tfibuzzzone.com/people/tharun-bhascker/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3548%2C3597%2C3702%2C4129%2C4266%2C422&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Director",
+            "match_basis": "Exact name of the established Telugu filmmaker and screenwriter shown in the official film slate. His published profile was verified by live REST."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Aravind Viswanathan",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ravi Teja Girijala",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://www.youtube.com/watch?v=iUqp_VJAFZ8",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Arvind Mule",
+          "role": "Production Designer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=MDv5HHUNsbE",
+            "https://ijr.com/discover/video/cult-official-trailer-vishwak-sen-ravi-basrur-sandeep-kakara-d2745651-5e26-5e4e-92e7-f8ed145208f6"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "The database release date is 2026-09-18. Both official trailer slates announce 2026-10-30. This is recorded as an independent metadata discrepancy, outside the credit proposals.",
+        "Uses the label and Prime Video spelling evidence. Karthikeya and Ezy have no exact eligible profile."
+      ]
+    }
+  ],
+  "status": "source_verified_proposals_for_staging",
+  "integration": "Confirm the published title, previous value and person identity before writing. Encode documented characters as Actor · Character. Resolve missing or ambiguous person IDs before using linked credits. Leave the separate validated release-date evidence for the film-data review."
+}

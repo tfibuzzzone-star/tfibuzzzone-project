@@ -1,0 +1,248 @@
+/* Homepage 5094 · full-bleed glass poster carousel */
+#tfbzdh .dh-carw,
+#tfbzdh .dh-carw + .dh-carousel-tools {
+  --hero-gutter: clamp(1rem, 5.4vw, 6rem);
+  --hero-control-row: 4.25rem;
+}
+
+#tfbzdh .dh-carw {
+  z-index: 1;
+}
+
+#tfbzdh .dh-carw .dh-track {
+  gap: 0 !important;
+  padding: 0 !important;
+  scroll-padding: 0;
+  align-items: stretch;
+}
+
+#tfbzdh .dh-carw .dh-track > .dh-hero.dh-imax {
+  --poster-position: 50% 18%;
+  display: grid;
+  align-content: end;
+  min-height: clamp(31rem, 82svh, 39rem) !important;
+  overflow: hidden;
+  background: #141825;
+  isolation: isolate;
+}
+
+#tfbzdh .dh-carw .dh-track > .dh-hero.dh-imax-varanasi {
+  --poster-position: 50% 0%;
+}
+
+#tfbzdh .dh-carw .dh-hero > .dh-imax-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  max-width: none !important;
+  margin: 0;
+  aspect-ratio: auto;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #141825;
+  pointer-events: none;
+}
+
+/* The same artwork illuminates the full frame behind the sharp poster plane. */
+#tfbzdh .dh-carw .dh-imax-frame .dh-imax-art {
+  border-radius: 0;
+  background: #141825;
+}
+
+#tfbzdh .dh-carw .dh-imax-frame .dh-imax-art::before {
+  display: block !important;
+  inset: -5%;
+  background-position: var(--poster-position);
+  filter: blur(33px) saturate(1.08);
+  opacity: .74;
+  transform: scale(1.04);
+}
+
+#tfbzdh .dh-carw .dh-imax-frame .dh-imax-art > img:not(.dh-bg) {
+  object-fit: cover !important;
+  object-position: var(--poster-position) !important;
+}
+
+/* Layer the contrast gradient and light-catching glass bevel over the poster. */
+#tfbzdh .dh-carw .dh-imax-frame .dh-imax-art::after {
+  border-radius: 0;
+  box-shadow: inset 0 1px 0 #fffc, inset 0 4px 10px #fff3,
+    inset 1px 0 0 #fff5, inset -1px 0 0 #fff5, inset 0 -1px 0 #ffffff30 !important;
+  background:
+    linear-gradient(122deg, #fff2 0%, #fff0 17% 91%, #fff1 100%),
+    linear-gradient(0deg, #080910 0%, #080910f5 15%, #080910cd 32%, #08091050 57%, #08091000 79%);
+}
+
+#tfbzdh .dh-carw .dh-hero > .dh-imax-info {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none !important;
+  padding: 0 var(--hero-gutter) calc(var(--hero-control-row) + 1rem) !important;
+  margin: 0;
+  text-shadow: 0 2px 24px #03040ad4;
+}
+
+#tfbzdh .dh-carw .dh-imax-info .dh-k {
+  max-width: 32rem;
+  margin: 0 0 .75rem;
+  color: #f3eae0 !important;
+  font-size: clamp(.75rem, 1.05vw, .95rem) !important;
+  font-weight: 600 !important;
+}
+
+#tfbzdh .dh-carw .dh-imax-info :is(.dh-h, .dh-h2) {
+  max-width: min(100%, 14ch);
+  margin: 0 0 1.2rem !important;
+  color: #fff !important;
+  font-size: clamp(2.25rem, 9vw, 4rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: -.045em !important;
+  line-height: .98 !important;
+  text-wrap: balance;
+}
+
+#tfbzdh .dh-carw .dh-imax-info .dh-acts {
+  gap: .55rem !important;
+}
+
+#tfbzdh .dh-carw .dh-imax-info .dh-acts :is(.dh-b, .dh-hwl) {
+  min-height: 44px;
+  padding: .55rem clamp(.65rem, 1.25vw, 1rem) !important;
+  border: 1px solid #fff5;
+  border-radius: .75rem;
+  font: 650 clamp(.75rem, 1vw, .875rem)/1.2 Inter, system-ui, sans-serif !important;
+  text-shadow: none;
+}
+
+#tfbzdh .dh-carw .dh-imax-info .dh-acts .dh-b:not(.dh-b2) {
+  background: #fbf8f4;
+  border-color: #fff;
+  color: #10111a !important;
+  box-shadow: 0 4px 16px #0005;
+}
+
+#tfbzdh .dh-carw .dh-imax-info :is(.dh-b2, .dh-hwl:not([aria-pressed="true"])),
+#tfbzdh .dh-carw + .dh-carousel-tools .dh-carousel-toggle {
+  background: #141823c9;
+  color: #fff !important;
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 #fff2, 0 3px 14px #0005;
+}
+
+#tfbzdh .dh-carw .dh-imax-info :is(.dh-b2, .dh-hwl):hover {
+  border-color: #fff9;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools {
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  height: var(--hero-control-row);
+  margin-top: calc(-1 * var(--hero-control-row));
+  padding: 0 var(--hero-gutter) .375rem !important;
+  pointer-events: none;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools button {
+  pointer-events: auto;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools .dh-carousel-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: .7rem;
+  border: 1px solid #fff5;
+  border-radius: .75rem;
+  font-weight: 600;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools .dh-dots button {
+  width: 44px !important;
+  height: 44px !important;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools .dh-dots button::before {
+  background: #abaebf;
+}
+
+#tfbzdh .dh-carw + .dh-carousel-tools .dh-dots button[aria-selected="true"]::before {
+  background: #fff;
+}
+
+#tfbzdh :is(.dh-carw, .dh-carousel-tools) :is(a, button):focus-visible {
+  outline: 2px solid #ffe296 !important;
+  outline-offset: 3px;
+}
+
+@media (min-width: 800px) {
+  #tfbzdh .dh-carw .dh-track > .dh-hero.dh-imax {
+    min-height: clamp(33rem, 86svh, 48rem) !important;
+  }
+
+  #tfbzdh .dh-carw .dh-imax-frame .dh-imax-art::before {
+    background-position: center 24%;
+  }
+
+  #tfbzdh .dh-carw .dh-imax-frame .dh-imax-art > img:not(.dh-bg) {
+    inset-inline-start: auto !important;
+    width: 78% !important;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 39%);
+  }
+
+  #tfbzdh .dh-carw .dh-imax-frame .dh-imax-art::after {
+    background:
+      linear-gradient(119deg, #fff2 0%, #fff0 22% 89%, #fff1 100%),
+      linear-gradient(90deg, #080910ed 0%, #080910ca 24%, #08091054 48%, #08091000 71%),
+      linear-gradient(0deg, #080910 0%, #08091086 23%, #08091008 58%);
+  }
+
+  #tfbzdh .dh-carw .dh-imax-info :is(.dh-h, .dh-h2) {
+    max-width: 11ch;
+    font-size: clamp(3.5rem, 7.5vw, 8.5rem) !important;
+  }
+
+  #tfbzdh .dh-carw .dh-arr {
+    inset-block: auto;
+    top: 43%;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #fff4;
+    border-radius: .75rem;
+    background: #141823b8;
+    font-size: 2rem;
+    opacity: .88;
+    backdrop-filter: blur(10px);
+  }
+
+  #tfbzdh .dh-carw .dh-prev {
+    left: .5rem;
+  }
+
+  #tfbzdh .dh-carw .dh-next {
+    right: .5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tfbzdh .dh-carw .dh-track {
+    scroll-behavior: auto;
+  }
+
+  #tfbzdh :is(.dh-carw, .dh-carousel-tools) :is(a, button, button::before) {
+    transition: none;
+  }
+}
+
+@media (min-width: 800px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #tfbzdh .dh-carw .dh-imax-frame .dh-imax-art > img:not(.dh-bg) {
+    transform-origin: 65% top;
+    transition: transform .65s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  #tfbzdh .dh-carw .dh-hero:hover .dh-imax-art > img:not(.dh-bg) {
+    transform: scale(1.025) !important;
+  }
+}

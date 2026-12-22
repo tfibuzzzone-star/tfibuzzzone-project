@@ -1,0 +1,58 @@
+{
+  "site_id": 258869191,
+  "post_type": "tfbz_movie",
+  "taxonomy": "tfbz_film_year",
+  "status": "candidate",
+  "checked_date": "2026-12-03",
+  "scope": "Release-year assignments based on announced or reported schedules. Reconfirm upcoming schedules when applying. Exact dates are outside this change set.",
+  "changes": [
+    {
+      "id": 2376,
+      "slug": "sambarala-yeti-gattu-2027",
+      "field": "film_years",
+      "old": [],
+      "new": [
+        1576
+      ],
+      "year": 2027,
+      "source": "https://www.district.in/movies/sambarala-yeti-gattu-movie-tickets-MV185888",
+      "corroborating_source": "https://telugucinema.com/news/sai-durgha-tejs-sambarala-yeti-gattu-finally-locks-sankranthi-2027-release-date/amp"
+    },
+    {
+      "id": 2377,
+      "slug": "dagudu-moothalu-dandakor-2027",
+      "field": "film_years",
+      "old": [],
+      "new": [
+        1576
+      ],
+      "year": 2027,
+      "source": "https://www.telugu360.com/release-dates-of-sankranthi-2027-films/",
+      "corroborating_source": "https://cinesarkar.com/en/cinema/sankranti-2027-telugu-movies-release-dates/"
+    },
+    {
+      "id": 2378,
+      "slug": "george-krish-2027",
+      "field": "film_years",
+      "old": [],
+      "new": [
+        1576
+      ],
+      "year": 2027,
+      "source": "https://www.youtube.com/watch?v=WkeULyPUff4",
+      "corroborating_source": "https://www.district.in/movies/george-krish-movie-tickets-in-banki-MV234495"
+    },
+    {
+      "id": 5348,
+      "slug": "rowdy-janardhana-2026",
+      "field": "film_years",
+      "old": [],
+      "new": [
+        1381
+      ],
+      "year": 2026,
+      "source": "https://indianexpress.com/article/entertainment/telugu/vijay-deverakonda-birthday-rashmika-mandanna-joins-him-on-balcony-as-fans-gather-outside-their-home-10681374/",
+      "corroborating_source": "https://www.keralatv.in/rowdy-janardhana-title-glimpse-out/"
+    }
+  ]
+}

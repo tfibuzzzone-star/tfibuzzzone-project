@@ -1,0 +1,20 @@
+<!-- wp:html -->
+<script id="tfbz-kalki-backdrop-fix">
+/* 22 Dec 2026: film pages copied from the Kalki template told phones to load Kalki's backdrop. This makes phones use each film's own image. Remove this pattern from the footer to roll back. */
+(function(){
+if(/\/kalki-2898-ad/.test(location.pathname))return;
+function fix(){
+ var pics=document.querySelectorAll('picture.hero-backdrop');
+ for(var i=0;i<pics.length;i++){
+  var img=pics[i].querySelector('img');var src=img&&img.getAttribute('src');if(!src)continue;
+  var ss=pics[i].querySelectorAll('source');
+  for(var j=0;j<ss.length;j++){if(ss[j].getAttribute('srcset')!==src)ss[j].setAttribute('srcset',src)}
+ }
+}
+fix();
+var mo=new MutationObserver(fix);mo.observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','srcset']});
+document.addEventListener('DOMContentLoaded',fix);
+window.addEventListener('load',function(){fix();setTimeout(function(){fix();mo.disconnect()},10000)});
+})();
+</script>
+<!-- /wp:html -->

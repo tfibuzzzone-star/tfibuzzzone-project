@@ -1,0 +1,19 @@
+# Local development database. Production deployment files live in infra/ and are added in Phase 4.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: tbz
+      POSTGRES_USER: tbz
+      POSTGRES_PASSWORD: tbz-local-dev
+    ports:
+      - "127.0.0.1:55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tbz -d tbz"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - tbzdb:/var/lib/postgresql/data
+volumes:
+  tbzdb:

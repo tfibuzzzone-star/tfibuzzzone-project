@@ -19,6 +19,10 @@ Planning and design repository for [tfibuzzzone.com](https://tfibuzzzone.com), a
 | `docs/teams/00`–`10` | 11 team plans with 82 tasks (P0 15 · P1 36 · P2 25 · P3 6) |
 | `docs/reviews/` | Independent review reports of this plan |
 
+## Full source package
+
+[full-source/](full-source/README.md) holds the 22 December 2026 capture of source, design, configuration, content and automation, with the [lift-and-shift steps](full-source/LIFT-AND-SHIFT.md) and the [list of plugins still missing](full-source/PLUGIN-COVERAGE.md).
+
 ## Other material
 
 | Path | What it is |

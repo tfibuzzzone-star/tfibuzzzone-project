@@ -1,0 +1,23 @@
+{
+  "layouts": {
+    "ruby": {
+      "screen": "Ruby Screen",
+      "rows": ["A", "B", "C", "D", "E"],
+      "groups": [[1, 2, 3, 4], [5, 6, 7, 8]],
+      "wheelchair": ["A1", "A8"],
+      "aisleBefore": "D"
+    },
+    "amber": {
+      "screen": "Amber Screen",
+      "rows": ["A", "B", "C", "D"],
+      "groups": [[1, 2, 3], [4, 5, 6, 7, 8]],
+      "wheelchair": ["A1"],
+      "aisleBefore": "C"
+    }
+  },
+  "shows": [
+    { "id": "ruby-v1", "time": "3:00 PM", "layout": "ruby", "price": 180, "blocked": ["A2", "A3", "B2", "C6", "E5"] },
+    { "id": "amber-v1", "time": "6:30 PM", "layout": "amber", "price": 220, "blocked": ["A2", "A8", "C4", "D8"] }
+  ],
+  "holdSeconds": 300
+}

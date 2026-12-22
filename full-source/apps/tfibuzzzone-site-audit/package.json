@@ -1,0 +1,7 @@
+{
+  "name": "tfibuzzzone-site-audit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "audit": "node audit.cjs" },
+  "dependencies": { "playwright": "1.62.1" }
+}

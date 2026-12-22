@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "states": [
+    {
+      "id": "IN-AP",
+      "name": "Andhra Pradesh",
+      "districts": [
+        {
+          "id": "ap-district",
+          "name": "Demo District",
+          "localities": [
+            {
+              "id": "ap-locality",
+              "name": "Demo Town",
+              "kind": "town",
+              "theatres": [
+                {
+                  "id": "ap-venue",
+                  "name": "Fictional Example Cinema",
+                  "address": "1 Fictional Example Road",
+                  "pin": "510001",
+                  "source": {
+                    "kind": "fictional",
+                    "reference": "TBZ internal design fixture, not venue evidence",
+                    "date": "2026-12-04"
+                  },
+                  "screens": [
+                    {
+                      "id": "ap-screen-1",
+                      "name": "Demo Screen 1",
+                      "layouts": [
+                        {
+                          "id": "ap-screen-1-v1",
+                          "effective_from": "2026-12-04",
+                          "source": {
+                            "kind": "fictional",
+                            "reference": "TBZ internal design fixture, not venue evidence",
+                            "date": "2026-12-04"
+                          },
+                          "capacity": 5,
+                          "rows": [
+                            {
+                              "label": "A",
+                              "capacity": 3,
+                              "positions": [
+                                {"type": "seat", "id": "ap-screen-1-A-1", "label": "1"},
+                                {"type": "seat", "id": "ap-screen-1-A-2", "label": "2"},
+                                {"type": "aisle"},
+                                {"type": "seat", "id": "ap-screen-1-A-4", "label": "4"}
+                              ]
+                            },
+                            {
+                              "label": "B",
+                              "capacity": 2,
+                              "positions": [
+                                {"type": "seat", "id": "ap-screen-1-B-1", "label": "1"},
+                                {"type": "gap"},
+                                {"type": "seat", "id": "ap-screen-1-B-3", "label": "3"}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "IN-TS",
+      "name": "Telangana",
+      "districts": [
+        {
+          "id": "ts-district",
+          "name": "Demo District",
+          "localities": [
+            {
+              "id": "ts-locality",
+              "name": "Demo City",
+              "kind": "city",
+              "theatres": [
+                {
+                  "id": "ts-venue",
+                  "name": "Fictional Example Cinema",
+                  "address": "1 Fictional Example Road",
+                  "pin": "500001",
+                  "source": {
+                    "kind": "fictional",
+                    "reference": "TBZ internal design fixture, not venue evidence",
+                    "date": "2026-12-04"
+                  },
+                  "screens": [
+                    {
+                      "id": "ts-screen-1",
+                      "name": "Demo Screen 1",
+                      "layouts": [
+                        {
+                          "id": "ts-screen-1-v1",
+                          "effective_from": "2026-12-04",
+                          "source": {
+                            "kind": "fictional",
+                            "reference": "TBZ internal design fixture, not venue evidence",
+                            "date": "2026-12-04"
+                          },
+                          "capacity": 5,
+                          "rows": [
+                            {
+                              "label": "A",
+                              "capacity": 3,
+                              "positions": [
+                                {"type": "seat", "id": "ts-screen-1-A-1", "label": "1"},
+                                {"type": "seat", "id": "ts-screen-1-A-2", "label": "2"},
+                                {"type": "aisle"},
+                                {"type": "seat", "id": "ts-screen-1-A-4", "label": "4"}
+                              ]
+                            },
+                            {
+                              "label": "B",
+                              "capacity": 2,
+                              "positions": [
+                                {"type": "seat", "id": "ts-screen-1-B-1", "label": "1"},
+                                {"type": "gap"},
+                                {"type": "seat", "id": "ts-screen-1-B-3", "label": "3"}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ts-screen-2",
+                      "name": "Demo Screen 2",
+                      "layouts": [
+                        {
+                          "id": "ts-screen-2-v1",
+                          "effective_from": "2026-12-04",
+                          "source": {
+                            "kind": "fictional",
+                            "reference": "TBZ internal design fixture, not venue evidence",
+                            "date": "2026-12-04"
+                          },
+                          "capacity": 5,
+                          "rows": [
+                            {
+                              "label": "A",
+                              "capacity": 3,
+                              "positions": [
+                                {"type": "seat", "id": "ts-screen-2-A-1", "label": "1"},
+                                {"type": "seat", "id": "ts-screen-2-A-2", "label": "2"},
+                                {"type": "aisle"},
+                                {"type": "seat", "id": "ts-screen-2-A-4", "label": "4"}
+                              ]
+                            },
+                            {
+                              "label": "B",
+                              "capacity": 2,
+                              "positions": [
+                                {"type": "seat", "id": "ts-screen-2-B-1", "label": "1"},
+                                {"type": "gap"},
+                                {"type": "seat", "id": "ts-screen-2-B-3", "label": "3"}
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

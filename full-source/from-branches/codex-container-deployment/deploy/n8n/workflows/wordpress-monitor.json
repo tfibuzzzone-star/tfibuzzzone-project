@@ -1,0 +1,98 @@
+{
+  "id": "TFBZWPMonitor001",
+  "name": "TFIBuzzZone WordPress availability",
+  "active": false,
+  "settings": {
+    "timezone": "Asia/Singapore",
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "id": "138940d6-07b0-4c73-aa33-fddc658daa15",
+      "name": "Every 15 minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://tfibuzzzone.com/",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        },
+        "method": "HEAD"
+      },
+      "id": "043d206d-ab0a-45a8-a650-6ec034b63601",
+      "name": "Check public homepage",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        -100
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {
+        "url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies?per_page=1&_fields=id,slug",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "00a61918-671e-4e4c-b15a-b356ac957843",
+      "name": "Check public movie catalog",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        100
+      ],
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 2000
+    }
+  ],
+  "connections": {
+    "Every 15 minutes": {
+      "main": [
+        [
+          {
+            "node": "Check public homepage",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Check public movie catalog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

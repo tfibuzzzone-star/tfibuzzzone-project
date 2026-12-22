@@ -1,0 +1,52 @@
+{
+  "name": "tbz-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "TBZ cinema booking platform: API, shared model and cross-platform app",
+  "workspaces": [
+    "shared",
+    "seatview",
+    "api",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "db:up": "docker compose -f infra/compose.dev.yml up -d db",
+    "db:down": "docker compose -f infra/compose.dev.yml down",
+    "seed": "npm run seed -w api",
+    "dev:api": "npm run dev -w api",
+    "test": "npm run test:unit && npm run test:integration",
+    "dev:app": "npm run web -w app",
+    "build:web": "npm run build:web -w app",
+    "build:wp-plugin": "node scripts/build-wp-plugin.mjs",
+    "test:unit": "npm test -w shared && npm test -w seatview",
+    "test:integration": "npm test -w api",
+    "test:e2e": "playwright test --project=e2e",
+    "test:a11y": "playwright test --project=a11y",
+    "test:browser": "playwright test",
+    "test:load": "node load/rush.mjs",
+    "test:perf": "node perf/run.mjs",
+    "test:realtime": "playwright test --config perf/playwright.realtime.config.ts",
+    "test:load:steady": "node load/holds-steady.mjs",
+    "test:load:rush10k": "node load/rush-10k.mjs",
+    "test:load:rush-ci": "node load/rush-10k.mjs --attempts=2000",
+    "test:load:degrade": "node load/degrade.mjs",
+    "test:realhall": "node perf/realhall/run.mjs",
+    "test:all": "npm run test:unit && npm run test:integration && npm run test:browser && npm run test:load",
+    "test:report": "playwright show-report playwright-report"
+  },
+  "overrides": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "playwright-core": "1.63.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.63.0",
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "13.7.0",
+    "undici": "8.14.1"
+  }
+}

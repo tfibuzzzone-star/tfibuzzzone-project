@@ -1,0 +1,99 @@
+<!-- wp:group {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:group {"tagName":"section","backgroundColor":"surface","align":"full","className":"publication-footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|large","right":"var:preset|spacing|medium","bottom":"var:preset|spacing|large","left":"var:preset|spacing|medium"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"},"metadata":{"name":"Tfibuzzzone — Telugu Cinema. Global Spotlight. — Publication Footer","patternName":"179a477a-813d-4255-8c88-1838549fff48/section-publication-footer","description":"Tfibuzzzone — Telugu Cinema. Global Spotlight. — Publication Footer.","categories":["179a477a-813d-4255-8c88-1838549fff48-sections"]}} -->
+<section class="wp-block-group alignfull publication-footer has-surface-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--large);padding-right:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--large);padding-left:var(--wp--preset--spacing--medium)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|large"}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"width":"50%","layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap","justifyContent":"stretch","verticalAlignment":"top"}} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","orientation":"horizontal","flexWrap":"nowrap","justifyContent":"left","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:site-logo {"width":40} /-->
+
+<!-- wp:site-title {"level":0} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:heading {"fontSize":"heading","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<h2 class="wp-block-heading has-heading-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0">Telugu Cinema.<br> Global Spotlight.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<p class="has-muted-color has-text-color" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0">Cinema in focus. Stories in context. A wider view of the screen.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links -->
+<ul class="wp-block-social-links"><!-- wp:social-link {"url":"https://x.com/TFIBUZZZONE","service":"x"} /-->
+
+<!-- wp:social-link {"url":"https://instagram.com/TFIBUZZZONE","service":"instagram"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:column -->
+
+
+
+<!-- wp:column {"width":"50%","layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap","justifyContent":"stretch","verticalAlignment":"top"}} -->
+<div class="wp-block-column" style="flex-basis:50%"><!-- wp:heading {"level":3,"style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<h3 class="wp-block-heading" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0">The publication</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0">An entertainment publication centered on Telugu cinema, with a global perspective.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"small","className":"tfbz-footer-links","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<p class="tfbz-footer-links has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0"><a href="/about/">About</a> · <a href="/editorial-standards/">Editorial standards</a> · <a href="/contact/">Contact</a> · <a href="/privacy-policy/">Privacy</a> · <a href="/terms-of-use/">Terms</a> · <a href="/cookie-policy/">Cookies</a> · <a href="/copyright-takedown/">Copyright &amp; takedown</a> · <a href="/advertising-affiliate-disclosure/">Ad disclosure</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"textColor":"muted","fontSize":"small","style":{"spacing":{"margin":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+<p class="has-muted-color has-text-color has-small-font-size" style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0">© 2026 Tfibuzzzone.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
+
+<!-- wp:html -->
+<script id="tfbz-qa-patches-v3">/* tfbz-qa-patches-v3 — interim front-end fixes, 27 Nov 2026. Move into Film Universe / Catalog Foundation code later. */
+(function(){
+function movie(){var d=document.querySelector('.tfbzfu-description');if(d){var t=d.textContent.replace(/\s+/g,' ').trim();var m=t.search(/(Critic Meter|Audience Meter|Box office|Reader voting|Collections pending|Metadata source|Watch the official|External reference|Rate this film|Your rating|Scores and sources)/);if(m>=0)t=t.slice(0,m).trim();if(t){d.textContent=t}else{d.hidden=true}}
+var s=document.querySelector('.tfbzfu-subtitle');if(s){Array.prototype.slice.call(s.childNodes).forEach(function(n){if(n.nodeType!==3)return;var v=n.textContent.trim();if(/^\d{2,3}$/.test(v)){n.textContent=' '+v+' min '}else if(v==='—'||v==='-'){var p=n.previousSibling;if(p&&p.tagName==='I')p.parentNode.removeChild(p);n.parentNode.removeChild(n)}})}}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function explorer(){var api='/wp-json/wp/v2/';
+function all(rb){var out=[];function pg(p){return fetch(api+rb+'?per_page=100&page='+p+'&_fields=name,slug,count&hide_empty=true').then(function(r){var tp=+r.headers.get('X-WP-TotalPages')||1;return r.json().then(function(j){out=out.concat(j);return p<tp?pg(p+1):out})})}return pg(1)}
+[['tfbz_director','film_directors','director'],['tfbz_actor','film_actors','actor']].forEach(function(c){var sel=document.querySelector('select[name='+c[0]+']');if(!sel)return;
+var inp=document.createElement('input');inp.type='search';inp.id='tfbz-ta-'+c[2];inp.className='tfbz-ta';inp.placeholder='Type any '+c[2]+' name';inp.setAttribute('aria-label','Search all '+c[2]+'s by name');inp.autocomplete='off';
+var dl=document.createElement('datalist');dl.id=inp.id+'-list';inp.setAttribute('list',dl.id);
+sel.parentNode.insertBefore(inp,sel);sel.parentNode.insertBefore(dl,sel);
+var o0=sel.options[sel.selectedIndex];if(o0&&o0.value)inp.value=o0.textContent.trim();
+var map={},loaded=false;function load(){if(loaded)return;loaded=true;all(c[1]).then(function(l){l.forEach(function(t){map[t.name.toLowerCase()]=t;var o=document.createElement('option');o.value=t.name;dl.appendChild(o)})})}
+inp.addEventListener('focus',load);inp.addEventListener('input',load);
+inp.addEventListener('change',function(){var v=inp.value.trim();if(!v){sel.value='';return}var t=map[v.toLowerCase()];if(!t)return;var o=Array.prototype.find.call(sel.options,function(x){return x.value===t.slug});if(!o){o=new Option(t.name,t.slug);sel.add(o)}sel.value=t.slug})});
+var qs=new URLSearchParams(location.search),q=(qs.get('tfbz_q')||'').trim(),sum=document.querySelector('.tfbz-cat-summary');
+if(q.length>1&&sum){Promise.all(['film_directors','film_actors'].map(function(rb){return fetch(api+rb+'?search='+encodeURIComponent(q)+'&per_page=6&_fields=name,slug,count').then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})})).then(function(res){var items=[];res[0].forEach(function(t){items.push('<a href="/movies/?tfbz_director='+encodeURIComponent(t.slug)+'">Directed by '+esc(t.name)+' ('+t.count+')</a>')});res[1].forEach(function(t){items.push('<a href="/movies/?tfbz_actor='+encodeURIComponent(t.slug)+'">Starring '+esc(t.name)+' ('+t.count+')</a>')});if(!items.length)return;var box=document.createElement('div');box.className='tfbz-people-match';box.innerHTML='<p><strong>People matching “'+esc(q)+'”</strong></p><p>'+items.join(' · ')+'</p>';sum.parentNode.insertBefore(box,sum)})}
+if(sum&&/^0 film/.test(sum.textContent.trim())){var e=document.createElement('p');e.className='tfbz-empty-help';e.innerHTML='No films match these filters. Try fewer filters, check the spelling, or <a href="/movies/">reset all filters</a>. Looking for a person? <a href="/people/">Search cast &amp; crew</a>.';sum.parentNode.insertBefore(e,sum.nextSibling)}
+var nav=document.querySelector('nav.tfbz-cat-pager');if(nav&&sum){var m=sum.textContent.match(/(\d[\d,]*)/);var total=m?+m[1].replace(/,/g,''):0,per=25,last=Math.max(1,Math.ceil(total/per)),cur=+(qs.get('tfbz_page')||1);
+function mk(l,p,a){var x=document.createElement('a');var u=new URL(location.href);u.searchParams.set('tfbz_page',p);x.href=u.toString();x.textContent=l;x.setAttribute('aria-label',a);x.className='tfbz-pager-step';return x}
+if(cur>1){nav.insertBefore(mk('‹ Prev',cur-1,'Previous page'),nav.firstChild);nav.insertBefore(mk('« First',1,'First page'),nav.firstChild)}
+if(cur<last){nav.appendChild(mk('Next ›',cur+1,'Next page'));nav.appendChild(mk('Last »',last,'Last page, page '+last))}
+var info=document.createElement('p');info.className='tfbz-page-info';info.setAttribute('aria-live','polite');info.textContent='Page '+cur+' of '+last+' · '+total+' films';nav.parentNode.insertBefore(info,nav.nextSibling)}}
+function person(){var main=document.querySelector('main.tfbzfu-person');if(!main)return;var slug=(location.pathname.match(/\/people\/([^\/]+)/)||[])[1];if(!slug)return;var h1=main.querySelector('h1');var name=h1?h1.textContent.trim():'';var api='/wp-json/wp/v2/';
+function term(rb){return fetch(api+rb+'?slug='+encodeURIComponent(slug)+'&_fields=id,name').then(function(r){return r.json()}).then(function(j){if(j&&j.length)return j[0];if(!name)return null;return fetch(api+rb+'?search='+encodeURIComponent(name)+'&_fields=id,name').then(function(r){return r.json()}).then(function(k){return (k||[]).filter(function(t){return t.name.toLowerCase()===name.toLowerCase()})[0]||null})}).catch(function(){return null})}
+function films(rb,t,role){if(!t)return Promise.resolve([]);return fetch(api+'tfbz-movies?'+rb+'='+t.id+'&per_page=100&_fields=link,title,meta.tfbz_release_date').then(function(r){return r.ok?r.json():[]}).then(function(l){return l.map(function(f){var x=document.createElement('textarea');x.innerHTML=f.title&&f.title.rendered||'';return{link:f.link,title:x.value,date:(f.meta&&f.meta.tfbz_release_date)||'',role:role}})}).catch(function(){return[]})}
+Promise.all([term('film_actors'),term('film_directors')]).then(function(ts){return Promise.all([films('film_actors',ts[0],'Actor'),films('film_directors',ts[1],'Director')])}).then(function(res){var list=res[0].concat(res[1]);if(!list.length)return;var box=main.querySelector('.tfbzfu-filmography');
+if(!box){var sec=document.createElement('section');sec.className='tfbzfu-section';sec.innerHTML='<div class="tfbzfu-sectionhead"><div><p class="tfbzfu-overline">FILMOGRAPHY</p><h2>Connected films.</h2></div></div><div class="tfbzfu-filmography"></div>';var host=main.querySelector('.tfbzfu-main')||main;host.insertBefore(sec,host.firstChild);box=sec.querySelector('.tfbzfu-filmography')}
+var have={};Array.prototype.forEach.call(box.querySelectorAll('a[href]'),function(a){have[a.href.replace(/\/$/,'')]=1});
+list.forEach(function(f){var k=f.link.replace(/\/$/,'');if(have[k])return;have[k]=1;var a=document.createElement('a');a.href=f.link;var s=document.createElement('strong');s.textContent=f.title;var sp=document.createElement('span');sp.textContent=f.role+' ↗';a.appendChild(s);a.appendChild(sp);box.appendChild(a)});
+var items=Array.prototype.slice.call(box.children);items.sort(function(a,b){function y(e){var m=e.textContent.match(/\((\d{4})\)/);return m?+m[1]:0}return y(b)-y(a)});items.forEach(function(e){box.appendChild(e)})})}
+function run(){var b=document.body;if(!b)return;if(b.classList.contains('single-tfbz_movie'))movie();if(b.classList.contains('page-id-135'))explorer();if(b.classList.contains('single-tfbz_person'))person()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();</script>
+<!-- /wp:html --></div>
+<!-- /wp:group -->
+
+<!-- wp:block {"ref":5183} /-->
+
+<!-- wp:block {"ref":5185} /-->
+
+<!-- wp:block {"ref":6656} /-->
+
+<!-- wp:block {"ref":6904} /-->
+
+<!-- wp:block {"ref":7003} /-->
+
+<!-- wp:block {"ref":7490} /-->
+
+<!-- wp:block {"ref":7587} /-->
+
+<!-- wp:block {"ref":22438} /-->

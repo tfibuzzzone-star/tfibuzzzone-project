@@ -1,0 +1,911 @@
+{
+  "scope": "Public evidence for three additional released Telugu titles missing normalized cast and crew credits. No changes to WordPress or repository.",
+  "site_id": 258869191,
+  "checked_utc": "2026-12-03T06:12:10+00:00",
+  "person_lookup_method": "Public REST verified exact candidate person IDs and checked normalized credit-name slug candidates. Public movie evidence and prior alias corroboration avoid near-name assignments. Ordered actor and production links are proposed evidence only.",
+  "films": [
+    {
+      "wp_id": 5136,
+      "slug": "ene-repeat-2026",
+      "title": "ENE Repeat (2026)",
+      "url": "https://tfibuzzzone.com/movies/ene-repeat-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-11-19",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5136",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Vishwak Sen",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/vishwak-sen/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/vishwaksen.webp"
+            ]
+          },
+          {
+            "name": "Abhinav Gomatam",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/abhinav-gomatam/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/abhinavgomatam.webp"
+            ]
+          },
+          {
+            "name": "Tharun Bhascker",
+            "roles": "Director",
+            "person_url": "https://tfibuzzzone.com/people/tharun-bhascker/",
+            "portraits": []
+          },
+          {
+            "name": "Srinath Maganti",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/srinath-maganti/",
+            "portraits": []
+          },
+          {
+            "name": "Venkatesh Kakumanu",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Anisha Ambrose",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Shivathmika Rajashekar",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=TXJrO0Lt2Q0": "Official Think Music Telugu trailer for SS Originals and Rootnode Cinema, with cast and technical credits.",
+        "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990": "Exhibitor title page for the Telugu 2026 release, with explicit actor-to-character mappings and crew names.",
+        "https://teluguscope.com/ene-repeat-trailer-ee-nagaraniki-emaindi-sequel-19-november/": "Independently confirms that the official trailer was published by Think Music Telugu.",
+        "https://ijr.com/discover/video/ene-repeat-trailer-tharun-bhascker-vishwaksen-srinath-abhina-c1b6d724-2e91-51ae-891e-03c8ff4cc0bb": "Public mirror of the official trailer credit description, used when the YouTube HTML omits text."
+      },
+      "cast": [
+        {
+          "name": "Vishwak Sen",
+          "role": "Actor",
+          "character": "Vivek",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": 483,
+          "person_profile": {
+            "id": 483,
+            "slug": "vishwak-sen",
+            "title": "Vishwak Sen",
+            "url": "https://tfibuzzzone.com/people/vishwak-sen/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Srinath Maganti",
+          "role": "Actor",
+          "character": "Karthik",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": 3268,
+          "person_profile": {
+            "id": 3268,
+            "slug": "srinath-maganti",
+            "title": "Srinath Maganti",
+            "url": "https://tfibuzzzone.com/people/srinath-maganti/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Abhinav Gomatam",
+          "role": "Actor",
+          "character": "Kaushik",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": 3275,
+          "person_profile": {
+            "id": 3275,
+            "slug": "abhinav-gomatam",
+            "title": "Abhinav Gomatam",
+            "url": "https://tfibuzzzone.com/people/abhinav-gomatam/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Think Music Telugu trailer": "Abhiinav Gomatam"
+          }
+        },
+        {
+          "name": "Venkatesh Kakumanu",
+          "role": "Actor",
+          "character": "Uppu/Upendra",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Anisha Ambrose",
+          "role": "Actor",
+          "character": "Shirley",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shivathmika Rajashekar",
+          "role": "Actor",
+          "character": "Keerthana",
+          "character_source_url": "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Think Music Telugu trailer": "Shivathmika Rajasekhar"
+          }
+        }
+      ],
+      "crew": [
+        {
+          "name": "Tharun Bhascker",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": 422,
+          "person_profile": {
+            "id": 422,
+            "slug": "tharun-bhascker",
+            "title": "Tharun Bhascker",
+            "url": "https://tfibuzzzone.com/people/tharun-bhascker/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Director",
+            "match_basis": "The official trailer and BookMyShow identify the same director as the legacy film link and published profile."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Think Music Telugu trailer": "Tharun Bhascker Dhaassyam"
+          }
+        },
+        {
+          "name": "Srujan Yarabolu",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sandeep Nagireddy",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Vivek Sagar",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "A. J. Aaron",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ravi Teja Girijala",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=TXJrO0Lt2Q0",
+            "https://in.bookmyshow.com/movies/MDNP/ene-repeat/ET00506990"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Think Music Telugu trailer": "Raviteja Girijala"
+          }
+        }
+      ],
+      "notes": [
+        "The exhibitor supplies the six character names. The crew set contains key roles and omits additional production credits."
+      ]
+    },
+    {
+      "wp_id": 5142,
+      "slug": "crazy-kalyanam-2026",
+      "title": "Crazy Kalyanam (2026)",
+      "url": "https://tfibuzzzone.com/movies/crazy-kalyanam-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-10-16",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5142",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Anupama Parameswaran",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/anupama-parameswaran/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/anupamaparameswaran.webp"
+            ]
+          },
+          {
+            "name": "Tharun Bhascker",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/tharun-bhascker/",
+            "portraits": []
+          },
+          {
+            "name": "Badrappa Gajula",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "VK Naresh",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Akhil Raj Uddemari",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/akhil-raj-uddemari/",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=IOh59f4ZfMQ": "Official Think Music Telugu trailer for Arrow Cinemas, identifies principal cast and technical production credits.",
+        "https://www.youtube.com/watch?v=71x-nOos2rs": "Official Think Music Telugu teaser credits confirm the producer’s full name.",
+        "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061": "Exhibitor Cast and Crew, including seven actor names and five technical credits.",
+        "https://www.cinemaexpress.com/amp/story/telugu/review/2026/Oct/16/crazy-kalyanam-movie-review-not-crazy-enough-to-entertain": "Cinema Express review explicitly pairs Parvathalu Tikka with VK Naresh and confirms the other main character names.",
+        "https://www.filmibeat.com/telugu/movies/crazy-kalyanam/photos.html": "Contemporaneous Arrow Cinemas character posters reproduced by Filmibeat, with Keerthi, Balraju and Uday actor captions.",
+        "https://telugucinema.com/news/crazy-kalyanam-akhil-raj-on-working-with-anupama-parameswaran": "Akhil Raj Uddemari identifies his co-star Tharun Bhascker as Balaraju. Arrow Cinemas promotional captions also spell the name Balraju."
+      },
+      "cast": [
+        {
+          "name": "Anupama Parameswaran",
+          "role": "Actor",
+          "character": "Keerthi",
+          "character_source_url": "https://www.filmibeat.com/telugu/movies/crazy-kalyanam/photos.html",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061",
+            "https://www.filmibeat.com/telugu/movies/crazy-kalyanam/photos.html"
+          ],
+          "person_id": 609,
+          "person_profile": {
+            "id": 609,
+            "slug": "anupama-parameswaran",
+            "title": "Anupama Parameswaran",
+            "url": "https://tfibuzzzone.com/people/anupama-parameswaran/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Tharun Bhascker",
+          "role": "Actor",
+          "character": "Balaraju",
+          "character_source_url": "https://telugucinema.com/news/crazy-kalyanam-akhil-raj-on-working-with-anupama-parameswaran",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061",
+            "https://telugucinema.com/news/crazy-kalyanam-akhil-raj-on-working-with-anupama-parameswaran"
+          ],
+          "person_id": 422,
+          "person_profile": {
+            "id": 422,
+            "slug": "tharun-bhascker",
+            "title": "Tharun Bhascker",
+            "url": "https://tfibuzzzone.com/people/tharun-bhascker/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Director",
+            "match_basis": "The studio audio label credits Tharun Bhascker as cast. The same film legacy link already resolves to this filmmaker and actor."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "BookMyShow": "Tharun Bhascker Dhaassyam"
+          }
+        },
+        {
+          "name": "Vijaya Krishna Naresh",
+          "role": "Actor",
+          "character": "Parvathalu Tikka",
+          "character_source_url": "https://www.cinemaexpress.com/amp/story/telugu/review/2026/Oct/16/crazy-kalyanam-movie-review-not-crazy-enough-to-entertain",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061",
+            "https://www.cinemaexpress.com/amp/story/telugu/review/2026/Oct/16/crazy-kalyanam-movie-review-not-crazy-enough-to-entertain"
+          ],
+          "person_id": 3114,
+          "person_profile": {
+            "id": 3114,
+            "slug": "naresh",
+            "title": "Naresh",
+            "url": "https://tfibuzzzone.com/people/naresh/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "BookMyShow lists Vijaya Krishna Naresh and the Cinema Express review calls him VK Naresh. The same site profile was identity-verified on Garividi Lakshmi using its link to Malli Pelli and cross-title coverage."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "TFIBuzzZone published profile": "Naresh",
+            "Think Music Telugu trailer": "Naresh"
+          }
+        },
+        {
+          "name": "Akhil Raj Uddemari",
+          "role": "Actor",
+          "character": "Uday",
+          "character_source_url": "https://www.filmibeat.com/telugu/movies/crazy-kalyanam/photos.html",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061",
+            "https://www.filmibeat.com/telugu/movies/crazy-kalyanam/photos.html"
+          ],
+          "person_id": 4294,
+          "person_profile": {
+            "id": 4294,
+            "slug": "akhil-raj-uddemari",
+            "title": "Akhil Raj Uddemari",
+            "url": "https://tfibuzzzone.com/people/akhil-raj-uddemari/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified",
+          "credited_as": {
+            "Think Music Telugu trailer": "Akhil Raj Uddamari"
+          }
+        },
+        {
+          "name": "Chaitanya Madadi",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": 4005,
+          "person_profile": {
+            "id": 4005,
+            "slug": "chaitanya-madadi",
+            "title": "Chaitanya Madadi",
+            "url": "https://tfibuzzzone.com/people/chaitanya-madadi/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Unambiguous exact full name on the exhibitor credit and sole published actor profile."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Harsha Vardhan",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Kireeti Damaraju",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Think Music Telugu trailer": "Kireeti"
+          }
+        }
+      ],
+      "crew": [
+        {
+          "name": "Badrappa Gajula",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "Think Music Telugu descriptive sentence": "Badarappa Gajula"
+          }
+        },
+        {
+          "name": "Boosam Jagan Mohan Reddy",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=71x-nOos2rs",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Suresh Bobbili",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shyam Dupati",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Shravan Katikaneni",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IOh59f4ZfMQ",
+            "https://in.bookmyshow.com/movies/hyd/crazy-kalyanam/ET00521061"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Balaraju is also styled Balraju in promotional captions. Kireeti Damaraju is a separate actor from the site’s Kireeti Reddy profile."
+      ]
+    },
+    {
+      "wp_id": 5143,
+      "slug": "anumana-pakshi-2026",
+      "title": "Anumana Pakshi (2026)",
+      "url": "https://tfibuzzzone.com/movies/anumana-pakshi-2026/",
+      "wp_status": "publish",
+      "wp_release_date": "2026-09-25",
+      "wp_original_language": "Telugu",
+      "wp_rest_url": "https://tfibuzzzone.com/wp-json/wp/v2/tfbz-movies/5143",
+      "current_credit_values": {
+        "tfbz_credits": "",
+        "film_actors": [],
+        "film_directors": []
+      },
+      "legacy_rendered_credit_evidence": {
+        "observed_by_utc": "2026-12-03T03:53:52+00:00",
+        "rows": [
+          {
+            "name": "Rag Mayur",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/rag-mayur/",
+            "portraits": []
+          },
+          {
+            "name": "Merin Philip",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Vimal Krishna",
+            "roles": "Director",
+            "person_url": "",
+            "portraits": []
+          },
+          {
+            "name": "Prince Cecil",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/prince-cecil/",
+            "portraits": []
+          },
+          {
+            "name": "Brahmaji",
+            "roles": "Cast",
+            "person_url": "https://tfibuzzzone.com/people/brahmaji/",
+            "portraits": [
+              "https://tfibuzzzone.com/wp-content/plugins/tfbz-film-credits/faces/brahmaji.webp"
+            ]
+          },
+          {
+            "name": "Raasi",
+            "roles": "Cast",
+            "person_url": "",
+            "portraits": []
+          }
+        ]
+      },
+      "sources": {
+        "https://www.youtube.com/watch?v=IGB9MwA8Pn4": "Official T-Series Telugu release trailer for Chilaka Productions. Its final September 25 slate lists cast and technical roles.",
+        "https://touti.net/youtube/watch?v=IGB9MwA8Pn4": "Public mirror of the final official T-Series Telugu trailer description, used when the YouTube HTML omits text.",
+        "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748": "Exhibitor cast list for the September 25 Telugu theatrical release.",
+        "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms": "ETimes review explicitly credits Sunny, Kanya, Varma and Ananthu.",
+        "https://industryhit.com/t/anumana-pakshi-movie-review/": "IndustryHit trade review credits Brahmos, SI Vasu and Sujata.",
+        "https://www.123telugu.com/reviews/anumana-pakshi-movie-review-and-rating.html": "123telugu film review gives the fuller credited name Charith Betha and uses the alternate spellings Ananth and Kanya Kumari.",
+        "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms": "ETimes release trailer coverage independently corroborates primary cast, director and four production credits."
+      },
+      "cast": [
+        {
+          "name": "Rag Mayur",
+          "role": "Actor",
+          "character": "Sunny",
+          "character_source_url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms"
+          ],
+          "person_id": 2848,
+          "person_profile": {
+            "id": 2848,
+            "slug": "rag-mayur",
+            "title": "Rag Mayur",
+            "url": "https://tfibuzzzone.com/people/rag-mayur/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Merin Philip",
+          "role": "Actor",
+          "character": "Kanya",
+          "character_source_url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Prince Cecil",
+          "role": "Actor",
+          "character": "Varma",
+          "character_source_url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms"
+          ],
+          "person_id": 3207,
+          "person_profile": {
+            "id": 3207,
+            "slug": "prince-cecil",
+            "title": "Prince Cecil",
+            "url": "https://tfibuzzzone.com/people/prince-cecil/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=3114%2C3207%2C3268%2C3275%2C4005%2C4294&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Anannayaa",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Charith Betha",
+          "role": "Actor",
+          "character": "Ananthu",
+          "character_source_url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/anumana-pakshi/movie-review/134483589.cms",
+            "https://www.123telugu.com/reviews/anumana-pakshi-movie-review-and-rating.html"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found",
+          "credited_as": {
+            "T-Series trailer": "Charith"
+          }
+        },
+        {
+          "name": "Brahmaji",
+          "role": "Actor",
+          "character": "Brahmos",
+          "character_source_url": "https://industryhit.com/t/anumana-pakshi-movie-review/",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748",
+            "https://industryhit.com/t/anumana-pakshi-movie-review/"
+          ],
+          "person_id": 3007,
+          "person_profile": {
+            "id": 3007,
+            "slug": "brahmaji",
+            "title": "Brahmaji",
+            "url": "https://tfibuzzzone.com/people/brahmaji/",
+            "status": "publish",
+            "source_url": "https://public-api.wordpress.com/wp/v2/sites/258869191/tfbz-people?include=422%2C483%2C609%2C2848%2C3007%2C3056&per_page=100&_fields=id%2Cslug%2Cstatus%2Ctitle%2Clink%2Cmeta",
+            "profession": "Actor",
+            "match_basis": "Exact credited actor name, unique published profile and an existing link on this exact film."
+          },
+          "profile_match_status": "verified"
+        },
+        {
+          "name": "Raasi",
+          "role": "Actor",
+          "character": "Sujata",
+          "character_source_url": "https://industryhit.com/t/anumana-pakshi-movie-review/",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://in.bookmyshow.com/movies/jgtl/anumana-pakshi/ET00517748",
+            "https://industryhit.com/t/anumana-pakshi-movie-review/"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Ajay",
+          "role": "Actor",
+          "character": "SI Vasu",
+          "character_source_url": "https://industryhit.com/t/anumana-pakshi-movie-review/",
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://industryhit.com/t/anumana-pakshi-movie-review/"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Mast Ali",
+          "role": "Actor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://touti.net/youtube/watch?v=IGB9MwA8Pn4"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "crew": [
+        {
+          "name": "Vimal Krishna",
+          "role": "Director and Writer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://touti.net/youtube/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Rajiv Chilaka",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Meghha Chilakka",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sneha Rajesh Jagtiani",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Vihaan Dand",
+          "role": "Producer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://timesofindia.indiatimes.com/videos/entertainment/music/telugu/anumana-pakshi-release-trailer/videoshow/134410343.cms"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sricharan Pakala",
+          "role": "Composer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://touti.net/youtube/watch?v=IGB9MwA8Pn4"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Sunil Kumar Nama",
+          "role": "Cinematographer",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://touti.net/youtube/watch?v=IGB9MwA8Pn4"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        },
+        {
+          "name": "Chota K Prasad",
+          "role": "Editor",
+          "character": null,
+          "character_source_url": null,
+          "source_urls": [
+            "https://www.youtube.com/watch?v=IGB9MwA8Pn4",
+            "https://touti.net/youtube/watch?v=IGB9MwA8Pn4"
+          ],
+          "person_id": null,
+          "person_profile": null,
+          "profile_match_status": "no exact published match found"
+        }
+      ],
+      "notes": [
+        "Uses the final pre-release trailer production slate where older production stories list different producer/editor names.",
+        "Kanya and Ananthu follow ETimes; another review expands Kanya to Kanya Kumari and uses Ananth. Ajay is explicitly credited, but the generic matching WordPress title alone does not identify which Ajay."
+      ]
+    }
+  ],
+  "status": "source_verified_proposals_for_staging",
+  "integration": "Verify each film ID, slug and previous field. Review unresolved profiles or aliases. Encode confirmed characters as Actor · Character so the installed credit renderer presents them consistently. Keep existing editorial credits."
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "post_type": "feedback",
+    "name": "Form Responses",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "jetpack_form",
+    "name": "Forms",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "page",
+    "name": "Pages",
+    "description": "",
+    "hierarchical": true,
+    "taxonomies": []
+  },
+  {
+    "post_type": "post",
+    "name": "Posts",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": [
+      "category",
+      "post_tag"
+    ]
+  },
+  {
+    "post_type": "tfbz_bo_report",
+    "name": "Box Office Reports",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "tfbz_critic_batch",
+    "name": "Directory critic batches",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "tfbz_critic_review",
+    "name": "Critic Reviews",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "tfbz_movie",
+    "name": "TFIBuzzZone Movies",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": [
+      "tfbz_film_language",
+      "tfbz_film_genre",
+      "tfbz_film_year",
+      "tfbz_film_actor",
+      "tfbz_film_director"
+    ]
+  },
+  {
+    "post_type": "tfbz_person",
+    "name": "TFIBuzzZone People",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  },
+  {
+    "post_type": "tfbz_source_batch",
+    "name": "Approved source batches",
+    "description": "",
+    "hierarchical": false,
+    "taxonomies": []
+  }
+]

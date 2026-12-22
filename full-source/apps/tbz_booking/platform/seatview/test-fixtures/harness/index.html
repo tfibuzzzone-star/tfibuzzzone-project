@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Hall harness</title>
+<style>html, body { margin: 0; height: 100%; background: #000; } canvas { width: 100%; height: 100%; display: block; }</style>
+<script type="importmap">
+{ "imports": { "three": "/three/build/three.module.js", "@tbz/shared": "/shared/src/index.ts" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+// ?seat=K14&tier=high&lights=1&still=1 — still=1 draws the full-detail hall only (no stage wait in the page).
+import { illustrativeLayout } from '@tbz/shared';
+import { loadManifest } from '/seatview/src/realhall/loader.ts';
+const q = new URLSearchParams(location.search);
+globalThis.__splatDebug = Number(q.get('debug') ?? 0);
+const { createRealHallViewer } = await import('/seatview/src/realhall/viewer.ts');
+const screenId = q.get('screen') ?? 'demo-tbz-imax-hyderabad-s1';
+const layout = illustrativeLayout(`${screenId}-v1`, Number(q.get('seats') ?? 486));
+const manifest = await loadManifest(`/halls/${screenId}/manifest.json`);
+window.__tbzTest = { forceTier: q.get('tier') ?? 'high' };
+const viewer = createRealHallViewer({
+  canvas: document.getElementById('c'), layout, manifest, seat: q.get('seat') ?? 'K14',
+  titles: { en: 'Raktha Sindhuram', te: 'రక్త సింధూరం' },
+  onError: (e) => { document.body.dataset.error = e.message; console.error(e); },
+});
+if (q.get('lights') === '1') viewer.setLightsUp(true);
+window.viewer = viewer;
+</script>
+</body>
+</html>

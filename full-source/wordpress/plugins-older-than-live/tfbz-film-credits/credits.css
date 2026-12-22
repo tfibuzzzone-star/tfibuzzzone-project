@@ -1,0 +1,40 @@
+.tfbz-film-credits ul {
+    display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,5.5rem),1fr));
+    align-items: start; list-style: none; gap: 1rem .4rem; margin: .65rem 0 1.4rem; padding: 0;
+}
+.tfbz-film-credits li { margin: 0; min-width: 0; text-align: center; }
+.tfbz-film-credits li > a, .tfbz-film-credits li > span {
+    display: flex; flex-direction: column; align-items: center; gap: .4rem;
+    min-height: 44px; color: inherit; line-height: 1.25; text-decoration: none;
+}
+.tfbz-film-credits li > a:hover .tfbz-credit-name,
+.tfbz-film-credits li > a:focus-visible .tfbz-credit-name { text-decoration: underline; }
+.tfbz-film-credits .tfbz-face {
+    display: block; box-sizing: border-box; width: 56px; height: 56px; max-width: none;
+    border-radius: 50%; object-fit: cover; flex: none;
+}
+.tfbz-film-credits .tfbz-face-pending {
+    background-color: rgba(128,128,128,.1); outline: 1px dashed currentColor;
+    outline-offset: -1px; opacity: .35;
+}
+.tfbz-film-credits .tfbz-credit-name { max-width: 100%; overflow-wrap: anywhere; font-size: .875rem; }
+.tfbz-film-credits small { display: block; }
+.tfbz-film-credits .tfbz-photo-credits { margin: .75rem 0; font-size: .8rem; }
+.tfbz-film-credits details summary { cursor: pointer; }
+.tfbz-poster-credit { font-size: .75rem; line-height: 1.35; }
+.tfbz-poster-credit a { color: inherit; }
+@media (max-width: 600px) {
+    .tfbz-film-credits ul { grid-template-columns: repeat(auto-fill,minmax(min(100%,4.45rem),1fr)); }
+    .tfbz-film-credits .tfbz-face { width: 48px; height: 48px; }
+}
+.tfbz-film-credits .tfbz-face-pending { display: grid; place-items: center; font-size: .75rem; font-weight: 500; letter-spacing: .03em; opacity: .65; }
+.tfbz-film-credits .tfbz-credit-role { font-size: 1rem; margin: 1rem 0 .5rem; }
+.tfbz-film-credits ul.dz-people { display: grid; overflow: visible; }
+.tfbz-film-credits .dz-people a { width: auto; }
+.tfbz-film-credits .dz-people a::before { content: none !important; display: none !important; }
+.tfbz-film-credits .tfbz-photo-credits,
+.tfbz-film-credits .tfbz-editorial-block,
+.tfbz-film-credits .tfbz-credit-source { display: block; overflow: visible; }
+.tfbz-film-credits .tfbz-photo-credits a,
+.tfbz-film-credits .tfbz-editorial-block a,
+.tfbz-film-credits .tfbz-credit-source a { display: inline; font: inherit; }

@@ -1,0 +1,367 @@
+{
+  "source_register": {
+    "page_id": 939,
+    "title": "Source register",
+    "status": "private",
+    "last_modified_in_wordpress": "2026-11-27T16:30:47",
+    "link": "https://tfibuzzzone.com/source-register/",
+    "official_press_kit_scope": "Posters and stills may be used with per-file written permission and credit.",
+    "wikidata_scope": "CC0 clearance covers film and people facts.",
+    "youtube_scope": "Official studio-channel trailers are cleared through the unmodified video player. This entry concerns trailers, and does not grant reuse rights in stills or thumbnails.",
+    "commons_scope": "The live register has no Commons image approval entry. The project artwork runbook requires human approval of the source and each file’s commercial reuse, attribution, and derivative terms in the register.",
+    "preserved_approval_search": "Searches for Wikimedia or portrait source-batch entries returned no results. Media library attachment 7617 credits a CC BY-SA 4.0 Commons photograph. The attachment records only its own source and licence.",
+    "approval_scope_for_this_work": "Eight source and credit proposals ready for editorial review. Add links and licence evidence to the draft for review. Keep each asset off the site until its own approval is recorded.",
+    "artwork_runbook": "docs/plan/12-artwork-and-media.md"
+  },
+  "scope": {
+    "wordpress_post_type": "tfbz_movie",
+    "checked_movie_count": 10,
+    "all_published": true,
+    "featured_images": 2,
+    "prior_approval_or_public_domain_evidence_found": 0,
+    "writes": 0
+  },
+  "public_domain_check": {
+    "rule_source": "https://copyright.gov.in/Copyright_Act_1957/chapter_v.html",
+    "finding": "No public-domain basis was identified for the exact artwork checked. The catalog starts at 2005, and Indian law sets separate term rules for artistic works and films. Film release year alone cannot establish an independent poster copyright has expired."
+  },
+  "posters": [
+    {
+      "movie_id": 1361,
+      "slug": "rao-bahadur-2026",
+      "movie_title": "Rao Bahadur (2026)",
+      "page": "https://tfibuzzzone.com/movies/rao-bahadur-2026/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "https://i.ytimg.com/vi/aevbXGQKlw8/hqdefault.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": null,
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "The saved field is a YouTube video thumbnail. The Australian Classification poster is sourced to TMDb per its footer. The director’s first-look announcement authenticates the campaign, while the rights-holder’s grant for this specific poster is still required.",
+      "permission_lead": {
+        "publisher": "District ticketing",
+        "publisher_page": "https://www.district.in/movies/rao-bahadur-movie-tickets-in-jami-MV204022",
+        "asset_url": "https://cdn.district.in/movies-assets/images/cinema/Rao-Bahadur_Poster-051803d0-781d-11f0-8cab-33c580c7c62c.jpg",
+        "dimensions_px": {
+          "width": 600,
+          "height": 800
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "The booking page labels this asset as the film poster. Reuse terms from the producer were unavailable.",
+        "rights_terms_url": null,
+        "rights_contact_lead": "GMB Entertainment with A+S Movies and SriChakraas Entertainments"
+      },
+      "related_sources": [
+        "https://www.newindianexpress.com/entertainment/telugu/2025/Aug/13/satyadev-as-rao-bahadur-stuns-in-first-look-poster",
+        "https://www.classification.gov.au/titles/rao-bahadur"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 1098,
+      "slug": "mana-shankara-vara-prasad-garu-2026",
+      "movie_title": "Mana Shankara Vara Prasad Garu (2026)",
+      "page": "https://tfibuzzzone.com/movies/mana-shankara-vara-prasad-garu-2026/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "",
+      "official_media_page_metadata_url": "",
+      "local_attachment": null,
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Poster and featured-media fields were blank.",
+      "permission_lead": {
+        "publisher": "Shine Screens",
+        "publisher_page": "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/",
+        "asset_url": "https://shinescreens.in/wp-content/uploads/2026/04/MSG.jpeg",
+        "dimensions_px": {
+          "width": 717,
+          "height": 1024
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "The official producer page serves the exact poster and reserves all rights.",
+        "rights_terms_url": null,
+        "rights_contact_lead": "Shine Screens and Gold Box Entertainments"
+      },
+      "related_sources": [
+        "https://shinescreens.in/films/mana-shankara-vara-prasad-garu/"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 1629,
+      "slug": "keedaa-cola-2023",
+      "movie_title": "Keedaa Cola (2023)",
+      "page": "https://tfibuzzzone.com/movies/keedaa-cola-2023/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "",
+      "official_media_page_metadata_url": "",
+      "local_attachment": null,
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Poster and featured-media fields were blank. The exact verified Aha file is horizontal promotional artwork. A genuine vertical theatrical master should come from the producers.",
+      "permission_lead": {
+        "publisher": "Aha",
+        "publisher_page": "https://www.aha.video/movie/keedaa-cola",
+        "asset_url": "https://d3rplojb8vfpe9.cloudfront.net/10415/1920x1080_KeedaaCola_10415_9957c165-7298-49b5-88b4-a6c05fbe51c9.jpg",
+        "dimensions_px": {
+          "width": 1920,
+          "height": 1080
+        },
+        "asset_type": "OTT promo banner",
+        "reuse_evidence": "Aha’s licence covers personal and noncommercial access. Obtain any external-republication permission from the rights holder.",
+        "rights_terms_url": "https://www.aha.video/tc.html",
+        "rights_contact_lead": "VG Sainma and Suresh Productions"
+      },
+      "related_sources": [
+        "https://www.cbfcindia.gov.in/cbfcAdmin/assets/pdf/Films_certified_2023.pdf#page=135",
+        "https://www.filmibeat.com/telugu/movies/keedaa-cola/fan-photos.html"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 226,
+      "slug": "rrr-2022",
+      "movie_title": "RRR (2022)",
+      "page": "https://tfibuzzzone.com/movies/rrr-2022/",
+      "status": "publish",
+      "featured_media": 730,
+      "poster_metadata_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/rrr-2022-poster.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": {
+        "id": 730,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/rrr-2022-poster.jpg",
+        "post": 226,
+        "title": "RRR (2022) — film poster",
+        "caption": "Promotional artwork for RRR (2022).",
+        "description": "Poster source: https://www.imdb.com/title/tt8178634/mediaviewer/rm535173377/",
+        "width": 1000,
+        "height": 1333,
+        "embedded_credit": "",
+        "embedded_copyright": ""
+      },
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Featured attachment 730 cites IMDb Media Viewer. The local 1000 × 1333 attachment has no documented grant in its metadata. The distributor’s alternate asset is below the project primary-poster minimum at its served size.",
+      "permission_lead": {
+        "publisher": "Variance Films",
+        "publisher_page": "https://www.variancefilms.com/project/rrr",
+        "asset_url": "https://cdn.prod.website-files.com/5df6a343f373c895f9e57f70/636e9d273785bc80423c0aaf_RRR_NaatuPoster_1080x1600.jpg",
+        "dimensions_px": {
+          "width": 500,
+          "height": 740
+        },
+        "asset_type": "Distributor Naatu poster",
+        "reuse_evidence": "Official distributor serves this Naatu design and reserves all rights. Publisher filename suggests a larger size, while the actual response image is 500 × 740.",
+        "rights_terms_url": null,
+        "rights_contact_lead": "Variance Films and DVV Entertainment"
+      },
+      "related_sources": [
+        "https://www.imdb.com/title/tt8178634/mediaviewer/rm535173377/"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 229,
+      "slug": "baahubali-the-beginning-2015",
+      "movie_title": "Baahubali: The Beginning (2015)",
+      "page": "https://tfibuzzzone.com/movies/baahubali-the-beginning-2015/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/baahubali-the-beginning-2015-film-poster.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": {
+        "id": 740,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/baahubali-the-beginning-2015-film-poster.jpg",
+        "post": 229,
+        "title": "Baahubali: The Beginning (2015) — film poster",
+        "caption": "",
+        "description": "Poster source: https://cin-ex.blogspot.com/2021/04/one-with-strong-arms-bahubali-beginning.html",
+        "width": 1500,
+        "height": 750,
+        "embedded_credit": "",
+        "embedded_copyright": ""
+      },
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Local 1500 × 750 attachment 740 cites a blog and has featured_media set to zero. A distinct portrait-format original producer lead exists.",
+      "permission_lead": {
+        "publisher": "Arka Media Works",
+        "publisher_page": "https://www.arkamediaworks.com/",
+        "asset_url": "https://framerusercontent.com/images/pnlTYthMTxuRiWiCl983v4zPj78.jpg?width=1400&height=2100",
+        "dimensions_px": {
+          "width": 1400,
+          "height": 2100
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "Official producer portfolio art. Arka Media Works terms require prior written consent to reproduce, modify or distribute its intellectual property. Exact written consent was unavailable in the records reviewed.",
+        "rights_terms_url": "https://www.arkamediaworks.com/terms-conditions",
+        "rights_contact_lead": "https://www.arkamediaworks.com/contact"
+      },
+      "related_sources": [
+        "https://www.arkamediaworks.com/film/baahubali-the-beginning"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 230,
+      "slug": "baahubali-2-the-conclusion-2017",
+      "movie_title": "Baahubali 2: The Conclusion (2017)",
+      "page": "https://tfibuzzzone.com/movies/baahubali-2-the-conclusion-2017/",
+      "status": "publish",
+      "featured_media": 736,
+      "poster_metadata_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/baahubali-2-the-conclusion-2017-poster.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": {
+        "id": 736,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/baahubali-2-the-conclusion-2017-poster.jpg",
+        "post": 230,
+        "title": "Baahubali 2: The Conclusion (2017) — film poster",
+        "caption": "Promotional artwork for Baahubali 2: The Conclusion (2017).",
+        "description": "Poster source: https://www.abplive.com/entertainment/bollywood/highest-grossing-indian-films-worldwide-dangal-rrr-baahubali-2-kgf-2-jawan-pathaan-animal-stree-2-know-collection-2837881",
+        "width": 800,
+        "height": 1200,
+        "embedded_credit": "",
+        "embedded_copyright": ""
+      },
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Featured attachment 736 cites an ABP Live box-office article. Its 800 × 1200 image metadata includes no reuse grant. The producer portfolio has a separately identifiable file.",
+      "permission_lead": {
+        "publisher": "Arka Media Works",
+        "publisher_page": "https://www.arkamediaworks.com/",
+        "asset_url": "https://framerusercontent.com/images/sU2wdNNsgWSGIiux30KO8xupfr0.jpg?width=1365&height=2048",
+        "dimensions_px": {
+          "width": 1365,
+          "height": 2048
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "Official producer portfolio art. Arka Media Works terms require prior written consent to reproduce, modify or distribute its intellectual property. Exact written consent was unavailable in the records reviewed.",
+        "rights_terms_url": "https://www.arkamediaworks.com/terms-conditions",
+        "rights_contact_lead": "https://www.arkamediaworks.com/contact"
+      },
+      "related_sources": [
+        "https://www.arkamediaworks.com/film/baahubali-2-the-conclusion"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 569,
+      "slug": "varanasi-2027",
+      "movie_title": "Varanasi (2027)",
+      "page": "https://tfibuzzzone.com/movies/varanasi-2027/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/varanasi-mahesh-babu-rudhra.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": {
+        "id": 573,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/varanasi-mahesh-babu-rudhra.jpg",
+        "post": 569,
+        "title": "Varanasi — Mahesh Babu as Rudhra",
+        "caption": "",
+        "description": "Varanasi promotional artwork, as published by India Today.",
+        "width": 1080,
+        "height": 1440,
+        "embedded_credit": "",
+        "embedded_copyright": ""
+      },
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Local attachment 573 is a 1080 × 1440 Rudhra campaign image credited to India Today in WordPress. The official reveal establishes identity and provenance without republication rights.",
+      "permission_lead": null,
+      "related_sources": [
+        "https://www.indiatoday.in/movies/regional-cinema/story/rajamouli-film-titled-varanasi-mahesh-babu-invokes-lord-shiva-yields-trident-2820365-2025-11-15",
+        "https://www.youtube.com/watch?v=jDGETw3YAHc"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 134,
+      "slug": "aakasamlo-oka-tara-2026",
+      "movie_title": "Aakasamlo Oka Tara (2026)",
+      "page": "https://tfibuzzzone.com/movies/aakasamlo-oka-tara-2026/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/aakasamlo-oka-tara-2026-promotional-poster.jpg",
+      "official_media_page_metadata_url": "",
+      "local_attachment": {
+        "id": 74,
+        "source_url": "https://tfibuzzzone.com/wp-content/uploads/2026/11/aakasamlo-oka-tara-2026-promotional-poster.jpg",
+        "post": 13,
+        "title": "Aakasamlo Oka Tara (2026) — promotional poster",
+        "caption": "",
+        "description": "Promotional poster of the film Aakasamlo Oka Tara (2026), sourced from the public IMDb title image. Artwork remains property of respective copyright owners. Source: https://www.imdb.com/title/tt33044571/ .",
+        "width": 1000,
+        "height": 1249,
+        "embedded_credit": "",
+        "embedded_copyright": ""
+      },
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Local attachment 74 is a 1000 × 1249 campaign image credited to IMDb. Its metadata says the artwork remains with the respective copyright owners. Production banners are Geetha Arts, Swapna Cinema and Lightbox Media.",
+      "permission_lead": null,
+      "related_sources": [
+        "https://www.cinemaexpress.com/telugu/news/2026/Sep/17/dulquer-salmaans-aakasamlo-oka-tara-gets-november-release-date",
+        "https://www.imdb.com/title/tt33044571/"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 1255,
+      "slug": "ustaad-bhagat-singh-2026",
+      "movie_title": "Ustaad Bhagat Singh (2026)",
+      "page": "https://tfibuzzzone.com/movies/ustaad-bhagat-singh-2026/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "",
+      "official_media_page_metadata_url": "",
+      "local_attachment": null,
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Poster and featured-media fields were blank.",
+      "permission_lead": {
+        "publisher": "Moviebuff",
+        "publisher_page": "https://d1f72a6kha0tf8.cloudfront.net/ustaad-bhagat-singh",
+        "asset_url": "https://images.moviebuff.com/254eeda1-a1ab-4720-9d5f-16e433749b96?w=1000",
+        "dimensions_px": {
+          "width": 1000,
+          "height": 1499
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "Moviebuff labels the exact image in its poster gallery and gives studio credits. Obtain the per-file grant from Mythri Movie Makers.",
+        "rights_terms_url": null,
+        "rights_contact_lead": "Mythri Movie Makers"
+      },
+      "related_sources": [
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwNzAzMDMyMDI2MDAwNDU%3D",
+        "https://www.youtube.com/watch?v=y2eYvEpbipc"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    },
+    {
+      "movie_id": 1269,
+      "slug": "dacoit-a-love-story-2026",
+      "movie_title": "Dacoit: A Love Story (2026)",
+      "page": "https://tfibuzzzone.com/movies/dacoit-a-love-story-2026/",
+      "status": "publish",
+      "featured_media": 0,
+      "poster_metadata_url": "",
+      "official_media_page_metadata_url": "",
+      "local_attachment": null,
+      "approval_evidence_found": false,
+      "rightsholder_or_provenance_observation": "Poster and featured-media fields were blank.",
+      "permission_lead": {
+        "publisher": "District ticketing",
+        "publisher_page": "https://www.district.in/movies/dacoit-movie-tickets-in-ongole-MV169188",
+        "asset_url": "https://cdn.district.in/movies-assets/images/cinema/Dacoit_Poster%20(1)-1e2d2d20-3247-11f1-a005-63882a91c638.jpg",
+        "dimensions_px": {
+          "width": 600,
+          "height": 800
+        },
+        "asset_type": "Film poster",
+        "reuse_evidence": "The booking page labels this image as the film poster. The producer upload establishes the film credit but carries no grant for the District artwork.",
+        "rights_terms_url": null,
+        "rights_contact_lead": "S.S. Creations and Suniel Narang Production, with Annapurna Studios"
+      },
+      "related_sources": [
+        "https://www.youtube.com/watch?v=8Y_D7-GCcxY"
+      ],
+      "source_register_state": "Per-file written reuse permission to obtain or verify"
+    }
+  ],
+  "proposed_permission_request": "Please confirm whether TFIBuzzZone may display this exact film poster on its editorial movie pages and catalog cards. Please identify the authorized file, required credit, allowed website and commercial display, any limits on responsive resizing or cropping, and any territories or expiry dates. If the poster we have linked is a proxy, please share the authorized master."
+}

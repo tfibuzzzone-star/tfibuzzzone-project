@@ -1,0 +1,36 @@
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: localdemo
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  web:
+    image: wordpress:6-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:18765:80"
+    environment: &wp
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: localdemo
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - site:/var/www/html
+      - ../../tbz-booking:/var/www/html/wp-content/plugins/tbz-booking:ro
+  cli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    environment: *wp
+    volumes_from:
+      - web
+volumes:
+  site:

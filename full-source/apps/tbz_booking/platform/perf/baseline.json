@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-07T03:06:59.785Z",
+  "commit": "ddcfba70987d10b020f4341fa659e90db6bc8cd0",
+  "note": "After B-013..B-015: per metric the worse of two local runs, main API (uncompressed, ddcfba7) and with PR #31 API compression (60978e5). See docs/evidence/2026-12-06-G-03-speed.md. show.inp raised to 80 ms, the p75 the Main gate measured on a GitHub runner for PR #32 (run 47740538244), so a slower runner does not fail the gate.",
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "node": "v22.23.5",
+    "ci": false,
+    "lighthouseBenchmarkIndex": 1995
+  },
+  "runs": 5,
+  "p75": {
+    "home": {
+      "lcp": 983.0937,
+      "cls": 0,
+      "tbt": 887.0000000000001,
+      "fcp": 669.4673
+    },
+    "film": {
+      "lcp": 1251.3184499999998,
+      "cls": 0.0003819614873023445,
+      "tbt": 1339.4999999999998,
+      "fcp": 679.85685
+    },
+    "show": {
+      "lcp": 1681.7623999999998,
+      "cls": 0,
+      "tbt": 590,
+      "fcp": 664.3416,
+      "inp": 80,
+      "seatMapInteractive": 2098.1999999999534
+    }
+  }
+}

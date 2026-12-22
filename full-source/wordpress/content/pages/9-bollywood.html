@@ -1,0 +1,58 @@
+<!-- wp:html --><style>
+.tfbz-section-landing,.tfbz-section-feed{overflow-wrap:anywhere}
+.tfbz-section-landing *,.tfbz-section-feed *{box-sizing:border-box}
+.tfbz-section-landing .tfbz-section-inner{width:100%;max-width:1280px;margin-inline:auto;padding-inline:clamp(18px,4vw,48px)}
+.tfbz-section-landing .tfbz-section-dek{max-width:720px;line-height:1.65}
+.tfbz-section-landing .tfbz-section-callout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.tfbz-section-landing .tfbz-section-callout-content,.tfbz-section-landing .tfbz-section-callout-media{min-width:0}
+.tfbz-section-landing .tfbz-section-callout-media img{display:block;width:100%;height:auto;max-width:100%;border-radius:12px}
+.tfbz-section-landing .tfbz-section-action{display:inline-flex;align-items:center;gap:10px;min-height:48px;line-height:1.5}
+.tfbz-section-landing a:focus-visible,.tfbz-section-feed a:focus-visible{outline:3px solid var(--wp--preset--color--accent,#d7ae68);outline-offset:5px}
+.tfbz-section-feed .wp-block-post-title{line-height:1.25}
+.tfbz-section-feed .wp-block-post-excerpt{line-height:1.65}
+.tfbz-section-feed .tfbz-empty a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+@media(max-width:640px){.tfbz-section-landing .tfbz-section-callout{grid-template-columns:1fr}.tfbz-section-landing .tfbz-section-callout-media{order:2}.tfbz-section-feed .wp-block-post-template.is-layout-grid{grid-template-columns:1fr!important}.tfbz-section-landing h1{font-size:clamp(34px,10vw,48px);line-height:1.1}.tfbz-section-landing .tfbz-section-action{font-size:12px}.tfbz-section-feed .wp-block-post-template{gap:28px}}
+</style><!-- /wp:html -->
+<!-- wp:html -->
+<section class="tfbz-section-landing tfbz-section-bollywood" aria-label="Bollywood editorial desk">
+<div class="tfbz-section-inner">
+  <header class="tfbz-section-top">
+    <p class="tfbz-section-eyebrow">TFIBUZZZONE <span aria-hidden="true">/</span> HINDI CINEMA DESK</p>
+    <h1>Bollywood <em>in focus.</em></h1>
+    <p class="tfbz-section-dek">Discover Hindi cinema through film profiles, artists and sourced industry context.</p>
+  </header>
+  <article class="tfbz-section-callout">
+    <div class="tfbz-section-callout-content">
+      <p class="tfbz-section-callout-label">INSIDE THE INDUSTRY</p>
+      <h2>Stories beyond the spotlight.</h2>
+      <p>Film news should be more than noise. This desk is built for original coverage of Hindi cinema, its artists and its releases.</p>
+      <a class="tfbz-section-action" href="https://tfibuzzzone.com/movies/?tfbz_language=hindi">BROWSE HINDI FILMS <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="tfbz-section-callout-media" href="https://tfibuzzzone.com/movies/?tfbz_language=hindi" aria-label="Browse Hindi cinema in the film catalog">
+      <img src="https://tfibuzzzone.com/wp-content/uploads/2026/11/tfibuzzzone-editing-light-dd96f702.webp" alt="Film reels and film strips lit on a cinema editing desk" loading="lazy" decoding="async" width="1536" height="1024">
+    </a>
+  </article>
+</div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"tfbz-section-feed","layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull tfbz-section-feed" id="tfbz-bollywood-stories">
+<!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Latest Bollywood stories</h2><!-- /wp:heading -->
+<!-- wp:paragraph {"className":"tfbz-feed-desc"} --><p class="tfbz-feed-desc">Hindi cinema stories, presented with context and clear sources.</p><!-- /wp:paragraph -->
+<!-- wp:query {"queryId":9,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false,"taxQuery":{"category":[1359]}},"layout":{"type":"default"}} -->
+<div class="wp-block-query">
+<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9"} /-->
+<!-- wp:post-title {"level":3,"isLink":true} /-->
+<!-- wp:post-date {"format":"M j, Y"} /-->
+<!-- wp:post-excerpt {"moreText":""} /-->
+<!-- /wp:post-template -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"className":"tfbz-empty"} --><p class="tfbz-empty">Our Hindi cinema desk is taking shape. <a href="https://tfibuzzzone.com/movies/?tfbz_language=hindi">Explore the Hindi film collection.</a></p><!-- /wp:paragraph -->
+<!-- /wp:query-no-results -->
+</div>
+<!-- /wp:query -->
+<!-- wp:html --><p class="tfbz-section-foot">Read our <a href="https://tfibuzzzone.com/editorial-standards/">editorial standards and corrections policy</a>.</p><!-- /wp:html -->
+</section>
+<!-- /wp:group -->

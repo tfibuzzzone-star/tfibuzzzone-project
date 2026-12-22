@@ -1,0 +1,4315 @@
+[
+  {
+    "id": 22390,
+    "type": "page",
+    "status": "publish",
+    "slug": "tools",
+    "link": "https://tfibuzzzone.com/tools/",
+    "parent": 0,
+    "title": "Tools",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-18T12:02:49+05:30",
+      "gmt": "2026-12-18T06:32:49+00:00"
+    },
+    "modified": {
+      "site": "2026-12-18T12:02:49+05:30",
+      "gmt": "2026-12-18T06:32:49+00:00"
+    },
+    "file": "pages/22390-tools.html"
+  },
+  {
+    "id": 22267,
+    "type": "page",
+    "status": "publish",
+    "slug": "tfibuzzzone-responsive-homepage",
+    "link": "https://tfibuzzzone.com/",
+    "parent": 0,
+    "title": "TFIBuzzZone — Responsive Homepage",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-12T14:48:51+05:30",
+      "gmt": "2026-12-12T09:18:51+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T07:45:51+05:30",
+      "gmt": "2026-12-22T02:15:51+00:00"
+    },
+    "file": "pages/22267-tfibuzzzone-responsive-homepage.html"
+  },
+  {
+    "id": 22264,
+    "type": "page",
+    "status": "publish",
+    "slug": "tfibuzzzone-desktop-homepage",
+    "link": "https://tfibuzzzone.com/tfibuzzzone-desktop-homepage/",
+    "parent": 0,
+    "title": "TFIBuzzZone — Desktop Homepage",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-12T13:11:49+05:30",
+      "gmt": "2026-12-12T07:41:49+00:00"
+    },
+    "modified": {
+      "site": "2026-12-12T13:11:49+05:30",
+      "gmt": "2026-12-12T07:41:49+00:00"
+    },
+    "file": "pages/22264-tfibuzzzone-desktop-homepage.html"
+  },
+  {
+    "id": 21623,
+    "type": "page",
+    "status": "publish",
+    "slug": "homepage-staging-draft-apple-tv-2x",
+    "link": "https://tfibuzzzone.com/homepage-staging-draft-apple-tv-2x/",
+    "parent": 0,
+    "title": "Homepage — Staging Draft (Apple TV 2x)",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-07T12:44:22+05:30",
+      "gmt": "2026-12-07T07:14:22+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T07:06:04+05:30",
+      "gmt": "2026-12-11T01:36:04+00:00"
+    },
+    "file": "pages/21623-homepage-staging-draft-apple-tv-2x.html"
+  },
+  {
+    "id": 21596,
+    "type": "page",
+    "status": "publish",
+    "slug": "homepage-soft-glass-study-draft",
+    "link": "https://tfibuzzzone.com/homepage-soft-glass-study-draft/",
+    "parent": 0,
+    "title": "Homepage — Soft Glass Study (Draft)",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-07T12:00:59+05:30",
+      "gmt": "2026-12-07T06:30:59+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T12:00:59+05:30",
+      "gmt": "2026-12-07T06:30:59+00:00"
+    },
+    "file": "pages/21596-homepage-soft-glass-study-draft.html"
+  },
+  {
+    "id": 9223,
+    "type": "page",
+    "status": "publish",
+    "slug": "kalki-2898-ad-movie-detail-draft",
+    "link": "https://tfibuzzzone.com/kalki-2898-ad-movie-detail-draft/",
+    "parent": 0,
+    "title": "Kalki 2898 AD — Movie Detail Draft",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-06T18:52:45+05:30",
+      "gmt": "2026-12-06T13:22:45+00:00"
+    },
+    "modified": {
+      "site": "2026-12-06T18:52:45+05:30",
+      "gmt": "2026-12-06T13:22:45+00:00"
+    },
+    "file": "pages/9223-kalki-2898-ad-movie-detail-draft.html"
+  },
+  {
+    "id": 9196,
+    "type": "page",
+    "status": "publish",
+    "slug": "homepage-ux-improvements-draft",
+    "link": "https://tfibuzzzone.com/homepage-ux-improvements-draft/",
+    "parent": 0,
+    "title": "Homepage UX Improvements — Draft",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-05T19:32:33+05:30",
+      "gmt": "2026-12-05T14:02:33+00:00"
+    },
+    "modified": {
+      "site": "2026-12-06T23:53:46+05:30",
+      "gmt": "2026-12-06T18:23:46+00:00"
+    },
+    "file": "pages/9196-homepage-ux-improvements-draft.html"
+  },
+  {
+    "id": 9137,
+    "type": "page",
+    "status": "publish",
+    "slug": "homepage-ux-draft",
+    "link": "https://tfibuzzzone.com/homepage-ux-draft/",
+    "parent": 0,
+    "title": "Homepage UX Draft",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-05T17:20:55+05:30",
+      "gmt": "2026-12-05T11:50:55+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T17:56:06+05:30",
+      "gmt": "2026-12-05T12:26:06+00:00"
+    },
+    "file": "pages/9137-homepage-ux-draft.html"
+  },
+  {
+    "id": 8999,
+    "type": "page",
+    "status": "publish",
+    "slug": "homepage-design-preview",
+    "link": "https://tfibuzzzone.com/homepage-design-preview/",
+    "parent": 0,
+    "title": "Home",
+    "excerpt": "",
+    "date": {
+      "site": "2026-12-04T13:31:07+05:30",
+      "gmt": "2026-12-04T08:01:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T14:51:53+05:30",
+      "gmt": "2026-12-05T09:21:53+00:00"
+    },
+    "file": "pages/8999-homepage-design-preview.html"
+  },
+  {
+    "id": 924,
+    "type": "page",
+    "status": "publish",
+    "slug": "terms-of-use",
+    "link": "https://tfibuzzzone.com/terms-of-use/",
+    "parent": 0,
+    "title": "Terms of Use",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:35:48+05:30",
+      "gmt": "2026-11-29T15:35:48+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:41:51+05:30",
+      "gmt": "2026-11-29T15:41:51+00:00"
+    },
+    "file": "pages/924-terms-of-use.html"
+  },
+  {
+    "id": 927,
+    "type": "page",
+    "status": "publish",
+    "slug": "advertising-affiliate-disclosure",
+    "link": "https://tfibuzzzone.com/advertising-affiliate-disclosure/",
+    "parent": 0,
+    "title": "Advertising and Affiliate Disclosure",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:35:45+05:30",
+      "gmt": "2026-11-29T15:35:45+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:35:45+05:30",
+      "gmt": "2026-11-29T15:35:45+00:00"
+    },
+    "file": "pages/927-advertising-affiliate-disclosure.html"
+  },
+  {
+    "id": 925,
+    "type": "page",
+    "status": "publish",
+    "slug": "cookie-policy",
+    "link": "https://tfibuzzzone.com/cookie-policy/",
+    "parent": 0,
+    "title": "Cookie Policy",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:35:42+05:30",
+      "gmt": "2026-11-29T15:35:42+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:35:42+05:30",
+      "gmt": "2026-11-29T15:35:42+00:00"
+    },
+    "file": "pages/925-cookie-policy.html"
+  },
+  {
+    "id": 298,
+    "type": "page",
+    "status": "publish",
+    "slug": "privacy-policy",
+    "link": "https://tfibuzzzone.com/privacy-policy/",
+    "parent": 0,
+    "title": "Privacy Policy",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:35:38+05:30",
+      "gmt": "2026-11-29T15:35:38+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:41:37+05:30",
+      "gmt": "2026-11-29T15:41:37+00:00"
+    },
+    "file": "pages/298-privacy-policy.html"
+  },
+  {
+    "id": 926,
+    "type": "page",
+    "status": "publish",
+    "slug": "copyright-takedown",
+    "link": "https://tfibuzzzone.com/copyright-takedown/",
+    "parent": 0,
+    "title": "Copyright and Takedown",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:32:07+05:30",
+      "gmt": "2026-11-29T15:32:07+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:32:07+05:30",
+      "gmt": "2026-11-29T15:32:07+00:00"
+    },
+    "file": "pages/926-copyright-takedown.html"
+  },
+  {
+    "id": 928,
+    "type": "page",
+    "status": "publish",
+    "slug": "contact",
+    "link": "https://tfibuzzzone.com/contact/",
+    "parent": 0,
+    "title": "Contact",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T23:32:02+05:30",
+      "gmt": "2026-11-29T15:32:02+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:32:02+05:30",
+      "gmt": "2026-11-29T15:32:02+00:00"
+    },
+    "file": "pages/928-contact.html"
+  },
+  {
+    "id": 5192,
+    "type": "page",
+    "status": "publish",
+    "slug": "coming-soon",
+    "link": "https://tfibuzzzone.com/coming-soon/",
+    "parent": 0,
+    "title": "Coming soon",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T16:44:06+05:30",
+      "gmt": "2026-11-29T08:44:06+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T09:22:11+05:30",
+      "gmt": "2026-12-03T03:52:11+00:00"
+    },
+    "file": "pages/5192-coming-soon.html"
+  },
+  {
+    "id": 5191,
+    "type": "page",
+    "status": "publish",
+    "slug": "streaming-now",
+    "link": "https://tfibuzzzone.com/streaming-now/",
+    "parent": 0,
+    "title": "New on streaming",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T16:44:04+05:30",
+      "gmt": "2026-11-29T08:44:04+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T07:57:04+05:30",
+      "gmt": "2026-12-08T02:27:04+00:00"
+    },
+    "file": "pages/5191-streaming-now.html"
+  },
+  {
+    "id": 5190,
+    "type": "page",
+    "status": "publish",
+    "slug": "in-cinemas",
+    "link": "https://tfibuzzzone.com/in-cinemas/",
+    "parent": 0,
+    "title": "In cinemas now",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T16:44:02+05:30",
+      "gmt": "2026-11-29T08:44:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T09:14:53+05:30",
+      "gmt": "2026-12-03T03:44:53+00:00"
+    },
+    "file": "pages/5190-in-cinemas.html"
+  },
+  {
+    "id": 5094,
+    "type": "page",
+    "status": "publish",
+    "slug": "home-v2",
+    "link": "https://tfibuzzzone.com/home-v2/",
+    "parent": 0,
+    "title": "Home",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-29T15:32:16+05:30",
+      "gmt": "2026-11-29T07:32:16+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T14:58:26+05:30",
+      "gmt": "2026-12-04T09:28:26+00:00"
+    },
+    "file": "pages/5094-home-v2.html"
+  },
+  {
+    "id": 1079,
+    "type": "page",
+    "status": "publish",
+    "slug": "compare-films",
+    "link": "https://tfibuzzzone.com/compare-films/",
+    "parent": 0,
+    "title": "Compare Films",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-26T13:15:28+05:30",
+      "gmt": "2026-11-26T05:15:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:29:46+05:30",
+      "gmt": "2026-12-03T17:59:46+00:00"
+    },
+    "file": "pages/1079-compare-films.html"
+  },
+  {
+    "id": 938,
+    "type": "page",
+    "status": "publish",
+    "slug": "upcoming-releases",
+    "link": "https://tfibuzzzone.com/upcoming-releases/",
+    "parent": 0,
+    "title": "Upcoming Releases",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-26T13:07:07+05:30",
+      "gmt": "2026-11-26T05:07:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T06:58:19+05:30",
+      "gmt": "2026-12-22T01:28:19+00:00"
+    },
+    "file": "pages/938-upcoming-releases.html"
+  },
+  {
+    "id": 1071,
+    "type": "page",
+    "status": "publish",
+    "slug": "search-films-and-people",
+    "link": "https://tfibuzzzone.com/search-films-and-people/",
+    "parent": 0,
+    "title": "Search Films and People",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-26T13:02:57+05:30",
+      "gmt": "2026-11-26T05:02:57+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:19:48+05:30",
+      "gmt": "2026-12-03T17:49:48+00:00"
+    },
+    "file": "pages/1071-search-films-and-people.html"
+  },
+  {
+    "id": 1070,
+    "type": "page",
+    "status": "publish",
+    "slug": "box-office-this-week",
+    "link": "https://tfibuzzzone.com/box-office-this-week/",
+    "parent": 0,
+    "title": "Telugu Box Office This Week",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-26T12:49:20+05:30",
+      "gmt": "2026-11-26T04:49:20+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:33:21+05:30",
+      "gmt": "2026-11-29T18:03:21+00:00"
+    },
+    "file": "pages/1070-box-office-this-week.html"
+  },
+  {
+    "id": 568,
+    "type": "page",
+    "status": "publish",
+    "slug": "varanasi",
+    "link": "https://tfibuzzzone.com/varanasi/",
+    "parent": 0,
+    "title": "Varanasi (2027) — Glimpse, IMAX & Global Release",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-24T00:23:38+05:30",
+      "gmt": "2026-11-23T16:23:38+00:00"
+    },
+    "modified": {
+      "site": "2026-11-27T17:12:54+05:30",
+      "gmt": "2026-11-27T09:12:54+00:00"
+    },
+    "file": "pages/568-varanasi.html"
+  },
+  {
+    "id": 297,
+    "type": "page",
+    "status": "publish",
+    "slug": "editorial-standards",
+    "link": "https://tfibuzzzone.com/editorial-standards/",
+    "parent": 0,
+    "title": "Editorial Standards & Corrections",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-23T22:46:56+05:30",
+      "gmt": "2026-11-23T14:46:56+00:00"
+    },
+    "modified": {
+      "site": "2026-11-24T00:11:03+05:30",
+      "gmt": "2026-11-23T16:11:03+00:00"
+    },
+    "file": "pages/297-editorial-standards.html"
+  },
+  {
+    "id": 164,
+    "type": "page",
+    "status": "publish",
+    "slug": "framebreak",
+    "link": "https://tfibuzzzone.com/games/framebreak/",
+    "parent": 160,
+    "title": "FRAMEBREAK — Cinematic Horse & Motorcycle Chase",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-23T00:39:48+05:30",
+      "gmt": "2026-11-22T16:39:48+00:00"
+    },
+    "modified": {
+      "site": "2026-11-23T00:39:48+05:30",
+      "gmt": "2026-11-22T16:39:48+00:00"
+    },
+    "file": "pages/164-framebreak.html"
+  },
+  {
+    "id": 160,
+    "type": "page",
+    "status": "publish",
+    "slug": "games",
+    "link": "https://tfibuzzzone.com/games/",
+    "parent": 0,
+    "title": "Free Movie Games — TFIBuzzZone Cinema Arcade",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T23:59:40+05:30",
+      "gmt": "2026-11-22T15:59:40+00:00"
+    },
+    "modified": {
+      "site": "2026-11-24T00:09:43+05:30",
+      "gmt": "2026-11-23T16:09:43+00:00"
+    },
+    "file": "pages/160-games.html"
+  },
+  {
+    "id": 136,
+    "type": "page",
+    "status": "publish",
+    "slug": "people",
+    "link": "https://tfibuzzzone.com/people/",
+    "parent": 0,
+    "title": "People — Cast & Crew Filmography",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T23:06:50+05:30",
+      "gmt": "2026-11-22T15:06:50+00:00"
+    },
+    "modified": {
+      "site": "2026-11-27T17:12:06+05:30",
+      "gmt": "2026-11-27T09:12:06+00:00"
+    },
+    "file": "pages/136-people.html"
+  },
+  {
+    "id": 135,
+    "type": "page",
+    "status": "publish",
+    "slug": "movies",
+    "link": "https://tfibuzzzone.com/movies/",
+    "parent": 0,
+    "title": "Movies — Global Film Directory",
+    "excerpt": "Discover a curated Indian film collection with Telugu cinema at its heart. Search by title, year, language, genre, cast and director.",
+    "date": {
+      "site": "2026-11-22T23:06:47+05:30",
+      "gmt": "2026-11-22T15:06:47+00:00"
+    },
+    "modified": {
+      "site": "2026-11-30T22:50:24+05:30",
+      "gmt": "2026-11-30T17:20:24+00:00"
+    },
+    "file": "pages/135-movies.html"
+  },
+  {
+    "id": 120,
+    "type": "page",
+    "status": "publish",
+    "slug": "aakasamlo-oka-tara-box-office",
+    "link": "https://tfibuzzzone.com/telugu/telugu-box-office/aakasamlo-oka-tara-box-office/",
+    "parent": 119,
+    "title": "Aakasamlo Oka Tara (AOT) — Worldwide Box Office Collection",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T22:39:55+05:30",
+      "gmt": "2026-11-22T14:39:55+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:33:27+05:30",
+      "gmt": "2026-11-29T18:03:27+00:00"
+    },
+    "file": "pages/120-aakasamlo-oka-tara-box-office.html"
+  },
+  {
+    "id": 119,
+    "type": "page",
+    "status": "publish",
+    "slug": "telugu-box-office",
+    "link": "https://tfibuzzzone.com/telugu/telugu-box-office/",
+    "parent": 8,
+    "title": "Telugu Box Office — Worldwide Collections",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T22:38:54+05:30",
+      "gmt": "2026-11-22T14:38:54+00:00"
+    },
+    "modified": {
+      "site": "2026-11-29T23:33:15+05:30",
+      "gmt": "2026-11-29T18:03:15+00:00"
+    },
+    "file": "pages/119-telugu-box-office.html"
+  },
+  {
+    "id": 64,
+    "type": "page",
+    "status": "publish",
+    "slug": "aakasamlo-oka-tara-ratings",
+    "link": "https://tfibuzzzone.com/reviews/aakasamlo-oka-tara-ratings/",
+    "parent": 13,
+    "title": "Aakasamlo Oka Tara (2026) — Critics & Audience Meters",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T19:13:10+05:30",
+      "gmt": "2026-11-22T11:13:10+00:00"
+    },
+    "modified": {
+      "site": "2026-11-27T16:23:53+05:30",
+      "gmt": "2026-11-27T08:23:53+00:00"
+    },
+    "file": "pages/64-aakasamlo-oka-tara-ratings.html"
+  },
+  {
+    "id": 15,
+    "type": "page",
+    "status": "publish",
+    "slug": "blog",
+    "link": "https://tfibuzzzone.com/blog/",
+    "parent": 0,
+    "title": "Newsroom",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-27T01:41:19+05:30",
+      "gmt": "2026-11-26T17:41:19+00:00"
+    },
+    "file": "pages/15-blog.html"
+  },
+  {
+    "id": 14,
+    "type": "page",
+    "status": "publish",
+    "slug": "analysis",
+    "link": "https://tfibuzzzone.com/analysis/",
+    "parent": 0,
+    "title": "Analysis",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-24T00:12:21+05:30",
+      "gmt": "2026-11-23T16:12:21+00:00"
+    },
+    "file": "pages/14-analysis.html"
+  },
+  {
+    "id": 13,
+    "type": "page",
+    "status": "publish",
+    "slug": "reviews",
+    "link": "https://tfibuzzzone.com/reviews/",
+    "parent": 0,
+    "title": "Reviews",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-30T22:35:59+05:30",
+      "gmt": "2026-11-30T17:05:59+00:00"
+    },
+    "file": "pages/13-reviews.html"
+  },
+  {
+    "id": 12,
+    "type": "page",
+    "status": "publish",
+    "slug": "ott",
+    "link": "https://tfibuzzzone.com/ott/",
+    "parent": 0,
+    "title": "OTT",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:15:57+05:30",
+      "gmt": "2026-12-03T17:45:57+00:00"
+    },
+    "file": "pages/12-ott.html"
+  },
+  {
+    "id": 11,
+    "type": "page",
+    "status": "publish",
+    "slug": "box-office",
+    "link": "https://tfibuzzzone.com/box-office/",
+    "parent": 0,
+    "title": "Box Office",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:20:18+05:30",
+      "gmt": "2026-12-03T17:50:18+00:00"
+    },
+    "file": "pages/11-box-office.html"
+  },
+  {
+    "id": 10,
+    "type": "page",
+    "status": "publish",
+    "slug": "hollywood",
+    "link": "https://tfibuzzzone.com/hollywood/",
+    "parent": 0,
+    "title": "Hollywood",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-24T00:12:04+05:30",
+      "gmt": "2026-11-23T16:12:04+00:00"
+    },
+    "file": "pages/10-hollywood.html"
+  },
+  {
+    "id": 9,
+    "type": "page",
+    "status": "publish",
+    "slug": "bollywood",
+    "link": "https://tfibuzzzone.com/bollywood/",
+    "parent": 0,
+    "title": "Bollywood",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-24T00:11:56+05:30",
+      "gmt": "2026-11-23T16:11:56+00:00"
+    },
+    "file": "pages/9-bollywood.html"
+  },
+  {
+    "id": 8,
+    "type": "page",
+    "status": "publish",
+    "slug": "telugu",
+    "link": "https://tfibuzzzone.com/telugu/",
+    "parent": 0,
+    "title": "Telugu",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-11-26T11:04:36+05:30",
+      "gmt": "2026-11-26T03:04:36+00:00"
+    },
+    "file": "pages/8-telugu.html"
+  },
+  {
+    "id": 1,
+    "type": "page",
+    "status": "publish",
+    "slug": "about",
+    "link": "https://tfibuzzzone.com/about/",
+    "parent": 0,
+    "title": "About",
+    "excerpt": "",
+    "date": {
+      "site": "2026-11-21T15:07:13+05:30",
+      "gmt": "2026-11-21T15:07:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-06T18:02:53+05:30",
+      "gmt": "2026-12-06T12:32:53+00:00"
+    },
+    "file": "pages/1-about.html"
+  },
+  {
+    "id": 25746,
+    "type": "post",
+    "status": "publish",
+    "slug": "sangeeth-shobhan-shine-screens-15-shoot-concept-video",
+    "link": "https://tfibuzzzone.com/2026/12/22/sangeeth-shobhan-shine-screens-15-shoot-concept-video/",
+    "parent": null,
+    "title": "Sangeeth Shobhan's Mystery Thriller Begins Shoot With Concept Video",
+    "excerpt": "Shine Screens has started filming its untitled mystery thriller with Sangeeth Shobhan as a cop, marking the start with an animated concept video.",
+    "date": {
+      "site": "2026-12-22T11:08:40+05:30",
+      "gmt": "2026-12-22T05:38:40+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T11:08:40+05:30",
+      "gmt": "2026-12-22T05:38:40+00:00"
+    },
+    "file": "posts/25746-sangeeth-shobhan-shine-screens-15-shoot-concept-video.html"
+  },
+  {
+    "id": 25745,
+    "type": "post",
+    "status": "publish",
+    "slug": "malli-gunde-jaari-gallanthayyindhe-launch-virat-radhya",
+    "link": "https://tfibuzzzone.com/2026/12/22/malli-gunde-jaari-gallanthayyindhe-launch-virat-radhya/",
+    "parent": null,
+    "title": "Malli Gunde Jaari Gallanthayyindhe Launched on Vaikuntha Ekadashi",
+    "excerpt": "Konda Vijay Kumar returns to the title of his Nithiin hit with a new romantic entertainer led by Virat and Radhya. Adivi Sesh unveiled the title at the launch.",
+    "date": {
+      "site": "2026-12-22T11:08:12+05:30",
+      "gmt": "2026-12-22T05:38:12+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T11:08:12+05:30",
+      "gmt": "2026-12-22T05:38:12+00:00"
+    },
+    "file": "posts/25745-malli-gunde-jaari-gallanthayyindhe-launch-virat-radhya.html"
+  },
+  {
+    "id": 25744,
+    "type": "post",
+    "status": "publish",
+    "slug": "king100-first-single-nee-chirunavvu-december-23",
+    "link": "https://tfibuzzzone.com/2026/12/22/king100-first-single-nee-chirunavvu-december-23/",
+    "parent": null,
+    "title": "King100 Sets First Single Date",
+    "excerpt": "Nee Chirunavvu, a Devi Sri Prasad melody featuring Nagarjuna and Sushmitha Bhat, opens King100's music campaign. The full song drops on December 23.",
+    "date": {
+      "site": "2026-12-22T11:07:47+05:30",
+      "gmt": "2026-12-22T05:37:47+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T11:07:47+05:30",
+      "gmt": "2026-12-22T05:37:47+00:00"
+    },
+    "file": "posts/25744-king100-first-single-nee-chirunavvu-december-23.html"
+  },
+  {
+    "id": 25734,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-release-trailer-balakrishna-december-24",
+    "link": "https://tfibuzzzone.com/2026/12/22/dada-release-trailer-balakrishna-december-24/",
+    "parent": null,
+    "title": "Dada Release Trailer Turns the Spotlight on Family Ties",
+    "excerpt": "With two days to go, the makers of Balakrishna's Dada have put out a release trailer that leans into the family drama behind the gangster story.",
+    "date": {
+      "site": "2026-12-22T10:07:41+05:30",
+      "gmt": "2026-12-22T04:37:41+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T10:09:29+05:30",
+      "gmt": "2026-12-22T04:39:29+00:00"
+    },
+    "file": "posts/25734-dada-release-trailer-balakrishna-december-24.html"
+  },
+  {
+    "id": 25733,
+    "type": "post",
+    "status": "publish",
+    "slug": "yellamma-first-single-soul-of-yellamma-devi-sri-prasad",
+    "link": "https://tfibuzzzone.com/2026/12/22/yellamma-first-single-soul-of-yellamma-devi-sri-prasad/",
+    "parent": null,
+    "title": "Yellamma Drops Its First Single",
+    "excerpt": "Soul of Yellamma, a folk-devotional number from Devi Sri Prasad's debut as a lead actor, opens the music campaign of Venu Yeldandi's Yellamma.",
+    "date": {
+      "site": "2026-12-22T10:07:35+05:30",
+      "gmt": "2026-12-22T04:37:35+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T10:07:35+05:30",
+      "gmt": "2026-12-22T04:37:35+00:00"
+    },
+    "file": "posts/25733-yellamma-first-single-soul-of-yellamma-devi-sri-prasad.html"
+  },
+  {
+    "id": 25730,
+    "type": "post",
+    "status": "publish",
+    "slug": "mukesh-gowda-wins-bigg-boss-telugu-10",
+    "link": "https://tfibuzzzone.com/2026/12/22/mukesh-gowda-wins-bigg-boss-telugu-10/",
+    "parent": null,
+    "title": "Mukesh Gowda Wins Bigg Boss 10",
+    "excerpt": "Television actor Mukesh Gowda lifted the Bigg Boss Telugu Season 10 trophy, with Thrigun as runner-up. Host Nagarjuna announced the result at Sunday's finale.",
+    "date": {
+      "site": "2026-12-22T09:08:08+05:30",
+      "gmt": "2026-12-22T03:38:08+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T09:08:08+05:30",
+      "gmt": "2026-12-22T03:38:08+00:00"
+    },
+    "file": "posts/25730-mukesh-gowda-wins-bigg-boss-telugu-10.html"
+  },
+  {
+    "id": 25729,
+    "type": "post",
+    "status": "publish",
+    "slug": "rajasekhar-404-primeshow-entertainment-thriller",
+    "link": "https://tfibuzzzone.com/2026/12/22/rajasekhar-404-primeshow-entertainment-thriller/",
+    "parent": null,
+    "title": "Rajasekhar Headlines New PrimeShow Thriller Titled #404",
+    "excerpt": "PrimeShow Entertainment has announced #404, a tech-themed thriller starring Rajasekhar and Akhil Raj Uddemari, with Alli K Pasha making her Telugu debut as director.",
+    "date": {
+      "site": "2026-12-22T09:07:40+05:30",
+      "gmt": "2026-12-22T03:37:40+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T09:07:40+05:30",
+      "gmt": "2026-12-22T03:37:40+00:00"
+    },
+    "file": "posts/25729-rajasekhar-404-primeshow-entertainment-thriller.html"
+  },
+  {
+    "id": 25728,
+    "type": "post",
+    "status": "publish",
+    "slug": "king100-postponed-2027-nagarjuna",
+    "link": "https://tfibuzzzone.com/2026/12/22/king100-postponed-2027-nagarjuna/",
+    "parent": null,
+    "title": "King100 Moves to 2027",
+    "excerpt": "Nagarjuna's 100th film will no longer open on 24 December. The makers confirmed the shift to 2027 at the Bigg Boss Telugu 10 finale but gave no new date.",
+    "date": {
+      "site": "2026-12-22T09:07:34+05:30",
+      "gmt": "2026-12-22T03:37:34+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T09:07:34+05:30",
+      "gmt": "2026-12-22T03:37:34+00:00"
+    },
+    "file": "posts/25728-king100-postponed-2027-nagarjuna.html"
+  },
+  {
+    "id": 25727,
+    "type": "post",
+    "status": "publish",
+    "slug": "g2-thunder-glimpse-adivi-sesh-shoot-wrapped",
+    "link": "https://tfibuzzzone.com/2026/12/22/g2-thunder-glimpse-adivi-sesh-shoot-wrapped/",
+    "parent": null,
+    "title": "Adivi Sesh's G2 Wraps Shoot as Makers Drop 'Thunder' Glimpse",
+    "excerpt": "The Goodachari sequel has finished filming, and its team marked the milestone with G2 Thunder, a behind-the-scenes video. A release date is still to come.",
+    "date": {
+      "site": "2026-12-22T09:07:28+05:30",
+      "gmt": "2026-12-22T03:37:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T09:07:28+05:30",
+      "gmt": "2026-12-22T03:37:28+00:00"
+    },
+    "file": "posts/25727-g2-thunder-glimpse-adivi-sesh-shoot-wrapped.html"
+  },
+  {
+    "id": 25724,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-censor-ua-certificate-balakrishna",
+    "link": "https://tfibuzzzone.com/2026/12/22/dada-censor-ua-certificate-balakrishna/",
+    "parent": null,
+    "title": "Dada Clears Censor With U/A",
+    "excerpt": "The censor board has cleared Balakrishna's Dada with a U/A certificate, the makers announced, two days before the action drama's worldwide release on December 24.",
+    "date": {
+      "site": "2026-12-22T08:07:19+05:30",
+      "gmt": "2026-12-22T02:37:19+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T08:07:19+05:30",
+      "gmt": "2026-12-22T02:37:19+00:00"
+    },
+    "file": "posts/25724-dada-censor-ua-certificate-balakrishna.html"
+  },
+  {
+    "id": 25723,
+    "type": "post",
+    "status": "publish",
+    "slug": "aakasamlo-oka-tara-ott-release-netflix-december-25",
+    "link": "https://tfibuzzzone.com/2026/12/22/aakasamlo-oka-tara-ott-release-netflix-december-25/",
+    "parent": null,
+    "title": "Aakasamlo Oka Tara Sets Netflix Premiere for Christmas Day",
+    "excerpt": "Netflix has confirmed a December 25 streaming date for Dulquer Salmaan's Aakasamlo Oka Tara, which opened in theatres on November 20.",
+    "date": {
+      "site": "2026-12-22T08:06:56+05:30",
+      "gmt": "2026-12-22T02:36:56+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T08:06:56+05:30",
+      "gmt": "2026-12-22T02:36:56+00:00"
+    },
+    "file": "posts/25723-aakasamlo-oka-tara-ott-release-netflix-december-25.html"
+  },
+  {
+    "id": 25722,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-ott-release-zee5-december-25",
+    "link": "https://tfibuzzzone.com/2026/12/22/vrushakarma-ott-release-zee5-december-25/",
+    "parent": null,
+    "title": "Vrushakarma Locks ZEE5 Streaming Date Three Weeks After Release",
+    "excerpt": "ZEE5 will stream Naga Chaitanya's Vrushakarma from December 25, about three weeks after the mythological thriller opened in theatres.",
+    "date": {
+      "site": "2026-12-22T08:06:26+05:30",
+      "gmt": "2026-12-22T02:36:26+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T08:06:26+05:30",
+      "gmt": "2026-12-22T02:36:26+00:00"
+    },
+    "file": "posts/25722-vrushakarma-ott-release-zee5-december-25.html"
+  },
+  {
+    "id": 25719,
+    "type": "post",
+    "status": "publish",
+    "slug": "mysaa-trailer-rashmika-mandanna-january-1-release",
+    "link": "https://tfibuzzzone.com/2026/12/22/mysaa-trailer-rashmika-mandanna-january-1-release/",
+    "parent": null,
+    "title": "Mysaa Trailer Puts Rashmika Mandanna in a Fierce Cop Role",
+    "excerpt": "Rawindra Pulle's Mysaa trailer casts Rashmika Mandanna as a Gond woman turned police officer hunting for her missing father. The film opens on January 1, 2027.",
+    "date": {
+      "site": "2026-12-22T07:09:03+05:30",
+      "gmt": "2026-12-22T01:39:03+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T07:09:14+05:30",
+      "gmt": "2026-12-22T01:39:14+00:00"
+    },
+    "file": "posts/25719-mysaa-trailer-rashmika-mandanna-january-1-release.html"
+  },
+  {
+    "id": 25718,
+    "type": "post",
+    "status": "publish",
+    "slug": "george-krish-teaser-sharwanand-sreenu-vaitla",
+    "link": "https://tfibuzzzone.com/2026/12/22/george-krish-teaser-sharwanand-sreenu-vaitla/",
+    "parent": null,
+    "title": "George Krish Teaser Is Out",
+    "excerpt": "Sharwanand plays two men, George and Krish, in Sreenu Vaitla's time-machine comedy. Its teaser dropped on Monday ahead of a January 14, 2027 Sankranthi release.",
+    "date": {
+      "site": "2026-12-22T07:08:38+05:30",
+      "gmt": "2026-12-22T01:38:38+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T07:08:38+05:30",
+      "gmt": "2026-12-22T01:38:38+00:00"
+    },
+    "file": "posts/25718-george-krish-teaser-sharwanand-sreenu-vaitla.html"
+  },
+  {
+    "id": 25717,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-pre-release-event-hyderabad-balakrishna",
+    "link": "https://tfibuzzzone.com/2026/12/22/dada-pre-release-event-hyderabad-balakrishna/",
+    "parent": null,
+    "title": "Balakrishna's Dada Holds Pre-Release Event in Hyderabad",
+    "excerpt": "Balakrishna's Dada held its pre-release event at JRC Convention, Hyderabad, on December 21. The Gopichandh Malineni film releases worldwide on December 24.",
+    "date": {
+      "site": "2026-12-22T07:08:11+05:30",
+      "gmt": "2026-12-22T01:38:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-22T07:08:11+05:30",
+      "gmt": "2026-12-22T01:38:11+00:00"
+    },
+    "file": "posts/25717-dada-pre-release-event-hyderabad-balakrishna.html"
+  },
+  {
+    "id": 22432,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-xnijzt70lou-fbc874e4",
+    "link": "https://tfibuzzzone.com/2026/12/21/official-video-xnijzt70lou-fbc874e4/",
+    "parent": null,
+    "title": "Music takes the spotlight in Funky",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-21T19:39:33+05:30",
+      "gmt": "2026-12-21T14:09:33+00:00"
+    },
+    "modified": {
+      "site": "2026-12-21T19:39:33+05:30",
+      "gmt": "2026-12-21T14:09:33+00:00"
+    },
+    "file": "posts/22432-official-video-xnijzt70lou-fbc874e4.html"
+  },
+  {
+    "id": 22428,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-biyraj06iug-ec896ec8",
+    "link": "https://tfibuzzzone.com/2026/12/20/official-video-biyraj06iug-ec896ec8/",
+    "parent": null,
+    "title": "Watch O Lailaa from Thaman S",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-20T20:37:04+05:30",
+      "gmt": "2026-12-20T15:07:04+00:00"
+    },
+    "modified": {
+      "site": "2026-12-20T20:37:04+05:30",
+      "gmt": "2026-12-20T15:07:04+00:00"
+    },
+    "file": "posts/22428-official-video-biyraj06iug-ec896ec8.html"
+  },
+  {
+    "id": 22413,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-zidzzbunqza-17907d1b",
+    "link": "https://tfibuzzzone.com/2026/12/19/official-video-zidzzbunqza-17907d1b/",
+    "parent": null,
+    "title": "Pithapuram Lo (Ala Modalaindi) releases the video for Pattuko Baaba",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-19T19:26:37+05:30",
+      "gmt": "2026-12-19T13:56:37+00:00"
+    },
+    "modified": {
+      "site": "2026-12-19T19:26:37+05:30",
+      "gmt": "2026-12-19T13:56:37+00:00"
+    },
+    "file": "posts/22413-official-video-zidzzbunqza-17907d1b.html"
+  },
+  {
+    "id": 22405,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-sjywrmmsrk4-f170f639",
+    "link": "https://tfibuzzzone.com/2026/12/19/official-video-sjywrmmsrk4-f170f639/",
+    "parent": null,
+    "title": "Watch AmmaVaram from Rajath Raghav, Kajal Choudhary, Baby Parinitha…",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-19T16:23:29+05:30",
+      "gmt": "2026-12-19T10:53:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-19T16:23:29+05:30",
+      "gmt": "2026-12-19T10:53:29+00:00"
+    },
+    "file": "posts/22405-official-video-sjywrmmsrk4-f170f639.html"
+  },
+  {
+    "id": 22394,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-n7mk1so5iwq-8423dd4b",
+    "link": "https://tfibuzzzone.com/2026/12/18/official-video-n7mk1so5iwq-8423dd4b/",
+    "parent": null,
+    "title": "GarudaGamana video released for Bala369AtajaniKanche Movie",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-18T15:20:29+05:30",
+      "gmt": "2026-12-18T09:50:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-18T15:20:29+05:30",
+      "gmt": "2026-12-18T09:50:29+00:00"
+    },
+    "file": "posts/22394-official-video-n7mk1so5iwq-8423dd4b.html"
+  },
+  {
+    "id": 22353,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-hbx0-39ifpi-4924233c",
+    "link": "https://tfibuzzzone.com/2026/12/16/official-video-hbx0-39ifpi-4924233c/",
+    "parent": null,
+    "title": "Bala 369 (Atajani Kaanche) releases the video for Garuda Gamana",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-16T18:33:24+05:30",
+      "gmt": "2026-12-16T13:03:24+00:00"
+    },
+    "modified": {
+      "site": "2026-12-16T18:33:24+05:30",
+      "gmt": "2026-12-16T13:03:24+00:00"
+    },
+    "file": "posts/22353-official-video-hbx0-39ifpi-4924233c.html"
+  },
+  {
+    "id": 22347,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-axme3goszw0-fd6205fa",
+    "link": "https://tfibuzzzone.com/2026/12/15/official-video-axme3goszw0-fd6205fa/",
+    "parent": null,
+    "title": "Bala 369 (Atajani Kaanche) shares a new music video",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-15T21:49:59+05:30",
+      "gmt": "2026-12-15T16:19:59+00:00"
+    },
+    "modified": {
+      "site": "2026-12-15T21:49:59+05:30",
+      "gmt": "2026-12-15T16:19:59+00:00"
+    },
+    "file": "posts/22347-official-video-axme3goszw0-fd6205fa.html"
+  },
+  {
+    "id": 22217,
+    "type": "post",
+    "status": "publish",
+    "slug": "swayambhu-nabha-natesh-sundaravalli-birthday-poster",
+    "link": "https://tfibuzzzone.com/2026/12/11/swayambhu-nabha-natesh-sundaravalli-birthday-poster/",
+    "parent": null,
+    "title": "Swayambhu birthday poster shows Nabha Natesh as the dancer Sundaravalli",
+    "excerpt": "Natesh previously told IANS how growing up alongside Nikhil’s character shapes Sundaravalli’s role in the period drama.",
+    "date": {
+      "site": "2026-12-11T22:05:15+05:30",
+      "gmt": "2026-12-11T16:35:15+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T22:05:15+05:30",
+      "gmt": "2026-12-11T16:35:15+00:00"
+    },
+    "file": "posts/22217-swayambhu-nabha-natesh-sundaravalli-birthday-poster.html"
+  },
+  {
+    "id": 22216,
+    "type": "post",
+    "status": "publish",
+    "slug": "visa-vintara-saradaga-ashok-galla-satya-harsha-chemudu-podcast",
+    "link": "https://tfibuzzzone.com/2026/12/11/visa-vintara-saradaga-ashok-galla-satya-harsha-chemudu-podcast/",
+    "parent": null,
+    "title": "Ashok Galla, Satya and Harsha Chemudu appear in a podcast promo for VISA",
+    "excerpt": "Sithara Entertainments brings three cast members together ahead of Vintara Saradaga’s worldwide theatrical opening on New Year’s Day.",
+    "date": {
+      "site": "2026-12-11T22:05:06+05:30",
+      "gmt": "2026-12-11T16:35:06+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T22:05:06+05:30",
+      "gmt": "2026-12-11T16:35:06+00:00"
+    },
+    "file": "posts/22216-visa-vintara-saradaga-ashok-galla-satya-harsha-chemudu-podcast.html"
+  },
+  {
+    "id": 22208,
+    "type": "post",
+    "status": "publish",
+    "slug": "balakrishna-dada-telugu-premiere-plano-texas-december-23",
+    "link": "https://tfibuzzzone.com/2026/12/11/balakrishna-dada-telugu-premiere-plano-texas-december-23/",
+    "parent": null,
+    "title": "Balakrishna’s Dada gets 23 December Telugu premiere shows in Plano, Texas",
+    "excerpt": "Cinemark lists the film with English subtitles. The Plano schedule includes afternoon, evening and late-night screenings ahead of the Indian opening.",
+    "date": {
+      "site": "2026-12-11T21:01:01+05:30",
+      "gmt": "2026-12-11T15:31:01+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T21:01:01+05:30",
+      "gmt": "2026-12-11T15:31:01+00:00"
+    },
+    "file": "posts/22208-balakrishna-dada-telugu-premiere-plano-texas-december-23.html"
+  },
+  {
+    "id": 22207,
+    "type": "post",
+    "status": "publish",
+    "slug": "nagarjuna-akkineni-family-chiranjeevi-megaverse-first-episode",
+    "link": "https://tfibuzzzone.com/2026/12/11/nagarjuna-akkineni-family-chiranjeevi-megaverse-first-episode/",
+    "parent": null,
+    "title": "Nagarjuna joins Chiranjeevi for the first episode of Megaverse",
+    "excerpt": "The Akkineni family opens Netflix’s ten-week Telugu talk show, with Naga Chaitanya and Akhil Akkineni also reported as guests.",
+    "date": {
+      "site": "2026-12-11T21:00:52+05:30",
+      "gmt": "2026-12-11T15:30:52+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T21:00:52+05:30",
+      "gmt": "2026-12-11T15:30:52+00:00"
+    },
+    "file": "posts/22207-nagarjuna-akkineni-family-chiranjeevi-megaverse-first-episode.html"
+  },
+  {
+    "id": 22199,
+    "type": "post",
+    "status": "publish",
+    "slug": "venkatesh-kalyan-ram-bro-life-january-12-vidudala",
+    "link": "https://tfibuzzzone.com/2026/12/11/venkatesh-kalyan-ram-bro-life-january-12-vidudala/",
+    "parent": null,
+    "title": "Venkatesh and Kalyan Ram sing “Bro Life” for January 12 Vidudala",
+    "excerpt": "Anil Ravipudi revisits a scene from Seethamma Vakitlo Sirimalle Chettu to introduce the film’s second single.",
+    "date": {
+      "site": "2026-12-11T20:07:29+05:30",
+      "gmt": "2026-12-11T14:37:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T20:07:29+05:30",
+      "gmt": "2026-12-11T14:37:29+00:00"
+    },
+    "file": "posts/22199-venkatesh-kalyan-ram-bro-life-january-12-vidudala.html"
+  },
+  {
+    "id": 22198,
+    "type": "post",
+    "status": "publish",
+    "slug": "rashmika-mandanna-mysaa-january-1-2027-theatrical-release",
+    "link": "https://tfibuzzzone.com/2026/12/11/rashmika-mandanna-mysaa-january-1-2027-theatrical-release/",
+    "parent": null,
+    "title": "Rashmika Mandanna’s Mysaa sets 1 January 2027 theatrical release",
+    "excerpt": "A forest poster accompanies the new date for Rawindra Pulle’s Telugu action drama about a father and daughter.",
+    "date": {
+      "site": "2026-12-11T20:07:19+05:30",
+      "gmt": "2026-12-11T14:37:19+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T20:07:19+05:30",
+      "gmt": "2026-12-11T14:37:19+00:00"
+    },
+    "file": "posts/22198-rashmika-mandanna-mysaa-january-1-2027-theatrical-release.html"
+  },
+  {
+    "id": 22192,
+    "type": "post",
+    "status": "publish",
+    "slug": "c-prem-kumar-nani-suresh-productions-telugu-film-plans",
+    "link": "https://tfibuzzzone.com/2026/12/11/c-prem-kumar-nani-suresh-productions-telugu-film-plans/",
+    "parent": null,
+    "title": "C Prem Kumar discusses a Telugu film with Nani and Suresh Productions, report says",
+    "excerpt": "The Meiyazhagan director spoke about the reception of its Telugu dub and where a Telugu production fits in his plans after Asareeri.",
+    "date": {
+      "site": "2026-12-11T18:59:47+05:30",
+      "gmt": "2026-12-11T13:29:47+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T18:59:47+05:30",
+      "gmt": "2026-12-11T13:29:47+00:00"
+    },
+    "file": "posts/22192-c-prem-kumar-nani-suresh-productions-telugu-film-plans.html"
+  },
+  {
+    "id": 22191,
+    "type": "post",
+    "status": "publish",
+    "slug": "sankarabharanam-4k-kochi-cinemas-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/11/sankarabharanam-4k-kochi-cinemas-december-11/",
+    "parent": null,
+    "title": "K. Viswanath’s Sankarabharanam returns to Kochi cinemas in 4K",
+    "excerpt": "Peoples Film Academy wants students and younger viewers to discover the Telugu musical in a theatre. PVR Mymoon and PVR Lulu are among the Kochi venues.",
+    "date": {
+      "site": "2026-12-11T18:59:38+05:30",
+      "gmt": "2026-12-11T13:29:38+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T18:59:38+05:30",
+      "gmt": "2026-12-11T13:29:38+00:00"
+    },
+    "file": "posts/22191-sankarabharanam-4k-kochi-cinemas-december-11.html"
+  },
+  {
+    "id": 22184,
+    "type": "post",
+    "status": "publish",
+    "slug": "avengers-doomsday-telugu-3d-hyderabad-secunderabad-december-17",
+    "link": "https://tfibuzzzone.com/2026/12/11/avengers-doomsday-telugu-3d-hyderabad-secunderabad-december-17/",
+    "parent": null,
+    "title": "MovieMax ECIL lists 8:30 a.m. Telugu 3D show for Avengers: Doomsday on 17 December",
+    "excerpt": "Opening-day listings include morning and late-evening screenings at ECIL and Miyapur. Cancellation terms differ between the two cinemas.",
+    "date": {
+      "site": "2026-12-11T18:05:19+05:30",
+      "gmt": "2026-12-11T12:35:19+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T18:05:19+05:30",
+      "gmt": "2026-12-11T12:35:19+00:00"
+    },
+    "file": "posts/22184-avengers-doomsday-telugu-3d-hyderabad-secunderabad-december-17.html"
+  },
+  {
+    "id": 22183,
+    "type": "post",
+    "status": "publish",
+    "slug": "bhogi-annayya-paanam-lo-sri-krishna-full-video",
+    "link": "https://tfibuzzzone.com/2026/12/11/bhogi-annayya-paanam-lo-sri-krishna-full-video/",
+    "parent": null,
+    "title": "Aditya Music releases Sri Krishna’s full “Annayya Paanam Lo” video from Bhogi",
+    "excerpt": "The label first issued the song as an audio track on 6 December. The new video accompanies Sampath Nandi’s Telugu drama starring Sharwanand and Anupama Parameswaran.",
+    "date": {
+      "site": "2026-12-11T18:05:08+05:30",
+      "gmt": "2026-12-11T12:35:08+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T18:05:08+05:30",
+      "gmt": "2026-12-11T12:35:08+00:00"
+    },
+    "file": "posts/22183-bhogi-annayya-paanam-lo-sri-krishna-full-video.html"
+  },
+  {
+    "id": 22178,
+    "type": "post",
+    "status": "publish",
+    "slug": "premante-idera-december-13-hyderabad-visakhapatnam-shows",
+    "link": "https://tfibuzzzone.com/2026/12/11/premante-idera-december-13-hyderabad-visakhapatnam-shows/",
+    "parent": null,
+    "title": "Premante Idera returns with 7:30 a.m. shows in Hyderabad and Visakhapatnam",
+    "excerpt": "Venkatesh and Preity Zinta’s 1998 Telugu romance is back on the big screen on Sunday. Bookings include Miyapur, Kukatpally and Dondaparthy.",
+    "date": {
+      "site": "2026-12-11T17:05:40+05:30",
+      "gmt": "2026-12-11T11:35:40+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T17:05:40+05:30",
+      "gmt": "2026-12-11T11:35:40+00:00"
+    },
+    "file": "posts/22178-premante-idera-december-13-hyderabad-visakhapatnam-shows.html"
+  },
+  {
+    "id": 22177,
+    "type": "post",
+    "status": "publish",
+    "slug": "ee-paata-korinavaru-etv-win-december-premiere",
+    "link": "https://tfibuzzzone.com/2026/12/11/ee-paata-korinavaru-etv-win-december-premiere/",
+    "parent": null,
+    "title": "ETV Win brings Chandra Siddhartha’s musical thriller Ee Paata Korinavaru to streaming",
+    "excerpt": "The Aa Naluguru director returned to a story that writer Madan had given him years earlier. A mysterious song runs through the film.",
+    "date": {
+      "site": "2026-12-11T17:05:30+05:30",
+      "gmt": "2026-12-11T11:35:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T17:05:30+05:30",
+      "gmt": "2026-12-11T11:35:30+00:00"
+    },
+    "file": "posts/22177-ee-paata-korinavaru-etv-win-december-premiere.html"
+  },
+  {
+    "id": 22173,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-uesu02z1xvg-d09f010f",
+    "link": "https://tfibuzzzone.com/2026/12/11/official-video-uesu02z1xvg-d09f010f/",
+    "parent": null,
+    "title": "Watch the new AmmaVaram music video",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-11T16:53:12+05:30",
+      "gmt": "2026-12-11T11:23:12+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T16:53:12+05:30",
+      "gmt": "2026-12-11T11:23:12+00:00"
+    },
+    "file": "posts/22173-official-video-uesu02z1xvg-d09f010f.html"
+  },
+  {
+    "id": 22169,
+    "type": "post",
+    "status": "publish",
+    "slug": "sandeep-reddy-vanga-raksha-expo-air-show-top-gun",
+    "link": "https://tfibuzzzone.com/2026/12/11/sandeep-reddy-vanga-raksha-expo-air-show-top-gun/",
+    "parent": null,
+    "title": "Sandeep Reddy Vanga compares Hyderabad’s Raksha Expo air show to Top Gun",
+    "excerpt": "The Arjun Reddy filmmaker attended the aerial display at Bharat Future City. Telangana’s expo programme runs through 13 December.",
+    "date": {
+      "site": "2026-12-11T16:02:10+05:30",
+      "gmt": "2026-12-11T10:32:10+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T16:02:10+05:30",
+      "gmt": "2026-12-11T10:32:10+00:00"
+    },
+    "file": "posts/22169-sandeep-reddy-vanga-raksha-expo-air-show-top-gun.html"
+  },
+  {
+    "id": 22168,
+    "type": "post",
+    "status": "publish",
+    "slug": "murali-mohan-the-breaking-news-channel-head-role",
+    "link": "https://tfibuzzzone.com/2026/12/11/murali-mohan-the-breaking-news-channel-head-role/",
+    "parent": null,
+    "title": "Murali Mohan recalls being offered the lead in The Breaking News",
+    "excerpt": "Ananya Nagalla plays Aruna in Pavan Kadiyala’s Telugu thriller. At the film’s pre-release event, Mohan spoke about the cost of rushing a story to air.",
+    "date": {
+      "site": "2026-12-11T16:01:59+05:30",
+      "gmt": "2026-12-11T10:31:59+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T16:01:59+05:30",
+      "gmt": "2026-12-11T10:31:59+00:00"
+    },
+    "file": "posts/22168-murali-mohan-the-breaking-news-channel-head-role.html"
+  },
+  {
+    "id": 22163,
+    "type": "post",
+    "status": "publish",
+    "slug": "doctor-doom-throne-hyderabad-comic-con-telugu-doomsday",
+    "link": "https://tfibuzzzone.com/2026/12/11/doctor-doom-throne-hyderabad-comic-con-telugu-doomsday/",
+    "parent": null,
+    "title": "Doctor Doom’s throne comes to Hyderabad Comic Con ahead of Doomsday’s Telugu release",
+    "excerpt": "The Bharat Future City event runs through 13 December. Fans can pose at the Marvel display before the film opens in India on 17 December.",
+    "date": {
+      "site": "2026-12-11T15:08:18+05:30",
+      "gmt": "2026-12-11T09:38:18+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T15:08:18+05:30",
+      "gmt": "2026-12-11T09:38:18+00:00"
+    },
+    "file": "posts/22163-doctor-doom-throne-hyderabad-comic-con-telugu-doomsday.html"
+  },
+  {
+    "id": 22162,
+    "type": "post",
+    "status": "publish",
+    "slug": "the-screen-allani-sridhar-title-vivek-varma-february-release",
+    "link": "https://tfibuzzzone.com/2026/12/11/the-screen-allani-sridhar-title-vivek-varma-february-release/",
+    "parent": null,
+    "title": "Allani Sridhar unveils The Screen as Vivek Varma’s team eyes a February release",
+    "excerpt": "Filming has finished on Varma’s second Telugu feature. Aditya makes his screen debut opposite Aadya Reddy.",
+    "date": {
+      "site": "2026-12-11T15:08:04+05:30",
+      "gmt": "2026-12-11T09:38:04+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T15:08:04+05:30",
+      "gmt": "2026-12-11T09:38:04+00:00"
+    },
+    "file": "posts/22162-the-screen-allani-sridhar-title-vivek-varma-february-release.html"
+  },
+  {
+    "id": 22157,
+    "type": "post",
+    "status": "publish",
+    "slug": "priyadarshi-tharun-bhascker-idupu-kayitham-lead",
+    "link": "https://tfibuzzzone.com/2026/12/11/priyadarshi-tharun-bhascker-idupu-kayitham-lead/",
+    "parent": null,
+    "title": "Priyadarshi says Tharun Bhascker steered him to the lead in Idupu Kayitham",
+    "excerpt": "The actor recalls a phone call during Mitra Mandali and the year and a half it took for the rural family drama to come together.",
+    "date": {
+      "site": "2026-12-11T14:00:40+05:30",
+      "gmt": "2026-12-11T08:30:40+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T14:00:40+05:30",
+      "gmt": "2026-12-11T08:30:40+00:00"
+    },
+    "file": "posts/22157-priyadarshi-tharun-bhascker-idupu-kayitham-lead.html"
+  },
+  {
+    "id": 22156,
+    "type": "post",
+    "status": "publish",
+    "slug": "venkatesh-maha-attahaasam-next-shoot-summer-2027",
+    "link": "https://tfibuzzzone.com/2026/12/11/venkatesh-maha-attahaasam-next-shoot-summer-2027/",
+    "parent": null,
+    "title": "Venkatesh Maha’s Attahaasam targets summer 2027 as filming continues",
+    "excerpt": "Karthik Rathnam reunites with his C/o Kancharapalem director, who also has an acting role in the new Telugu film.",
+    "date": {
+      "site": "2026-12-11T14:00:27+05:30",
+      "gmt": "2026-12-11T08:30:27+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T14:00:27+05:30",
+      "gmt": "2026-12-11T08:30:27+00:00"
+    },
+    "file": "posts/22156-venkatesh-maha-attahaasam-next-shoot-summer-2027.html"
+  },
+  {
+    "id": 22149,
+    "type": "post",
+    "status": "publish",
+    "slug": "sai-durgha-tej-kiranmayi-guttikonda-hyderabad-wedding",
+    "link": "https://tfibuzzzone.com/2026/12/11/sai-durgha-tej-kiranmayi-guttikonda-hyderabad-wedding/",
+    "parent": null,
+    "title": "Sai Durgha Tej and Kiranmayi Guttikonda marry in Hyderabad",
+    "excerpt": "Chiranjeevi, Surekha and Allu Aravind joined the family celebration five weeks after the couple’s engagement.",
+    "date": {
+      "site": "2026-12-11T13:09:59+05:30",
+      "gmt": "2026-12-11T07:39:59+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T13:09:59+05:30",
+      "gmt": "2026-12-11T07:39:59+00:00"
+    },
+    "file": "posts/22149-sai-durgha-tej-kiranmayi-guttikonda-hyderabad-wedding.html"
+  },
+  {
+    "id": 22148,
+    "type": "post",
+    "status": "publish",
+    "slug": "bhogi-ganga-theme-full-video-nalgonda-gaddar-narsanna",
+    "link": "https://tfibuzzzone.com/2026/12/11/bhogi-ganga-theme-full-video-nalgonda-gaddar-narsanna/",
+    "parent": null,
+    "title": "Aditya Music releases the full ‘Ganga Theme’ video from Sharwanand’s Bhogi",
+    "excerpt": "Nalgonda Gaddar Narsanna sings Chandrabose’s lyrics on a track built around live percussion recorded in Hyderabad.",
+    "date": {
+      "site": "2026-12-11T13:09:40+05:30",
+      "gmt": "2026-12-11T07:39:40+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T13:09:40+05:30",
+      "gmt": "2026-12-11T07:39:40+00:00"
+    },
+    "file": "posts/22148-bhogi-ganga-theme-full-video-nalgonda-gaddar-narsanna.html"
+  },
+  {
+    "id": 22142,
+    "type": "post",
+    "status": "publish",
+    "slug": "sukumar-naga-durga-folk-dance-virupaksha-idupu-kayitham",
+    "link": "https://tfibuzzzone.com/2026/12/11/sukumar-naga-durga-folk-dance-virupaksha-idupu-kayitham/",
+    "parent": null,
+    "title": "Sukumar says Naga Durga’s folk-dance videos caught his eye before Idupu Kayitham",
+    "excerpt": "The filmmaker recalled recommending Naga Durga to Virupaksha director Karthik Dandu years before she played Srilatha opposite Priyadarshi.",
+    "date": {
+      "site": "2026-12-11T12:02:01+05:30",
+      "gmt": "2026-12-11T06:32:01+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T12:02:01+05:30",
+      "gmt": "2026-12-11T06:32:01+00:00"
+    },
+    "file": "posts/22142-sukumar-naga-durga-folk-dance-virupaksha-idupu-kayitham.html"
+  },
+  {
+    "id": 22141,
+    "type": "post",
+    "status": "publish",
+    "slug": "angaali-telugu-title-teaser-shruti-haasan-tarun-teja",
+    "link": "https://tfibuzzzone.com/2026/12/11/angaali-telugu-title-teaser-shruti-haasan-tarun-teja/",
+    "parent": null,
+    "title": "Angaali’s Telugu title teaser follows Shruti Haasan into an abandoned house",
+    "excerpt": "The Asvins director returns to horror with a stranded investigator and a device that can detect a presence in an empty room.",
+    "date": {
+      "site": "2026-12-11T12:01:51+05:30",
+      "gmt": "2026-12-11T06:31:51+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T12:01:51+05:30",
+      "gmt": "2026-12-11T06:31:51+00:00"
+    },
+    "file": "posts/22141-angaali-telugu-title-teaser-shruti-haasan-tarun-teja.html"
+  },
+  {
+    "id": 22136,
+    "type": "post",
+    "status": "publish",
+    "slug": "amitabh-bachchan-prabhas-kalki-2-short-shoot",
+    "link": "https://tfibuzzzone.com/2026/12/11/amitabh-bachchan-prabhas-kalki-2-short-shoot/",
+    "parent": null,
+    "title": "Amitabh Bachchan finishes a short Kalki 2 shoot with Prabhas",
+    "excerpt": "Bachchan shared photos from the sequel and described working with his co-star again after Nag Ashwin’s 2024 Telugu science-fiction film.",
+    "date": {
+      "site": "2026-12-11T11:04:22+05:30",
+      "gmt": "2026-12-11T05:34:22+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T11:04:22+05:30",
+      "gmt": "2026-12-11T05:34:22+00:00"
+    },
+    "file": "posts/22136-amitabh-bachchan-prabhas-kalki-2-short-shoot.html"
+  },
+  {
+    "id": 22135,
+    "type": "post",
+    "status": "publish",
+    "slug": "kokilanay-full-telugu-video-keerthy-suresh-sathyavan-savithiri",
+    "link": "https://tfibuzzzone.com/2026/12/11/kokilanay-full-telugu-video-keerthy-suresh-sathyavan-savithiri/",
+    "parent": null,
+    "title": "T-Series Telugu releases full “Kokilanay” video from Keerthy Suresh’s Sathyavan Savithiri",
+    "excerpt": "Gayathri Suresh sings the Telugu track, which appeared on the film’s four-song soundtrack in November.",
+    "date": {
+      "site": "2026-12-11T11:04:10+05:30",
+      "gmt": "2026-12-11T05:34:10+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T11:04:10+05:30",
+      "gmt": "2026-12-11T05:34:10+00:00"
+    },
+    "file": "posts/22135-kokilanay-full-telugu-video-keerthy-suresh-sathyavan-savithiri.html"
+  },
+  {
+    "id": 22129,
+    "type": "post",
+    "status": "publish",
+    "slug": "aaram-sonyliv-premiere-telugu-version-saiju-kurup",
+    "link": "https://tfibuzzzone.com/2026/12/11/aaram-sonyliv-premiere-telugu-version-saiju-kurup/",
+    "parent": null,
+    "title": "Saiju Kurup’s Aaram arrives on Sony LIV, with a Telugu version reported",
+    "excerpt": "The Malayalam crime thriller follows a police officer whose duties in a difficult investigation put his own judgment under pressure.",
+    "date": {
+      "site": "2026-12-11T10:04:38+05:30",
+      "gmt": "2026-12-11T04:34:38+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T10:04:38+05:30",
+      "gmt": "2026-12-11T04:34:38+00:00"
+    },
+    "file": "posts/22129-aaram-sonyliv-premiere-telugu-version-saiju-kurup.html"
+  },
+  {
+    "id": 22128,
+    "type": "post",
+    "status": "publish",
+    "slug": "dragon-rukmini-vasanth-birthday-character-poster",
+    "link": "https://tfibuzzzone.com/2026/12/11/dragon-rukmini-vasanth-birthday-character-poster/",
+    "parent": null,
+    "title": "Dragon team releases Rukmini Vasanth’s character poster on her birthday",
+    "excerpt": "The Telugu action thriller also stars Anil Kapoor and is scheduled to open in cinemas on 11 June 2027.",
+    "date": {
+      "site": "2026-12-11T10:04:26+05:30",
+      "gmt": "2026-12-11T04:34:26+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T10:04:26+05:30",
+      "gmt": "2026-12-11T04:34:26+00:00"
+    },
+    "file": "posts/22128-dragon-rukmini-vasanth-birthday-character-poster.html"
+  },
+  {
+    "id": 22122,
+    "type": "post",
+    "status": "publish",
+    "slug": "godzilla-kong-supernova-telugu-teaser-march-2027-india",
+    "link": "https://tfibuzzzone.com/2026/12/11/godzilla-kong-supernova-telugu-teaser-march-2027-india/",
+    "parent": null,
+    "title": "Godzilla x Kong: Supernova gets a Telugu teaser ahead of its 26 March India release",
+    "excerpt": "The latest Monsterverse film follows Godzilla and Kong’s alliance in The New Empire. Indian cinemas are due to receive four language versions.",
+    "date": {
+      "site": "2026-12-11T09:10:11+05:30",
+      "gmt": "2026-12-11T03:40:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T09:10:11+05:30",
+      "gmt": "2026-12-11T03:40:11+00:00"
+    },
+    "file": "posts/22122-godzilla-kong-supernova-telugu-teaser-march-2027-india.html"
+  },
+  {
+    "id": 22121,
+    "type": "post",
+    "status": "publish",
+    "slug": "metro-lover-hyderabad-prasads-miraj-geeta-opening-showtimes",
+    "link": "https://tfibuzzzone.com/2026/12/11/metro-lover-hyderabad-prasads-miraj-geeta-opening-showtimes/",
+    "parent": null,
+    "title": "Metro Lover opens in Hyderabad with morning shows at Prasads and Miraj Geeta",
+    "excerpt": "The Hyderabad listings give Mahesh Nampelly’s Telugu romance an A rating and a running time of two hours and nine minutes.",
+    "date": {
+      "site": "2026-12-11T09:09:59+05:30",
+      "gmt": "2026-12-11T03:39:59+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T09:09:59+05:30",
+      "gmt": "2026-12-11T03:39:59+00:00"
+    },
+    "file": "posts/22121-metro-lover-hyderabad-prasads-miraj-geeta-opening-showtimes.html"
+  },
+  {
+    "id": 22116,
+    "type": "post",
+    "status": "publish",
+    "slug": "rayavalasa-opening-day-hyderabad-inox-showtimes-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/11/rayavalasa-opening-day-hyderabad-inox-showtimes-december-11/",
+    "parent": null,
+    "title": "Rayavalasa opens in Hyderabad with two early-afternoon INOX shows",
+    "excerpt": "Karthik Jayanthi plays a rice mill owner defending his village in Radhika Jayanthi’s Telugu drama.",
+    "date": {
+      "site": "2026-12-11T08:01:29+05:30",
+      "gmt": "2026-12-11T02:31:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T08:01:29+05:30",
+      "gmt": "2026-12-11T02:31:29+00:00"
+    },
+    "file": "posts/22116-rayavalasa-opening-day-hyderabad-inox-showtimes-december-11.html"
+  },
+  {
+    "id": 22115,
+    "type": "post",
+    "status": "publish",
+    "slug": "sobhita-dhulipala-vettuvam-motorcycle-training-telugu-teaser",
+    "link": "https://tfibuzzzone.com/2026/12/11/sobhita-dhulipala-vettuvam-motorcycle-training-telugu-teaser/",
+    "parent": null,
+    "title": "Sobhita Dhulipala shares her sunrise motorcycle practice for Vettuvam",
+    "excerpt": "Pa Ranjith’s action drama has a Telugu teaser and a worldwide Pongal 2027 release window.",
+    "date": {
+      "site": "2026-12-11T08:01:16+05:30",
+      "gmt": "2026-12-11T02:31:16+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T08:01:16+05:30",
+      "gmt": "2026-12-11T02:31:16+00:00"
+    },
+    "file": "posts/22115-sobhita-dhulipala-vettuvam-motorcycle-training-telugu-teaser.html"
+  },
+  {
+    "id": 22110,
+    "type": "post",
+    "status": "publish",
+    "slug": "alias-rukmini-pichhi-premalo-film-video-nithiin-aafiya",
+    "link": "https://tfibuzzzone.com/2026/12/11/alias-rukmini-pichhi-premalo-film-video-nithiin-aafiya/",
+    "parent": null,
+    "title": "Nithiin and Aafiya Sayed feature in Alias Rukmini’s ‘Pichhi Premalo’ video",
+    "excerpt": "Karthik sings the love song, whose arrangement pairs Lalith Talluri’s flute with strings performed by the Budapest Scoring Orchestra.",
+    "date": {
+      "site": "2026-12-11T07:03:19+05:30",
+      "gmt": "2026-12-11T01:33:19+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T07:03:19+05:30",
+      "gmt": "2026-12-11T01:33:19+00:00"
+    },
+    "file": "posts/22110-alias-rukmini-pichhi-premalo-film-video-nithiin-aafiya.html"
+  },
+  {
+    "id": 22109,
+    "type": "post",
+    "status": "publish",
+    "slug": "the-breaking-news-hyderabad-showtimes-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/11/the-breaking-news-hyderabad-showtimes-december-11/",
+    "parent": null,
+    "title": "The Breaking News opens in Hyderabad with shows in Madinaguda and Gachibowli",
+    "excerpt": "Ananya Nagalla and Murali Mohan star in Pavan Kadiyala’s Telugu thriller about a television newsroom chasing a story that could win back its audience.",
+    "date": {
+      "site": "2026-12-11T07:03:07+05:30",
+      "gmt": "2026-12-11T01:33:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T07:03:07+05:30",
+      "gmt": "2026-12-11T01:33:07+00:00"
+    },
+    "file": "posts/22109-the-breaking-news-hyderabad-showtimes-december-11.html"
+  },
+  {
+    "id": 22103,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-dmfgayrqhxi-66a35dd7",
+    "link": "https://tfibuzzzone.com/2026/12/11/official-video-dmfgayrqhxi-66a35dd7/",
+    "parent": null,
+    "title": "Baapugaari Bomma video released for Alluri Movie",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-11T06:22:02+05:30",
+      "gmt": "2026-12-11T00:52:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T06:22:02+05:30",
+      "gmt": "2026-12-11T00:52:02+00:00"
+    },
+    "file": "posts/22103-official-video-dmfgayrqhxi-66a35dd7.html"
+  },
+  {
+    "id": 22098,
+    "type": "post",
+    "status": "publish",
+    "slug": "vijay-sethupathi-train-telugu-release-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/10/vijay-sethupathi-train-telugu-release-december-11/",
+    "parent": null,
+    "title": "Vijay Sethupathi’s Train opens in Telugu on 11 December",
+    "excerpt": "Asian Suresh Entertainment is handling the Telangana and Andhra Pradesh release of Mysskin’s thriller, which also stars Shruti Haasan.",
+    "date": {
+      "site": "2026-12-10T22:03:41+05:30",
+      "gmt": "2026-12-10T16:33:41+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T22:03:41+05:30",
+      "gmt": "2026-12-10T16:33:41+00:00"
+    },
+    "file": "posts/22098-vijay-sethupathi-train-telugu-release-december-11.html"
+  },
+  {
+    "id": 22097,
+    "type": "post",
+    "status": "publish",
+    "slug": "manoj-manchu-dada-ajay-vardhan-kalinga-dubbing",
+    "link": "https://tfibuzzzone.com/2026/12/10/manoj-manchu-dada-ajay-vardhan-kalinga-dubbing/",
+    "parent": null,
+    "title": "Manoj Manchu finishes dubbing for Ajay Vardhan Kalinga in Dada",
+    "excerpt": "Vriddhi Cinemas has shared a recording-studio glimpse of Manoj ahead of his appearance opposite Nandamuri Balakrishna.",
+    "date": {
+      "site": "2026-12-10T22:03:30+05:30",
+      "gmt": "2026-12-10T16:33:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T22:03:30+05:30",
+      "gmt": "2026-12-10T16:33:30+00:00"
+    },
+    "file": "posts/22097-manoj-manchu-dada-ajay-vardhan-kalinga-dubbing.html"
+  },
+  {
+    "id": 22092,
+    "type": "post",
+    "status": "publish",
+    "slug": "john-doe-netflix-trailer-telugu-audio-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/10/john-doe-netflix-trailer-telugu-audio-december-11/",
+    "parent": null,
+    "title": "John Doe trailer confirms Telugu audio for the film’s 11 December Netflix debut",
+    "excerpt": "Arjun Das and Sanchana Natarajan star in Madhumita Sundararaman’s Tamil thriller about a missing boy and the officer investigating his disappearance.",
+    "date": {
+      "site": "2026-12-10T21:08:17+05:30",
+      "gmt": "2026-12-10T15:38:17+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T21:08:17+05:30",
+      "gmt": "2026-12-10T15:38:17+00:00"
+    },
+    "file": "posts/22092-john-doe-netflix-trailer-telugu-audio-december-11.html"
+  },
+  {
+    "id": 22091,
+    "type": "post",
+    "status": "publish",
+    "slug": "donga-naa-koduku-dnk-mouli-netflix-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/10/donga-naa-koduku-dnk-mouli-netflix-december-11/",
+    "parent": null,
+    "title": "Mouli’s Donga Naa Koduku comes to Netflix on 11 December",
+    "excerpt": "Billed as DNK in cinemas, Sreenu Kambala’s crime comedy follows a family trying to keep up with a son who can’t stop stealing.",
+    "date": {
+      "site": "2026-12-10T21:08:07+05:30",
+      "gmt": "2026-12-10T15:38:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T21:08:07+05:30",
+      "gmt": "2026-12-10T15:38:07+00:00"
+    },
+    "file": "posts/22091-donga-naa-koduku-dnk-mouli-netflix-december-11.html"
+  },
+  {
+    "id": 22084,
+    "type": "post",
+    "status": "publish",
+    "slug": "ram-charan-ndtv-entertainer-of-the-year-2026",
+    "link": "https://tfibuzzzone.com/2026/12/10/ram-charan-ndtv-entertainer-of-the-year-2026/",
+    "parent": null,
+    "title": "Ram Charan wins NDTV’s 2026 Entertainer of the Year award",
+    "excerpt": "At the New Delhi ceremony, the Peddi actor also spoke about working with filmmaker Sukumar again.",
+    "date": {
+      "site": "2026-12-10T20:06:13+05:30",
+      "gmt": "2026-12-10T14:36:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T20:06:13+05:30",
+      "gmt": "2026-12-10T14:36:13+00:00"
+    },
+    "file": "posts/22084-ram-charan-ndtv-entertainer-of-the-year-2026.html"
+  },
+  {
+    "id": 22082,
+    "type": "post",
+    "status": "publish",
+    "slug": "chandramukhi-telugu-hyderabad-december-12-morning-shows",
+    "link": "https://tfibuzzzone.com/2026/12/10/chandramukhi-telugu-hyderabad-december-12-morning-shows/",
+    "parent": null,
+    "title": "Chandramukhi returns to Hyderabad with Telugu shows at 7:30 and 7:45 a.m.",
+    "excerpt": "Two single-screen cinemas have posted Saturday morning times for the Rajinikanth film’s 12 December re-release.",
+    "date": {
+      "site": "2026-12-10T20:06:03+05:30",
+      "gmt": "2026-12-10T14:36:03+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T20:06:03+05:30",
+      "gmt": "2026-12-10T14:36:03+00:00"
+    },
+    "file": "posts/22082-chandramukhi-telugu-hyderabad-december-12-morning-shows.html"
+  },
+  {
+    "id": 22074,
+    "type": "post",
+    "status": "publish",
+    "slug": "netflix-lists-five-nagarjuna-telugu-films",
+    "link": "https://tfibuzzzone.com/2026/12/10/netflix-lists-five-nagarjuna-telugu-films/",
+    "parent": null,
+    "title": "Netflix lists five Nagarjuna films, from Hello Brother to Raju Gari Gadhi 2",
+    "excerpt": "The selection spans 23 years of Telugu cinema, pairing a separated-twins comedy with a workplace romance and a haunted-resort mystery.",
+    "date": {
+      "site": "2026-12-10T19:02:07+05:30",
+      "gmt": "2026-12-10T13:32:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T19:02:07+05:30",
+      "gmt": "2026-12-10T13:32:07+00:00"
+    },
+    "file": "posts/22074-netflix-lists-five-nagarjuna-telugu-films.html"
+  },
+  {
+    "id": 22073,
+    "type": "post",
+    "status": "publish",
+    "slug": "bouma-netflix-india-telugu-audio",
+    "link": "https://tfibuzzzone.com/2026/12/10/bouma-netflix-india-telugu-audio/",
+    "parent": null,
+    "title": "Malayalam thriller Bouma arrives on Netflix in India with Telugu audio",
+    "excerpt": "Dileesh Pothan, Sagar Surya and Vineeth star in a mystery about a club singer who inherits a house with a history of its own.",
+    "date": {
+      "site": "2026-12-10T19:01:53+05:30",
+      "gmt": "2026-12-10T13:31:53+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T19:01:53+05:30",
+      "gmt": "2026-12-10T13:31:53+00:00"
+    },
+    "file": "posts/22073-bouma-netflix-india-telugu-audio.html"
+  },
+  {
+    "id": 22066,
+    "type": "post",
+    "status": "publish",
+    "slug": "aakasamlo-oka-tara-geetha-arts-99-rupee-ticket-offer",
+    "link": "https://tfibuzzzone.com/2026/12/10/aakasamlo-oka-tara-geetha-arts-99-rupee-ticket-offer/",
+    "parent": null,
+    "title": "Geetha Arts announces ₹99 ticket offer for Aakasamlo Oka Tara",
+    "excerpt": "GST is extra, and the announcement leaves the start date and participating cinemas unspecified.",
+    "date": {
+      "site": "2026-12-10T18:07:44+05:30",
+      "gmt": "2026-12-10T12:37:44+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T18:07:44+05:30",
+      "gmt": "2026-12-10T12:37:44+00:00"
+    },
+    "file": "posts/22066-aakasamlo-oka-tara-geetha-arts-99-rupee-ticket-offer.html"
+  },
+  {
+    "id": 22065,
+    "type": "post",
+    "status": "publish",
+    "slug": "bhogi-sharwanand-prime-video-india-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/10/bhogi-sharwanand-prime-video-india-december-11/",
+    "parent": null,
+    "title": "Sharwanand’s Bhogi sets 11 December premiere on Prime Video in India",
+    "excerpt": "Sampath Nandi’s Telugu period drama makes the move to streaming two weeks after its theatrical opening.",
+    "date": {
+      "site": "2026-12-10T18:07:35+05:30",
+      "gmt": "2026-12-10T12:37:35+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T18:07:35+05:30",
+      "gmt": "2026-12-10T12:37:35+00:00"
+    },
+    "file": "posts/22065-bhogi-sharwanand-prime-video-india-december-11.html"
+  },
+  {
+    "id": 22059,
+    "type": "post",
+    "status": "publish",
+    "slug": "priyadarshi-asamardhudu-rajahmundry-vijayawada",
+    "link": "https://tfibuzzzone.com/2026/12/10/priyadarshi-asamardhudu-rajahmundry-vijayawada/",
+    "parent": null,
+    "title": "Priyadarshi says Asamardhudu follows a young man from Rajahmundry",
+    "excerpt": "At an Idupu Kayitham press meet in Vijayawada, the actor drew on his roles in Court and 35 to explain how he chooses stories across Telugu-speaking regions.",
+    "date": {
+      "site": "2026-12-10T17:01:09+05:30",
+      "gmt": "2026-12-10T11:31:09+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T17:01:09+05:30",
+      "gmt": "2026-12-10T11:31:09+00:00"
+    },
+    "file": "posts/22059-priyadarshi-asamardhudu-rajahmundry-vijayawada.html"
+  },
+  {
+    "id": 22058,
+    "type": "post",
+    "status": "publish",
+    "slug": "pocket-rockkets-january-8-sankranthi-release",
+    "link": "https://tfibuzzzone.com/2026/12/10/pocket-rockkets-january-8-sankranthi-release/",
+    "parent": null,
+    "title": "Pocket Rockkets moves from 11 December to 8 January for Sankranthi",
+    "excerpt": "Niharika Konidela presents Rudra Atri’s Telugu drama about two young men drawn into gambling.",
+    "date": {
+      "site": "2026-12-10T17:00:58+05:30",
+      "gmt": "2026-12-10T11:30:58+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T17:00:58+05:30",
+      "gmt": "2026-12-10T11:30:58+00:00"
+    },
+    "file": "posts/22058-pocket-rockkets-january-8-sankranthi-release.html"
+  },
+  {
+    "id": 22052,
+    "type": "post",
+    "status": "publish",
+    "slug": "suriya-scene-netflix-india-film-chart-december-6",
+    "link": "https://tfibuzzzone.com/2026/12/10/suriya-scene-netflix-india-film-chart-december-6/",
+    "parent": null,
+    "title": "Suriya’s Scene enters Netflix’s India film chart at No. 1",
+    "excerpt": "Venkatesh’s Adarsha Kutumbam ranked third and Ranabaali eighth on the same weekly chart.",
+    "date": {
+      "site": "2026-12-10T16:01:36+05:30",
+      "gmt": "2026-12-10T10:31:36+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T16:01:36+05:30",
+      "gmt": "2026-12-10T10:31:36+00:00"
+    },
+    "file": "posts/22052-suriya-scene-netflix-india-film-chart-december-6.html"
+  },
+  {
+    "id": 22051,
+    "type": "post",
+    "status": "publish",
+    "slug": "balakrishna-dada-trailer-launch-kadapa-december-16",
+    "link": "https://tfibuzzzone.com/2026/12/10/balakrishna-dada-trailer-launch-kadapa-december-16/",
+    "parent": null,
+    "title": "Balakrishna’s Dada sets 16 December trailer launch in Kadapa",
+    "excerpt": "Vriddhi Cinemas also has two songs on the way ahead of the film’s Christmas Eve theatrical release.",
+    "date": {
+      "site": "2026-12-10T16:01:16+05:30",
+      "gmt": "2026-12-10T10:31:16+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T16:01:16+05:30",
+      "gmt": "2026-12-10T10:31:16+00:00"
+    },
+    "file": "posts/22051-balakrishna-dada-trailer-launch-kadapa-december-16.html"
+  },
+  {
+    "id": 22046,
+    "type": "post",
+    "status": "publish",
+    "slug": "dil-raju-story-pitch-nagarjuna-vrushakarma-meet",
+    "link": "https://tfibuzzzone.com/2026/12/10/dil-raju-story-pitch-nagarjuna-vrushakarma-meet/",
+    "parent": null,
+    "title": "Dil Raju says he is developing a story to pitch to Nagarjuna",
+    "excerpt": "At a Hyderabad gathering for Naga Chaitanya’s Vrushakarma, the producer outlined what he wants to take to the actor’s father next.",
+    "date": {
+      "site": "2026-12-10T15:05:42+05:30",
+      "gmt": "2026-12-10T09:35:42+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T15:05:42+05:30",
+      "gmt": "2026-12-10T09:35:42+00:00"
+    },
+    "file": "posts/22046-dil-raju-story-pitch-nagarjuna-vrushakarma-meet.html"
+  },
+  {
+    "id": 22045,
+    "type": "post",
+    "status": "publish",
+    "slug": "kaaka-fomo-first-single-dhanush-chiranjeevi",
+    "link": "https://tfibuzzzone.com/2026/12/10/kaaka-fomo-first-single-dhanush-chiranjeevi/",
+    "parent": null,
+    "title": "Dhanush and Shruthi Ranjani sing “FOMO” for Chiranjeevi’s Kaaka",
+    "excerpt": "Anantha Sriram wrote the lyrics for the Telugu film’s first single. Composer Thaman S also arranged the track and played acoustic drums and percussion.",
+    "date": {
+      "site": "2026-12-10T15:05:31+05:30",
+      "gmt": "2026-12-10T09:35:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T09:09:17+05:30",
+      "gmt": "2026-12-11T03:39:17+00:00"
+    },
+    "file": "posts/22045-kaaka-fomo-first-single-dhanush-chiranjeevi.html"
+  },
+  {
+    "id": 22040,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-afx3eghuyig-3353bdee",
+    "link": "https://tfibuzzzone.com/2026/12/10/official-video-afx3eghuyig-3353bdee/",
+    "parent": null,
+    "title": "Aditya Music Unveils Folk-Infused Official Video For Bhogi",
+    "excerpt": "Sri Sathya Sai Arts drops the vibrant new music video featuring Sharwanand and Anupama Parameswaran.",
+    "date": {
+      "site": "2026-12-10T11:32:30+05:30",
+      "gmt": "2026-12-10T06:02:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T11:32:30+05:30",
+      "gmt": "2026-12-10T06:02:30+00:00"
+    },
+    "file": "posts/22040-official-video-afx3eghuyig-3353bdee.html"
+  },
+  {
+    "id": 22037,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-kwk7p5y-sqk-0aa9d976",
+    "link": "https://tfibuzzzone.com/2026/12/10/official-video-kwk7p5y-sqk-0aa9d976/",
+    "parent": null,
+    "title": "Alluri Movie releases the video for Seetha Nuvve",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-10T09:43:37+05:30",
+      "gmt": "2026-12-10T04:13:37+00:00"
+    },
+    "modified": {
+      "site": "2026-12-10T09:43:37+05:30",
+      "gmt": "2026-12-10T04:13:37+00:00"
+    },
+    "file": "posts/22037-official-video-kwk7p5y-sqk-0aa9d976.html"
+  },
+  {
+    "id": 22027,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-ct1nypi0erw-80a20d90",
+    "link": "https://tfibuzzzone.com/2026/12/09/official-video-ct1nypi0erw-80a20d90/",
+    "parent": null,
+    "title": "Manchulaa Jaarele Full video released for Premane Oorilo",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-09T13:47:13+05:30",
+      "gmt": "2026-12-09T08:17:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-09T13:47:13+05:30",
+      "gmt": "2026-12-09T08:17:13+00:00"
+    },
+    "file": "posts/22027-official-video-ct1nypi0erw-80a20d90.html"
+  },
+  {
+    "id": 22002,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-dkjc6becngg-20d947ce",
+    "link": "https://tfibuzzzone.com/2026/12/08/official-video-dkjc6becngg-20d947ce/",
+    "parent": null,
+    "title": "Aditya Music posts a NamoEshwara music video",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-08T09:58:49+05:30",
+      "gmt": "2026-12-08T04:28:49+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T09:58:49+05:30",
+      "gmt": "2026-12-08T04:28:49+00:00"
+    },
+    "file": "posts/22002-official-video-dkjc6becngg-20d947ce.html"
+  },
+  {
+    "id": 21999,
+    "type": "post",
+    "status": "publish",
+    "slug": "official-video-qs9tvwloequ-6e9d853b",
+    "link": "https://tfibuzzzone.com/2026/12/08/official-video-qs9tvwloequ-6e9d853b/",
+    "parent": null,
+    "title": "Ye Nimishaniki Yemi Jaruguno in focus as trailer arrives",
+    "excerpt": "The official studio upload is available to watch below alongside the confirmed details about the project.",
+    "date": {
+      "site": "2026-12-08T09:58:48+05:30",
+      "gmt": "2026-12-08T04:28:48+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T09:58:48+05:30",
+      "gmt": "2026-12-08T04:28:48+00:00"
+    },
+    "file": "posts/21999-official-video-qs9tvwloequ-6e9d853b.html"
+  },
+  {
+    "id": 21980,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1739918-release-2026-12-24",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1739918-release-2026-12-24/",
+    "parent": null,
+    "title": "Anna From Mexico sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T06:19:39+05:30",
+      "gmt": "2026-12-08T00:49:39+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T06:19:39+05:30",
+      "gmt": "2026-12-08T00:49:39+00:00"
+    },
+    "file": "posts/21980-tmdb-movie-1739918-release-2026-12-24.html"
+  },
+  {
+    "id": 21953,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1837228-release-2026-12-18",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1837228-release-2026-12-18/",
+    "parent": null,
+    "title": "Navu Tumba Olleyavaru sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T06:19:35+05:30",
+      "gmt": "2026-12-08T00:49:35+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T06:19:35+05:30",
+      "gmt": "2026-12-08T00:49:35+00:00"
+    },
+    "file": "posts/21953-tmdb-movie-1837228-release-2026-12-18.html"
+  },
+  {
+    "id": 21936,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1856544-release-2026-12-11",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1856544-release-2026-12-11/",
+    "parent": null,
+    "title": "Vadamanjuviratu sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T05:19:27+05:30",
+      "gmt": "2026-12-07T23:49:27+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T05:19:27+05:30",
+      "gmt": "2026-12-07T23:49:27+00:00"
+    },
+    "file": "posts/21936-tmdb-movie-1856544-release-2026-12-11.html"
+  },
+  {
+    "id": 21919,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1635193-release-2026-12-24",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1635193-release-2026-12-24/",
+    "parent": null,
+    "title": "Coimbatore Mappillaii sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T05:19:23+05:30",
+      "gmt": "2026-12-07T23:49:23+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T05:19:23+05:30",
+      "gmt": "2026-12-07T23:49:23+00:00"
+    },
+    "file": "posts/21919-tmdb-movie-1635193-release-2026-12-24.html"
+  },
+  {
+    "id": 21892,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1619638-release-2026-12-11",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1619638-release-2026-12-11/",
+    "parent": null,
+    "title": "Idupu Kayitham sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T04:18:31+05:30",
+      "gmt": "2026-12-07T22:48:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T04:18:31+05:30",
+      "gmt": "2026-12-07T22:48:31+00:00"
+    },
+    "file": "posts/21892-tmdb-movie-1619638-release-2026-12-11.html"
+  },
+  {
+    "id": 21889,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1737773-streaming-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1737773-streaming-2026-12-04/",
+    "parent": null,
+    "title": "Srimathi digital release date listed",
+    "excerpt": "The release listing gives the project a digital date, with Indian streaming availability shown separately where listed.",
+    "date": {
+      "site": "2026-12-08T04:18:29+05:30",
+      "gmt": "2026-12-07T22:48:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T04:18:29+05:30",
+      "gmt": "2026-12-07T22:48:29+00:00"
+    },
+    "file": "posts/21889-tmdb-movie-1737773-streaming-2026-12-04.html"
+  },
+  {
+    "id": 21883,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1864519-streaming-2026-12-06",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1864519-streaming-2026-12-06/",
+    "parent": null,
+    "title": "Blue digital release date listed",
+    "excerpt": "The release listing gives the project a digital date, with Indian streaming availability shown separately where listed.",
+    "date": {
+      "site": "2026-12-08T02:35:28+05:30",
+      "gmt": "2026-12-07T21:05:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T02:35:28+05:30",
+      "gmt": "2026-12-07T21:05:28+00:00"
+    },
+    "file": "posts/21883-tmdb-movie-1864519-streaming-2026-12-06.html"
+  },
+  {
+    "id": 21874,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1847816-release-2026-12-11",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1847816-release-2026-12-11/",
+    "parent": null,
+    "title": "Bhootham Preytham sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-08T02:35:25+05:30",
+      "gmt": "2026-12-07T21:05:25+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T02:35:25+05:30",
+      "gmt": "2026-12-07T21:05:25+00:00"
+    },
+    "file": "posts/21874-tmdb-movie-1847816-release-2026-12-11.html"
+  },
+  {
+    "id": 21864,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-tv-281722-premiere-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-tv-281722-premiere-2026-12-04/",
+    "parent": null,
+    "title": "O Saathi Re series premiere date listed",
+    "excerpt": "The series listing includes its first air date and, where available, current streaming options for audiences in India.",
+    "date": {
+      "site": "2026-12-08T01:21:55+05:30",
+      "gmt": "2026-12-07T19:51:55+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T01:21:55+05:30",
+      "gmt": "2026-12-07T19:51:55+00:00"
+    },
+    "file": "posts/21864-tmdb-tv-281722-premiere-2026-12-04.html"
+  },
+  {
+    "id": 21842,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-tv-344424-premiere-2026-12-02",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-tv-344424-premiere-2026-12-02/",
+    "parent": null,
+    "title": "Kiska Kasoor series premiere date listed",
+    "excerpt": "The series listing includes its first air date and, where available, current streaming options for audiences in India.",
+    "date": {
+      "site": "2026-12-08T01:21:51+05:30",
+      "gmt": "2026-12-07T19:51:51+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T01:21:51+05:30",
+      "gmt": "2026-12-07T19:51:51+00:00"
+    },
+    "file": "posts/21842-tmdb-tv-344424-premiere-2026-12-02.html"
+  },
+  {
+    "id": 21824,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1803837-streaming-2026-12-11",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1803837-streaming-2026-12-11/",
+    "parent": null,
+    "title": "Summer Holidays digital release date listed",
+    "excerpt": "The release listing gives the project a digital date, with Indian streaming availability shown separately where listed.",
+    "date": {
+      "site": "2026-12-08T00:23:08+05:30",
+      "gmt": "2026-12-07T18:53:08+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T00:23:08+05:30",
+      "gmt": "2026-12-07T18:53:08+00:00"
+    },
+    "file": "posts/21824-tmdb-movie-1803837-streaming-2026-12-11.html"
+  },
+  {
+    "id": 21821,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1713050-released-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/08/tmdb-movie-1713050-released-2026-12-04/",
+    "parent": null,
+    "title": "Alias Rukmini opens in Indian cinemas",
+    "excerpt": "The latest release listing puts the film in Indian cinemas, with cast and story details in the catalog.",
+    "date": {
+      "site": "2026-12-08T00:23:06+05:30",
+      "gmt": "2026-12-07T18:53:06+00:00"
+    },
+    "modified": {
+      "site": "2026-12-08T00:23:06+05:30",
+      "gmt": "2026-12-07T18:53:06+00:00"
+    },
+    "file": "posts/21821-tmdb-movie-1713050-released-2026-12-04.html"
+  },
+  {
+    "id": 21811,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1511403-release-2026-12-24",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1511403-release-2026-12-24/",
+    "parent": null,
+    "title": "King 100 sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-07T23:19:41+05:30",
+      "gmt": "2026-12-07T17:49:41+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T23:19:41+05:30",
+      "gmt": "2026-12-07T17:49:41+00:00"
+    },
+    "file": "posts/21811-tmdb-movie-1511403-release-2026-12-24.html"
+  },
+  {
+    "id": 21799,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1847976-release-2026-12-11",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1847976-release-2026-12-11/",
+    "parent": null,
+    "title": "Love Cocktail sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-07T23:19:37+05:30",
+      "gmt": "2026-12-07T17:49:37+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T23:19:37+05:30",
+      "gmt": "2026-12-07T17:49:37+00:00"
+    },
+    "file": "posts/21799-tmdb-movie-1847976-release-2026-12-11.html"
+  },
+  {
+    "id": 21779,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1318314-release-2026-12-25",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1318314-release-2026-12-25/",
+    "parent": null,
+    "title": "Irandu Vaanam sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-07T22:19:30+05:30",
+      "gmt": "2026-12-07T16:49:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T22:19:30+05:30",
+      "gmt": "2026-12-07T16:49:30+00:00"
+    },
+    "file": "posts/21779-tmdb-movie-1318314-release-2026-12-25.html"
+  },
+  {
+    "id": 21763,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1772558-streaming-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1772558-streaming-2026-12-04/",
+    "parent": null,
+    "title": "Secret Soldier digital release date listed",
+    "excerpt": "The release listing gives the project a digital date, with Indian streaming availability shown separately where listed.",
+    "date": {
+      "site": "2026-12-07T22:19:27+05:30",
+      "gmt": "2026-12-07T16:49:27+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T22:19:27+05:30",
+      "gmt": "2026-12-07T16:49:27+00:00"
+    },
+    "file": "posts/21763-tmdb-movie-1772558-streaming-2026-12-04.html"
+  },
+  {
+    "id": 21754,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1494621-release-2026-12-24",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1494621-release-2026-12-24/",
+    "parent": null,
+    "title": "Dada sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-07T21:19:28+05:30",
+      "gmt": "2026-12-07T15:49:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T21:19:28+05:30",
+      "gmt": "2026-12-07T15:49:28+00:00"
+    },
+    "file": "posts/21754-tmdb-movie-1494621-release-2026-12-24.html"
+  },
+  {
+    "id": 21740,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-tv-340391-premiere-2026-12-18",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-tv-340391-premiere-2026-12-18/",
+    "parent": null,
+    "title": "Chiranjeevi's Megaverse series premiere date listed",
+    "excerpt": "The series listing includes its first air date and, where available, current streaming options for audiences in India.",
+    "date": {
+      "site": "2026-12-07T21:19:24+05:30",
+      "gmt": "2026-12-07T15:49:24+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T21:19:24+05:30",
+      "gmt": "2026-12-07T15:49:24+00:00"
+    },
+    "file": "posts/21740-tmdb-tv-340391-premiere-2026-12-18.html"
+  },
+  {
+    "id": 21735,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1624216-release-2026-12-24",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1624216-release-2026-12-24/",
+    "parent": null,
+    "title": "FamilyWala sets Indian theatrical date",
+    "excerpt": "The release date gives audiences a first look at when the title is expected to reach cinemas.",
+    "date": {
+      "site": "2026-12-07T20:20:02+05:30",
+      "gmt": "2026-12-07T14:50:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T20:20:02+05:30",
+      "gmt": "2026-12-07T14:50:02+00:00"
+    },
+    "file": "posts/21735-tmdb-movie-1624216-release-2026-12-24.html"
+  },
+  {
+    "id": 21712,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1440539-streaming-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1440539-streaming-2026-12-04/",
+    "parent": null,
+    "title": "JioHotstar sets 11 December streaming date for Itllu Arjuna",
+    "excerpt": "The platform’s Telugu promo confirms the December streaming date for Mahesh Uppala’s romantic thriller.",
+    "date": {
+      "site": "2026-12-07T20:19:58+05:30",
+      "gmt": "2026-12-07T14:49:58+00:00"
+    },
+    "modified": {
+      "site": "2026-12-11T22:03:40+05:30",
+      "gmt": "2026-12-11T16:33:40+00:00"
+    },
+    "file": "posts/21712-tmdb-movie-1440539-streaming-2026-12-04.html"
+  },
+  {
+    "id": 21688,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-tv-341964-premiere-2026-12-14",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-tv-341964-premiere-2026-12-14/",
+    "parent": null,
+    "title": "Kireedam: Vilkkappetta Swapnangal series premiere date listed",
+    "excerpt": "The series listing includes its first air date and, where available, current streaming options for audiences in India.",
+    "date": {
+      "site": "2026-12-07T19:19:31+05:30",
+      "gmt": "2026-12-07T13:49:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T19:19:31+05:30",
+      "gmt": "2026-12-07T13:49:31+00:00"
+    },
+    "file": "posts/21688-tmdb-tv-341964-premiere-2026-12-14.html"
+  },
+  {
+    "id": 21678,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-tv-344186-premiere-2026-11-30",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-tv-344186-premiere-2026-11-30/",
+    "parent": null,
+    "title": "Melbourne Mates series premiere date listed",
+    "excerpt": "The series listing includes its first air date and, where available, current streaming options for audiences in India.",
+    "date": {
+      "site": "2026-12-07T19:19:29+05:30",
+      "gmt": "2026-12-07T13:49:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T19:19:29+05:30",
+      "gmt": "2026-12-07T13:49:29+00:00"
+    },
+    "file": "posts/21678-tmdb-tv-344186-premiere-2026-11-30.html"
+  },
+  {
+    "id": 21666,
+    "type": "post",
+    "status": "publish",
+    "slug": "tmdb-movie-1395627-released-2026-12-04",
+    "link": "https://tfibuzzzone.com/2026/12/07/tmdb-movie-1395627-released-2026-12-04/",
+    "parent": null,
+    "title": "Vrushakarma opens in Indian cinemas",
+    "excerpt": "The latest release listing puts the film in Indian cinemas, with cast and story details in the catalog.",
+    "date": {
+      "site": "2026-12-07T18:37:58+05:30",
+      "gmt": "2026-12-07T13:07:58+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T18:37:58+05:30",
+      "gmt": "2026-12-07T13:07:58+00:00"
+    },
+    "file": "posts/21666-tmdb-movie-1395627-released-2026-12-04.html"
+  },
+  {
+    "id": 21646,
+    "type": "post",
+    "status": "publish",
+    "slug": "eka-vrika-ram-pothineni-directorial-debut-first-look",
+    "link": "https://tfibuzzzone.com/2026/12/07/eka-vrika-ram-pothineni-directorial-debut-first-look/",
+    "parent": null,
+    "title": "Ram Pothineni unveils Eka Vrika, his directorial debut",
+    "excerpt": "The actor directs and stars in the action drama, with Riteish Deshmukh and Samyuktha also in the cast.",
+    "date": {
+      "site": "2026-12-07T17:31:28+05:30",
+      "gmt": "2026-12-07T12:01:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T17:32:50+05:30",
+      "gmt": "2026-12-07T12:02:50+00:00"
+    },
+    "file": "posts/21646-eka-vrika-ram-pothineni-directorial-debut-first-look.html"
+  },
+  {
+    "id": 21645,
+    "type": "post",
+    "status": "publish",
+    "slug": "george-krish-sharwanand-talkie-wrap-post-production",
+    "link": "https://tfibuzzzone.com/2026/12/07/george-krish-sharwanand-talkie-wrap-post-production/",
+    "parent": null,
+    "title": "Sharwanand’s George Krish moves into post-production",
+    "excerpt": "Srinu Vaitla’s film has wrapped filming on its dialogue scenes and is targeting a Sankranthi 2027 release.",
+    "date": {
+      "site": "2026-12-07T17:31:27+05:30",
+      "gmt": "2026-12-07T12:01:27+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T17:32:43+05:30",
+      "gmt": "2026-12-07T12:02:43+00:00"
+    },
+    "file": "posts/21645-george-krish-sharwanand-talkie-wrap-post-production.html"
+  },
+  {
+    "id": 21644,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-sarathkumar-samuthirakani-jayadev-varada",
+    "link": "https://tfibuzzzone.com/2026/12/07/dada-sarathkumar-samuthirakani-jayadev-varada/",
+    "parent": null,
+    "title": "Dada reveals Sarathkumar and Samuthirakani’s roles",
+    "excerpt": "Sarathkumar plays Jayadev and Samuthirakani plays Varada in Gopichand Malineni’s action film starring Nandamuri Balakrishna.",
+    "date": {
+      "site": "2026-12-07T17:31:26+05:30",
+      "gmt": "2026-12-07T12:01:26+00:00"
+    },
+    "modified": {
+      "site": "2026-12-07T17:32:33+05:30",
+      "gmt": "2026-12-07T12:02:33+00:00"
+    },
+    "file": "posts/21644-dada-sarathkumar-samuthirakani-jayadev-varada.html"
+  },
+  {
+    "id": 9126,
+    "type": "post",
+    "status": "publish",
+    "slug": "hello-prema-hello-kadhal-reviews-nikhila-vimal-veena",
+    "link": "https://tfibuzzzone.com/2026/12/05/hello-prema-hello-kadhal-reviews-nikhila-vimal-veena/",
+    "parent": null,
+    "title": "Two Hello Kadhal reviewers wanted more of Nikhila Vimal’s Veena",
+    "excerpt": "The romance playing in Telugu as Hello Prema opens with two women sharing a bus ride. For two opening-day reviewers, that encounter promised more than the love triangle delivered.",
+    "date": {
+      "site": "2026-12-05T09:07:42+05:30",
+      "gmt": "2026-12-05T03:37:42+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T09:07:42+05:30",
+      "gmt": "2026-12-05T03:37:42+00:00"
+    },
+    "file": "posts/9126-hello-prema-hello-kadhal-reviews-nikhila-vimal-veena.html"
+  },
+  {
+    "id": 9125,
+    "type": "post",
+    "status": "publish",
+    "slug": "alias-rukmini-opening-day-india-net-worldwide-gross-sacnilk",
+    "link": "https://tfibuzzzone.com/2026/12/05/alias-rukmini-opening-day-india-net-worldwide-gross-sacnilk/",
+    "parent": null,
+    "title": "Sacnilk estimates Alias Rukmini’s opening day at ₹3.10 crore net in India",
+    "excerpt": "The tracker puts overseas ticket sales at ₹2.75 crore gross for the Nithiin and Aafiya Sayed film’s first day in cinemas.",
+    "date": {
+      "site": "2026-12-05T09:07:31+05:30",
+      "gmt": "2026-12-05T03:37:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T09:07:31+05:30",
+      "gmt": "2026-12-05T03:37:31+00:00"
+    },
+    "file": "posts/9125-alias-rukmini-opening-day-india-net-worldwide-gross-sacnilk.html"
+  },
+  {
+    "id": 9122,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-karthik-dandu-navin-nooli-30-minute-edit",
+    "link": "https://tfibuzzzone.com/2026/12/05/vrushakarma-karthik-dandu-navin-nooli-30-minute-edit/",
+    "parent": null,
+    "title": "Karthik Dandu says editor Navin Nooli cut 30 minutes from Vrushakarma before release",
+    "excerpt": "The director discussed the longer cut at a release-day press meet. The version now playing in cinemas runs 2 hours and 50 minutes.",
+    "date": {
+      "site": "2026-12-05T08:04:01+05:30",
+      "gmt": "2026-12-05T02:34:01+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T08:04:01+05:30",
+      "gmt": "2026-12-05T02:34:01+00:00"
+    },
+    "file": "posts/9122-vrushakarma-karthik-dandu-navin-nooli-30-minute-edit.html"
+  },
+  {
+    "id": 9121,
+    "type": "post",
+    "status": "publish",
+    "slug": "allu-arjun-aa23-lokesh-kanagaraj-march-april-2027-shoot",
+    "link": "https://tfibuzzzone.com/2026/12/05/allu-arjun-aa23-lokesh-kanagaraj-march-april-2027-shoot/",
+    "parent": null,
+    "title": "Lokesh Kanagaraj aims to start filming Allu Arjun’s AA23 in March or April 2027",
+    "excerpt": "The director is still writing Allu Arjun’s 23rd film as a lead. Mythri Movie Makers has named Anirudh Ravichander as composer.",
+    "date": {
+      "site": "2026-12-05T08:03:50+05:30",
+      "gmt": "2026-12-05T02:33:50+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T08:03:50+05:30",
+      "gmt": "2026-12-05T02:33:50+00:00"
+    },
+    "file": "posts/9121-allu-arjun-aa23-lokesh-kanagaraj-march-april-2027-shoot.html"
+  },
+  {
+    "id": 9117,
+    "type": "post",
+    "status": "publish",
+    "slug": "prince-cecil-mahaa-vijetha-teaser-january-2027",
+    "link": "https://tfibuzzzone.com/2026/12/05/prince-cecil-mahaa-vijetha-teaser-january-2027/",
+    "parent": null,
+    "title": "Prince Cecil’s Mahaa Vijetha teaser sets January 2027 release window",
+    "excerpt": "LightStorm Celluloids introduces its Telugu spy film with the subtitle The Best Spy. Anil Ravikanti wrote and directed it, with Suhana Mudhvari appearing alongside Cecil.",
+    "date": {
+      "site": "2026-12-05T07:00:45+05:30",
+      "gmt": "2026-12-05T01:30:45+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T07:00:45+05:30",
+      "gmt": "2026-12-05T01:30:45+00:00"
+    },
+    "file": "posts/9117-prince-cecil-mahaa-vijetha-teaser-january-2027.html"
+  },
+  {
+    "id": 9116,
+    "type": "post",
+    "status": "publish",
+    "slug": "sree-vishnu-family-pack-shoot-wrap-january-14-sankranthi",
+    "link": "https://tfibuzzzone.com/2026/12/05/sree-vishnu-family-pack-shoot-wrap-january-14-sankranthi/",
+    "parent": null,
+    "title": "Sree Vishnu wraps Family Pack shoot ahead of 14 January Sankranthi release",
+    "excerpt": "Ram Abbaraju’s Telugu comedy pairs Sree Vishnu with Sakkshi Mhadolkar. The cast and crew marked the end of filming together in a video from the set.",
+    "date": {
+      "site": "2026-12-05T07:00:36+05:30",
+      "gmt": "2026-12-05T01:30:36+00:00"
+    },
+    "modified": {
+      "site": "2026-12-05T07:00:36+05:30",
+      "gmt": "2026-12-05T01:30:36+00:00"
+    },
+    "file": "posts/9116-sree-vishnu-family-pack-shoot-wrap-january-14-sankranthi.html"
+  },
+  {
+    "id": 9096,
+    "type": "post",
+    "status": "publish",
+    "slug": "navdeep-bhootham-praytham-trailer-yadamma-raju-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/04/navdeep-bhootham-praytham-trailer-yadamma-raju-december-11/",
+    "parent": null,
+    "title": "Navdeep unveils Bhootham Praytham trailer ahead of 11 December release",
+    "excerpt": "Yadamma Raju plays a vlogger and Bindas Bhaskar an aspiring actor in a Telugu horror comedy that unfolds over one night in a shared house.",
+    "date": {
+      "site": "2026-12-04T20:08:02+05:30",
+      "gmt": "2026-12-04T14:38:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T20:08:02+05:30",
+      "gmt": "2026-12-04T14:38:02+00:00"
+    },
+    "file": "posts/9096-navdeep-bhootham-praytham-trailer-yadamma-raju-december-11.html"
+  },
+  {
+    "id": 9095,
+    "type": "post",
+    "status": "publish",
+    "slug": "metro-lover-endaka-sageno-six-singers-bheems-ceciroleo",
+    "link": "https://tfibuzzzone.com/2026/12/04/metro-lover-endaka-sageno-six-singers-bheems-ceciroleo/",
+    "parent": null,
+    "title": "Six singers share ‘Endaka Sageno’ in Bheems Ceciroleo’s Metro Lover song",
+    "excerpt": "Suresh Gangula wrote the lyrics for the ensemble number, which arrives a week before Mahesh Nampelly’s Hyderabad romance opens in cinemas.",
+    "date": {
+      "site": "2026-12-04T20:07:49+05:30",
+      "gmt": "2026-12-04T14:37:49+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T20:07:49+05:30",
+      "gmt": "2026-12-04T14:37:49+00:00"
+    },
+    "file": "posts/9095-metro-lover-endaka-sageno-six-singers-bheems-ceciroleo.html"
+  },
+  {
+    "id": 9086,
+    "type": "post",
+    "status": "publish",
+    "slug": "srimathi-reviews-nivetha-thomas-madhusri-performance-telugu-remake",
+    "link": "https://tfibuzzzone.com/2026/12/04/srimathi-reviews-nivetha-thomas-madhusri-performance-telugu-remake/",
+    "parent": null,
+    "title": "Two Srimathi reviews praise Nivetha Thomas as a newlywed worn down by housework",
+    "excerpt": "M9’s Siddartha Toleti highlights Thomas’s changing expressions. IndustryWired raises a separate question for viewers who have already seen The Great Indian Kitchen.",
+    "date": {
+      "site": "2026-12-04T19:11:20+05:30",
+      "gmt": "2026-12-04T13:41:20+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T19:11:20+05:30",
+      "gmt": "2026-12-04T13:41:20+00:00"
+    },
+    "file": "posts/9086-srimathi-reviews-nivetha-thomas-madhusri-performance-telugu-remake.html"
+  },
+  {
+    "id": 9085,
+    "type": "post",
+    "status": "publish",
+    "slug": "sangeeth-shobhan-pranay-rao-shine-screens-mystery-thriller-launch",
+    "link": "https://tfibuzzzone.com/2026/12/04/sangeeth-shobhan-pranay-rao-shine-screens-mystery-thriller-launch/",
+    "parent": null,
+    "title": "Shine Screens launches Sangeeth Shobhan’s mystery thriller with director Pranay Rao",
+    "excerpt": "Pragathi Srivastav joins the MAD actor in Rao’s first feature. The team introduced it under the working label Shine Screens 15.",
+    "date": {
+      "site": "2026-12-04T19:11:07+05:30",
+      "gmt": "2026-12-04T13:41:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T19:11:07+05:30",
+      "gmt": "2026-12-04T13:41:07+00:00"
+    },
+    "file": "posts/9085-sangeeth-shobhan-pranay-rao-shine-screens-mystery-thriller-launch.html"
+  },
+  {
+    "id": 9078,
+    "type": "post",
+    "status": "publish",
+    "slug": "click-click-etv-win-katha-sudha-trailer-december-6",
+    "link": "https://tfibuzzzone.com/2026/12/04/click-click-etv-win-katha-sudha-trailer-december-6/",
+    "parent": null,
+    "title": "ETV Win releases Click Click trailer ahead of 6 December streaming premiere",
+    "excerpt": "Satish Vegesna’s Telugu story follows a boy whose camera picks up secrets in his village. It joins ETV Win’s Katha Sudha Sunday series.",
+    "date": {
+      "site": "2026-12-04T18:09:07+05:30",
+      "gmt": "2026-12-04T12:39:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T18:09:07+05:30",
+      "gmt": "2026-12-04T12:39:07+00:00"
+    },
+    "file": "posts/9078-click-click-etv-win-katha-sudha-trailer-december-6.html"
+  },
+  {
+    "id": 9077,
+    "type": "post",
+    "status": "publish",
+    "slug": "premaku-namaskaram-teaser-launch-hyderabad-prasad-labs-december-5",
+    "link": "https://tfibuzzzone.com/2026/12/04/premaku-namaskaram-teaser-launch-hyderabad-prasad-labs-december-5/",
+    "parent": null,
+    "title": "Premaku Namaskaram sets 5 December teaser launch at Prasad Labs in Hyderabad",
+    "excerpt": "Shanmukh Jaswanth and Ulka Gupta lead the Telugu film. Saturday’s event follows a separate character introduction for Sivaji.",
+    "date": {
+      "site": "2026-12-04T18:08:56+05:30",
+      "gmt": "2026-12-04T12:38:56+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T18:08:56+05:30",
+      "gmt": "2026-12-04T12:38:56+00:00"
+    },
+    "file": "posts/9077-premaku-namaskaram-teaser-launch-hyderabad-prasad-labs-december-5.html"
+  },
+  {
+    "id": 9073,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-reviews-sparsh-shrivastava-kiara-khanna",
+    "link": "https://tfibuzzzone.com/2026/12/04/vrushakarma-reviews-sparsh-shrivastava-kiara-khanna/",
+    "parent": null,
+    "title": "Two Vrushakarma reviews single out Sparsh Shrivastava and Kiara Khanna",
+    "excerpt": "The Indian Express and 123telugu both praise the supporting performances. They differ on how much the second half costs Karthik Dandu’s supernatural adventure.",
+    "date": {
+      "site": "2026-12-04T17:06:42+05:30",
+      "gmt": "2026-12-04T11:36:42+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T17:06:42+05:30",
+      "gmt": "2026-12-04T11:36:42+00:00"
+    },
+    "file": "posts/9073-vrushakarma-reviews-sparsh-shrivastava-kiara-khanna.html"
+  },
+  {
+    "id": 9072,
+    "type": "post",
+    "status": "publish",
+    "slug": "idupu-kayitham-trailer-launch-siddipet-december-5-free-passes",
+    "link": "https://tfibuzzzone.com/2026/12/04/idupu-kayitham-trailer-launch-siddipet-december-5-free-passes/",
+    "parent": null,
+    "title": "Idupu Kayitham sets 5 December trailer launch in Siddipet, with free entry passes",
+    "excerpt": "The event starts at 5 p.m. at Government Girls High School. Shreyas Media lists a separate deadline for reserving a pass.",
+    "date": {
+      "site": "2026-12-04T17:06:30+05:30",
+      "gmt": "2026-12-04T11:36:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T17:06:30+05:30",
+      "gmt": "2026-12-04T11:36:30+00:00"
+    },
+    "file": "posts/9072-idupu-kayitham-trailer-launch-siddipet-december-5-free-passes.html"
+  },
+  {
+    "id": 9063,
+    "type": "post",
+    "status": "publish",
+    "slug": "priyadarshi-idupu-kayitham-theatres-producers-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/04/priyadarshi-idupu-kayitham-theatres-producers-december-11/",
+    "parent": null,
+    "title": "Priyadarshi asks audiences to give Idupu Kayitham a chance in cinemas",
+    "excerpt": "The Telugu family drama follows a village couple whose arranged marriage comes close to ending in divorce. Naga Durga stars opposite Priyadarshi.",
+    "date": {
+      "site": "2026-12-04T16:06:37+05:30",
+      "gmt": "2026-12-04T10:36:37+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T16:08:30+05:30",
+      "gmt": "2026-12-04T10:38:30+00:00"
+    },
+    "file": "posts/9063-priyadarshi-idupu-kayitham-theatres-producers-december-11.html"
+  },
+  {
+    "id": 9062,
+    "type": "post",
+    "status": "publish",
+    "slug": "kaaka-bobby-kolli-ram-lakshman-action-location-scout",
+    "link": "https://tfibuzzzone.com/2026/12/04/kaaka-bobby-kolli-ram-lakshman-action-location-scout/",
+    "parent": null,
+    "title": "Kaaka director Bobby Kolli scouts action location with Ram and Lakshman, report says",
+    "excerpt": "Cinematographer Vijay Kartik Kannan joined the two stunt choreographers and the director as they planned a sequence for Chiranjeevi’s Sankranthi film.",
+    "date": {
+      "site": "2026-12-04T16:06:20+05:30",
+      "gmt": "2026-12-04T10:36:20+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T16:06:20+05:30",
+      "gmt": "2026-12-04T10:36:20+00:00"
+    },
+    "file": "posts/9062-kaaka-bobby-kolli-ram-lakshman-action-location-scout.html"
+  },
+  {
+    "id": 9056,
+    "type": "post",
+    "status": "publish",
+    "slug": "rayavalasa-hyderabad-prasad-labs-pre-release-event-december-5",
+    "link": "https://tfibuzzzone.com/2026/12/04/rayavalasa-hyderabad-prasad-labs-pre-release-event-december-5/",
+    "parent": null,
+    "title": "Rayavalasa sets 5 December pre-release event at Hyderabad’s Prasad Labs",
+    "excerpt": "Karthik Jayanthi and Sreesha Nulu lead Radhika Jayanthi’s Telugu village drama, due in cinemas six days after the Hyderabad event.",
+    "date": {
+      "site": "2026-12-04T15:07:02+05:30",
+      "gmt": "2026-12-04T09:37:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T15:07:02+05:30",
+      "gmt": "2026-12-04T09:37:02+00:00"
+    },
+    "file": "posts/9056-rayavalasa-hyderabad-prasad-labs-pre-release-event-december-5.html"
+  },
+  {
+    "id": 9057,
+    "type": "post",
+    "status": "publish",
+    "slug": "nivetha-thomas-srimathi-role-marriage-adaptations",
+    "link": "https://tfibuzzzone.com/2026/12/04/nivetha-thomas-srimathi-role-marriage-adaptations/",
+    "parent": null,
+    "title": "Nivetha Thomas explains what drew her to Srimathi after two earlier adaptations",
+    "excerpt": "Thomas also spoke about a visual choice the crew made for her character and the conversations she hopes the Telugu drama will prompt.",
+    "date": {
+      "site": "2026-12-04T15:05:51+05:30",
+      "gmt": "2026-12-04T09:35:51+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T15:05:51+05:30",
+      "gmt": "2026-12-04T09:35:51+00:00"
+    },
+    "file": "posts/9057-nivetha-thomas-srimathi-role-marriage-adaptations.html"
+  },
+  {
+    "id": 9047,
+    "type": "post",
+    "status": "publish",
+    "slug": "alias-rukmini-reviews-nithiin-krishna-aafiya-sayed",
+    "link": "https://tfibuzzzone.com/2026/12/04/alias-rukmini-reviews-nithiin-krishna-aafiya-sayed/",
+    "parent": null,
+    "title": "Two Alias Rukmini reviews differ on Nithiin’s performance as Krishna",
+    "excerpt": "The Indian Express and 123telugu both single out scenes between Nithiin and Aafiya Sayed. Their verdicts turn on how the drama handles Krishna’s secret.",
+    "date": {
+      "site": "2026-12-04T14:03:30+05:30",
+      "gmt": "2026-12-04T08:33:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T14:03:30+05:30",
+      "gmt": "2026-12-04T08:33:30+00:00"
+    },
+    "file": "posts/9047-alias-rukmini-reviews-nithiin-krishna-aafiya-sayed.html"
+  },
+  {
+    "id": 9046,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-north-america-premiere-gross-prathyangira",
+    "link": "https://tfibuzzzone.com/2026/12/04/vrushakarma-north-america-premiere-gross-prathyangira/",
+    "parent": null,
+    "title": "Vrushakarma distributor puts North American premiere gross above $300,000",
+    "excerpt": "The overseas distributor’s opening update covers premiere screenings of Naga Chaitanya’s Telugu adventure. Its tally was still in progress.",
+    "date": {
+      "site": "2026-12-04T14:03:18+05:30",
+      "gmt": "2026-12-04T08:33:18+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T14:03:18+05:30",
+      "gmt": "2026-12-04T08:33:18+00:00"
+    },
+    "file": "posts/9046-vrushakarma-north-america-premiere-gross-prathyangira.html"
+  },
+  {
+    "id": 9025,
+    "type": "post",
+    "status": "publish",
+    "slug": "itllu-arjuna-jiohotstar-december-11-telugu",
+    "link": "https://tfibuzzzone.com/2026/12/04/itllu-arjuna-jiohotstar-december-11-telugu/",
+    "parent": null,
+    "title": "Itllu Arjuna heads to JioHotstar on 11 December",
+    "excerpt": "JioHotstar Telugu has released a clip featuring Keerthi, the character played by Anaswara Rajan opposite Aniesh.",
+    "date": {
+      "site": "2026-12-04T13:06:31+05:30",
+      "gmt": "2026-12-04T07:36:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:13:09+05:30",
+      "gmt": "2026-12-04T07:43:09+00:00"
+    },
+    "file": "posts/9025-itllu-arjuna-jiohotstar-december-11-telugu.html"
+  },
+  {
+    "id": 9024,
+    "type": "post",
+    "status": "publish",
+    "slug": "secret-soldier-sun-nxt-telugu-tamil-streaming",
+    "link": "https://tfibuzzzone.com/2026/12/04/secret-soldier-sun-nxt-telugu-tamil-streaming/",
+    "parent": null,
+    "title": "Sun NXT adds Telugu and Tamil versions of Secret Soldier",
+    "excerpt": "Nihal Kodhaty and Surya Srinivas play friends drawn into the same covert operation in Akki Viswanadha Reddy’s spy thriller.",
+    "date": {
+      "site": "2026-12-04T13:06:21+05:30",
+      "gmt": "2026-12-04T07:36:21+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:06:21+05:30",
+      "gmt": "2026-12-04T07:36:21+00:00"
+    },
+    "file": "posts/9024-secret-soldier-sun-nxt-telugu-tamil-streaming.html"
+  },
+  {
+    "id": 9018,
+    "type": "post",
+    "status": "publish",
+    "slug": "adivi-sesh-nithiin-aafiya-sayed-alias-rukmini",
+    "link": "https://tfibuzzzone.com/2026/12/04/adivi-sesh-nithiin-aafiya-sayed-alias-rukmini/",
+    "parent": null,
+    "title": "Adivi Sesh praises Nithiin and Aafiya Sayed in Alias Rukmini",
+    "excerpt": "On the eve of the film’s theatrical release, Sesh wrote about the family experiences that stayed with him after watching Alias Rukmini.",
+    "date": {
+      "site": "2026-12-04T12:04:50+05:30",
+      "gmt": "2026-12-04T06:34:50+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:13:20+05:30",
+      "gmt": "2026-12-04T07:43:20+00:00"
+    },
+    "file": "posts/9018-adivi-sesh-nithiin-aafiya-sayed-alias-rukmini.html"
+  },
+  {
+    "id": 9017,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-first-look-manoj-manchu-ajay-vardhan-kalinga",
+    "link": "https://tfibuzzzone.com/2026/12/04/dada-first-look-manoj-manchu-ajay-vardhan-kalinga/",
+    "parent": null,
+    "title": "Dada first look introduces Manoj Manchu as Ajay Vardhan Kalinga",
+    "excerpt": "Vriddhi Cinemas describes the character as a rebel born into royalty in Gopichand Malineni’s Telugu action film.",
+    "date": {
+      "site": "2026-12-04T12:04:39+05:30",
+      "gmt": "2026-12-04T06:34:39+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:13:32+05:30",
+      "gmt": "2026-12-04T07:43:32+00:00"
+    },
+    "file": "posts/9017-dada-first-look-manoj-manchu-ajay-vardhan-kalinga.html"
+  },
+  {
+    "id": 8994,
+    "type": "post",
+    "status": "publish",
+    "slug": "satish-vegesna-saripoyaru-iddaroo-post-production",
+    "link": "https://tfibuzzzone.com/2026/12/04/satish-vegesna-saripoyaru-iddaroo-post-production/",
+    "parent": null,
+    "title": "Satish Vegesna’s Saripoyaru Iddaroo completes post-production",
+    "excerpt": "Meghamsh Srihari and Yashwin Vegesna lead a Telugu family comedy in which a friendship between two fathers turns sour.",
+    "date": {
+      "site": "2026-12-04T09:03:02+05:30",
+      "gmt": "2026-12-04T03:33:02+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:13:44+05:30",
+      "gmt": "2026-12-04T07:43:44+00:00"
+    },
+    "file": "posts/8994-satish-vegesna-saripoyaru-iddaroo-post-production.html"
+  },
+  {
+    "id": 8992,
+    "type": "post",
+    "status": "publish",
+    "slug": "the-maze-sriram-december-18-theatrical-release",
+    "link": "https://tfibuzzzone.com/2026/12/04/the-maze-sriram-december-18-theatrical-release/",
+    "parent": null,
+    "title": "Sriram’s psychological thriller The Maze sets 18 December theatrical release",
+    "excerpt": "Ravikiran Gadalay’s Telugu thriller takes place over a single night. Hrithika Srinivas, Priyanka Sharma and Kamal Kamaraju join Sriram in the cast.",
+    "date": {
+      "site": "2026-12-04T09:02:51+05:30",
+      "gmt": "2026-12-04T03:32:51+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:13:55+05:30",
+      "gmt": "2026-12-04T07:43:55+00:00"
+    },
+    "file": "posts/8992-the-maze-sriram-december-18-theatrical-release.html"
+  },
+  {
+    "id": 8976,
+    "type": "post",
+    "status": "publish",
+    "slug": "hyderabad-telugu-showtimes-december-4-tivoli-panjagutta",
+    "link": "https://tfibuzzzone.com/2026/12/04/hyderabad-telugu-showtimes-december-4-tivoli-panjagutta/",
+    "parent": null,
+    "title": "Hyderabad showtimes for 4 December: where to see Vrushakarma, Hello Prema and Seethannapeta Gate",
+    "excerpt": "Tivoli in Secunderabad pairs two Telugu releases at 10:30 a.m. In Panjagutta, an afternoon slot gives viewers another option for a Telugu crime drama.",
+    "date": {
+      "site": "2026-12-04T08:03:57+05:30",
+      "gmt": "2026-12-04T02:33:57+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:14:07+05:30",
+      "gmt": "2026-12-04T07:44:07+00:00"
+    },
+    "file": "posts/8976-hyderabad-telugu-showtimes-december-4-tivoli-panjagutta.html"
+  },
+  {
+    "id": 8975,
+    "type": "post",
+    "status": "publish",
+    "slug": "crimesutraa-sampoornesh-babu-aadit-marar-launch",
+    "link": "https://tfibuzzzone.com/2026/12/04/crimesutraa-sampoornesh-babu-aadit-marar-launch/",
+    "parent": null,
+    "title": "Sampoornesh Babu leads Crimesutraa, Aadit Marar’s first film as director",
+    "excerpt": "Yukti Thareja joins Sampoornesh Babu in Northstar Entertainment’s crime comedy. Sharrath Marar is producing his son Aadit’s directing debut.",
+    "date": {
+      "site": "2026-12-04T08:03:46+05:30",
+      "gmt": "2026-12-04T02:33:46+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:14:17+05:30",
+      "gmt": "2026-12-04T07:44:17+00:00"
+    },
+    "file": "posts/8975-crimesutraa-sampoornesh-babu-aadit-marar-launch.html"
+  },
+  {
+    "id": 8966,
+    "type": "post",
+    "status": "publish",
+    "slug": "mr-bhaarath-telugu-trailer-niranjan-bhaarath-balraj",
+    "link": "https://tfibuzzzone.com/2026/12/04/mr-bhaarath-telugu-trailer-niranjan-bhaarath-balraj/",
+    "parent": null,
+    "title": "Mr. Bhaarath gets a Telugu trailer ahead of its 11 December release",
+    "excerpt": "Bhaarath Balraj and Samyuktha Viswanathan lead Niranjan’s comedy about a young man who gets tangled in his older brother’s wedding plans.",
+    "date": {
+      "site": "2026-12-04T07:11:33+05:30",
+      "gmt": "2026-12-04T01:41:33+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:14:28+05:30",
+      "gmt": "2026-12-04T07:44:28+00:00"
+    },
+    "file": "posts/8966-mr-bhaarath-telugu-trailer-niranjan-bhaarath-balraj.html"
+  },
+  {
+    "id": 8965,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-king-of-chaos-lyrical-thaman-adviteeya-vojjala",
+    "link": "https://tfibuzzzone.com/2026/12/04/dada-king-of-chaos-lyrical-thaman-adviteeya-vojjala/",
+    "parent": null,
+    "title": "Thaman S and Adviteeya Vojjala sing ‘King of Chaos’ for Balakrishna’s Dada",
+    "excerpt": "On the film’s earlier single, “Dada Dhamaka,” Balakrishna himself shared the microphone with Rajani Sree Poornima.",
+    "date": {
+      "site": "2026-12-04T07:11:21+05:30",
+      "gmt": "2026-12-04T01:41:21+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:14:40+05:30",
+      "gmt": "2026-12-04T07:44:40+00:00"
+    },
+    "file": "posts/8965-dada-king-of-chaos-lyrical-thaman-adviteeya-vojjala.html"
+  },
+  {
+    "id": 8944,
+    "type": "post",
+    "status": "publish",
+    "slug": "pragya-jaiswal-akhanda-five-years-pandemic-shoot",
+    "link": "https://tfibuzzzone.com/2026/12/03/pragya-jaiswal-akhanda-five-years-pandemic-shoot/",
+    "parent": null,
+    "title": "Pragya Jaiswal recalls filming Akhanda through the pandemic on its fifth anniversary",
+    "excerpt": "The actor shared photographs with Nandamuri Balakrishna and thanked the team that cast her as IAS officer Sravanya.",
+    "date": {
+      "site": "2026-12-03T22:06:48+05:30",
+      "gmt": "2026-12-03T16:36:48+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:14:49+05:30",
+      "gmt": "2026-12-04T07:44:49+00:00"
+    },
+    "file": "posts/8944-pragya-jaiswal-akhanda-five-years-pandemic-shoot.html"
+  },
+  {
+    "id": 8943,
+    "type": "post",
+    "status": "publish",
+    "slug": "alias-rukmini-krishna-1990-2004-murali-kanth-devasoth",
+    "link": "https://tfibuzzzone.com/2026/12/03/alias-rukmini-krishna-1990-2004-murali-kanth-devasoth/",
+    "parent": null,
+    "title": "Alias Rukmini follows Nithiin’s Krishna from 1990 to 2004, says director Murali Kanth Devasoth",
+    "excerpt": "The writer-director drew on people he knew in his village. A colleague from Dhandoraa helped get the finished script to producer Deepthi Ganta.",
+    "date": {
+      "site": "2026-12-03T22:06:30+05:30",
+      "gmt": "2026-12-03T16:36:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:15:03+05:30",
+      "gmt": "2026-12-04T07:45:03+00:00"
+    },
+    "file": "posts/8943-alias-rukmini-krishna-1990-2004-murali-kanth-devasoth.html"
+  },
+  {
+    "id": 8193,
+    "type": "post",
+    "status": "publish",
+    "slug": "naga-chaitanya-karthik-dandu-arjun-vrushakarma-questionnaire",
+    "link": "https://tfibuzzzone.com/2026/12/03/naga-chaitanya-karthik-dandu-arjun-vrushakarma-questionnaire/",
+    "parent": null,
+    "title": "How a written questionnaire helped Naga Chaitanya find Arjun in Vrushakarma",
+    "excerpt": "Director Karthik Dandu answered the same questions himself. Comparing their notes helped the two settle on the treasure hunter Chaitanya would play.",
+    "date": {
+      "site": "2026-12-03T21:09:22+05:30",
+      "gmt": "2026-12-03T15:39:22+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:15:14+05:30",
+      "gmt": "2026-12-04T07:45:14+00:00"
+    },
+    "file": "posts/8193-naga-chaitanya-karthik-dandu-arjun-vrushakarma-questionnaire.html"
+  },
+  {
+    "id": 8932,
+    "type": "post",
+    "status": "publish",
+    "slug": "venkatesh-adarsha-kutumbam-netflix-india-chart-november-29",
+    "link": "https://tfibuzzzone.com/2026/12/03/venkatesh-adarsha-kutumbam-netflix-india-chart-november-29/",
+    "parent": null,
+    "title": "Venkatesh’s Adarsha Kutumbam opens at No. 2 on Netflix’s India film chart",
+    "excerpt": "Ranabaali also held a place in India’s top ten, while Netflix’s global figures show how far Venkatesh’s film travelled in its first chart week.",
+    "date": {
+      "site": "2026-12-03T21:08:58+05:30",
+      "gmt": "2026-12-03T15:38:58+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:17:21+05:30",
+      "gmt": "2026-12-03T17:47:21+00:00"
+    },
+    "file": "posts/8932-venkatesh-adarsha-kutumbam-netflix-india-chart-november-29.html"
+  },
+  {
+    "id": 8920,
+    "type": "post",
+    "status": "publish",
+    "slug": "srimathi-summer-holidays-telugu-streaming-december-4",
+    "link": "https://tfibuzzzone.com/2026/12/03/srimathi-summer-holidays-telugu-streaming-december-4/",
+    "parent": null,
+    "title": "Srimathi comes to ZEE5 and Summer Holidays to Sony LIV on December 4",
+    "excerpt": "Nivetha Thomas plays a newlywed trying to make room for her ambitions, while Summer Holidays follows a friendship between two children.",
+    "date": {
+      "site": "2026-12-03T20:07:30+05:30",
+      "gmt": "2026-12-03T14:37:30+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:17:30+05:30",
+      "gmt": "2026-12-03T17:47:30+00:00"
+    },
+    "file": "posts/8920-srimathi-summer-holidays-telugu-streaming-december-4.html"
+  },
+  {
+    "id": 8919,
+    "type": "post",
+    "status": "publish",
+    "slug": "suriya-imdb-indian-stars-2026-starmeter",
+    "link": "https://tfibuzzzone.com/2026/12/03/suriya-imdb-indian-stars-2026-starmeter/",
+    "parent": null,
+    "title": "Suriya ranks 10th on IMDb’s 2026 list of popular Indian stars",
+    "excerpt": "IMDb’s annual ranking reflects visits to actors’ profiles from around the world.",
+    "date": {
+      "site": "2026-12-03T20:07:20+05:30",
+      "gmt": "2026-12-03T14:37:20+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T20:18:27+05:30",
+      "gmt": "2026-12-03T14:48:27+00:00"
+    },
+    "file": "posts/8919-suriya-imdb-indian-stars-2026-starmeter.html"
+  },
+  {
+    "id": 8907,
+    "type": "post",
+    "status": "publish",
+    "slug": "cult-climax-madness-airaa-udupi-khushi-basrur",
+    "link": "https://tfibuzzzone.com/2026/12/03/cult-climax-madness-airaa-udupi-khushi-basrur/",
+    "parent": null,
+    "title": "Airaa Udupi leads the voices on ‘Climax Madness’ from Vishwak Sen’s Cult",
+    "excerpt": "Aditya Music’s credits distinguish the lead vocal from Khushi Basrur’s alaap on Ravi Basrur’s track.",
+    "date": {
+      "site": "2026-12-03T15:54:31+05:30",
+      "gmt": "2026-12-03T10:24:31+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T15:54:31+05:30",
+      "gmt": "2026-12-03T10:24:31+00:00"
+    },
+    "file": "posts/8907-cult-climax-madness-airaa-udupi-khushi-basrur.html"
+  },
+  {
+    "id": 8894,
+    "type": "post",
+    "status": "publish",
+    "slug": "sukumar-naga-chaitanya-200-percent-love-vrushakarma",
+    "link": "https://tfibuzzzone.com/2026/12/03/sukumar-naga-chaitanya-200-percent-love-vrushakarma/",
+    "parent": null,
+    "title": "Sukumar floats “200% Love” after Naga Chaitanya asks for another film together",
+    "excerpt": "Asked what the story might explore, the director reportedly answered with one word, “obsession.”",
+    "date": {
+      "site": "2026-12-03T11:01:23+05:30",
+      "gmt": "2026-12-03T05:31:23+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T11:01:23+05:30",
+      "gmt": "2026-12-03T05:31:23+00:00"
+    },
+    "file": "posts/8894-sukumar-naga-chaitanya-200-percent-love-vrushakarma.html"
+  },
+  {
+    "id": 8893,
+    "type": "post",
+    "status": "publish",
+    "slug": "suriya-scene-netflix-telugu-december-4",
+    "link": "https://tfibuzzzone.com/2026/12/03/suriya-scene-netflix-telugu-december-4/",
+    "parent": null,
+    "title": "Netflix confirms Telugu audio for Suriya’s Scene from 4 December",
+    "excerpt": "Nazriya Nazim and Naslen join Suriya in a dark comedy about a police officer whose old case refuses to stay closed.",
+    "date": {
+      "site": "2026-12-03T11:01:18+05:30",
+      "gmt": "2026-12-03T05:31:18+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:17:42+05:30",
+      "gmt": "2026-12-03T17:47:42+00:00"
+    },
+    "file": "posts/8893-suriya-scene-netflix-telugu-december-4.html"
+  },
+  {
+    "id": 8890,
+    "type": "post",
+    "status": "publish",
+    "slug": "maha-sakthi-mookuthi-amman-2-telugu-jiohotstar-december-4",
+    "link": "https://tfibuzzzone.com/2026/12/03/maha-sakthi-mookuthi-amman-2-telugu-jiohotstar-december-4/",
+    "parent": null,
+    "title": "Nayanthara’s Maha Sakthi heads to JioHotstar on 4 December with Telugu audio",
+    "excerpt": "Viewers can also look for the film under its Tamil title, Mookuthi Amman 2.",
+    "date": {
+      "site": "2026-12-03T10:07:33+05:30",
+      "gmt": "2026-12-03T04:37:33+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:17:51+05:30",
+      "gmt": "2026-12-03T17:47:51+00:00"
+    },
+    "file": "posts/8890-maha-sakthi-mookuthi-amman-2-telugu-jiohotstar-december-4.html"
+  },
+  {
+    "id": 8889,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-india-first-shows-december-4-no-paid-premieres",
+    "link": "https://tfibuzzzone.com/2026/12/03/vrushakarma-india-first-shows-december-4-no-paid-premieres/",
+    "parent": null,
+    "title": "Vrushakarma team rules out paid previews in India ahead of 4 December opening",
+    "excerpt": "An Andhra Pradesh ticket order mentioning a Thursday evening show had raised questions about when audiences could see the film.",
+    "date": {
+      "site": "2026-12-03T10:07:28+05:30",
+      "gmt": "2026-12-03T04:37:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T10:07:28+05:30",
+      "gmt": "2026-12-03T04:37:28+00:00"
+    },
+    "file": "posts/8889-vrushakarma-india-first-shows-december-4-no-paid-premieres.html"
+  },
+  {
+    "id": 8880,
+    "type": "post",
+    "status": "publish",
+    "slug": "trisha-krishnan-fan-groups-cinema-statement",
+    "link": "https://tfibuzzzone.com/2026/12/03/trisha-krishnan-fan-groups-cinema-statement/",
+    "parent": null,
+    "title": "Trisha tells fans she has no plans to enter politics",
+    "excerpt": "The actor’s lawyers also addressed who can collect donations or sign up members in her name.",
+    "date": {
+      "site": "2026-12-03T09:06:07+05:30",
+      "gmt": "2026-12-03T03:36:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T09:06:07+05:30",
+      "gmt": "2026-12-03T03:36:07+00:00"
+    },
+    "file": "posts/8880-trisha-krishnan-fan-groups-cinema-statement.html"
+  },
+  {
+    "id": 8879,
+    "type": "post",
+    "status": "publish",
+    "slug": "mr-bhaarath-mythri-telugu-states-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/03/mr-bhaarath-mythri-telugu-states-december-11/",
+    "parent": null,
+    "title": "Mr. Bhaarath eyes 11 December in Andhra Pradesh and Telangana",
+    "excerpt": "Niranjan directs the film, with Lokesh Kanagaraj among its producers and Pranav Muniraj composing the music.",
+    "date": {
+      "site": "2026-12-03T09:06:04+05:30",
+      "gmt": "2026-12-03T03:36:04+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T09:06:04+05:30",
+      "gmt": "2026-12-03T03:36:04+00:00"
+    },
+    "file": "posts/8879-mr-bhaarath-mythri-telugu-states-december-11.html"
+  },
+  {
+    "id": 8485,
+    "type": "post",
+    "status": "publish",
+    "slug": "anandhi-karuna-kumar-kvn-telugu-production-three-araku",
+    "link": "https://tfibuzzzone.com/2026/12/03/anandhi-karuna-kumar-kvn-telugu-production-three-araku/",
+    "parent": null,
+    "title": "Anandhi joins Karuna Kumar’s new Telugu film, with Araku clues in its first poster",
+    "excerpt": "A case file names Chintapalli police station in the launch artwork for KVN Productions’ third Telugu project.",
+    "date": {
+      "site": "2026-12-03T08:05:16+05:30",
+      "gmt": "2026-12-03T02:35:16+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T08:05:16+05:30",
+      "gmt": "2026-12-03T02:35:16+00:00"
+    },
+    "file": "posts/8485-anandhi-karuna-kumar-kvn-telugu-production-three-araku.html"
+  },
+  {
+    "id": 8483,
+    "type": "post",
+    "status": "publish",
+    "slug": "metro-lover-trailer-bheems-ceciroleo-december-11",
+    "link": "https://tfibuzzzone.com/2026/12/03/metro-lover-trailer-bheems-ceciroleo-december-11/",
+    "parent": null,
+    "title": "Metro Lover trailer pairs Naren Vanaparthi and Sahithi Avancha ahead of 11 December",
+    "excerpt": "Bheems Ceciroleo also sings “Tappu Nadele,” the first single from Mahesh Nampelly’s Telugu romance.",
+    "date": {
+      "site": "2026-12-03T08:05:13+05:30",
+      "gmt": "2026-12-03T02:35:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T08:05:13+05:30",
+      "gmt": "2026-12-03T02:35:13+00:00"
+    },
+    "file": "posts/8483-metro-lover-trailer-bheems-ceciroleo-december-11.html"
+  },
+  {
+    "id": 8192,
+    "type": "post",
+    "status": "publish",
+    "slug": "anil-ravipudi-chiranjeevi-family-comedy-iffi",
+    "link": "https://tfibuzzzone.com/2026/12/02/anil-ravipudi-chiranjeevi-family-comedy-iffi/",
+    "parent": null,
+    "title": "How Anil Ravipudi wrote Chiranjeevi into a school in Mana Shankara Vara Prasad Garu",
+    "excerpt": "At IFFI in Goa, Anil Ravipudi explained why he sent Chiranjeevi’s security officer back to school to reconnect with his children.",
+    "date": {
+      "site": "2026-12-02T22:02:11+05:30",
+      "gmt": "2026-12-02T16:32:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:19:20+05:30",
+      "gmt": "2026-12-02T16:49:20+00:00"
+    },
+    "file": "posts/8192-anil-ravipudi-chiranjeevi-family-comedy-iffi.html"
+  },
+  {
+    "id": 8191,
+    "type": "post",
+    "status": "publish",
+    "slug": "rishab-iffi-silver-peacock-kantara-chapter-one",
+    "link": "https://tfibuzzzone.com/2026/12/02/rishab-iffi-silver-peacock-kantara-chapter-one/",
+    "parent": null,
+    "title": "Why the IFFI jury singled out Rishab Shetty in Kantara: Chapter 1",
+    "excerpt": "From laughter to tears, the IFFI jury singled out how Rishab Shetty used his whole body to play Berme.",
+    "date": {
+      "site": "2026-12-02T22:02:05+05:30",
+      "gmt": "2026-12-02T16:32:05+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:25:38+05:30",
+      "gmt": "2026-12-02T16:55:38+00:00"
+    },
+    "file": "posts/8191-rishab-iffi-silver-peacock-kantara-chapter-one.html"
+  },
+  {
+    "id": 8081,
+    "type": "post",
+    "status": "publish",
+    "slug": "bhogi-first-week-sharwanand-ganga-performance-reviews",
+    "link": "https://tfibuzzzone.com/2026/12/02/bhogi-first-week-sharwanand-ganga-performance-reviews/",
+    "parent": null,
+    "title": "Bhogi’s First Reviews Find More to Admire in Sharwanand Than in Ganga’s Story",
+    "excerpt": "Two critics agreed on what Sharwanand brought to Ganga. Their doubts began with the way the film depicts feudal power in Adilabad.",
+    "date": {
+      "site": "2026-12-02T21:05:16+05:30",
+      "gmt": "2026-12-02T15:35:16+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:25:28+05:30",
+      "gmt": "2026-12-02T16:55:28+00:00"
+    },
+    "file": "posts/8081-bhogi-first-week-sharwanand-ganga-performance-reviews.html"
+  },
+  {
+    "id": 8080,
+    "type": "post",
+    "status": "publish",
+    "slug": "meenakshi-chaudhary-daksha-archaeology-vrushakarma",
+    "link": "https://tfibuzzzone.com/2026/12/02/meenakshi-chaudhary-daksha-archaeology-vrushakarma/",
+    "parent": null,
+    "title": "Meenakshi Chaudhary on Playing an Archaeology Researcher in Vrushakarma",
+    "excerpt": "After Lucky Baskhar, Meenakshi Chaudhary wanted a different kind of role. Playing Daksha also meant facing her fear of heights.",
+    "date": {
+      "site": "2026-12-02T21:05:11+05:30",
+      "gmt": "2026-12-02T15:35:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T07:34:10+05:30",
+      "gmt": "2026-12-03T02:04:10+00:00"
+    },
+    "file": "posts/8080-meenakshi-chaudhary-daksha-archaeology-vrushakarma.html"
+  },
+  {
+    "id": 7741,
+    "type": "post",
+    "status": "publish",
+    "slug": "hello-prema-arya-telugu-release-december-4",
+    "link": "https://tfibuzzzone.com/2026/12/02/hello-prema-arya-telugu-release-december-4/",
+    "parent": null,
+    "title": "Hello Prema or Hello Kadhal? How to Find Arya’s Film in Telugu This Friday",
+    "excerpt": "Arya’s film has a different title on Tamil and Telugu listings. Here’s what to check before booking a seat.",
+    "date": {
+      "site": "2026-12-02T20:03:54+05:30",
+      "gmt": "2026-12-02T14:33:54+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:15:29+05:30",
+      "gmt": "2026-12-04T07:45:29+00:00"
+    },
+    "file": "posts/7741-hello-prema-arya-telugu-release-december-4.html"
+  },
+  {
+    "id": 7740,
+    "type": "post",
+    "status": "publish",
+    "slug": "reality-sangeeth-kiran-abbavaram-five-part-song",
+    "link": "https://tfibuzzzone.com/2026/12/02/reality-sangeeth-kiran-abbavaram-five-part-song/",
+    "parent": null,
+    "title": "Reality’s Wedding Song Gives Kiran Abbavaram’s Christmas Release Five Musical Turns",
+    "excerpt": "Sahithi Chaganti, Sri Krishna and Raghu Kunche are among the voices on the third single from Kiran Abbavaram’s directorial debut.",
+    "date": {
+      "site": "2026-12-02T20:03:49+05:30",
+      "gmt": "2026-12-02T14:33:49+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:25:22+05:30",
+      "gmt": "2026-12-02T16:55:22+00:00"
+    },
+    "file": "posts/7740-reality-sangeeth-kiran-abbavaram-five-part-song.html"
+  },
+  {
+    "id": 7718,
+    "type": "post",
+    "status": "publish",
+    "slug": "karthi-launches-vrushakarma-tamil-trailer",
+    "link": "https://tfibuzzzone.com/2026/12/02/karthi-launches-vrushakarma-tamil-trailer/",
+    "parent": null,
+    "title": "Karthi Unveils the Tamil Trailer for Naga Chaitanya’s Vrushakarma",
+    "excerpt": "The Tamil trailer follows the Telugu cut by five days, with Diya Movies handling the film’s Tamil Nadu release.",
+    "date": {
+      "site": "2026-12-02T19:01:32+05:30",
+      "gmt": "2026-12-02T13:31:32+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T07:34:22+05:30",
+      "gmt": "2026-12-03T02:04:22+00:00"
+    },
+    "file": "posts/7718-karthi-launches-vrushakarma-tamil-trailer.html"
+  },
+  {
+    "id": 7717,
+    "type": "post",
+    "status": "publish",
+    "slug": "kaaka-mariyam-nivetha-pethuraj-birthday-first-look",
+    "link": "https://tfibuzzzone.com/2026/12/02/kaaka-mariyam-nivetha-pethuraj-birthday-first-look/",
+    "parent": null,
+    "title": "Kaaka Introduces Nivetha Pethuraj as Mariyam in a Birthday First Look",
+    "excerpt": "A phone, green bangles and a birthday message from Bobby Kolli offer the first clues to Mariyam’s place in Kaaka.",
+    "date": {
+      "site": "2026-12-02T19:01:28+05:30",
+      "gmt": "2026-12-02T13:31:28+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:25:10+05:30",
+      "gmt": "2026-12-02T16:55:10+00:00"
+    },
+    "file": "posts/7717-kaaka-mariyam-nivetha-pethuraj-birthday-first-look.html"
+  },
+  {
+    "id": 7629,
+    "type": "post",
+    "status": "publish",
+    "slug": "naga-chaitanya-dhootha-2-five-shoot-days",
+    "link": "https://tfibuzzzone.com/2026/12/02/naga-chaitanya-dhootha-2-five-shoot-days/",
+    "parent": null,
+    "title": "Naga Chaitanya Plans to Finish Dhootha 2 After Vrushakarma Opens",
+    "excerpt": "Chaitanya expects to return to the supernatural thriller after Vrushakarma opens. A streaming premiere date is still to come.",
+    "date": {
+      "site": "2026-12-02T18:08:12+05:30",
+      "gmt": "2026-12-02T12:38:12+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:24:58+05:30",
+      "gmt": "2026-12-02T16:54:58+00:00"
+    },
+    "file": "posts/7629-naga-chaitanya-dhootha-2-five-shoot-days.html"
+  },
+  {
+    "id": 7628,
+    "type": "post",
+    "status": "publish",
+    "slug": "srimathi-meghama-meghama-wedding-song-choir",
+    "link": "https://tfibuzzzone.com/2026/12/02/srimathi-meghama-meghama-wedding-song-choir/",
+    "parent": null,
+    "title": "Srimathi’s Wedding Song ‘Meghama Meghama’ Pairs a Solo Voice With a Chamber Choir",
+    "excerpt": "The recording credits reveal how soprano and alto voices join veena, flute and percussion in Srimathi’s wedding number.",
+    "date": {
+      "site": "2026-12-02T18:08:07+05:30",
+      "gmt": "2026-12-02T12:38:07+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:25:01+05:30",
+      "gmt": "2026-12-02T16:55:01+00:00"
+    },
+    "file": "posts/7628-srimathi-meghama-meghama-wedding-song-choir.html"
+  },
+  {
+    "id": 7624,
+    "type": "post",
+    "status": "publish",
+    "slug": "nithiin-ram-abbaraju-hyderabad-december-3-launch",
+    "link": "https://tfibuzzzone.com/2026/12/02/nithiin-ram-abbaraju-hyderabad-december-3-launch/",
+    "parent": null,
+    "title": "Nithiin and Ram Abbaraju launch SSC Movies’ first film with a pooja",
+    "excerpt": "SSC Movies has introduced its first production as a romantic comedy, with S. Venkatarathnam producing.",
+    "date": {
+      "site": "2026-12-02T17:07:39+05:30",
+      "gmt": "2026-12-02T11:37:39+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:15:38+05:30",
+      "gmt": "2026-12-04T07:45:38+00:00"
+    },
+    "file": "posts/7624-nithiin-ram-abbaraju-hyderabad-december-3-launch.html"
+  },
+  {
+    "id": 7623,
+    "type": "post",
+    "status": "publish",
+    "slug": "varun-tej-bhari-volleyball-shoot-october-release",
+    "link": "https://tfibuzzzone.com/2026/12/02/varun-tej-bhari-volleyball-shoot-october-release/",
+    "parent": null,
+    "title": "Varun Tej Takes to the Volleyball Court as Bhari Begins Filming",
+    "excerpt": "Yadhu Vamsee’s rural sports drama has a theatrical date of 1 October 2027, announced as filming began.",
+    "date": {
+      "site": "2026-12-02T17:07:34+05:30",
+      "gmt": "2026-12-02T11:37:34+00:00"
+    },
+    "modified": {
+      "site": "2026-12-04T13:15:55+05:30",
+      "gmt": "2026-12-04T07:45:55+00:00"
+    },
+    "file": "posts/7623-varun-tej-bhari-volleyball-shoot-october-release.html"
+  },
+  {
+    "id": 7614,
+    "type": "post",
+    "status": "publish",
+    "slug": "sukumar-meets-pavan-sadineni-aakasamlo-oka-tara",
+    "link": "https://tfibuzzzone.com/2026/12/02/sukumar-meets-pavan-sadineni-aakasamlo-oka-tara/",
+    "parent": null,
+    "title": "After His Bet With Allu Aravind, Sukumar Meets Aakasamlo Oka Tara Director Pavan Sadineni",
+    "excerpt": "A friendly wager with Allu Aravind led to a ₹1 lakh cheque and a visit to director Pavan Sadineni.",
+    "date": {
+      "site": "2026-12-02T16:39:39+05:30",
+      "gmt": "2026-12-02T11:09:39+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:24:53+05:30",
+      "gmt": "2026-12-02T16:54:53+00:00"
+    },
+    "file": "posts/7614-sukumar-meets-pavan-sadineni-aakasamlo-oka-tara.html"
+  },
+  {
+    "id": 7613,
+    "type": "post",
+    "status": "publish",
+    "slug": "kaaka-guntur-krishna-west-godavari-distributors",
+    "link": "https://tfibuzzzone.com/2026/12/02/kaaka-guntur-krishna-west-godavari-distributors/",
+    "parent": null,
+    "title": "Chiranjeevi’s Kaaka Names Distributors for Guntur, Krishna and West Godavari",
+    "excerpt": "Two distributors will handle Kaaka across Guntur, Krishna and West Godavari ahead of its planned Sankranthi opening.",
+    "date": {
+      "site": "2026-12-02T16:39:34+05:30",
+      "gmt": "2026-12-02T11:09:34+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T22:24:45+05:30",
+      "gmt": "2026-12-02T16:54:45+00:00"
+    },
+    "file": "posts/7613-kaaka-guntur-krishna-west-godavari-distributors.html"
+  },
+  {
+    "id": 7013,
+    "type": "post",
+    "status": "publish",
+    "slug": "alias-rukmini-censor-ua-certificate-runtime",
+    "link": "https://tfibuzzzone.com/2026/12/01/alias-rukmini-censor-ua-certificate-runtime/",
+    "parent": null,
+    "title": "Alias Rukmini Clears Censor Ahead of 4 December, U/A Rating Reported",
+    "excerpt": "Nithiin's Alias Rukmini has cleared the censor board ahead of its 4 December release, and the producer puts its runtime at 2 hours 17 minutes.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:17+05:30",
+      "gmt": "2026-12-02T15:26:17+00:00"
+    },
+    "file": "posts/7013-alias-rukmini-censor-ua-certificate-runtime.html"
+  },
+  {
+    "id": 7012,
+    "type": "post",
+    "status": "publish",
+    "slug": "legacy-vishwak-sen-postponed-february-2027",
+    "link": "https://tfibuzzzone.com/2026/12/01/legacy-vishwak-sen-postponed-february-2027/",
+    "parent": null,
+    "title": "Legacy Pushed to February 2027",
+    "excerpt": "Vishwak Sen's political drama Legacy will no longer release on 4 December. The makers have moved it to February 2027, citing post-production work.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:06+05:30",
+      "gmt": "2026-12-02T15:26:06+00:00"
+    },
+    "file": "posts/7012-legacy-vishwak-sen-postponed-february-2027.html"
+  },
+  {
+    "id": 7011,
+    "type": "post",
+    "status": "publish",
+    "slug": "dada-balakrishna-december-24-release-new-poster",
+    "link": "https://tfibuzzzone.com/2026/12/01/dada-balakrishna-december-24-release-new-poster/",
+    "parent": null,
+    "title": "Dada Holds Its 24 December Date",
+    "excerpt": "Balakrishna's Dada is sticking to its 24 December release. A new countdown poster is out, and the team has denied rumours of a delay.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:00+05:30",
+      "gmt": "2026-12-02T15:26:00+00:00"
+    },
+    "file": "posts/7011-dada-balakrishna-december-24-release-new-poster.html"
+  },
+  {
+    "id": 7009,
+    "type": "post",
+    "status": "publish",
+    "slug": "luv-hate-luv-title-glimpse-sekhar-kammula",
+    "link": "https://tfibuzzzone.com/2026/12/01/luv-hate-luv-title-glimpse-sekhar-kammula/",
+    "parent": null,
+    "title": "Luv Hate Luv: Sekhar Kammula Presents a New Romance, Title Glimpse Out",
+    "excerpt": "Sekhar Kammula is presenting Luv Hate Luv, a youthful romance directed by Srikanth Polisetti with Ganaaditya and Pareenaa Acharya. The title glimpse is out.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:12+05:30",
+      "gmt": "2026-12-02T15:26:12+00:00"
+    },
+    "file": "posts/7009-luv-hate-luv-title-glimpse-sekhar-kammula.html"
+  },
+  {
+    "id": 7008,
+    "type": "post",
+    "status": "publish",
+    "slug": "abbas-villain-january-12-vidudala-anil-ravipudi",
+    "link": "https://tfibuzzzone.com/2026/12/01/abbas-villain-january-12-vidudala-anil-ravipudi/",
+    "parent": null,
+    "title": "Abbas Is Vidudala's Villain",
+    "excerpt": "Prema Desam star Abbas is back in Telugu cinema as the main antagonist of Anil Ravipudi's January 12 Vidudala, the Venkatesh and Kalyan Ram film aimed at Sankranthi 2027.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:55:54+05:30",
+      "gmt": "2026-12-02T15:25:54+00:00"
+    },
+    "file": "posts/7008-abbas-villain-january-12-vidudala-anil-ravipudi.html"
+  },
+  {
+    "id": 7007,
+    "type": "post",
+    "status": "publish",
+    "slug": "chiranjeevi-megaverse-netflix-premiere-date-december-18",
+    "link": "https://tfibuzzzone.com/2026/12/01/chiranjeevi-megaverse-netflix-premiere-date-december-18/",
+    "parent": null,
+    "title": "Megaverse Streams 18 December",
+    "excerpt": "Netflix has set 18 December as the streaming date for Chiranjeevi's Megaverse, the talk show that marks the Megastar's debut as a Netflix host. A new promo arrived with the date.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-03T23:17:59+05:30",
+      "gmt": "2026-12-03T17:47:59+00:00"
+    },
+    "file": "posts/7007-chiranjeevi-megaverse-netflix-premiere-date-december-18.html"
+  },
+  {
+    "id": 6928,
+    "type": "post",
+    "status": "publish",
+    "slug": "satvika-veeravalli-naga-chaitanya-25th-film",
+    "link": "https://tfibuzzzone.com/2026/12/01/satvika-veeravalli-naga-chaitanya-25th-film/",
+    "parent": null,
+    "title": "After AOT: Is Satvika Veeravalli the Lead in Naga Chaitanya's 25th Film?",
+    "excerpt": "Allu Aravind says Aakasamlo Oka Tara debutant Satvika Veeravalli will do a Geetha Arts film with Naga Chaitanya. Reports call it his 25th film, but that link is not yet official.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:55:40+05:30",
+      "gmt": "2026-12-02T15:25:40+00:00"
+    },
+    "file": "posts/6928-satvika-veeravalli-naga-chaitanya-25th-film.html"
+  },
+  {
+    "id": 6923,
+    "type": "post",
+    "status": "publish",
+    "slug": "king100-release-date-december-24-or-january-15",
+    "link": "https://tfibuzzzone.com/2026/12/01/king100-release-date-december-24-or-january-15/",
+    "parent": null,
+    "title": "King100: 24 December or 15 January? Nagarjuna's 100th Film Date Conflict Explained",
+    "excerpt": "Nagarjuna's King100 is officially dated 24 December 2026, but some Sankranthi lists still show him on 15 January. Here is where each date comes from.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:44+05:30",
+      "gmt": "2026-12-02T15:26:44+00:00"
+    },
+    "file": "posts/6923-king100-release-date-december-24-or-january-15.html"
+  },
+  {
+    "id": 6921,
+    "type": "post",
+    "status": "publish",
+    "slug": "sankranthi-2027-clash-tracker-telugu-releases",
+    "link": "https://tfibuzzzone.com/2026/12/01/sankranthi-2027-clash-tracker-telugu-releases/",
+    "parent": null,
+    "title": "Sankranthi 2027 Clash Tracker: Which Films Are Locked and Which Are Rumoured",
+    "excerpt": "Five Telugu films have officially dated Sankranthi 2027, from Mahakali on 8 January to George Krish on 14 January. Here is what is locked, what is only reported and which films have left the race.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:32+05:30",
+      "gmt": "2026-12-02T15:26:32+00:00"
+    },
+    "file": "posts/6921-sankranthi-2027-clash-tracker-telugu-releases.html"
+  },
+  {
+    "id": 6915,
+    "type": "post",
+    "status": "publish",
+    "slug": "fauzi-release-date-march-19-2027-prabhas",
+    "link": "https://tfibuzzzone.com/2026/12/01/fauzi-release-date-march-19-2027-prabhas/",
+    "parent": null,
+    "title": "Fauzi Moves to 19 March 2027",
+    "excerpt": "Prabhas's Fauzi has moved off its 3 December 2026 date. The makers have announced a worldwide release on 19 March 2027, and here is how the date changed.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:26+05:30",
+      "gmt": "2026-12-02T15:26:26+00:00"
+    },
+    "file": "posts/6915-fauzi-release-date-march-19-2027-prabhas.html"
+  },
+  {
+    "id": 6907,
+    "type": "post",
+    "status": "publish",
+    "slug": "vrushakarma-release-december-4-naga-chaitanya",
+    "link": "https://tfibuzzzone.com/2026/12/01/vrushakarma-release-december-4-naga-chaitanya/",
+    "parent": null,
+    "title": "Vrushakarma Releases 4 December: What to Know About Naga Chaitanya's Mythic Adventure",
+    "excerpt": "Naga Chaitanya's Vrushakarma, directed by Karthik Dandu, opens worldwide on 4 December 2026. Here is what is confirmed about the cast, crew and release, and what is only reported.",
+    "date": {
+      "site": "2026-12-01T17:49:00+05:30",
+      "gmt": "2026-12-01T12:19:00+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:38+05:30",
+      "gmt": "2026-12-02T15:26:38+00:00"
+    },
+    "file": "posts/6907-vrushakarma-release-december-4-naga-chaitanya.html"
+  },
+  {
+    "id": 4927,
+    "type": "post",
+    "status": "publish",
+    "slug": "aot-mega-wrap-the-complete-aakasamlo-oka-tara-success-story-in-one-place",
+    "link": "https://tfibuzzzone.com/2026/11/28/aot-mega-wrap-the-complete-aakasamlo-oka-tara-success-story-in-one-place/",
+    "parent": null,
+    "title": "AOT Mega Wrap: The Complete Aakasamlo Oka Tara Success Story in One Place",
+    "excerpt": "One-page map of everything around the Aakasamlo Oka Tara success: the press meet, who said what, industry reactions, box office and OTT.",
+    "date": {
+      "site": "2026-11-28T10:22:43+05:30",
+      "gmt": "2026-11-28T02:22:43+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T18:08:17+05:30",
+      "gmt": "2026-12-02T12:38:17+00:00"
+    },
+    "file": "posts/4927-aot-mega-wrap-the-complete-aakasamlo-oka-tara-success-story-in-one-place.html"
+  },
+  {
+    "id": 4926,
+    "type": "post",
+    "status": "publish",
+    "slug": "aakasamlo-oka-tara-box-office-rs-25-05-crore-net-in-week-1-dulquers-fifth-biggest-grosser-in-india",
+    "link": "https://tfibuzzzone.com/2026/11/28/aakasamlo-oka-tara-box-office-rs-25-05-crore-net-in-week-1-dulquers-fifth-biggest-grosser-in-india/",
+    "parent": null,
+    "title": "Aakasamlo Oka Tara Box Office: Rs 25.05 Crore Net in Week 1, Dulquer's Fifth-Biggest Grosser in India",
+    "excerpt": "Day-wise India net, India gross and overseas figures, and where AOT now stands among Dulquer Salmaan's biggest films in India. Trade estimates.",
+    "date": {
+      "site": "2026-11-28T10:22:36+05:30",
+      "gmt": "2026-11-28T02:22:36+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T21:09:35+05:30",
+      "gmt": "2026-12-02T15:39:35+00:00"
+    },
+    "file": "posts/4926-aakasamlo-oka-tara-box-office-rs-25-05-crore-net-in-week-1-dulquers-fifth-bigges.html"
+  },
+  {
+    "id": 4925,
+    "type": "post",
+    "status": "publish",
+    "slug": "chiranjeevi-to-parents-watch-aakasamlo-oka-tara-with-your-children",
+    "link": "https://tfibuzzzone.com/2026/11/28/chiranjeevi-to-parents-watch-aakasamlo-oka-tara-with-your-children/",
+    "parent": null,
+    "title": "Chiranjeevi to Parents: \"Watch Aakasamlo Oka Tara With Your Children\"",
+    "excerpt": "Chiranjeevi says the second half left him emotional, and AP Home Minister Vangalapudi Anitha echoes his appeal.",
+    "date": {
+      "site": "2026-11-28T10:22:32+05:30",
+      "gmt": "2026-11-28T02:22:32+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T16:50:09+05:30",
+      "gmt": "2026-12-02T11:20:09+00:00"
+    },
+    "file": "posts/4925-chiranjeevi-to-parents-watch-aakasamlo-oka-tara-with-your-children.html"
+  },
+  {
+    "id": 4924,
+    "type": "post",
+    "status": "publish",
+    "slug": "a-triumph-ss-rajamoulis-praise-for-the-aakasamlo-oka-tara-team",
+    "link": "https://tfibuzzzone.com/2026/11/28/a-triumph-ss-rajamoulis-praise-for-the-aakasamlo-oka-tara-team/",
+    "parent": null,
+    "title": "\"A Triumph\": SS Rajamouli's Praise for the Aakasamlo Oka Tara Team",
+    "excerpt": "The RRR director says the team had the grit and resolve to turn a dream into reality, and Dulquer replies with thanks.",
+    "date": {
+      "site": "2026-11-28T10:22:29+05:30",
+      "gmt": "2026-11-28T02:22:29+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T23:05:42+05:30",
+      "gmt": "2026-12-01T17:35:42+00:00"
+    },
+    "file": "posts/4924-a-triumph-ss-rajamoulis-praise-for-the-aakasamlo-oka-tara-team.html"
+  },
+  {
+    "id": 4937,
+    "type": "post",
+    "status": "publish",
+    "slug": "satvika-veeravalli-bags-two-more-geetha-arts-films-one-with-naga-chaitanya",
+    "link": "https://tfibuzzzone.com/2026/11/28/satvika-veeravalli-bags-two-more-geetha-arts-films-one-with-naga-chaitanya/",
+    "parent": null,
+    "title": "Satvika Veeravalli Bags Two More Geetha Arts Films, One With Naga Chaitanya",
+    "excerpt": "Allu Aravind says the Aakasamlo Oka Tara debutant will work on two more films with Geetha Arts, one of them with Naga Chaitanya.",
+    "date": {
+      "site": "2026-11-28T10:22:25+05:30",
+      "gmt": "2026-11-28T02:22:25+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:50+05:30",
+      "gmt": "2026-12-02T15:26:50+00:00"
+    },
+    "file": "posts/4937-satvika-veeravalli-bags-two-more-geetha-arts-films-one-with-naga-chaitanya.html"
+  },
+  {
+    "id": 4923,
+    "type": "post",
+    "status": "publish",
+    "slug": "satvika-veeravalli-on-becoming-kalpana-villagers-research-and-patience",
+    "link": "https://tfibuzzzone.com/2026/11/28/satvika-veeravalli-on-becoming-kalpana-villagers-research-and-patience/",
+    "parent": null,
+    "title": "Satvika Veeravalli on Becoming Kalpana: Villagers, Research and Patience",
+    "excerpt": "The debutant explains how she met villagers and studied people to play Kalpana, while Ruhani Sharma reacts to the response.",
+    "date": {
+      "site": "2026-11-28T10:22:22+05:30",
+      "gmt": "2026-11-28T02:22:22+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T23:10:28+05:30",
+      "gmt": "2026-12-01T17:40:28+00:00"
+    },
+    "file": "posts/4923-satvika-veeravalli-on-becoming-kalpana-villagers-research-and-patience.html"
+  },
+  {
+    "id": 4922,
+    "type": "post",
+    "status": "publish",
+    "slug": "pavan-sadineni-on-telugu-cinema-we-havent-failed-at-all",
+    "link": "https://tfibuzzzone.com/2026/11/28/pavan-sadineni-on-telugu-cinema-we-havent-failed-at-all/",
+    "parent": null,
+    "title": "Pavan Sadineni on Telugu Cinema: \"We Haven't Failed at All\"",
+    "excerpt": "The AOT director answers a post claiming TFI is failing and asks fans to celebrate the film instead of showing sympathy.",
+    "date": {
+      "site": "2026-11-28T10:22:20+05:30",
+      "gmt": "2026-11-28T02:22:20+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T23:06:09+05:30",
+      "gmt": "2026-12-01T17:36:09+00:00"
+    },
+    "file": "posts/4922-pavan-sadineni-on-telugu-cinema-we-havent-failed-at-all.html"
+  },
+  {
+    "id": 4921,
+    "type": "post",
+    "status": "publish",
+    "slug": "swapna-dutt-on-dulquer-salmaan-perfect-for-aakasamlo-oka-tara",
+    "link": "https://tfibuzzzone.com/2026/11/28/swapna-dutt-on-dulquer-salmaan-perfect-for-aakasamlo-oka-tara/",
+    "parent": null,
+    "title": "Swapna Dutt on Dulquer Salmaan: \"Perfect\" for Aakasamlo Oka Tara",
+    "excerpt": "Swapna Dutt explains why Dulquer's appetite for unusual stories made him the right fit for Krishna in AOT.",
+    "date": {
+      "site": "2026-11-28T10:22:17+05:30",
+      "gmt": "2026-11-28T02:22:17+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T23:06:02+05:30",
+      "gmt": "2026-12-01T17:36:02+00:00"
+    },
+    "file": "posts/4921-swapna-dutt-on-dulquer-salmaan-perfect-for-aakasamlo-oka-tara.html"
+  },
+  {
+    "id": 4920,
+    "type": "post",
+    "status": "publish",
+    "slug": "aot-success-meet-allu-aravind-says-the-film-has-given-producers-200-satisfaction",
+    "link": "https://tfibuzzzone.com/2026/11/28/aot-success-meet-allu-aravind-says-the-film-has-given-producers-200-satisfaction/",
+    "parent": null,
+    "title": "AOT Success Meet: Allu Aravind Says the Film Has Given Producers \"200% Satisfaction\"",
+    "excerpt": "Allu Aravind says Aakasamlo Oka Tara is holding strong on weekdays and expects awards to follow, as the team celebrates in Hyderabad.",
+    "date": {
+      "site": "2026-11-28T10:22:13+05:30",
+      "gmt": "2026-11-28T02:22:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T19:01:36+05:30",
+      "gmt": "2026-12-02T13:31:36+00:00"
+    },
+    "file": "posts/4920-aot-success-meet-allu-aravind-says-the-film-has-given-producers-200-satisfaction.html"
+  },
+  {
+    "id": 4523,
+    "type": "post",
+    "status": "publish",
+    "slug": "varanasi-release-date-postponement-april-august-2027",
+    "link": "https://tfibuzzzone.com/2026/11/27/varanasi-release-date-postponement-april-august-2027/",
+    "parent": null,
+    "title": "Varanasi Release Date: April 7 or August 2027? What Rajamouli’s Team Has Actually Confirmed",
+    "excerpt": "April 7, 2027 remains Varanasi’s announced date. Here is what the reported July–August alternatives mean, and what has not been confirmed.",
+    "date": {
+      "site": "2026-11-27T02:10:42+05:30",
+      "gmt": "2026-11-26T18:10:42+00:00"
+    },
+    "modified": {
+      "site": "2026-12-02T20:56:58+05:30",
+      "gmt": "2026-12-02T15:26:58+00:00"
+    },
+    "file": "posts/4523-varanasi-release-date-postponement-april-august-2027.html"
+  },
+  {
+    "id": 18,
+    "type": "post",
+    "status": "publish",
+    "slug": "how-to-read-a-film-review",
+    "link": "https://tfibuzzzone.com/2026/11/22/how-to-read-a-film-review/",
+    "parent": null,
+    "title": "Beyond the Verdict: How to Read a Film Review",
+    "excerpt": "Story, performance, rhythm and sound offer a richer way into a film than a score alone.",
+    "date": {
+      "site": "2026-11-22T11:59:13+05:30",
+      "gmt": "2026-11-22T03:59:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T06:50:18+05:30",
+      "gmt": "2026-12-01T01:20:18+00:00"
+    },
+    "file": "posts/18-how-to-read-a-film-review.html"
+  },
+  {
+    "id": 17,
+    "type": "post",
+    "status": "publish",
+    "slug": "worldwide-box-office-reading-guide",
+    "link": "https://tfibuzzzone.com/2026/11/22/worldwide-box-office-reading-guide/",
+    "parent": null,
+    "title": "What a Worldwide Box-Office Total Really Tells You",
+    "excerpt": "Gross, net, distributor share and release territory measure different things. Here is how to read them without losing the context.",
+    "date": {
+      "site": "2026-11-22T11:59:13+05:30",
+      "gmt": "2026-11-22T03:59:13+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T06:51:36+05:30",
+      "gmt": "2026-12-01T01:21:36+00:00"
+    },
+    "file": "posts/17-worldwide-box-office-reading-guide.html"
+  },
+  {
+    "id": 16,
+    "type": "post",
+    "status": "publish",
+    "slug": "reading-telugu-cinema-beyond-language",
+    "link": "https://tfibuzzzone.com/2026/11/22/reading-telugu-cinema-beyond-language/",
+    "parent": null,
+    "title": "Reading Telugu Cinema Beyond Language",
+    "excerpt": "How images, editing, performance, sound and subtitles carry a Telugu film to viewers who don't speak the language.",
+    "date": {
+      "site": "2026-11-22T11:59:11+05:30",
+      "gmt": "2026-11-22T03:59:11+00:00"
+    },
+    "modified": {
+      "site": "2026-12-01T06:52:37+05:30",
+      "gmt": "2026-12-01T01:22:37+00:00"
+    },
+    "file": "posts/16-reading-telugu-cinema-beyond-language.html"
+  }
+]

@@ -1,0 +1,376 @@
+{
+  "checked_date": "2026-12-03",
+  "scope": "Local WordPress 7.1.5 and SQLite on the 1,698-film catalogue replay with the public text and taxonomy snapshot. The theme and shortcodes are fixture components. Approved production poster and portrait files, production CDN latency, MySQL and provider playback were outside the lab.",
+  "browser_method": "Chromium, three cold browser contexts per page and viewport, cache disabled. 375 px uses 4x CPU throttle, 150 ms latency, 1.6 Mbps download, 0.75 Mbps upload. 1440 px uses no added throttling. Nonlocal requests are blocked in these measurements. TTFB and LCP in milliseconds. Site bytes use encodedBodySize.",
+  "baseline": [
+    {
+      "viewport_px": 375,
+      "route": "film",
+      "path": "/movies/rrr-2022/",
+      "median": {
+        "ttfb": 698,
+        "lcp": 1428,
+        "cls": 0.019,
+        "site_requests": 7,
+        "site_encoded_bytes": 188901
+      },
+      "lcp_range_ms": [
+        1324,
+        1476
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "catalogue",
+      "path": "/movies/?tfbz_year=2026",
+      "median": {
+        "ttfb": 436,
+        "lcp": 896,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 174405
+      },
+      "lcp_range_ms": [
+        864,
+        992
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "profile",
+      "path": "/people/ram-charan/",
+      "median": {
+        "ttfb": 552,
+        "lcp": 1260,
+        "cls": 0.001,
+        "site_requests": 6,
+        "site_encoded_bytes": 179608
+      },
+      "lcp_range_ms": [
+        1232,
+        1312
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "streaming",
+      "path": "/streaming-now/",
+      "median": {
+        "ttfb": 373,
+        "lcp": 1088,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 187863
+      },
+      "lcp_range_ms": [
+        1056,
+        1100
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "film",
+      "path": "/movies/rrr-2022/",
+      "median": {
+        "ttfb": 583,
+        "lcp": 716,
+        "cls": 0,
+        "site_requests": 7,
+        "site_encoded_bytes": 188901
+      },
+      "lcp_range_ms": [
+        420,
+        924
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "catalogue",
+      "path": "/movies/?tfbz_year=2026",
+      "median": {
+        "ttfb": 671,
+        "lcp": 904,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 174405
+      },
+      "lcp_range_ms": [
+        584,
+        1064
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "profile",
+      "path": "/people/ram-charan/",
+      "median": {
+        "ttfb": 589,
+        "lcp": 984,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 179608
+      },
+      "lcp_range_ms": [
+        604,
+        1116
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "streaming",
+      "path": "/streaming-now/",
+      "median": {
+        "ttfb": 307,
+        "lcp": 440,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 187863
+      },
+      "lcp_range_ms": [
+        400,
+        472
+      ]
+    }
+  ],
+  "candidate": [
+    {
+      "viewport_px": 375,
+      "route": "film",
+      "path": "/movies/rrr-2022/",
+      "median": {
+        "ttfb": 691,
+        "lcp": 1604,
+        "cls": 0.019,
+        "site_requests": 7,
+        "site_encoded_bytes": 188996
+      },
+      "lcp_range_ms": [
+        1548,
+        1864
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "catalogue",
+      "path": "/movies/?tfbz_year=2026",
+      "median": {
+        "ttfb": 473,
+        "lcp": 944,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 175147
+      },
+      "lcp_range_ms": [
+        928,
+        948
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "profile",
+      "path": "/people/ram-charan/",
+      "median": {
+        "ttfb": 365,
+        "lcp": 1084,
+        "cls": 0.001,
+        "site_requests": 6,
+        "site_encoded_bytes": 179608
+      },
+      "lcp_range_ms": [
+        1072,
+        1096
+      ]
+    },
+    {
+      "viewport_px": 375,
+      "route": "streaming",
+      "path": "/streaming-now/",
+      "median": {
+        "ttfb": 412,
+        "lcp": 1156,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 191304
+      },
+      "lcp_range_ms": [
+        1040,
+        1172
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "film",
+      "path": "/movies/rrr-2022/",
+      "median": {
+        "ttfb": 458,
+        "lcp": 568,
+        "cls": 0,
+        "site_requests": 7,
+        "site_encoded_bytes": 188996
+      },
+      "lcp_range_ms": [
+        436,
+        724
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "catalogue",
+      "path": "/movies/?tfbz_year=2026",
+      "median": {
+        "ttfb": 317,
+        "lcp": 436,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 175147
+      },
+      "lcp_range_ms": [
+        376,
+        444
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "profile",
+      "path": "/people/ram-charan/",
+      "median": {
+        "ttfb": 305,
+        "lcp": 452,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 179608
+      },
+      "lcp_range_ms": [
+        416,
+        500
+      ]
+    },
+    {
+      "viewport_px": 1440,
+      "route": "streaming",
+      "path": "/streaming-now/",
+      "median": {
+        "ttfb": 311,
+        "lcp": 480,
+        "cls": 0,
+        "site_requests": 6,
+        "site_encoded_bytes": 191304
+      },
+      "lcp_range_ms": [
+        424,
+        500
+      ]
+    }
+  ],
+  "filmography_cold_queries": [
+    {
+      "profile": "Chiranjeevi",
+      "links_before": 5,
+      "links_after": 5,
+      "sql_queries_before": 61,
+      "sql_queries_after": 13,
+      "credit_queries_before": 17,
+      "credit_queries_after": 1
+    },
+    {
+      "profile": "Puri Jagannadh",
+      "links_before": 3,
+      "links_after": 3,
+      "sql_queries_before": 61,
+      "sql_queries_after": 13,
+      "credit_queries_before": 17,
+      "credit_queries_after": 1
+    },
+    {
+      "profile": "Anil Ravipudi",
+      "links_before": 5,
+      "links_after": 5,
+      "sql_queries_before": 61,
+      "sql_queries_after": 13,
+      "credit_queries_before": 17,
+      "credit_queries_after": 1
+    },
+    {
+      "profile": "Satyadev",
+      "links_before": 5,
+      "links_after": 5,
+      "sql_queries_before": 61,
+      "sql_queries_after": 13,
+      "credit_queries_before": 17,
+      "credit_queries_after": 1
+    },
+    {
+      "profile": "Priyanka Chopra",
+      "links_before": 1,
+      "links_after": 1,
+      "sql_queries_before": 61,
+      "sql_queries_after": 13,
+      "credit_queries_before": 17,
+      "credit_queries_after": 1
+    }
+  ],
+  "catalogue_fixture_test": {
+    "test_path": "/movies/?tfbz_language=telugu&tfbz_year=2026",
+    "viewport_height_px": 812,
+    "mobile_first_result_px": [
+      {
+        "viewport_width_px": 320,
+        "y_before": 941,
+        "y_after": 627
+      },
+      {
+        "viewport_width_px": 375,
+        "y_before": 840,
+        "y_after": 578
+      }
+    ],
+    "notes": "The first-result position uses the catalogue fixture. After correcting the local shortcode double to honor its page parameter, browser traversal verified 30 different titles on page two, retained both filters, marked the active page and restored page one with browser Back. JavaScript disabled. The candidate still adapts the established live pager markup."
+  },
+  "regressions_rechecked": [
+    "WordPress SQLite matched an exact person ID encoded with escaped digits and excluded nearby IDs.",
+    "The canonical box office module executed once on the real legacy RRR body. Editorial notes and separate contextual calls were preserved.",
+    "My list uses a stable accessible name and exposes its pressed state. Five viewports passed the browser flow.",
+    "Trailer opens on request and Escape restores focus. The live provider could not be verified in the browser with the available environment."
+  ],
+  "streaming_guide_sql": {
+    "scope": "Fresh CLI process per case with the WordPress cache flushed before the shortlist render. WordPress SQLite fixture with 54 public films and 72 provider links. Baseline b04d345 filter behavior is unchanged in 2976528, the immediate pre-batching revision. This records query counts and exact rendered hash, independently of production speed.",
+    "baseline_revision": "29765282c63c32f007b6f9232d96ae7f423f0ab2",
+    "results": [
+      {
+        "case": "all",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 72,
+        "matches_baseline_html_sha256": "fe27ac167b9cc2a2ccf736c4cbe5dc6c6b8607e64679cfa72e8f097611a6daf1"
+      },
+      {
+        "case": "india_original_telugu",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 25,
+        "matches_baseline_html_sha256": "ecf5fd93fa493820b7397afa371a288390fe66f6cf02095196fc452d1ff87886"
+      },
+      {
+        "case": "india_english",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 2,
+        "matches_baseline_html_sha256": "ab746449a3323219c82021e604d6d167bc610cb08550f9f4a70883055db8e474"
+      },
+      {
+        "case": "court_singapore",
+        "before_queries": 55,
+        "after_queries": 3,
+        "listing_links": 1,
+        "matches_baseline_html_sha256": "fd3a2e1585490ce1c43a09b7d3c9ce737f2860e4041614e7bfaeedb355c389fb"
+      },
+      {
+        "case": "us_zero_results",
+        "before_queries": 55,
+        "after_queries": 1,
+        "listing_links": 0,
+        "matches_baseline_html_sha256": "b688c2532b8b52b9746db14e4b7078fca46e233746218fa2e4f39c9de4777b9a"
+      }
+    ]
+  }
+}

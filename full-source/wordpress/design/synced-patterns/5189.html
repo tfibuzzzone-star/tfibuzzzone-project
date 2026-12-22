@@ -1,0 +1,332 @@
+<!-- wp:html -->
+<style id="tfbz-browse-css">
+/* TFIBuzzZone browse pages v1 (In cinemas now / Streaming now / Coming soon). One shared pattern. */
+#tfbz-browse{--ink:#F9F9F9;--mut:#cfd0d8;--sur:#1a1d29;--line:#ffffff14;--gold:#f0d78a;color:var(--ink);font-family:Inter,-apple-system,sans-serif;max-width:none!important;margin:0!important;padding:0 0 110px!important;background:#0f1118}
+#tfbz-browse *{box-sizing:border-box}
+body:has(#tfbz-browse) .wp-block-post-title{display:none!important}
+#tfbz-browse a{color:inherit;text-decoration:none}
+.tb-wrap{max-width:1240px;margin:0 auto;padding:18px 16px 0}
+.tb-h1{font:800 clamp(28px,7vw,44px)/1.05 Inter,sans-serif!important;letter-spacing:-.02em!important;margin:0!important;color:var(--ink)!important}
+.tb-sub{font:400 14px/1.5 Inter,sans-serif;color:var(--mut);margin:6px 0 0!important}
+.tb-tabs{display:flex;gap:6px;margin:16px 0 0;padding:4px;border-radius:999px;background:var(--sur);border:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tb-tabs a{flex:1 0 auto;text-align:center;min-height:42px;display:flex;align-items:center;justify-content:center;padding:0 14px;border-radius:999px;font:700 14px Inter,sans-serif;color:var(--mut)!important;white-space:nowrap}
+.tb-tabs a[aria-current=page]{background:var(--ink);color:#0f1118!important}
+.tb-svc{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:18px 2px 4px;margin:0}
+.tb-svc[hidden]{display:none}
+.tb-svc button{all:unset;cursor:pointer;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:6px;width:66px;font:600 12px/1.2 Inter,sans-serif;color:var(--mut);text-align:center}
+.tb-svc button i{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:900 15px Inter,sans-serif;font-style:normal;background:radial-gradient(circle at 35% 28%,#2b2f3d,#0b0c11 70%);box-shadow:0 0 0 2px #ffffff22,0 10px 18px -10px #000;transition:transform .2s,box-shadow .2s}
+.tb-svc button[aria-pressed=true] i{box-shadow:0 0 0 3px var(--gold),0 10px 18px -10px #000;transform:scale(1.05)}
+.tb-svc button[aria-pressed=true]{color:var(--ink)}
+.tb-svc button:focus-visible i{outline:2px solid var(--gold);outline-offset:3px}
+.tb-bar{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:8px;margin:14px -16px 0;padding:10px 16px;background:#0f1118f2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+@media(min-width:601px){.admin-bar .tb-bar{top:var(--wp-admin--admin-bar--height,32px)}}
+.tb-bar button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #ffffff2e;font:700 14px Inter,sans-serif;color:var(--ink);white-space:nowrap}
+.tb-bar button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tb-bar .tb-badge{min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:#0f1118;font:800 12px/20px Inter,sans-serif;text-align:center;padding:0 6px}
+.tb-bar .tb-badge[hidden]{display:none}
+.tb-count{margin-left:auto;font:500 13px Inter,sans-serif;color:var(--mut);white-space:nowrap}
+.tb-chips{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0 0}
+.tb-chips button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:999px;background:#f0d78a1f;color:var(--gold);font:600 13px Inter,sans-serif}
+.tb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;padding:18px 0 0;list-style:none;margin:0}
+@media(min-width:700px){.tb-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.tb-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 20px}.tb-wrap{padding:28px 60px 0}.tb-bar{margin:14px -60px 0;padding:10px 60px}}
+.tb-card{min-width:0;display:flex;flex-direction:column;gap:8px}
+.tb-card .tb-t{margin-top:8px!important}
+.tb-art{display:block;position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 1px 0 #ffffff29 inset,0 0 0 1px #ffffff12,0 22px 30px -16px #000}
+.tb-art img{width:100%;height:100%;object-fit:cover;display:block}
+.tb-art img.yt{transform:scale(1.34)}
+.tb-art::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000c 0%,#0000 40%);pointer-events:none}
+.tb-sc{position:absolute;left:8px;top:8px;z-index:3;min-width:44px;height:30px;padding:0 8px;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:2px;background:#0f1118e6;border:1px solid #f0d78a77;font:800 14px Inter,sans-serif;color:var(--gold)}
+.tb-sc small{font:600 10px Inter,sans-serif;color:var(--mut)}
+.tb-sc.no{border-color:#ffffff2e;color:var(--mut);font-weight:600;font-size:11px}
+.tb-plat{position:absolute;right:8px;top:8px;z-index:3;height:26px;padding:0 8px;border-radius:13px;display:flex;align-items:center;font:900 11px Inter,sans-serif;background:#0f1118e6}
+.tb-play{all:unset;cursor:pointer;position:absolute;left:8px;bottom:8px;z-index:3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#0009;border:2px solid #fff;color:#fff;font-size:15px}
+.tb-play:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tb-t{font:700 15px/1.25 Inter,sans-serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+.tb-d{font:500 13px/1.3 Inter,sans-serif;color:var(--mut);margin:-4px 0 0}
+.tb-g{font:400 12px/1.3 Inter,sans-serif;color:#a9acbb;margin:-6px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-acts{display:flex;gap:6px;margin-top:auto}
+.tb-acts a,.tb-acts button{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:4px;border-radius:10px;font:700 13px Inter,sans-serif;white-space:nowrap}
+.tb-acts .tb-wl{background:#ffffff12;color:var(--ink);border:1px solid #ffffff26}
+.tb-acts .tb-wl[aria-pressed=true]{background:#2f3a2c;color:#d8f0c4;border-color:#6b8f55}
+.tb-acts .tb-go{background:var(--gold);color:#0f1118}
+#tfbz-browse .tb-acts .tb-go{color:#0f1118}#tfbz-browse .tb-t a{color:var(--ink)}
+.tb-acts a:focus-visible,.tb-acts button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tb-empty,.tb-load{padding:40px 16px;text-align:center;color:var(--mut);font:400 15px/1.5 Inter,sans-serif}
+.tb-note{font:400 12px/1.5 Inter,sans-serif;color:#a9acbb;margin:26px 0 0}
+/* bottom sheet */
+.tb-scrim{position:fixed;inset:0;z-index:100040;background:#000a;opacity:0;pointer-events:none;transition:opacity .25s}
+.tb-scrim.on{opacity:1;pointer-events:auto}
+.tb-sheet{position:fixed;left:0;right:0;bottom:0;z-index:100041;max-height:86vh;display:flex;flex-direction:column;background:#161a24;color:var(--ink);border-radius:20px 20px 0 0;box-shadow:0 -20px 40px #000c;transform:translateY(105%);transition:transform .28s cubic-bezier(.25,.46,.45,.94);visibility:hidden;font-family:Inter,sans-serif}
+.tb-sheet.on{transform:none;visibility:visible}
+@media(min-width:700px){.tb-sheet{left:50%;right:auto;width:520px;bottom:24px;border-radius:20px;transform:translate(-50%,120%)}.tb-sheet.on{transform:translate(-50%,0)}}
+.tb-sheet .sh-grab{width:40px;height:4px;border-radius:2px;background:#ffffff40;margin:10px auto 0}
+.tb-sheet .sh-top{display:flex;align-items:center;justify-content:space-between;padding:8px 18px 10px;border-bottom:1px solid var(--line)}
+.tb-sheet .sh-top b{font:800 18px Inter,sans-serif}
+.tb-sheet .sh-x{all:unset;cursor:pointer;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:#ffffff12}
+.tb-sheet .sh-body{overflow-y:auto;overscroll-behavior:contain;padding:6px 18px 10px}
+.tb-sheet fieldset{border:0;margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.tb-sheet fieldset[hidden]{display:none}
+.tb-sheet legend{font:700 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);padding:0 0 6px}
+.tb-sheet label{display:flex;align-items:center;gap:12px;min-height:46px;font:500 15px Inter,sans-serif;color:var(--ink);cursor:pointer}
+.tb-sheet input{width:22px;height:22px;accent-color:#f0d78a;margin:0;flex:0 0 auto}
+.tb-sheet .sh-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+.tb-sheet .sh-foot{display:flex;gap:10px;padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.tb-sheet .sh-foot button{all:unset;box-sizing:border-box;cursor:pointer;flex:1;min-height:50px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:800 15px Inter,sans-serif}
+.tb-sheet .sh-clear{border:1px solid #ffffff40;color:var(--ink)}
+.tb-sheet .sh-apply{background:var(--gold);color:#0f1118;flex:1.6!important}
+.tb-sheet button:focus-visible,.tb-sheet input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* trailer modal */
+.tb-modal{position:fixed;inset:0;z-index:100060;display:none;align-items:center;justify-content:center;background:#000e;padding:16px}
+.tb-modal.on{display:flex}
+.tb-modal .mi{position:relative;width:min(960px,100%);aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.tb-modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tb-modal .mx{all:unset;cursor:pointer;position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:26px;color:#fff;background:#ffffff1f}
+.tb-modal .mt{position:absolute;left:16px;top:22px;font:700 15px Inter,sans-serif;color:#fff;max-width:70%}
+html.tb-lock,html.tb-lock body{overflow:hidden!important}
+@media(prefers-reduced-motion:reduce){.tb-sheet,.tb-scrim{transition:none}}
+
+/* Shared movie grid 30/3/4/6 */
+#tfbz-browse .tb-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px 12px!important}
+#tfbz-browse .tb-card{position:relative;container-type:inline-size;min-width:0}
+#tfbz-browse .tb-play{top:calc(150cqi - 50px);bottom:auto;left:4px}
+#tfbz-browse .tb-art{border-radius:10px!important}
+#tfbz-browse .tb-t{font-size:13px!important}
+#tfbz-browse .tb-acts{min-width:0}
+#tfbz-browse .tb-pager{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px;margin:24px 0;font:600 13px Inter,system-ui,sans-serif}
+#tfbz-browse .tb-pager[hidden]{display:none!important}
+#tfbz-browse .tb-pager button{min-height:44px;padding:0 14px;border:1px solid #ffffff30;border-radius:8px;background:#252833;color:#F9F9F9;cursor:pointer}
+#tfbz-browse .tb-pager button:disabled{opacity:.45;cursor:default}
+@media(max-width:699px){#tfbz-browse .tb-acts{flex-direction:column}#tfbz-browse .tb-acts a,#tfbz-browse .tb-acts button{font-size:11px!important;min-height:44px!important}#tfbz-browse .tb-sc{left:4px;top:4px;padding:0 4px;font-size:11px;min-width:0}#tfbz-browse .tb-plat{right:4px;top:34px;font-size:9px;padding:0 4px}#tfbz-browse .tb-sc.no{max-width:calc(100% - 8px)!important;white-space:nowrap;font-size:9px!important}}
+@media(min-width:700px){#tfbz-browse .tb-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:28px 18px!important}}
+@media(min-width:1000px){#tfbz-browse .tb-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:32px 20px!important}}
+/* clean poster candidate v1 */
+#tfbz-browse .tb-art::after{display:none}
+#tfbz-browse .tb-art img{object-fit:contain}
+#tfbz-browse .tb-art img.yt{transform:none}
+#tfbz-browse .tb-art{transition:transform .2s,border-color .2s}
+#tfbz-browse .tb-clean-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+#tfbz-browse .tb-clean-meta .tb-sc,#tfbz-browse .tb-clean-meta .tb-plat{position:static!important;height:auto;min-height:20px;max-width:100%;min-width:0;padding:2px 4px;background:none;border:none;border-radius:0;font-size:11px;white-space:normal}
+#tfbz-browse .tb-clean-meta .tb-sc.no{font-size:10px!important}
+#tfbz-browse .tb-clean-toggle{margin-left:auto;min-height:44px;min-width:44px;border:0;background:transparent;color:var(--ink);cursor:pointer;font:600 11px Inter,sans-serif}
+#tfbz-browse .tb-clean-panel{display:none;flex-direction:column;gap:6px}
+#tfbz-browse .tb-clean-open .tb-clean-panel{display:flex}
+#tfbz-browse .tb-clean-panel .tb-play{position:static!important;width:100%;height:44px;border:1px solid #ffffff30;border-radius:8px;font:600 12px Inter,sans-serif;background:#ffffff12}
+#tfbz-browse .tb-clean-toggle:focus-visible{outline:2px solid var(--gold)}
+@media(hover:hover) and (pointer:fine){#tfbz-browse .tb-card:hover .tb-clean-panel{display:flex}#tfbz-browse .tb-card:hover .tb-art{transform:scale(1.035);box-shadow:0 0 0 2px var(--gold)}}
+@media(prefers-reduced-motion:reduce){#tfbz-browse .tb-art{transition:none;transform:none!important}}
+
+/* recording feedback: correct artwork aspect and compact card rhythm */
+#tfbz-browse .tb-art.tb-still{aspect-ratio:16/9}
+#tfbz-browse .tb-art.tb-still img{object-fit:contain;background:#101117}
+#tfbz-browse .tb-clean-meta{gap:2px}
+#tfbz-browse .tb-clean-toggle{font-size:19px;line-height:1;min-width:44px;min-height:44px;padding:0}
+#tfbz-browse .tb-card{gap:4px}
+#tfbz-browse .tb-card .tb-t{margin-top:4px!important}
+#tfbz-browse .tb-card .tb-d,#tfbz-browse .tb-card .tb-g{margin:0}
+@media(max-width:699px){#tfbz-browse .tb-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px 12px!important}#tfbz-browse .tb-t{font-size:14px!important}#tfbz-browse .tb-d{font-size:12px}}
+/* Browse card parity v1: fixed title, rating, provider and options positions */
+#tfbz-browse .tb-t{min-height:2.7em;line-height:1.35!important}
+#tfbz-browse .tb-clean-meta{display:grid!important;grid-template-columns:minmax(0,1fr) 40px 44px;align-items:center;min-height:44px;gap:0}
+#tfbz-browse .tb-clean-meta .tb-sc{grid-column:1;grid-row:1;font:650 12px/1.3 Inter,system-ui,sans-serif!important;color:#f0d78a}
+#tfbz-browse .tb-clean-meta .tb-sc.no{color:#a9acbb;font:400 10px/1.3 Inter,system-ui,sans-serif!important}
+#tfbz-browse .tb-clean-meta .tb-plat{grid-column:2;grid-row:1;display:grid;place-items:center;width:40px;padding:0;font:750 12px/1 Inter,system-ui,sans-serif!important}
+#tfbz-browse .tb-clean-meta .tb-clean-toggle{grid-column:3;grid-row:1;font-size:23px;color:#f5f5f0}
+#tfbz-browse .tb-clean-panel .tb-play{color:#f5f5f0;background:transparent!important;border:1px solid #ffffff30}
+@media(max-width:360px){#tfbz-browse .tb-clean-meta{grid-template-columns:minmax(0,1fr) 36px 44px}}
+/* UX: direct provider action, native poster navigation, search and recovery. */
+#tfbz-browse .tb-quick-search{display:block;width:100%;box-sizing:border-box;min-height:44px;padding:0 12px;margin:10px 0;border:1px solid #ffffff30;border-radius:9px;background:#171a24;color:#f5f5f0;font:400 16px/1.4 Inter,system-ui,sans-serif}
+#tfbz-browse .tb-clean-meta a.tb-plat{min-height:44px!important;min-width:40px;display:grid!important;place-items:center;text-decoration:none}
+#tfbz-browse .tb-reset{display:block;margin:12px auto 0;min-height:44px;padding:0 14px;border:1px solid #ffffff40;border-radius:8px;background:#252833;color:#f5f5f0;cursor:pointer}
+#tfbz-browse :is(.tb-reset,.tb-quick-search,.tb-clean-meta a):focus-visible{outline:2px solid #d4af37;outline-offset:2px}
+#tfbz-browse .tb-art-fallback{display:grid;place-items:center;min-height:100%;height:100%;padding:14px;text-align:center;background:#202532;color:#f9f9f9;font-weight:700}
+</style>
+<script id="tfbz-browse-js">
+(function(){
+var d=document;
+var MODES={
+ cinemas:{path:'/in-cinemas/',tab:'In cinemas',h1:'In cinemas now',sub:'Today’s Hyderabad showtimes and theatrical releases from the last 30 days.',row:'Now in Cinemas',date:'Released'},
+ streaming:{path:'/streaming-now/',tab:'Streaming',h1:'New on streaming',sub:'Arrived on streaming in India in the last 30 days. Availability can differ by country.',row:'New on OTT',date:'Streaming from'},
+ upcoming:{path:'/coming-soon/',tab:'Coming soon',h1:'Coming soon',sub:'Next theatrical releases, soonest first. Dates can change.',row:'Coming soon',date:'Releases'}
+};
+var PLAT={netflix:['Netflix','N','#E50914'],primevideo:['Prime Video','prime','#1FA2F1'],jiohotstar:['JioHotstar','JH','#3d7bff'],hotstar:['JioHotstar','JH','#3d7bff'],aha:['aha','aha','#ff6d00'],zee5:['ZEE5','Z5','#a24bf0'],sonyliv:['SonyLIV','LIV','#e8e8e8'],etvwin:['ETV Win','WIN','#ffcc00'],sunnxt:['Sun NXT','SUN','#ff9800'],bookmyshow:['BookMyShow','BMS','#F34A58'],district:['District','D','#e8e8e8']};
+/* film-record slugs for new releases whose homepage card still points at a ticket/OTT page (same map as homepage v11) */
+var SLUGS={"sidhu gadi love story":"sidhu-gaadi-love-story-2026","modern missamma":"modern-missamma-2026","o.m operation mole":"om-operation-mole-2026","ene repeat":"ene-repeat-2026","garividi lakshmi":"garividi-lakshmi-2026","418":"418-2026","crazy kalyanam":"crazy-kalyanam-2026","anumana pakshi":"anumana-pakshi-2026","mayookha":"mayookha-2026","#cult":"cult-2026"};
+var root=d.getElementById('tfbz-browse');if(!root||root.dataset.init)return;root.dataset.init='1';
+var mode=MODES[root.dataset.mode]?root.dataset.mode:'cinemas';
+function el(t,c,x){var e=d.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function slugify(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function fmt(iso){if(!iso)return'';var t=new Date(iso+'T00:00:00');if(isNaN(t))return'';var o={day:'numeric',month:'short'};if(t.getFullYear()!==new Date().getFullYear())o.year='numeric';return t.toLocaleDateString('en-GB',o)}
+var KEY='tfbz-watchlist';function wl(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')||[]}catch(e){return[]}}function wsave(l){try{localStorage.setItem(KEY,JSON.stringify(l.slice(0,40)))}catch(e){}}
+/* ---- layout ---- */
+var wrap=el('div','tb-wrap');root.appendChild(wrap);
+var h1=el('h1','tb-h1');var sub=el('p','tb-sub');wrap.appendChild(h1);wrap.appendChild(sub);
+var tabs=el('nav','tb-tabs');tabs.setAttribute('aria-label','Browse');wrap.appendChild(tabs);
+Object.keys(MODES).forEach(function(k){var a=el('a',null,MODES[k].tab);a.href=MODES[k].path;a.dataset.k=k;a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;e.preventDefault();setMode(k,true)});tabs.appendChild(a)});
+var svc=el('div','tb-svc');svc.setAttribute('role','group');svc.setAttribute('aria-label','Filter by service');svc.hidden=true;wrap.appendChild(svc);
+var search=el('input','tb-quick-search');search.type='search';search.placeholder='Find a movie…';search.setAttribute('aria-label','Find a movie in this list');wrap.appendChild(search);var searchTimer;search.addEventListener('input',function(){clearTimeout(searchTimer);searchTimer=setTimeout(function(){render()},100)});var bar=el('div','tb-bar');var fb=el('button');fb.type='button';fb.setAttribute('aria-haspopup','dialog');fb.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters';var badge=el('span','tb-badge');badge.hidden=true;fb.appendChild(badge);
+var sb=el('button');sb.type='button';sb.setAttribute('aria-haspopup','dialog');var cnt=el('span','tb-count');cnt.setAttribute('aria-live','polite');
+bar.appendChild(fb);bar.appendChild(sb);bar.appendChild(cnt);wrap.appendChild(bar);
+var chips=el('div','tb-chips');wrap.appendChild(chips);
+var grid=el('ul','tb-grid');grid.setAttribute('aria-label','Films');wrap.appendChild(grid);var pager=el('nav','tb-pager');pager.setAttribute('aria-label','Movie pages');pager.hidden=true;wrap.appendChild(pager);var moviePage=1,perPage=30;
+var load=el('p','tb-load','Loading films…');wrap.appendChild(load);
+wrap.appendChild(el('p','tb-note','Critic ratings are out of 5 and appear once a film has 5 verified critic reviews. Fans score opens after 100 moderated votes. Listings follow the TFIBuzzZone homepage and update with it.'));
+/* ---- sheet ---- */
+var scrim=el('div','tb-scrim'),sh=el('div','tb-sheet');sh.setAttribute('role','dialog');sh.setAttribute('aria-modal','true');sh.setAttribute('aria-label','Filters');sh.inert=true;
+sh.innerHTML='<div class="sh-grab" aria-hidden="true"></div><div class="sh-top"><b>Filters</b><button type="button" class="sh-x" aria-label="Close filters">×</button></div><div class="sh-body"><fieldset class="f-sort"><legend>Sort by</legend></fieldset><fieldset class="f-plat"><legend>Service</legend><div class="sh-grid"></div></fieldset><fieldset class="f-genre"><legend>Genre</legend><div class="sh-grid"></div></fieldset><fieldset class="f-score"><legend>Critic Meter</legend></fieldset></div><div class="sh-foot"><button type="button" class="sh-clear">Clear all</button><button type="button" class="sh-apply">Show films</button></div>';
+d.body.appendChild(scrim);d.body.appendChild(sh);
+var modal=el('div','tb-modal');modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label','Trailer');modal.innerHTML='<div class="mi"></div><p class="mt"></p><button type="button" class="mx" aria-label="Close trailer">×</button>';d.body.appendChild(modal);
+var SORTS={new:'Newest first',old:'Oldest first',score:'Highest critic score',az:'A–Z'};
+var SCORES={any:'Any',has:'Has a score',s7:'3.5/5 and above'};
+var ALL={},state={},draft={};
+function def(){return {sort:mode==='upcoming'?'old':'new',plat:[],genre:[],score:'any'}}
+function radios(fs,name,map){fs.querySelectorAll('label').forEach(function(l){l.remove()});Object.keys(map).forEach(function(k){var l=el('label');var i=el('input');i.type='radio';i.name=name;i.value=k;l.appendChild(i);l.appendChild(d.createTextNode(map[k]));fs.appendChild(l)})}
+function checks(box,name,list){box.textContent='';list.forEach(function(v){var l=el('label');var i=el('input');i.type='checkbox';i.name=name;i.value=v;l.appendChild(i);l.appendChild(d.createTextNode(v));box.appendChild(l)})}
+radios(sh.querySelector('.f-sort'),'tb-sort',SORTS);radios(sh.querySelector('.f-score'),'tb-score',SCORES);
+function readSheet(){var s={sort:(sh.querySelector('[name=tb-sort]:checked')||{}).value||'new',score:(sh.querySelector('[name=tb-score]:checked')||{}).value||'any',plat:[],genre:[]};sh.querySelectorAll('[name=tb-plat]:checked').forEach(function(i){s.plat.push(i.value)});sh.querySelectorAll('[name=tb-genre]:checked').forEach(function(i){s.genre.push(i.value)});return s}
+function writeSheet(s){sh.querySelectorAll('input').forEach(function(i){i.checked=i.type==='radio'?(i.name==='tb-sort'?i.value===s.sort:i.value===s.score):(i.name==='tb-plat'?s.plat.indexOf(i.value)>=0:s.genre.indexOf(i.value)>=0)});updApply()}
+function updApply(){sh.querySelector('.sh-apply').textContent='Show '+filter(readSheet()).length+' films'}
+sh.addEventListener('change',updApply);
+var lastF=null;
+function openSheet(focusSel){lastF=d.activeElement;writeSheet(state);sh.inert=false;sh.classList.add('on');scrim.classList.add('on');d.documentElement.classList.add('tb-lock');setTimeout(function(){var t=sh.querySelector(focusSel||'.sh-x');if(t)t.focus()},60)}
+function closeSheet(){sh.classList.remove('on');scrim.classList.remove('on');d.documentElement.classList.remove('tb-lock');sh.inert=true;if(lastF)lastF.focus()}
+fb.addEventListener('click',function(){openSheet()});sb.addEventListener('click',function(){openSheet('[name=tb-sort]:checked')});
+sh.querySelector('.sh-x').addEventListener('click',closeSheet);scrim.addEventListener('click',closeSheet);
+sh.querySelector('.sh-clear').addEventListener('click',function(){writeSheet(def())});
+sh.querySelector('.sh-apply').addEventListener('click',function(){state=readSheet();render();closeSheet()});
+d.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(modal.classList.contains('on'))closeModal();else if(sh.classList.contains('on'))closeSheet()});
+function openModal(id,title){var mi=modal.querySelector('.mi');mi.textContent='';var f=el('iframe');f.title=title+' trailer';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';mi.appendChild(f);modal.querySelector('.mt').textContent=title;lastF=d.activeElement;modal.classList.add('on');d.documentElement.classList.add('tb-lock');modal.querySelector('.mx').focus()}
+function closeModal(){modal.classList.remove('on');modal.querySelector('.mi').textContent='';d.documentElement.classList.remove('tb-lock');if(lastF)lastF.focus()}
+modal.querySelector('.mx').addEventListener('click',closeModal);modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+/* ---- data ---- */
+function indianDay(){
+ return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+}
+function isoDay(value){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return '';
+ var time=Date.parse(value+'T00:00:00Z');
+ return Number.isFinite(time)&&new Date(time).toISOString().slice(0,10)===value?value:'';
+}
+function ageOn(day,date){return (Date.parse(day+'T00:00:00Z')-Date.parse(date+'T00:00:00Z'))/86400000}
+function filmKey(title){return title.toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu,'')}
+function parseHome(html){
+ var doc=new DOMParser().parseFromString(html,'text/html'),home=doc.querySelector('#tfbzdh')||doc;
+ var today=indianDay(),out={},catalog={};
+ var cinemaRows='.tfbz-release-grid,.dh-row[aria-label="Recent cinema releases"],.dh-row[aria-label="Now in Cinemas"]';
+ function add(list,seen,film){
+  var key=filmKey(film.title);
+  if(!seen.has(key)){seen.add(key);list.push(film)}
+ }
+ Object.keys(MODES).forEach(function(k){
+  var row=home.querySelector(k==='cinemas'?cinemaRows:'.dh-row[aria-label="'+MODES[k].row+'"]');
+  var list=[],seen=new Set();
+  if(row)Array.from(row.children).forEach(function(c){
+   var cap=c.querySelector('.dh-cap');if(!cap)return;
+   var small=cap.querySelector('small');
+   var title=Array.from(cap.childNodes).filter(function(n){return n.nodeType===3}).map(function(n){return n.textContent}).join('').trim();
+   if(!title)return;
+   var mv=c.querySelector('a[href^="/movies/"]'),slug=mv&&mv.getAttribute('href').match(/^\/movies\/([^\/?#]+)/);
+   slug=slug&&slug[1];
+   var img=c.querySelector('img'),tv=c.querySelector('[data-dh-video]'),cta=c.querySelector('.dh-watchcta');
+   var platform=cta&&cta.className.match(/dh-logo-([a-z0-9]+)/);
+   var label=small?small.textContent.trim():'';
+   var platformKey=platform?platform[1]:label.split('·').pop().trim().toLowerCase().replace(/[^a-z0-9]/g,'');
+   var date=isoDay(c.getAttribute('data-watch-date')||c.getAttribute('data-release')||'');
+   var art=c.querySelector('a.dh-f');
+   var film={title:title,slug:slug,want:slug||SLUGS[title.toLowerCase()]||null,img:img?img.getAttribute('src'):'',yt:tv?tv.getAttribute('data-dh-video'):null,plat:PLAT[platformKey]?platformKey:null,go:cta?cta.getAttribute('href'):null,date:date,small:label,ext:!mv&&art?art.getAttribute('href'):null,genres:[],score:null,n:0,poster:null};
+   catalog[filmKey(title)]=catalog[filmKey(title)]||film;
+   if(k==='upcoming'){
+    if(date&&date<=today)return;
+    if(!date&&(c.hasAttribute('data-release')||!/(?:to be announced|to be confirmed|\btba\b)/i.test(label)))return;
+   }else{
+    if(!date)return;
+    var age=ageOn(today,date);
+    if(age<0||age>=30)return;
+   }
+   add(list,seen,film);
+  });
+  out[k]=list;
+ });
+ var schedule=home.querySelector('.tfbz-showtimes[data-watch-date="'+today+'"]');
+ if(schedule){
+  var screenings=[],seen=new Set();
+  schedule.querySelectorAll('.tfbz-showtimes-item').forEach(function(item){
+   var title=item.querySelector('h3')?.textContent.trim();
+   var cinema=item.querySelector('p')?.textContent.trim();
+   var booking=item.querySelector('a[href]');
+   var times=Array.from(item.querySelectorAll('time[datetime]')).filter(function(t){return t.dateTime.slice(0,10)===today}).map(function(t){return t.textContent.trim()});
+   if(!title||!cinema||!booking||!times.length)return;
+   var key=filmKey(title);
+   var previous=screenings.find(function(f){return filmKey(f.title)===key});
+   var note=cinema+' · '+times.join(', ');
+   if(previous){previous.showtimes.push(note);return}
+   var known=catalog[key]||{title:title,genres:[],score:null,n:0,poster:null};
+   add(screenings,seen,Object.assign({},known,{screening:true,showtimes:[note],date:today,go:booking.getAttribute('href'),plat:'bookmyshow'}));
+  });
+  out.cinemas.forEach(function(film){add(screenings,seen,film)});
+  out.cinemas=screenings;
+  out.upcoming=out.upcoming.filter(function(film){return !seen.has(filmKey(film.title))});
+ }
+ return out;
+}
+function enrich(all){var want=[];Object.keys(all).forEach(function(k){all[k].forEach(function(f){if(f.want&&want.indexOf(f.want)<0)want.push(f.want)})});if(!want.length)return Promise.resolve(all);
+ var u='/wp-json/wp/v2/tfbz-movies?per_page=100&slug='+want.map(encodeURIComponent).join(',')+'&_fields=slug,content,_links,_embedded&_embed=wp:term,wp:featuredmedia';
+ return fetch(u,{credentials:'same-origin'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return[]}).then(function(rows){var by={};(rows||[]).forEach(function(r){by[r.slug]=r});
+  Object.keys(all).forEach(function(k){all[k].forEach(function(f){var r=by[f.want];if(!r)return;f.slug=f.want;
+   var E=r._embedded||{};(E['wp:term']||[]).forEach(function(g){(g||[]).forEach(function(t){if(t.taxonomy==='tfbz_film_genre'&&f.genres.indexOf(t.name)<0)f.genres.push(t.name)})});
+   var md=E['wp:featuredmedia']&&E['wp:featuredmedia'][0];var src=md&&(md.media_details&&md.media_details.sizes&&(md.media_details.sizes.medium_large||md.media_details.sizes.medium||{}).source_url||md.source_url);if(src){try{if(new URL(src,location.href).origin===location.origin)f.poster=src}catch(e){}}
+   var doc=new DOMParser().parseFromString(r.content&&r.content.rendered||'','text/html');var m=doc.querySelector('.tfbz-meter-critic');var st=m&&m.querySelector(':scope > p strong');var mm=st&&st.textContent.trim().match(/^(\d+(?:\.\d+)?)\s*\/\s*(10|5)$/);var n=null;
+   if(m)[].forEach.call(m.querySelectorAll(':scope > p'),function(p){var x=p.textContent.match(/^\s*(\d+)\s+verified reviews?/i);if(x&&n===null)n=+x[1]});
+   f.n=n||0;if(mm&&n>=5)f.score=+mm[1]/(mm[2]==='10'?2:1)})});return all})}
+/* ---- render ---- */
+function filter(s){var L=ALL[mode]||[];var q=search.value.trim().toLowerCase();var r=L.filter(function(f){if(q&&f.title.toLowerCase().indexOf(q)<0)return false;if(s.plat.length&&s.plat.indexOf(PLAT[f.plat]?PLAT[f.plat][0]:'')<0)return false;if(s.genre.length&&!f.genres.some(function(g){return s.genre.indexOf(g)>=0}))return false;if(s.score==='has'&&f.score==null)return false;if(s.score==='s7'&&!(f.score>=3.5))return false;return true});
+ r.sort(function(a,b){if(s.sort==='az')return a.title.localeCompare(b.title);if(s.sort==='score')return (b.score==null?-1:b.score)-(a.score==null?-1:a.score)||(b.date>a.date?1:-1);if(!a.date!==!b.date)return a.date?-1:1;if(s.sort==='old')return a.date<b.date?-1:a.date>b.date?1:0;if(mode==='cinemas'&&!!a.screening!==!!b.screening)return a.screening?-1:1;return a.date<b.date?1:a.date>b.date?-1:0});return r}
+function dateLine(f){if(f.screening)return 'Showtimes today · '+f.showtimes.join(' | ');var t=fmt(f.date);if(mode==='streaming'){var p=PLAT[f.plat];return (p?'On '+p[0]:'Streaming')+(t?' · '+t:'')}if(mode==='upcoming')return t?'Releases '+t:(f.small||'Date to be confirmed');return t?'Released '+t:f.small}
+function card(f){var li=el('li','tb-card');var href=f.slug?'/movies/'+f.slug+'/':(f.ext||f.go||'#');var art=el('a','tb-art');art.href=href;if(!f.slug&&/^https?:/.test(href)){art.target='_blank';art.rel='noopener noreferrer'}art.setAttribute('aria-label',f.title+(f.slug?' film page':' listing'));
+ var im=el('img');im.alt=f.title+(f.poster?' poster':' trailer still');im.loading='lazy';im.decoding='async';if(f.poster||f.img)im.src=f.poster||f.img;if(!f.poster){art.classList.add("tb-still");im.addEventListener("load",function(){art.classList.toggle("tb-still",im.naturalWidth>=im.naturalHeight)});if(im.complete&&im.naturalWidth)art.classList.toggle("tb-still",im.naturalWidth>=im.naturalHeight)}if(!f.poster&&/ytimg/.test(f.img))im.className='yt';if(f.poster||f.img)art.appendChild(im);else art.appendChild(el('span','tb-art-fallback',f.title));
+ var sc=el('span','tb-sc');if(f.score!=null){sc.textContent='★ '+String(Number(f.score.toFixed(2)));sc.setAttribute('aria-label','Critic Meter '+String(Number(f.score.toFixed(2)))+' out of 5, '+f.n+' verified reviews');sc.title=sc.getAttribute('aria-label')}else{sc.classList.add('no');sc.textContent=f.pendingEnrich?'Checking score…':(f.n?f.n+'/5 reviews':'No score yet');sc.setAttribute('aria-label',f.pendingEnrich?'Checking verified critic score':(f.n?f.n+' of 5 verified reviews needed for a score':'No critic score yet'))}var meta=el("div","tb-clean-meta");meta.appendChild(sc);
+ var p=PLAT[f.plat];if(p&&mode!=='upcoming'){var pl=el(f.go?'a':'span','tb-plat',p[1]);if(f.go){pl.href=f.go;pl.target='_blank';pl.rel='noopener noreferrer'}pl.style.color=p[2];pl.setAttribute('aria-label',(f.go?(mode==='cinemas'?'Book tickets on ':'Watch on '):'Provider: ')+p[0]+', '+f.title);pl.title=p[0];meta.appendChild(pl)}
+ li.appendChild(art);
+ var reveal=el('button','tb-clean-toggle','⋯');reveal.type='button';reveal.setAttribute('aria-label','More options for '+f.title);reveal.setAttribute('aria-expanded','false');meta.appendChild(reveal);
+ var actionsPanel=el("div","tb-clean-panel");
+ if(f.yt&&mode!=="upcoming"){var pb=el('button','tb-play','▶');pb.type='button';pb.setAttribute('aria-label','Play '+f.title+' trailer');pb.dataset.dhVideo=f.yt;pb.dataset.dhVideoTitle=f.title+' · Trailer';pb.textContent="▶ Trailer";actionsPanel.appendChild(pb)}
+ var tt=el('h2','tb-t');var ta=el('a',null,f.title);ta.href=href;if(art.target)ta.target='_blank',ta.rel='noopener noreferrer';tt.appendChild(ta);li.appendChild(tt);li.appendChild(meta);
+ li.appendChild(el('p','tb-d',dateLine(f)));if(f.genres.length)li.appendChild(el('p','tb-g',f.genres.slice(0,3).join(' · ')));
+ var acts=el('div','tb-acts');var key=f.slug||slugify(f.title);var b=el('button','tb-wl');b.type='button';
+ function sync(){var on=wl().some(function(o){return o.slug===key});b.setAttribute('aria-pressed',on);b.textContent=on?'✓ Listed':'+ My list';b.setAttribute('aria-label',(on?'Remove ':'Add ')+f.title+(on?' from':' to')+' My list')}
+ b.addEventListener('click',function(){var l=wl(),i=l.findIndex(function(o){return o.slug===key});if(i<0)l.unshift({slug:key,title:f.title,img:f.poster||f.img});else l.splice(i,1);wsave(l);sync()});sync();acts.appendChild(b);
+ if(f.go&&mode!=='upcoming'){var g=el('a','tb-go',mode==='cinemas'?'Tickets':'Watch');g.href=f.go;g.target='_blank';g.rel='noopener noreferrer';g.setAttribute('aria-label',(mode==='cinemas'?'Book tickets for ':'Watch ')+f.title+(p?' on '+p[0]:''));acts.appendChild(g)}
+ else if(f.yt&&mode==='upcoming'){var tr=el('button','tb-go','▶ Trailer');tr.type='button';tr.setAttribute('aria-label','Play '+f.title+' trailer');tr.dataset.dhVideo=f.yt;tr.dataset.dhVideoTitle=f.title+' · Trailer';acts.appendChild(tr)}
+ actionsPanel.appendChild(acts);li.appendChild(actionsPanel);function togglePreview(){var on=li.classList.toggle("tb-clean-open");reveal.setAttribute("aria-expanded",String(on));reveal.textContent=on?"×":"⋯"}reveal.addEventListener("click",togglePreview);li.addEventListener("keydown",function(e){if(e.key==="Escape"&&li.classList.contains("tb-clean-open")){li.classList.remove("tb-clean-open");reveal.setAttribute("aria-expanded","false");reveal.textContent="⋯";reveal.focus()}});return li}
+function options(){var L=ALL[mode]||[];var plats=[],gens=[];L.forEach(function(f){var p=PLAT[f.plat];if(p&&plats.indexOf(p[0])<0)plats.push(p[0]);f.genres.forEach(function(g){if(gens.indexOf(g)<0)gens.push(g)})});gens.sort();
+ var fp=sh.querySelector('.f-plat');fp.hidden=mode!=='streaming'||!plats.length;checks(fp.querySelector('.sh-grid'),'tb-plat',plats);
+ var fg=sh.querySelector('.f-genre');fg.hidden=!gens.length;checks(fg.querySelector('.sh-grid'),'tb-genre',gens);
+ svc.textContent='';svc.hidden=mode!=='streaming'||plats.length<2;
+ if(!svc.hidden){var all=el('button');all.type='button';var ai=el('i',null,'All');all.appendChild(ai);all.appendChild(d.createTextNode('All'));all.dataset.p='';svc.appendChild(all);
+  plats.forEach(function(n){var k=Object.keys(PLAT).filter(function(x){return PLAT[x][0]===n})[0];var b=el('button');b.type='button';b.dataset.p=n;var i=el('i',null,PLAT[k][1]);i.style.color=PLAT[k][2];b.appendChild(i);b.appendChild(d.createTextNode(n));svc.appendChild(b)});
+  svc.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var p=b.dataset.p;state.plat=p?(state.plat.length===1&&state.plat[0]===p?[]:[p]):[];render()})})}}
+function render(keepPage){var r=filter(state);if(!keepPage)moviePage=1;var totalPages=Math.max(1,Math.ceil(r.length/perPage));moviePage=Math.min(totalPages,Math.max(1,moviePage));grid.textContent='';load.hidden=true;
+ if(!r.length){var em=el('li','tb-empty',(ALL[mode]||[]).length?'No films match your search or filters.':'No films listed here right now.');if((ALL[mode]||[]).length){var reset=el('button','tb-reset','Clear search and filters');reset.type='button';reset.addEventListener('click',function(){search.value='';state=def();render();search.focus()});em.appendChild(reset)}grid.appendChild(em)}else r.slice((moviePage-1)*perPage,moviePage*perPage).forEach(function(f){grid.appendChild(card(f))});pager.textContent='';pager.hidden=totalPages<=1;if(!pager.hidden){function pageButton(label,delta,disabled){var b=el('button',null,label);b.type='button';b.disabled=disabled;b.addEventListener('click',function(){moviePage+=delta;render(true);grid.scrollIntoView({block:'start'});var first=grid.querySelector('a');if(first)first.focus({preventScroll:true})});return b}pager.appendChild(pageButton('Previous',-1,moviePage===1));pager.appendChild(el('span',null,'Page '+moviePage+' of '+totalPages));pager.appendChild(pageButton('Next',1,moviePage===totalPages));}
+ cnt.textContent=r.length+(r.length===1?' film':' films');sb.textContent=SORTS[state.sort];
+ var nf=state.plat.length+state.genre.length+(state.score!=='any'?1:0);badge.hidden=!nf;badge.textContent=nf;fb.setAttribute('aria-label','Filters'+(nf?', '+nf+' active':''));
+ chips.textContent='';state.plat.concat(state.genre).forEach(function(v){var c=el('button',null,v+' ×');c.type='button';c.setAttribute('aria-label','Remove filter '+v);c.addEventListener('click',function(){state.plat=state.plat.filter(function(x){return x!==v});state.genre=state.genre.filter(function(x){return x!==v});render()});chips.appendChild(c)});
+ if(state.score!=='any'){var c=el('button',null,SCORES[state.score]+' ×');c.type='button';c.addEventListener('click',function(){state.score='any';render()});chips.appendChild(c)}
+ svc.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p?state.plat.length===1&&state.plat[0]===b.dataset.p:!state.plat.length)});
+ if(window.tfbzPopScan)window.tfbzPopScan()}
+function setMode(k,push){mode=k;var M=MODES[k];h1.textContent=M.h1;sub.textContent=M.sub;tabs.querySelectorAll('a').forEach(function(a){if(a.dataset.k===k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(push){var onDraft=!/^\/(in-cinemas|streaming-now|coming-soon)\/?$/.test(location.pathname);if(onDraft){var u=new URL(location.href);u.hash=k;history.replaceState(null,'',u)}else history.pushState(null,'',M.path)}
+ search.value='';state=def();if(ALL[k]){options();render()}}
+var hk=location.hash.replace('#','');setMode(MODES[hk]?hk:mode,false);
+addEventListener('popstate',function(){var k=Object.keys(MODES).filter(function(x){return location.pathname.indexOf(MODES[x].path)===0})[0];if(k)setMode(k,false)});
+fetch('/',{credentials:'same-origin'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+ ALL=parseHome(t);
+ Object.keys(ALL).forEach(function(k){ALL[k].forEach(function(f){f.pendingEnrich=!!f.want})});
+ options();render();
+ return enrich(ALL).then(function(all){
+  ALL=all;Object.keys(ALL).forEach(function(k){ALL[k].forEach(function(f){f.pendingEnrich=false})});options();render(true);
+ }).catch(function(){Object.keys(ALL).forEach(function(k){ALL[k].forEach(function(f){f.pendingEnrich=false})});render(true)});
+}).catch(function(){load.hidden=false;load.textContent='Films could not be loaded.';var retry=el('button','tb-reset','Try again');retry.type='button';retry.addEventListener('click',function(){location.reload()});load.appendChild(retry)});
+})();
+</script>
+<!-- /wp:html -->
+<!-- wp:html --><style id="tfbz-archive-home-player-css">#dh-floating-trailer[hidden]{display:none!important}#dh-floating-trailer{position:fixed;right:12px;bottom:max(14px,env(safe-area-inset-bottom));width:min(420px,calc(100vw - 24px));z-index:100001;background:#101117;color:#fff;border:1px solid #74798e;border-bottom:4px solid #514cc1;border-radius:12px;overflow:hidden;box-shadow:0 10px 38px #000c;font:500 13px/1.3 system-ui,sans-serif}#dh-floating-trailer .dh-player-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-left:12px;min-height:44px}#dh-floating-trailer .dh-player-close{display:grid;place-items:center;min-width:44px;min-height:44px;background:transparent;border:0;color:#fff;font-size:24px;cursor:pointer}#dh-floating-trailer .dh-player-screen{aspect-ratio:16/9;position:relative;background:#000}#dh-floating-trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}#dh-floating-trailer .dh-player-source{display:block;color:#ddd;font-size:11px;padding:6px 12px;text-align:right;text-decoration:underline}@media(max-width:480px){#dh-floating-trailer{right:8px;width:calc(100vw - 16px);bottom:max(8px,env(safe-area-inset-bottom))}}#dh-floating-trailer .dh-player-audio{display:grid;place-items:center;flex:0 0 44px;min-width:44px;min-height:44px;padding:0;background:transparent;border:0;color:#fff;font:20px/1 system-ui,sans-serif;cursor:pointer;touch-action:manipulation}#dh-floating-trailer .dh-player-audio:disabled{opacity:.45;cursor:default}#dh-floating-trailer .dh-player-audio:focus-visible{outline:2px solid #d4af37;outline-offset:-2px}#dh-floating-trailer .dh-player-close{flex:0 0 44px}#dh-floating-trailer .dh-player-head{padding-left:0;gap:0}#dh-floating-trailer .dh-player-grip{display:flex;align-items:center;gap:8px;flex:1;min-width:0;min-height:44px;padding:0 10px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#dh-floating-trailer .dh-player-grip:active{cursor:grabbing}#dh-floating-trailer .dh-grip-icon{font-size:20px;line-height:1;color:#b5b6c5}#dh-floating-trailer #dh-player-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#dh-floating-trailer .dh-player-grip:focus-visible{outline:2px solid #d4af37;outline-offset:-2px}@media(max-width:480px){#dh-floating-trailer{width:min(360px,calc(100vw - 32px))}}#dh-floating-trailer{border:1px solid #ffffff30!important;box-shadow:0 10px 30px #0009!important}@media(max-width:600px){#dh-floating-trailer{width:min(250px,64vw)!important;height:auto!important}#dh-floating-trailer .dh-player-source{padding:3px 10px;font-size:10px}#dh-floating-trailer #dh-player-title{font-size:11px}}@media(orientation:landscape) and (max-height:500px){#dh-floating-trailer{width:min(280px,38vw)!important}}.tz-play{padding:0;cursor:pointer;touch-action:manipulation}</style><script id="dh-floating-trailer-script">(function(){function init(){if(document.getElementById('dh-floating-trailer'))return;var p=document.createElement('aside');p.id='dh-floating-trailer';p.hidden=true;p.setAttribute('role','region');p.setAttribute('aria-label','Trailer player');p.innerHTML='<div class="dh-player-head"><div class="dh-player-grip" tabindex="0" role="group" aria-label="Move trailer player. Drag or use arrow keys."><span class="dh-grip-icon" aria-hidden="true">⠿</span><span id="dh-player-title"></span></div><button type="button" class="dh-player-audio" aria-label="Unmute trailer" title="Unmute trailer" disabled><span aria-hidden="true">🔇</span></button><button type="button" class="dh-player-close" aria-label="Close trailer">×</button></div><div class="dh-player-screen"></div><a class="dh-player-source" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>';document.body.appendChild(p);var screen=p.querySelector('.dh-player-screen'),close=p.querySelector('.dh-player-close'),title=p.querySelector('#dh-player-title'),source=p.querySelector('.dh-player-source'),last=null,player=null,seq=0,apiPromise=null,audioReady=false,audioTimer=null,wantsSound=false;var audio=p.querySelector('.dh-player-audio'),audioIcon=audio.querySelector('span');function renderAudio(muted){audioIcon.textContent=muted?'🔇':'🔊';audio.setAttribute('aria-label',muted?'Unmute trailer':'Mute trailer');audio.title=muted?'Unmute trailer':'Mute trailer'}function syncAudio(){if(!audioReady||!player||p.hidden)return;try{renderAudio(player.isMuted())}catch(err){}}function resetAudio(){audioReady=false;wantsSound=false;audio.disabled=true;renderAudio(true);if(audioTimer!==null){clearInterval(audioTimer);audioTimer=null}}audio.addEventListener('click',function(){if(!audioReady||!player||p.hidden)return;try{if(player.isMuted()){wantsSound=true;player.unMute();if(player.getVolume()===0)player.setVolume(70)}else{wantsSound=false;player.mute()}syncAudio();var run=seq;setTimeout(function(){if(run===seq)syncAudio()},200)}catch(err){syncAudio()}});var grip=p.querySelector('.dh-player-grip'),drag=null,placed=false;function bounds(){var v=window.visualViewport;return {left:v?v.offsetLeft:0,top:v?v.offsetTop:0,width:v?v.width:window.innerWidth,height:v?v.height:window.innerHeight}}function place(x,y){var b=bounds(),w=p.offsetWidth,h=p.offsetHeight,margin=8;x=Math.min(Math.max(b.left+margin,x),Math.max(b.left+margin,b.left+b.width-w-margin));y=Math.min(Math.max(b.top+margin,y),Math.max(b.top+margin,b.top+b.height-h-margin));p.style.left=x+'px';p.style.top=y+'px';p.style.right='auto';p.style.bottom='auto';placed=true}function reClamp(){if(!placed||p.hidden||drag)return;var r=p.getBoundingClientRect();place(r.left,r.top)}grip.addEventListener('pointerdown',function(e){if(!e.isPrimary||e.button!==0||p.hidden)return;var r=p.getBoundingClientRect();drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:r.left,top:r.top};try{grip.setPointerCapture(e.pointerId)}catch(err){}e.preventDefault()});grip.addEventListener('pointermove',function(e){if(!drag||drag.id!==e.pointerId)return;place(drag.left+e.clientX-drag.x,drag.top+e.clientY-drag.y);e.preventDefault()});function endDrag(e){if(drag&&drag.id===e.pointerId){drag=null;try{if(grip.hasPointerCapture(e.pointerId))grip.releasePointerCapture(e.pointerId)}catch(err){}}}grip.addEventListener('pointerup',endDrag);grip.addEventListener('pointercancel',endDrag);grip.addEventListener('lostpointercapture',endDrag);grip.addEventListener('keydown',function(e){var delta={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];if(!delta)return;e.preventDefault();var r=p.getBoundingClientRect();place(r.left+delta[0],r.top+delta[1])});window.addEventListener('resize',reClamp);if(window.visualViewport){window.visualViewport.addEventListener('resize',reClamp);window.visualViewport.addEventListener('scroll',reClamp)}function loadAPI(){if(window.YT&&typeof YT.Player==='function')return Promise.resolve();if(apiPromise)return apiPromise;apiPromise=new Promise(function(resolve,reject){var prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){try{if(typeof prev==='function')prev()}finally{resolve()}};var tag=document.querySelector('script[src="https://www.youtube.com/iframe_api"]');if(!tag){tag=document.createElement('script');tag.src='https://www.youtube.com/iframe_api';tag.async=true;document.head.appendChild(tag)}tag.addEventListener('error',reject,{once:true});setTimeout(function(){if(window.YT&&typeof YT.Player==='function')resolve();else reject(new Error('API unavailable'))},10000)}).catch(function(){apiPromise=null;throw new Error('API unavailable')});return apiPromise}function clearPlayer(){seq++;resetAudio();if(player){try{player.destroy()}catch(e){}player=null}screen.replaceChildren()}function shut(){clearPlayer();p.hidden=true;if(last&&last.isConnected)last.focus({preventScroll:true});last=null}close.addEventListener('click',shut);document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)shut()});document.addEventListener('click',function(e){var a=e.target.closest('#tfbz-browse [data-dh-video]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;var id=a.dataset.dhVideo;if(!/^[A-Za-z0-9_-]{11}$/.test(id))return;e.preventDefault();clearPlayer();var run=seq;last=a;title.textContent=a.dataset.dhVideoTitle;source.href='https://www.youtube.com/watch?v='+id;var f=document.createElement('iframe');f.title=title.textContent;f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';screen.replaceChildren(f);p.hidden=false;reClamp();close.focus({preventScroll:true});loadAPI().then(function(){if(run!==seq||p.hidden||!f.isConnected)return;var started=false,retried=false;player=new YT.Player(f,{events:{onReady:function(ev){if(run!==seq||p.hidden)return;player=ev.target;audioReady=true;audio.disabled=false;if(!started&&!wantsSound){ev.target.mute();if(ev.target.getPlayerState()!==1)ev.target.playVideo()}syncAudio();if(audioTimer!==null)clearInterval(audioTimer);audioTimer=setInterval(syncAudio,700)},onStateChange:function(ev){if(run!==seq)return;if(ev.data===1)started=true;syncAudio()},onError:function(){if(run===seq)resetAudio()},onAutoplayBlocked:function(ev){if(run!==seq||p.hidden||started||retried||wantsSound)return;retried=true;ev.target.mute();ev.target.playVideo();syncAudio()}}})}).catch(function(){/* native iframe autoplay and controls remain available */})})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init()})();</script><!-- /wp:html -->

@@ -1,0 +1,422 @@
+[
+  {
+    "name": "Spotlight",
+    "shape": "spotlight",
+    "font": "Inter",
+    "sizes": [
+      36,
+      36,
+      36
+    ],
+    "mobile": [
+      21,
+      21,
+      21
+    ],
+    "weights": [
+      600,
+      700,
+      600
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Spotlight",
+    "bg": "#101114",
+    "foreground": [
+      "#EAB65C",
+      "#F8F3E9",
+      "#F8F3E9"
+    ],
+    "surfaces": [
+      "#101114",
+      "#101114",
+      "#101114"
+    ],
+    "contrast": [
+      10.2,
+      17.07,
+      17.07
+    ]
+  },
+  {
+    "name": "Scope",
+    "shape": "scope",
+    "font": "Barlow Condensed",
+    "sizes": [
+      40,
+      46,
+      40
+    ],
+    "mobile": [
+      23,
+      26,
+      23
+    ],
+    "weights": [
+      800,
+      800,
+      800
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Midnight",
+    "bg": "#121D35",
+    "foreground": [
+      "#F2D48F",
+      "#F5F1E8",
+      "#BFD2F8"
+    ],
+    "surfaces": [
+      "#121D35",
+      "#121D35",
+      "#121D35"
+    ],
+    "contrast": [
+      11.64,
+      14.87,
+      11.01
+    ]
+  },
+  {
+    "name": "Film Journal",
+    "shape": "journal",
+    "font": "Georgia",
+    "sizes": [
+      33,
+      40,
+      37
+    ],
+    "mobile": [
+      19,
+      23,
+      21
+    ],
+    "weights": [
+      700,
+      700,
+      700
+    ],
+    "groups": [
+      "TFI",
+      "Buzz",
+      "Zone"
+    ],
+    "palette": "Paper",
+    "bg": "#F8F4E9",
+    "foreground": [
+      "#734609",
+      "#16181C",
+      "#16181C"
+    ],
+    "surfaces": [
+      "#F8F4E9",
+      "#F8F4E9",
+      "#F8F4E9"
+    ],
+    "contrast": [
+      7.32,
+      16.17,
+      16.17
+    ]
+  },
+  {
+    "name": "Title Plate",
+    "shape": "plate",
+    "font": "Oswald",
+    "sizes": [
+      34,
+      40,
+      35
+    ],
+    "mobile": [
+      19,
+      23,
+      20
+    ],
+    "weights": [
+      400,
+      600,
+      400
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Jade",
+    "bg": "#09251F",
+    "foreground": [
+      "#63E6BE",
+      "#F3FBF6",
+      "#B4E0CD"
+    ],
+    "surfaces": [
+      "#09251F",
+      "#09251F",
+      "#09251F"
+    ],
+    "contrast": [
+      10.49,
+      15.39,
+      11.18
+    ]
+  },
+  {
+    "name": "Edit Point",
+    "shape": "edit",
+    "font": "Inter",
+    "sizes": [
+      31,
+      37,
+      33
+    ],
+    "mobile": [
+      18,
+      21,
+      19
+    ],
+    "weights": [
+      700,
+      700,
+      600
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Slate",
+    "bg": "#F4F1EA",
+    "foreground": [
+      "#174552",
+      "#121821",
+      "#4A5963"
+    ],
+    "surfaces": [
+      "#F4F1EA",
+      "#F4F1EA",
+      "#F4F1EA"
+    ],
+    "contrast": [
+      9.26,
+      15.8,
+      6.42
+    ]
+  },
+  {
+    "name": "Opening Credits",
+    "shape": "credits",
+    "font": "Oswald",
+    "sizes": [
+      24,
+      45,
+      45
+    ],
+    "mobile": [
+      16,
+      22,
+      22
+    ],
+    "weights": [
+      600,
+      600,
+      600
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Aubergine",
+    "bg": "#251328",
+    "foreground": [
+      "#FF9488",
+      "#FFF1F4",
+      "#E1C7E3"
+    ],
+    "surfaces": [
+      "#251328",
+      "#251328",
+      "#251328"
+    ],
+    "contrast": [
+      8.19,
+      15.92,
+      11.21
+    ]
+  },
+  {
+    "name": "Matinee Ticket",
+    "shape": "ticket",
+    "font": "Barlow Condensed",
+    "sizes": [
+      36,
+      43,
+      36
+    ],
+    "mobile": [
+      21,
+      25,
+      21
+    ],
+    "weights": [
+      800,
+      800,
+      800
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Copper",
+    "bg": "#271A15",
+    "foreground": [
+      "#F5B990",
+      "#271A15",
+      "#F4CDB0"
+    ],
+    "surfaces": [
+      "#271A15",
+      "#F5B990",
+      "#271A15"
+    ],
+    "contrast": [
+      9.82,
+      9.82,
+      11.41
+    ]
+  },
+  {
+    "name": "End Roll",
+    "shape": "roll",
+    "font": "monospace",
+    "sizes": [
+      26,
+      32,
+      28
+    ],
+    "mobile": [
+      16,
+      16,
+      16
+    ],
+    "weights": [
+      400,
+      700,
+      400
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Silver",
+    "bg": "#20242C",
+    "foreground": [
+      "#A8D9FA",
+      "#F6F8FB",
+      "#CCD6E7"
+    ],
+    "surfaces": [
+      "#20242C",
+      "#20242C",
+      "#20242C"
+    ],
+    "contrast": [
+      10.35,
+      14.62,
+      10.62
+    ]
+  },
+  {
+    "name": "Red Carpet",
+    "shape": "carpet",
+    "font": "Inter",
+    "sizes": [
+      29,
+      36,
+      32
+    ],
+    "mobile": [
+      17,
+      21,
+      18
+    ],
+    "weights": [
+      700,
+      700,
+      600
+    ],
+    "groups": [
+      "TFI",
+      "Buzz",
+      "Zone"
+    ],
+    "palette": "Daybreak",
+    "bg": "#FFEDE0",
+    "foreground": [
+      "#8A3130",
+      "#261A22",
+      "#563F61"
+    ],
+    "surfaces": [
+      "#FFEDE0",
+      "#FFEDE0",
+      "#FFEDE0"
+    ],
+    "contrast": [
+      7.2,
+      14.72,
+      8.09
+    ]
+  },
+  {
+    "name": "Studio Slate",
+    "shape": "slate",
+    "font": "Oswald",
+    "sizes": [
+      32,
+      40,
+      37
+    ],
+    "mobile": [
+      18,
+      23,
+      21
+    ],
+    "weights": [
+      600,
+      600,
+      600
+    ],
+    "groups": [
+      "TFI",
+      "BUZZ",
+      "ZONE"
+    ],
+    "palette": "Garnet",
+    "bg": "#3D1024",
+    "foreground": [
+      "#3D1024",
+      "#FFF4E8",
+      "#3D1024"
+    ],
+    "surfaces": [
+      "#FFE19A",
+      "#3D1024",
+      "#FFC8B9"
+    ],
+    "contrast": [
+      12.7,
+      14.91,
+      10.95
+    ]
+  }
+]

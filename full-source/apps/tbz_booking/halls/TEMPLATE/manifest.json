@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "hallId": "<screen-id>",
+  "name": "<Cinema name>, <screen name>",
+  "status": "draft",
+  "illustrative": true,
+  "notes": "Fill from the capture form in docs/CAPTURE-GUIDE.md (step 6, 'How the form fills the manifest').",
+  "units": "metres",
+  "axes": {
+    "hall": "X right when facing the screen, Y up, Z from the screen plane towards the seats. Origin: floor at the screen base, on the hall centre line (screen centre). Same frame as platform/shared/src/layout.ts: X = seat x, Y = height, Z = row distance.",
+    "file": "RDF (PLY convention: X right, Y down, Z forward), in the capture's own origin. Both .spz files keep these axes: platform/scripts/splat/prepare-hall-splat.mjs writes SPZ with no axis conversion."
+  },
+  "capture": {
+    "date": "YYYY-MM-DD",
+    "method": "Phone capture per docs/CAPTURE-GUIDE.md",
+    "app": "Scaniverse",
+    "appVersion": null,
+    "device": null,
+    "lidar": null,
+    "capturedBy": null,
+    "consent": {
+      "grantedBy": null,
+      "role": null,
+      "date": null,
+      "evidence": "<where the written permission is saved>"
+    }
+  },
+  "source": null,
+  "fullUrl": "https://github.com/tfibuzzzone-star/tbz_booking/releases/download/<HALLS_RELEASE_TAG>/<screen-id>-full.spz",
+  "coarseUrl": "https://github.com/tfibuzzzone-star/tbz_booking/releases/download/<HALLS_RELEASE_TAG>/<screen-id>-coarse.spz",
+  "stillUrlPattern": null,
+  "files": {
+    "full": {
+      "name": "<screen-id>-full.spz",
+      "format": "spz",
+      "spzVersion": 3,
+      "bytes": null,
+      "sha256": null,
+      "splats": null,
+      "shDegree": null
+    },
+    "coarse": {
+      "name": "<screen-id>-coarse.spz",
+      "format": "spz",
+      "spzVersion": 3,
+      "bytes": null,
+      "sha256": null,
+      "splats": null,
+      "shDegree": null
+    }
+  },
+  "transform": {
+    "fileToHall": {
+      "rowMajor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "note": "hall = M x [file x, y, z, 1]. Row-major. Identity until the alignment step fits it to referencePoints."
+    },
+    "method": "Best-fit similarity transform (rotation, translation, uniform scale) from the five reference points.",
+    "fitResidualMetres": null
+  },
+  "screen": {
+    "width": null,
+    "height": null,
+    "bottom": null,
+    "aspect": null,
+    "corners": {
+      "bottomLeft": null,
+      "bottomRight": null,
+      "topRight": null,
+      "topLeft": null
+    },
+    "maskCapturedScreen": true,
+    "virtual": false
+  },
+  "seatedEyeHeight": 1.12,
+  "rows": [
+    {
+      "label": "A",
+      "distance": null,
+      "floorHeight": null,
+      "seats": [
+        {
+          "key": "A1",
+          "label": "1",
+          "x": null
+        }
+      ]
+    }
+  ],
+  "rowsNote": "distance = metres from the screen plane to the seat back (top centre of the backrest); the plan puts the eye at distance - 0.10 and at floorHeight + seatedEyeHeight.",
+  "referencePoints": [
+    {
+      "id": "screen-bottom-left",
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "screen-bottom-right",
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "screen-top-right",
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "screen-top-left",
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "seat-front-left",
+      "seat": null,
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "seat-middle-right",
+      "seat": null,
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    },
+    {
+      "id": "seat-back-centre",
+      "seat": null,
+      "hall": null,
+      "file": null,
+      "measuredWith": null
+    }
+  ],
+  "referencePhotos": [
+    {
+      "row": "front",
+      "seat": null,
+      "file": null,
+      "lens": "1x",
+      "takenAt": null
+    },
+    {
+      "row": "middle",
+      "seat": null,
+      "file": null,
+      "lens": "1x",
+      "takenAt": null
+    },
+    {
+      "row": "back",
+      "seat": null,
+      "file": null,
+      "lens": "1x",
+      "takenAt": null
+    }
+  ],
+  "emitters": [
+    {
+      "kind": "exit-sign",
+      "position": null,
+      "size": null,
+      "color": "#18c050",
+      "note": null
+    }
+  ],
+  "room": null,
+  "accuracy": {
+    "badge": "approximate",
+    "screenAngleErrorPct": null,
+    "checkedAt": null,
+    "notes": null
+  }
+}

@@ -1,0 +1,58 @@
+<!-- wp:html -->
+<style id="tfbz-ui-v2-css">
+/* tfbz-ui-v2 (1 Dec 2026): desktop film hero keeps the poster beside the title (3D pop kept; title cards match it); one accent bar per section heading; footer brand wordmark matches the header; empty box-office tiles hidden; article text contrast meets WCAG AA; one type system (Inter); uniform 2:3 movie grid cards with aligned rows. */
+@media(min-width:900px){.dz-film .dz-hero-in{align-items:start!important}}
+.dz-film .dz-hero-in>.wp-block-post-featured-image,.dz-film .dz-hero-in>.tzc{position:relative!important;top:auto!important;width:240px!important;max-width:62vw!important;box-sizing:border-box!important;aspect-ratio:2/3;margin-left:auto!important;margin-right:auto!important}
+.dz-film .dz-hero-in>.wp-block-post-featured-image img{width:100%!important;height:100%!important;object-fit:cover}
+@media(min-width:900px){.dz-film .dz-hero-in>.wp-block-post-featured-image,.dz-film .dz-hero-in>.tzc{width:280px!important;max-width:none!important;margin:0!important}}
+.dz-film .dz-hero-in>.tzc{transform:perspective(700px) translateZ(29px) scale(1.039);box-shadow:rgba(255,255,255,.16) 0 1px 0 inset,rgba(255,255,255,.14) 0 0 0 1px,rgba(0,0,0,.97) 0 44px 58px -24px,rgba(0,0,0,.92) 0 22px 29px -8px;z-index:4}
+.dz-film .dz-h{border-left:0!important;padding-left:0!important}
+body.single-tfbz_person main h1{font-family:Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif!important;font-weight:800!important;font-size:clamp(38px,8vw,84px)!important;line-height:.98!important;letter-spacing:-.02em!important;text-transform:none!important}
+.publication-footer .wp-block-site-title a{font-size:0!important;text-decoration:none!important;line-height:1}
+.publication-footer .wp-block-site-title a::before{content:"TFIBUZZ";font:800 24px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;color:#F9F9F9}
+.publication-footer .wp-block-site-title a::after{content:"ZONE";font:800 24px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;color:#f0d78a}
+.bo5-empty .bo5-metric{display:none!important}
+.ed-brand{color:#111318!important}
+.single-post time{color:#5f6368!important}
+.single-post .wp-block-post-date{opacity:1!important}
+body.page:not(.home):not(.page-id-160):not(.page-id-164) main h1,body.blog main h1{font-family:Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif!important;font-weight:800!important;font-size:clamp(34px,4.2vw,52px)!important;line-height:1.08!important;letter-spacing:-.02em!important;text-transform:none!important}
+body.page:not(.home):not(.page-id-160):not(.page-id-164) main h2,body.page:not(.home):not(.page-id-160):not(.page-id-164) main h3,body.blog main h2{font-family:Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif!important;text-transform:none}
+html body .tfbz-directory .tfbz-cat-card .tfbz-cat-poster,html body .tfbz-directory .tfbz-cat-card .tfbz-cat-poster.tz-landscape-art,html body .tfbz-telugu-archive .type-tfbz_movie .wp-block-post-featured-image,html body .tfbz-telugu-archive .type-tfbz_movie .wp-block-post-featured-image.tz-landscape-art,html body .story-archive .type-tfbz_movie .wp-block-post-featured-image.tz-landscape-art{aspect-ratio:2/3!important;height:auto!important;width:100%!important;overflow:hidden!important;background:#151821!important}
+html body .tfbz-directory .tfbz-cat-poster img,html body .tfbz-directory .tfbz-cat-poster.tz-landscape-art img,html body .tfbz-telugu-archive .wp-block-post-featured-image img,html body .tfbz-telugu-archive .wp-block-post-featured-image.tz-landscape-art img,html body .story-archive .type-tfbz_movie .wp-block-post-featured-image.tz-landscape-art img{aspect-ratio:2/3!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important}
+html body .tz-art-kind{display:none!important}
+html body .tfbz-directory .tfbz-cat-card-copy h3,html body .tfbz-telugu-archive .wp-block-post-title{display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;min-height:2.6em}
+html body .tfbz-directory .tfbz-cat-grid,html body .tfbz-telugu-archive .wp-block-post-template{align-items:stretch!important}
+html body .tfbz-directory .tfbz-cat-card,html body .tfbz-telugu-archive .type-tfbz_movie{align-self:stretch!important;display:flex!important;flex-direction:column!important;height:100%!important}
+html body .tfbz-directory .tfbz-cat-card .tz-clean-card-actions,html body .tfbz-telugu-archive .type-tfbz_movie .tz-clean-card-actions{margin-top:auto!important}
+@media(max-width:699px){html body .tfbz-directory .tfbz-cat-grid,html body .tfbz-telugu-archive .wp-block-post-template{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 10px!important}html body .tfbz-directory .tfbz-cat-card-copy h3,html body .tfbz-telugu-archive .wp-block-post-title{font-size:13px!important;line-height:1.3!important}}
+:root .tzn-meta,:root .tzn-meta time{font-weight:400!important}
+:root body.single-post main :is(.wp-block-post-terms a,.ed-mast a[rel~=tag]){font-size:12px!important;letter-spacing:.08em!important;font-weight:700!important}
+</style>
+<script id="tfbz-ui-v2">
+/* tfbz-ui-v2 (1 Dec 2026): serve images from the WordPress image CDN at the size the screen actually needs (layout width x pixel density, up to 3x), so they are sharp on retina phones without sending full-size originals. Not on the homepage. Remove the footer reference to this pattern to roll back. */
+(function(){if(document.body.classList.contains('home'))return;var RE=/^https?:\/\/(?:i[0-3]\.wp\.com\/)?tfibuzzzone\.com(\/wp-content\/uploads\/[^?#]+\.(?:jpe?g|png|webp))(\?[^#]*)?$/i;var DPR=Math.min(window.devicePixelRatio||1,3);
+function need(img){var w=img.getBoundingClientRect().width||+img.getAttribute('width')||0;if(!w||w<40)return 0;return Math.min(1600,Math.max(200,Math.ceil(w*DPR/100)*100))}
+function fix(img){if(!img)return;var s=img.getAttribute('src')||'';var m=s.match(RE);if(!m)return;var n=need(img);if(!n)return;var q=m[2]||'',cur=q.match(/[?&]w=(\d+)/);if(cur&&+cur[1]>=n*0.9)return;if(img.complete&&img.naturalWidth>=n*0.9)return;if(img.dataset.tzw&&+img.dataset.tzw>=n)return;img.dataset.tzw=n;img.removeAttribute('srcset');img.removeAttribute('sizes');img.setAttribute('src','https://i0.wp.com/tfibuzzzone.com'+m[1]+'?w='+n+'&ssl=1')}
+function all(){[].forEach.call(document.images,fix)}all();
+if(document.readyState!=='complete')window.addEventListener('load',all,{once:true});setTimeout(all,1500);
+try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==='attributes'){fix(m.target)}else{[].forEach.call(m.addedNodes,function(n){if(n.nodeType!==1)return;if(n.tagName==='IMG')fix(n);else if(n.querySelectorAll)[].forEach.call(n.querySelectorAll('img'),fix)})}})}).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['src']})}catch(e){}})();
+/* Article pages: darken the light gold link colour on white so text meets 4.5:1 contrast. */
+(function(){if(!document.body.classList.contains('single-post'))return;function go(){[].forEach.call(document.querySelectorAll('main a'),function(a){if(getComputedStyle(a).color==='rgb(154, 116, 16)')a.style.setProperty('color','#7a5a08','important')})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go,{once:true});else go();setTimeout(go,1500)})();
+/* One type scale on standard pages: cap oversized section headings, lift tiny body text to 14px. Games pages keep their arcade style. */
+(function(){var b=document.body.classList;if(!b.contains('page')||b.contains('home')||b.contains('page-id-160')||b.contains('page-id-164'))return;function go(){[].forEach.call(document.querySelectorAll('main h2'),function(h){if(parseFloat(getComputedStyle(h).fontSize)>36)h.style.setProperty('font-size','clamp(26px,3vw,34px)','important')});[].forEach.call(document.querySelectorAll('main p'),function(p){if(p.textContent.trim().length>40&&parseFloat(getComputedStyle(p).fontSize)<14)p.style.setProperty('font-size','14px','important')})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go,{once:true});else go();setTimeout(go,1500)})();
+/* Clean empty states: hide sections, tabs, buttons and score cards that have no data yet, instead of showing "pending" placeholders, empty headings or links to empty sections. */
+(function(){
+function hideEl(e){if(e)e.style.setProperty('display','none','important')}
+function hideSec(id){var s=document.getElementById(id);if(!s)return;hideEl(s);hideEl(document.querySelector('.dz-tabs a[href="#'+id+'"]'))}
+function film(){var sc=document.querySelector('.dz-film .mv-score');if(sc){var cards=[].slice.call(sc.querySelectorAll('.mv-sc'));cards.forEach(function(c){var l=(c.querySelector('.l')||{}).textContent||'';if(/Fans score/i.test(l)&&c.classList.contains('pend'))c.style.display='none'});var vis=cards.filter(function(c){return c.style.display!=='none'});var crit=vis.filter(function(c){return /Critic Meter/i.test((c.querySelector('.l')||{}).textContent||'')})[0];
+if(crit&&crit.classList.contains('pend')&&/Score appears after/i.test(crit.textContent)){sc.style.display='none'}else{sc.style.display='';sc.style.gridTemplateColumns=vis.length===1?'1fr':''}}
+var bo=document.getElementById('dz-bo');if(bo){var t=bo.textContent;if(/Collections pending|pending a sourced/i.test(t)&&!/₹|Cr\b|crore/i.test(t))hideSec('dz-bo')}
+var rv=document.getElementById('dz-rev');if(rv&&/No verified reviews yet|could not be loaded/i.test(rv.textContent)&&!rv.querySelector('.mv-rc'))hideSec('dz-rev');
+var ca=document.getElementById('dz-cast');if(ca&&!ca.querySelector('.dz-people a'))hideSec('dz-cast');
+var ott=document.querySelector('.dz-film .dz-ott');if(ott&&!ott.textContent.trim()){hideSec('dz-watch');[].forEach.call(document.querySelectorAll('.dz-acts a[href="#dz-watch"]'),function(a){hideEl(a.closest('.wp-block-button')||a)});[].forEach.call(document.querySelectorAll('.mv-bar a[href="#dz-watch"]'),hideEl)}}
+function ratings(){[].forEach.call(document.querySelectorAll('.rm-meter-audience'),function(m){if(/Pending/i.test((m.querySelector('.rm-meter-score')||{}).textContent||'')){m.style.display='none';if(m.parentNode)m.parentNode.style.gridTemplateColumns='1fr'}})}
+function run(){try{film()}catch(e){}try{ratings()}catch(e){}}
+run();var n=0,iv=setInterval(function(){run();if(++n>16)clearInterval(iv)},600);
+})();
+</script>
+<!-- /wp:html -->

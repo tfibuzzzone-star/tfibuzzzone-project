@@ -1,0 +1,40 @@
+# Disposable WordPress + MariaDB for the plugin 0.7.12+ checks (run.sh). The plugin is installed from the release ZIP.
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: localdemo
+      MARIADB_RANDOM_ROOT_PASSWORD: "yes"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  web:
+    image: wordpress:6-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${TBZ_WP_PORT:-18766}:80"
+    environment: &wp
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: localdemo
+      WORDPRESS_DB_NAME: wordpress
+      # 0.7.14 (M-2): the app runs only on staging/development/local sites; run.sh also checks production once.
+      WP_ENVIRONMENT_TYPE: staging
+    volumes:
+      - site:/var/www/html
+  cli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    environment: *wp
+    volumes_from:
+      - web
+    volumes:
+      - ${TBZ_RELEASE_DIR:-../../../wordpress-handoff/releases}:/release:ro
+volumes:
+  site:

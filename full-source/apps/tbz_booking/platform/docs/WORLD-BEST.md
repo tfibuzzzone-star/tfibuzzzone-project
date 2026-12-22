@@ -1,0 +1,32 @@
+# World-best attributes and the TBZ targets
+
+Written 6 December 2026 as the design brief for the TBZ platform. Each row names a widely recognized leader for one aspect, the specific attribute TBZ adopts, how TBZ goes further for cinema booking, and a measurable acceptance target. "Leader" reflects public reputation, published design guidance and widely reported product behaviour. It is a starting point for study, not a measured ranking. TBZ claims leadership only after its own measurements meet the targets below in field tests.
+
+Use ideas and principles only. Do not copy another product's layouts, artwork, logos or text.
+
+| # | Aspect | Leader to study | Attribute TBZ adopts | TBZ "10x" for cinema | Acceptance target |
+|---|---|---|---|---|---|
+| 1 | Visual design and polish | Apple (TV app, Human Interface Guidelines) | Content-first layouts, generous space, large artwork, restrained colour, depth through light and blur | Cinematic dark theme in TFIBuzzZone black and gold; every film has hero artwork, trailer and mood colour taken from its poster | 9 of 10 first-time testers rate the look "premium" or better on a 5-point scale |
+| 2 | UX flow | Airbnb, Uber | One primary action per screen, progressive disclosure, always-visible next step | Home → film → show → seat → review in four taps; a sticky bar always shows seats, total and Continue | Median time to hold two seats for a named Telugu film under 40 seconds; 9 of 10 complete unaided |
+| 3 | Speed | Google Search, WhatsApp on low-end Android | Instant perceived response, skeleton loading, small payloads, works on 3G/4G | Seat map interactive within 1.5 s on a mid-range Android over 4G; prefetch the next screen | p75 LCP ≤ 2.0 s, INP ≤ 150 ms, CLS ≤ 0.05 on mobile; seat-hold API p95 ≤ 300 ms |
+| 4 | Reliability at scale | Netflix, Amazon, Stripe | Redundancy, graceful degradation, idempotent writes, observability | First-day-first-show rush for a major Telugu release without errors; a seat can never be sold twice | 99.95% availability in rush tests; zero double bookings across 10,000 concurrent hold attempts on one show |
+| 5 | Fair access under huge demand | Ticketmaster Smart Queue, Queue-it | Virtual waiting room with honest position and wait time | Queue opens before sales with a fair random start, live position, and bot protection | No server overload at 20x normal traffic; queue position accuracy within 10% |
+| 6 | Personalization | Netflix, Spotify | Recommendations from behaviour, personalized artwork and rows | "Best seats for me" learns preferred distance, side and aisle; home rows by language, star and cinema | Recommended seat accepted without change in 60% of bookings after three bookings |
+| 7 | Search and discovery | Google, Airbnb | Forgiving search, filters as chips, map view | One box understands "Telugu IMAX after 6 pm near Kadapa", Telugu script and spelling variants | 95% of test queries return the intended film or cinema in the top 3 |
+| 8 | Checkout | Apple Pay, Stripe Checkout, UPI apps | One-tap payment, clear total, honest states | Full price shown from the first seat tap; UPI one-tap later; clear pending, success and failure states | Displayed total equals charged total in 100% of tests (payment phase) |
+| 9 | Trust and privacy | Apple, Stripe | Minimal data, clear permissions, transparent policies | Guest booking without an account; plain-language refund rules before paying; no dark patterns | No pre-ticked extras; privacy summary readable in under one minute |
+| 10 | Accessibility | Apple, Microsoft, GOV.UK | Accessible by default, large touch targets, screen-reader labels, plain language | Seat map fully usable with VoiceOver/TalkBack and keyboard; accessible seats verified with the operator | WCAG 2.2 AA; seats at least 44 × 44 px or zoomable; screen-reader task completion 100% |
+| 11 | Real-time updates | Uber, Swiggy | Live state with honest progress | Seats change live as others hold them; show "filling fast" from real data | Seat state updates within 1 s across devices |
+| 12 | Immersive experience | Google Maps Immersive View, SeatGeek view from seat | Realistic 3D preview before committing | 3D view from every seat with the trailer on the screen, look around, compare seats; verified accuracy badge per screen once a hall scan exists | View renders within 1 s on mid-range phones; with scans, screen size and angle within 5% of reference photos |
+| 13 | Support and recovery | Amazon, Zappos | Self-service fixes, clear status timeline | Every failure screen offers the next step; booking always recoverable from the device | Every error state in tests offers a recovery action |
+| 14 | Social | Letterboxd, WhatsApp sharing | Lightweight social graph, easy sharing | Invite friends to a show; each picks and later pays for their own seat; share to WhatsApp | Group of four can hold adjacent seats via invite in under two minutes |
+| 15 | Content and commerce | Fandango with Rotten Tomatoes, YouTube | Reviews and trailers beside the purchase | TFIBuzzZone review, rating, box office and trailer on every film page; verified-viewer ratings | Every film page shows trailer and review when available |
+| 16 | Localization | Google, WhatsApp | Full native-language experience | Telugu and English everywhere, Telugu typography tuned, dates and prices localized | 100% of UI strings translated; reviewed by a Telugu reader |
+| 17 | Offline and weak network | Google Maps, WhatsApp | Core tasks work offline | Ticket and directions work offline; bookings retry safely | Ticket opens in airplane mode |
+| 18 | Loyalty and delight | Duolingo, Starbucks Rewards | Streaks, milestones, delightful micro-moments | Movie diary, badges for first-day shows, celebratory confirmation | Opt-in only; never blocks booking |
+| 19 | Onboarding | Duolingo | Value before sign-up | Browse and hold seats without an account | No account wall before the seat map |
+| 20 | Operations | Stripe Dashboard | Clear admin tools and audit trails | Cinema console for layouts, shows, holds and checks with full audit history | Every inventory change has an actor and timestamp |
+
+## How the targets are used
+
+Each row becomes a work item with its acceptance target. A target counts as met only with recorded evidence: environment, device, date, number of runs and result, as required by `RULES.md`. Targets marked "payment phase" wait until the owner starts payments.

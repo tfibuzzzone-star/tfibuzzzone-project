@@ -1,0 +1,49 @@
+# One-time, owner-run job: moves the installable files on the downloads/* branches into GitHub Releases.
+# For each branch it creates a pre-release tagged at the branch's exact commit, uploads the APK or ZIP,
+# checks the uploaded file's SHA-256 against the branch copy, and only then deletes the branch.
+# Run it from GitHub: Actions → "Archive downloads to Releases" → Run workflow.
+name: Archive downloads to Releases
+on:
+  workflow_dispatch:
+    inputs:
+      delete_branches:
+        description: Delete each downloads branch after its release is verified
+        type: boolean
+        default: true
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create verified releases
+        run: |
+          set -euo pipefail
+          git fetch -q origin '+refs/heads/downloads/*:refs/remotes/origin/downloads/*'
+          for ref in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin/downloads); do
+            branch=${ref#origin/}
+            sha=$(git rev-parse "$ref")
+            file=$(git diff-tree --no-commit-id -r --name-only "$sha" | grep -E '\.(apk|zip)$' | head -1 || true)
+            [ -z "$file" ] && file=$(git ls-tree -r --name-only "$sha" | grep -E 'Android-Preview-[0-9.]+\.apk$' | head -1)
+            name=$(basename "$file")
+            version=$(echo "$name" | grep -oE '[0-9]+\.[0-9]+\.[0-9]+')
+            case "$name" in *.apk) tag="android-preview-v$version"; title="TBZ Cinema Android Preview $version";; *) tag="plugin-preview-v$version"; title="TBZ Booking Preview plugin $version";; esac
+            mkdir -p out && git show "$sha:$file" > "out/$name"
+            expected=$(sha256sum "out/$name" | cut -d' ' -f1)
+            { git show "$sha:TBZ-Cinema-Android-Preview.md" 2>/dev/null || true
+              echo; echo "Archived from branch \`$branch\` (commit \`$sha\`). SHA-256 \`$expected\`. Fictional demo data; private testing only."; } > notes.md
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              gh release create "$tag" "out/$name" --target "$sha" --title "$title" --notes-file notes.md --prerelease
+            fi
+            rm -rf check && gh release download "$tag" --pattern "$name" --dir check
+            actual=$(sha256sum "check/$name" | cut -d' ' -f1)
+            if [ "$actual" != "$expected" ]; then echo "::error::$name checksum mismatch; keeping $branch"; exit 1; fi
+            echo "Verified $tag ($name, $expected)"
+            if [ "${{ inputs.delete_branches }}" = "true" ]; then git push origin --delete "$branch"; echo "Deleted $branch"; fi
+          done

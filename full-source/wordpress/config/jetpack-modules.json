@@ -1,0 +1,863 @@
+[
+  {
+    "slug": "google-fonts",
+    "name": "Google Fonts (Beta)",
+    "description": "This feature is now supported natively in WordPress when using any block theme. To use Google Fonts, refer to the WordPress.org Font Library documentation.",
+    "active": false,
+    "sort": 1,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "monetize",
+    "name": "Monetize",
+    "description": "Manage payments, paid subscribers, and ads from one Monetize page.",
+    "active": true,
+    "sort": 1,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "protect",
+    "name": "Login protection",
+    "description": "Block malicious login attempts automatically and keep hackers out.",
+    "active": true,
+    "sort": 1,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "stats",
+    "name": "Jetpack Stats",
+    "description": "Clear, concise traffic insights right in your WordPress dashboard.",
+    "active": true,
+    "sort": 1,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "wordads",
+    "name": "Ads",
+    "description": "Earn revenue by displaying high‑quality ads on your site.",
+    "active": false,
+    "sort": 1,
+    "feature": [
+      "Other"
+    ],
+    "plan_classes": [
+      "premium",
+      "business",
+      "security",
+      "complete"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "shortcodes",
+    "name": "Shortcode Embeds",
+    "description": "Easily embed rich media like YouTube videos and tweets using simple shortcodes.",
+    "active": true,
+    "sort": 3,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "account-protection",
+    "name": "Account protection",
+    "description": "Detect compromised passwords at login and flag weak ones when users set a new password.",
+    "active": true,
+    "sort": 4,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "widgets",
+    "name": "Extra Sidebar Widgets",
+    "description": "Add more widget options to your site, like social feeds, subscriptions, and more.",
+    "active": true,
+    "sort": 4,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "blocks",
+    "name": "Blocks",
+    "description": "Expand your editor with custom Jetpack blocks for rich content and layout options.",
+    "active": true,
+    "sort": 5,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "sharedaddy",
+    "name": "Sharing",
+    "description": "Add customizable share buttons so visitors can spread your content.",
+    "active": true,
+    "sort": 7,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "shortlinks",
+    "name": "WP.me Shortlinks",
+    "description": "Share short, easy-to-remember links to your posts and pages.",
+    "active": true,
+    "sort": 8,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "subscriptions",
+    "name": "Newsletter",
+    "description": "Grow your subscriber list and deliver your content directly to their email inbox.",
+    "active": true,
+    "sort": 9,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "publicize",
+    "name": "Jetpack Social",
+    "description": "Auto‑share your posts to social networks and track engagement in one place.",
+    "active": false,
+    "sort": 10,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "gravatar-hovercards",
+    "name": "Gravatar Hovercards",
+    "description": "Show a user’s Gravatar profile when visitors hover over their name or image.",
+    "active": true,
+    "sort": 11,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "latex",
+    "name": "Beautiful Math",
+    "description": "Add beautifully formatted math equations to your posts and pages using LaTeX.",
+    "active": true,
+    "sort": 12,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "wpcom-reader",
+    "name": "WordPress.com Reader",
+    "description": "Quickly access the WordPress.com Reader from your site's admin bar.",
+    "active": true,
+    "sort": 12,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "active"
+  },
+  {
+    "slug": "notes",
+    "name": "Notifications",
+    "description": "Receive real‑time notifications about site activity across your devices.",
+    "active": true,
+    "sort": 13,
+    "feature": [
+      "General"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "sitemaps",
+    "name": "Sitemaps",
+    "description": "Generate XML sitemaps so search engines can index your site efficiently.",
+    "active": true,
+    "sort": 13,
+    "feature": [
+      "Recommended"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "woocommerce-analytics",
+    "name": "WooCommerce Analytics",
+    "description": "Get actionable insights on your store’s orders, revenue, and customers.",
+    "active": false,
+    "sort": 13,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "post-by-email",
+    "name": "Post by Email",
+    "description": "Publish blog posts simply by sending an email to a custom address.",
+    "active": true,
+    "sort": 14,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "contact-form",
+    "name": "Forms",
+    "description": "Add contact, registration, and feedback forms directly from the block editor.",
+    "active": true,
+    "sort": 15,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "copy-post",
+    "name": "Copy Post",
+    "description": "Duplicate any post or page in one click to speed up content creation.",
+    "active": true,
+    "sort": 15,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "widget-visibility",
+    "name": "Widget Visibility",
+    "description": "Choose which widgets appear on specific pages or posts with advanced controls.",
+    "active": true,
+    "sort": 17,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "json-api",
+    "name": "JSON API",
+    "description": "Access your site’s data remotely through the WordPress.com REST API.",
+    "active": true,
+    "sort": 19,
+    "feature": [
+      "General"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Public",
+    "override": "none"
+  },
+  {
+    "slug": "comments",
+    "name": "Comments",
+    "description": "Replace the default comment form with a modern, feature‑rich alternative.",
+    "active": true,
+    "sort": 20,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "blaze",
+    "name": "Blaze",
+    "description": "Promote your posts and pages across millions of sites in the WordPress.com and Tumblr ad network.",
+    "active": true,
+    "sort": 22,
+    "feature": [
+      "Other"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "carousel",
+    "name": "Carousel",
+    "description": "Turn your image galleries into immersive, full‑screen slideshows.",
+    "active": true,
+    "sort": 22,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "likes",
+    "name": "Likes",
+    "description": "Let readers like your posts to show appreciation and encourage interaction.",
+    "active": false,
+    "sort": 23,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "tiled-gallery",
+    "name": "Tiled Galleries",
+    "description": "Create visually engaging tiled image galleries with multiple layout options.",
+    "active": true,
+    "sort": 24,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "photon",
+    "name": "Image CDN",
+    "description": "Deliver images quickly with automatic resizing from Jetpack’s global image CDN.",
+    "active": true,
+    "sort": 25,
+    "feature": [
+      "Recommended",
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "infinite-scroll",
+    "name": "Infinite Scroll",
+    "description": "Automatically load new posts as visitors scroll down your site.",
+    "active": true,
+    "sort": 26,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "photon-cdn",
+    "name": "Asset CDN",
+    "description": "Serve static files like CSS and JS from Jetpack’s global CDN for faster load times.",
+    "active": true,
+    "sort": 26,
+    "feature": [
+      "Recommended",
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "videopress",
+    "name": "VideoPress",
+    "description": "Powerful and flexible video hosting.",
+    "active": true,
+    "sort": 27,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "monitor",
+    "name": "Downtime monitoring",
+    "description": "Get instant alerts if your site goes down and know when it’s back online.",
+    "active": false,
+    "sort": 28,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "related-posts",
+    "name": "Related Posts",
+    "description": "Automatically display related articles to keep visitors reading longer.",
+    "active": true,
+    "sort": 29,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "sso",
+    "name": "WordPress.com login",
+    "description": "Let users log in with their WordPress.com account for quick, secure access.",
+    "active": true,
+    "sort": 30,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "markdown",
+    "name": "Markdown",
+    "description": "Write and format posts using clean, readable Markdown syntax.",
+    "active": false,
+    "sort": 31,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "post-list",
+    "name": "Post List",
+    "description": "Show featured images and a copy link action in your WP Admin post and page lists.",
+    "active": false,
+    "sort": 31,
+    "feature": [
+      "Appearance"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "vaultpress",
+    "name": "VaultPress Backup",
+    "description": "Real-time backups save every change, and one-click restores get you back online quickly.",
+    "active": false,
+    "sort": 32,
+    "feature": [
+      "Security",
+      "Health"
+    ],
+    "plan_classes": [
+      "personal",
+      "business",
+      "premium",
+      "security",
+      "complete"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "backup",
+    "name": "Backup",
+    "description": "Browse your backups and restore your site right from your dashboard.",
+    "active": true,
+    "sort": 33,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "verification-tools",
+    "name": "Site Verification",
+    "description": "Verify your site with search engines and social platforms in a couple of clicks.",
+    "active": true,
+    "sort": 33,
+    "feature": [
+      "Engagement"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "custom-content-types",
+    "name": "Custom Content Types",
+    "description": "Display different types of content on your site with custom content types.",
+    "active": true,
+    "sort": 34,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "search",
+    "name": "Search",
+    "description": "Instantly deliver the most relevant results to your visitors.",
+    "active": true,
+    "sort": 34,
+    "feature": [
+      "Search"
+    ],
+    "plan_classes": [
+      "business",
+      "complete"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "seo-dashboard",
+    "name": "SEO",
+    "description": "Manage how your site appears in search engines, social previews, and AI tools from one page.",
+    "active": true,
+    "sort": 35,
+    "feature": [
+      "Traffic"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "seo-tools",
+    "name": "SEO Tools",
+    "description": "Optimize titles, meta descriptions, and social previews for better search results.",
+    "active": true,
+    "sort": 35,
+    "feature": [
+      "Traffic"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "canonical-urls",
+    "name": "Canonical URLs",
+    "description": "Add canonical URL tags to archive pages to prevent duplicate content in search engines.",
+    "active": false,
+    "sort": 36,
+    "feature": [
+      "Traffic"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "activity-log",
+    "name": "Activity Log",
+    "description": "A record of every event on your site, so you can see what happened and roll back when something goes wrong.",
+    "active": true,
+    "sort": 38,
+    "feature": [
+      "Security"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "podcast",
+    "name": "Podcast",
+    "description": "Publish, manage, and grow your podcast right from your site.",
+    "active": true,
+    "sort": 38,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": false,
+    "requires_user_connection": false,
+    "auto_activate": "Yes",
+    "override": "none"
+  },
+  {
+    "slug": "comment-likes",
+    "name": "Comment Likes",
+    "description": "Enable visitors to like individual comments and boost engagement.",
+    "active": true,
+    "sort": 39,
+    "feature": [
+      "Other"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": false,
+    "auto_activate": "No",
+    "override": "none"
+  },
+  {
+    "slug": "ai",
+    "name": "AI",
+    "description": "Turn your ideas into ready-to-publish content and generate images with the power of AI.",
+    "active": true,
+    "sort": 40,
+    "feature": [
+      "Writing"
+    ],
+    "plan_classes": [
+      "free"
+    ],
+    "requires_connection": true,
+    "requires_user_connection": true,
+    "auto_activate": "Yes",
+    "override": "none"
+  }
+]

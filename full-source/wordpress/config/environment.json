@@ -1,0 +1,6 @@
+{
+  "environment": "production",
+  "php_version": "8.4.29",
+  "db_server_info": "11.8.10-MariaDB-log",
+  "wp_version": "7.2"
+}

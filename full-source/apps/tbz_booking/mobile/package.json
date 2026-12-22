@@ -1,0 +1,32 @@
+{
+  "name": "tbz-cinema-mobile",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "prestart": "node scripts/prepare-data.mjs",
+    "start": "expo start",
+    "pretypecheck": "node scripts/prepare-data.mjs",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/prepare-data.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.ts",
+    "preexport:native": "node scripts/prepare-data.mjs",
+    "export:native": "expo export --platform ios --platform android",
+    "render:seat-views": "node scripts/render-seat-views.mjs",
+    "prebuild:android-preview": "node scripts/prepare-data.mjs",
+    "build:android-preview": "expo prebuild --platform android --no-install && cd android && ./gradlew :app:assembleRelease"
+  },
+  "dependencies": {
+    "base64-js": "1.5.1",
+    "expo": "~58.1.1",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

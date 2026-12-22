@@ -1,0 +1,6 @@
+# Built splat files are published as GitHub Release assets, never committed (AGENTS.md: no large binaries in main).
+*/dist/
+*.spz
+*.ply
+*.splat
+*.sog

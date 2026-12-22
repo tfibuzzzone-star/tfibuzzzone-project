@@ -1,0 +1,24 @@
+<!-- wp:html -->
+<style id="tfbz-extras-v1-css">
+/* tfbz-headweight-v5 (2 Dec 2026): Variety rule — one-line headline = 800 + paragraph; two or more lines = bold 700, no paragraph, max 4 lines with "…". Variety-size headlines: 19px phone / 24px desktop; lead 24px / 34px. Paragraph 16px/1.4 near-black, max 3 lines. List label shows "Category | time" only. */
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post-title.tz-single{font-weight:800!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post-title.tz-multi{font-weight:700!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post:has(.wp-block-post-title.tz-multi) .wp-block-post-excerpt{display:none!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .wp-block-post-excerpt.wp-block-post-excerpt{margin-top:8px!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .wp-block-post-excerpt.wp-block-post-excerpt p{font:400 16px/1.4 Inter,-apple-system,BlinkMacSystemFont,system-ui,sans-serif!important;color:#111!important;letter-spacing:0!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:3!important;overflow:hidden!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post:not(:first-child) .wp-block-post-title.wp-block-post-title{font-size:19px!important;line-height:1.24!important;letter-spacing:.005em!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:4!important;overflow:hidden!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post:first-child .wp-block-post-title.wp-block-post-title{font-size:24px!important;line-height:1.2!important;letter-spacing:-.005em!important;-webkit-line-clamp:5!important}
+@media(min-width:782px){:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post:not(:first-child) .wp-block-post-title.wp-block-post-title{font-size:24px!important}:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post:first-child .wp-block-post-title.wp-block-post-title{font-size:34px!important}:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .wp-block-post-excerpt.wp-block-post-excerpt p{font-size:17px!important}}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .tzn-meta.tzn-meta{font-size:0!important;line-height:0!important}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .tzn-meta.tzn-meta time{font:400 14px/1.3 Inter,system-ui,sans-serif!important;color:#5f6368!important;vertical-align:middle}
+:root body:is(.blog,.category,.tag,.date,.author) .story-archive .wp-block-post .tzn-meta.tzn-meta::before{vertical-align:middle!important}
+</style>
+<script id="tfbz-extras-v1">
+/* tfbz-headweight-v5 */
+(function(){var c=document.body.classList;if(!(c.contains('blog')||c.contains('category')||c.contains('tag')||c.contains('date')||c.contains('author')))return;
+function run(){var hs=document.querySelectorAll('.story-archive .wp-block-post-title');[].forEach.call(hs,function(h){h.classList.remove('tz-single','tz-multi')});[].forEach.call(hs,function(h){var lh=parseFloat(getComputedStyle(h).lineHeight);var ht=h.getBoundingClientRect().height;if(!lh||!ht)return;var lines=Math.round(ht/lh);h.classList.add(lines>1?'tz-multi':'tz-single')})}
+run();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(run);window.addEventListener('load',run);
+var t,w=window.innerWidth;window.addEventListener('resize',function(){if(window.innerWidth===w)return;w=window.innerWidth;clearTimeout(t);t=setTimeout(run,150)});
+})();
+</script>
+<!-- /wp:html -->

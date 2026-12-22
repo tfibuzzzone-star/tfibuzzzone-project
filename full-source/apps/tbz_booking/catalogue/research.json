@@ -1,0 +1,40 @@
+{
+  "purpose": "Public venue directory research for operator follow-up",
+  "sources_checked_on": "2026-12-04",
+  "venues": [
+    {
+      "id": "in-ap-cinepolis-pvp-square",
+      "state": "Andhra Pradesh",
+      "district": "NTR",
+      "city": "Vijayawada",
+      "theatre": "Cinepolis at PVP Square",
+      "address": "Fourth Floor, PVP Square, MG Road, Labbipet",
+      "pin": "520010",
+      "screens": null,
+      "layout_status": "unknown",
+      "bookable": false,
+      "evidence": [
+        {"publisher": "PVP Square", "url": "https://pvpsquare.com/directory/cinepolis", "supports": "Cinema identity, floor, street, locality, city and state"},
+        {"publisher": "Axis Bank", "url": "https://www.axisbank.com/docs/default-source/default-document-library/axiscinepolis.pdf#page=6", "supports": "Cinema PIN in the participating-venues list"},
+        {"publisher": "NTR District administration", "url": "https://ntr.ap.gov.in/district-profile/", "supports": "Vijayawada city and municipal corporation in NTR district"}
+      ]
+    },
+    {
+      "id": "in-ts-prasads-hyderabad",
+      "state": "Telangana",
+      "district": "Hyderabad",
+      "city": "Hyderabad",
+      "theatre": "Prasads Multiplex",
+      "address": "NTR Gardens, LIC Division P.O.",
+      "pin": "500063",
+      "screens": null,
+      "layout_status": "unknown",
+      "bookable": false,
+      "evidence": [
+        {"publisher": "Prasads", "url": "https://prasadz.com/", "supports": "Multiplex, address, city, state and PIN"},
+        {"publisher": "BookMyShow", "url": "https://in.bookmyshow.com/cinemas-list/prasads/hyd/prsd", "supports": "Venue trading name and Khairtabad locality"},
+        {"publisher": "Hyderabad District administration", "url": "https://hyderabad.telangana.gov.in/village-panchayats/", "supports": "Khairtabad locality and its district"}
+      ]
+    }
+  ]
+}

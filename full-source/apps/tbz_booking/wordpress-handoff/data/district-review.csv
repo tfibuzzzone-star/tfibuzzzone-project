@@ -1,0 +1,62 @@
+priority,state,district,district_register,verification_status,next_action
+1,Andhra Pradesh,YSR Kadapa,https://kadapa.ap.gov.in/revenue-mandalss/,Initial public cross-check,Match Kadapa and Kamalapuram leads to current operator records and resolve JM versus Pradeep
+2,Telangana,Hyderabad,https://www.telangana.gov.in/about/districts/,Initial public cross-check,Resolve metro localities against district boundaries and request Prasads screen roster
+3,Andhra Pradesh,NTR,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve Vijayawada listings against NTR and Krishna district boundaries
+4,Andhra Pradesh,Visakhapatnam,https://igod.gov.in/sg/AP/E042/organizations,Initial public cross-check,Confirm operator and district for Vizag area public listings
+5,Andhra Pradesh,Tirupati,https://igod.gov.in/sg/AP/E042/organizations,Initial public cross-check,Confirm Tirupati venues and reconcile historical Chittoor district records
+6,Telangana,Karimnagar,https://www.telangana.gov.in/about/districts/,Initial public cross-check,Reconcile current show listings and older operator names
+7,Telangana,Warangal,https://www.telangana.gov.in/about/districts/,Initial public cross-check,Resolve former rural and urban labels against Warangal and Hanumakonda boundaries
+8,Andhra Pradesh,Anakapalli,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former Visakhapatnam district leads
+9,Andhra Pradesh,Alluri Sitharama Raju,https://igod.gov.in/sg/AP/E042/organizations,Pending,Reconcile venue localities after Polavaram reorganization
+10,Andhra Pradesh,Anantapuram,https://igod.gov.in/sg/AP/E042/organizations,Pending,Check current mandals and cross-check historical Anantapur listings
+11,Andhra Pradesh,Annamayya,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve Rayachoti and Madanapalle listings
+12,Andhra Pradesh,Bapatla,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review historical source districts
+13,Andhra Pradesh,Chittoor,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review historical Chittoor venue catchment
+14,Andhra Pradesh,Dr. B.R. Ambedkar Konaseema,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former East Godavari district leads
+15,Andhra Pradesh,East Godavari,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve historical source district splits
+16,Andhra Pradesh,Eluru,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former West Godavari district leads
+17,Andhra Pradesh,Guntur,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve historical source district splits
+18,Andhra Pradesh,Kakinada,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former East Godavari district leads
+19,Andhra Pradesh,Krishna,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve source records shared with NTR
+20,Andhra Pradesh,Kurnool,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review venue leads and Nandyal boundary
+21,Andhra Pradesh,Markapuram,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13368,Pending,Review former Prakasam records against current mandals
+22,Andhra Pradesh,Nandyal,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former Kurnool district leads
+23,Andhra Pradesh,Palnadu,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former Guntur district leads
+24,Andhra Pradesh,Parvathipuram Manyam,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review source leads by locality
+25,Andhra Pradesh,Polavaram,https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13368,Pending,Review source leads against current mandals
+26,Andhra Pradesh,Prakasam,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve source records shared with Markapuram
+27,Andhra Pradesh,Sri Potti Sriramulu Nellore,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review source leads by locality
+28,Andhra Pradesh,Sri Sathya Sai,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review former Anantapur district leads
+29,Andhra Pradesh,Srikakulam,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review source leads by locality
+30,Andhra Pradesh,Vizianagaram,https://igod.gov.in/sg/AP/E042/organizations,Pending,Review source leads by locality
+31,Andhra Pradesh,West Godavari,https://igod.gov.in/sg/AP/E042/organizations,Pending,Resolve source records shared with Eluru
+32,Telangana,Adilabad,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+33,Telangana,Bhadradri Kothagudem,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+34,Telangana,Hanumakonda,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+35,Telangana,Jagtial,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+36,Telangana,Jangaon,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+37,Telangana,Jayashankar Bhupalpally,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+38,Telangana,Jogulamba Gadwal,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+39,Telangana,Kamareddy,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+40,Telangana,Khammam,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+41,Telangana,Kumuram Bheem,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+42,Telangana,Mahabubabad,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+43,Telangana,Mahabubnagar,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+44,Telangana,Mancherial,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+45,Telangana,Medak,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+46,Telangana,Medchal-Malkajgiri,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+47,Telangana,Mulugu,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+48,Telangana,Nagarkurnool,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+49,Telangana,Nalgonda,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+50,Telangana,Narayanpet,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+51,Telangana,Nirmal,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+52,Telangana,Nizamabad,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+53,Telangana,Peddapalli,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+54,Telangana,Rajanna Sircilla,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+55,Telangana,Rangareddy,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+56,Telangana,Sangareddy,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+57,Telangana,Siddipet,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+58,Telangana,Suryapet,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+59,Telangana,Vikarabad,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+60,Telangana,Wanaparthy,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster
+61,Telangana,Yadadri Bhuvanagiri,https://www.telangana.gov.in/about/districts/,Pending,Check district venue leads and verify the current names and operator roster

@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "TBZ Cinemas",
+    "slug": "tbz-cinemas",
+    "scheme": "tbz",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07080C",
+    "ios": {
+      "bundleIdentifier": "com.tfibuzzzone.cinemas",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.tfibuzzzone.cinemas",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "TBZ Cinemas",
+      "shortName": "TBZ",
+      "themeColor": "#07080C",
+      "backgroundColor": "#07080C",
+      "lang": "en"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": false
+        }
+      ],
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

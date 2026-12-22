@@ -1,0 +1,852 @@
+[
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-catalog-detail",
+    "slug": "tfbz-kalki-catalog-detail",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Reusable movie detail layout for catalog records containing the film data block.",
+    "title": "Kalki-style movie detail",
+    "file": "templates/tfbz-kalki-catalog-detail.html",
+    "sha1": "73074c6ca45eb26ea9d623e0f057eb97a29adad0"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-jayaho-ramanuja-2026",
+    "slug": "tfbz-kalki-jayaho-ramanuja-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Jayaho Ramanuja (2026)",
+    "file": "templates/per-film/tfbz-kalki-jayaho-ramanuja-2026.html",
+    "sha1": "74537c1cd1741fed521a5397931f83a0367ecb70"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-ee-paata-korinavaaru-2026",
+    "slug": "tfbz-kalki-ee-paata-korinavaaru-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Ee Paata Korinavaaru (2026)",
+    "file": "templates/per-film/tfbz-kalki-ee-paata-korinavaaru-2026.html",
+    "sha1": "d6ce2afaec6d52eedf4fa6e87606e2e2b0eeb9ea"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-newton-s-3rd-law-2026",
+    "slug": "tfbz-kalki-newton-s-3rd-law-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Newton's 3rd Law (2026)",
+    "file": "templates/per-film/tfbz-kalki-newton-s-3rd-law-2026.html",
+    "sha1": "625ee169cdcb162d6130fcd8f3c5ead345129efc"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-mr-celebrity-2024",
+    "slug": "tfbz-kalki-mr-celebrity-2024",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Mr. Celebrity (2024)",
+    "file": "templates/per-film/tfbz-kalki-mr-celebrity-2024.html",
+    "sha1": "7076d01ab4bb46ad7d2df2156e2cacf4bfa5e161"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-321-2026",
+    "slug": "tfbz-kalki-321-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · 321 (2026)",
+    "file": "templates/per-film/tfbz-kalki-321-2026.html",
+    "sha1": "64427ee6db090b0d48222c86c56a8cb71cd24650"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-telanganawala-2026",
+    "slug": "tfbz-kalki-telanganawala-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Telanganawala (2026)",
+    "file": "templates/per-film/tfbz-kalki-telanganawala-2026.html",
+    "sha1": "9c59aaee9c2f795fbd954d6b7240b48dcf5c47bb"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-karmakhya-2026",
+    "slug": "tfbz-kalki-karmakhya-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Karmakhya (2026)",
+    "file": "templates/per-film/tfbz-kalki-karmakhya-2026.html",
+    "sha1": "2f6dc0f5101fec3b4c76c7d6256071e477c1ba5d"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-r-k-puramlo-2024",
+    "slug": "tfbz-kalki-r-k-puramlo-2024",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · R. K. Puramlo? (2024)",
+    "file": "templates/per-film/tfbz-kalki-r-k-puramlo-2024.html",
+    "sha1": "c5a2bc42cd784687bfb20418b941b5df3797ca0b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-naa-wife-missing-2026",
+    "slug": "tfbz-kalki-naa-wife-missing-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Naa Wife Missing (2026)",
+    "file": "templates/per-film/tfbz-kalki-naa-wife-missing-2026.html",
+    "sha1": "d6aed88cc958739ff53999a30308ace963074242"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-epic-first-semester-2026",
+    "slug": "tfbz-kalki-epic-first-semester-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Epic: First Semester (2026)",
+    "file": "templates/per-film/tfbz-kalki-epic-first-semester-2026.html",
+    "sha1": "45d597400b172395ff815148802299ceaea3d9c6"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-adhey-neevu-adhey-nenu-2026",
+    "slug": "tfbz-kalki-adhey-neevu-adhey-nenu-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Adhey Neevu Adhey Nenu (2026)",
+    "file": "templates/per-film/tfbz-kalki-adhey-neevu-adhey-nenu-2026.html",
+    "sha1": "a2d6f9fd87a6080fea3ef7a3722806352024dfc9"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-catalog-movie-detail",
+    "slug": "tfbz-kalki-catalog-movie-detail",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki Movie Detail",
+    "file": "templates/tfbz-kalki-catalog-movie-detail.html",
+    "sha1": "162d25c9e09fd0b5bc079895652fec40d06e615e"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-good-time-2026",
+    "slug": "tfbz-kalki-good-time-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Good Time (2026)",
+    "file": "templates/per-film/tfbz-kalki-good-time-2026.html",
+    "sha1": "c5c92928eba19953c00a9835deaa674f0acdc51f"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-maremma-2026",
+    "slug": "tfbz-kalki-maremma-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Maremma (2026)",
+    "file": "templates/per-film/tfbz-kalki-maremma-2026.html",
+    "sha1": "141dc6b72f58709413b3a50e7190068888790b09"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-chennai-love-story-2026",
+    "slug": "tfbz-kalki-chennai-love-story-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Chennai Love Story (2026)",
+    "file": "templates/per-film/tfbz-kalki-chennai-love-story-2026.html",
+    "sha1": "162afd6a7dbd07349056f3c950ab69e2b9ba3e4b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-i-hate-marriage-2026",
+    "slug": "tfbz-kalki-i-hate-marriage-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · I Hate Marriage (2026)",
+    "file": "templates/per-film/tfbz-kalki-i-hate-marriage-2026.html",
+    "sha1": "98301e059cc12f1c4ebf58d7209fb5cf371b2aff"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-comrade-kalyan-2026",
+    "slug": "tfbz-kalki-comrade-kalyan-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Comrade Kalyan (2026)",
+    "file": "templates/per-film/tfbz-kalki-comrade-kalyan-2026.html",
+    "sha1": "9864235aa852649d5f2b438758eba86eec38ef69"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-sahaa-life-of-sanju-2026",
+    "slug": "tfbz-kalki-sahaa-life-of-sanju-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Sahaa: Life of Sanju (2026)",
+    "file": "templates/per-film/tfbz-kalki-sahaa-life-of-sanju-2026.html",
+    "sha1": "041a84c898aacc260efa2cd564eb1e3bec0499bb"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-venkatramaiah-gari-taluka-2026",
+    "slug": "tfbz-kalki-venkatramaiah-gari-taluka-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Venkatramaiah Gari Taluka (2026)",
+    "file": "templates/per-film/tfbz-kalki-venkatramaiah-gari-taluka-2026.html",
+    "sha1": "171fab4ae28d2b19a146fe54e60003249329348d"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-high-2026",
+    "slug": "tfbz-kalki-high-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · High (2026)",
+    "file": "templates/per-film/tfbz-kalki-high-2026.html",
+    "sha1": "689e8254354786d0be1bef837f6bee2c7f09f421"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-chakkora-lunar-love-bird-2026",
+    "slug": "tfbz-kalki-chakkora-lunar-love-bird-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Chakkora: Lunar Love Bird (2026)",
+    "file": "templates/per-film/tfbz-kalki-chakkora-lunar-love-bird-2026.html",
+    "sha1": "9957527bfe53d5f194b6a7ceae4509e440ca430b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-rambha-urvasi-menaka-2026",
+    "slug": "tfbz-kalki-rambha-urvasi-menaka-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Rambha Urvasi Menaka (2026)",
+    "file": "templates/per-film/tfbz-kalki-rambha-urvasi-menaka-2026.html",
+    "sha1": "a09632503db13f9ef0bdbd92628a4bc69bd7acfd"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-vadala-2026",
+    "slug": "tfbz-kalki-vadala-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Vadala (2026)",
+    "file": "templates/per-film/tfbz-kalki-vadala-2026.html",
+    "sha1": "20ecb98227f5d076f52c30bb42e4f55b549c4593"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-dad-s-little-friend-2026",
+    "slug": "tfbz-kalki-dad-s-little-friend-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Dad's Little Friend (2026)",
+    "file": "templates/per-film/tfbz-kalki-dad-s-little-friend-2026.html",
+    "sha1": "300c7fcf6c09de1f97b2484d45fd38080087a8b2"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-baa-baa-black-sheep-2026",
+    "slug": "tfbz-kalki-baa-baa-black-sheep-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Baa Baa Black Sheep (2026)",
+    "file": "templates/per-film/tfbz-kalki-baa-baa-black-sheep-2026.html",
+    "sha1": "b41db14b9e2d87f0741cf4740a86a7d0e712a032"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-dharmasthala-niyojakavargam-2026",
+    "slug": "tfbz-kalki-dharmasthala-niyojakavargam-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Dharmasthala Niyojakavargam (2026)",
+    "file": "templates/per-film/tfbz-kalki-dharmasthala-niyojakavargam-2026.html",
+    "sha1": "116c42ab40236d34a8268e7ba3900f22872a9f02"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-raja-the-raja-2026",
+    "slug": "tfbz-kalki-raja-the-raja-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Raja The Raja (2026)",
+    "file": "templates/per-film/tfbz-kalki-raja-the-raja-2026.html",
+    "sha1": "af767b46ffc3c31d229f4b755bf6ce375b2a68be"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-mana-doctor-babe-2026",
+    "slug": "tfbz-kalki-mana-doctor-babe-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Mana Doctor Babe (2026)",
+    "file": "templates/per-film/tfbz-kalki-mana-doctor-babe-2026.html",
+    "sha1": "25087f8c8a2d794bd6e39248c223d587a8a3e1cb"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-thella-kaagitham-2026",
+    "slug": "tfbz-kalki-thella-kaagitham-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Thella Kaagitham (2026)",
+    "file": "templates/per-film/tfbz-kalki-thella-kaagitham-2026.html",
+    "sha1": "452321c7e41bdd9dce832e0185bed45e101b492b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-romanchakam-2026",
+    "slug": "tfbz-kalki-romanchakam-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Romanchakam (2026)",
+    "file": "templates/per-film/tfbz-kalki-romanchakam-2026.html",
+    "sha1": "6ac2a4c431ef3dcfb4c83463e2babb7973266311"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-operation-aruna-reddy-2026",
+    "slug": "tfbz-kalki-operation-aruna-reddy-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Operation Aruna Reddy (2026)",
+    "file": "templates/per-film/tfbz-kalki-operation-aruna-reddy-2026.html",
+    "sha1": "86f6c857df7d0685e4a92aba4510e7ba49dc4f7c"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-jayannth-the-jingo-pen-2026",
+    "slug": "tfbz-kalki-jayannth-the-jingo-pen-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Jayannth & the Jingo Pen (2026)",
+    "file": "templates/per-film/tfbz-kalki-jayannth-the-jingo-pen-2026.html",
+    "sha1": "2cfeefc17ece23d248b2f98ca6c16e97a80f668c"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-tatvam-2026",
+    "slug": "tfbz-kalki-tatvam-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Tatvam (2026)",
+    "file": "templates/per-film/tfbz-kalki-tatvam-2026.html",
+    "sha1": "12b2ecf4d5d79145aa277ed55649bb66b4aa60f4"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-ameer-log-2026",
+    "slug": "tfbz-kalki-ameer-log-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Ameer Log (2026)",
+    "file": "templates/per-film/tfbz-kalki-ameer-log-2026.html",
+    "sha1": "9f63482587bc5f5fb512f00a55d4c9e3e0a21ad9"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-oka-court-case-2026",
+    "slug": "tfbz-kalki-oka-court-case-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Oka Court Case (2026)",
+    "file": "templates/per-film/tfbz-kalki-oka-court-case-2026.html",
+    "sha1": "1e2d9e93c81c17d6cd39c75d3e220465749ff300"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-maya-lady-2026",
+    "slug": "tfbz-kalki-maya-lady-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Maya Lady (2026)",
+    "file": "templates/per-film/tfbz-kalki-maya-lady-2026.html",
+    "sha1": "d7ae150bac41c578f0b8f6025a6fb686cb2b2d2f"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-si-yugandhar-2026",
+    "slug": "tfbz-kalki-si-yugandhar-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · SI Yugandhar (2026)",
+    "file": "templates/per-film/tfbz-kalki-si-yugandhar-2026.html",
+    "sha1": "e16c60a8648874952d3785b957c59f26c27a72a1"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-hushar-pittalu-2026",
+    "slug": "tfbz-kalki-hushar-pittalu-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Hushar Pittalu (2026)",
+    "file": "templates/per-film/tfbz-kalki-hushar-pittalu-2026.html",
+    "sha1": "6ca692e614c0f47b5e048b3bad845ebf2d2df6a5"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-oh-sukumari-2026",
+    "slug": "tfbz-kalki-oh-sukumari-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Oh..! Sukumari (2026)",
+    "file": "templates/per-film/tfbz-kalki-oh-sukumari-2026.html",
+    "sha1": "a841a22b13424db42a227b71001327d7dedbf1d0"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-itllu-arjuna-2026",
+    "slug": "tfbz-kalki-itllu-arjuna-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Itllu Arjuna (2026)",
+    "file": "templates/per-film/tfbz-kalki-itllu-arjuna-2026.html",
+    "sha1": "d7ed78e1f0d5f1bfacea3512b3caf30fb8b4517c"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-rupayanamaha-2026",
+    "slug": "tfbz-kalki-rupayanamaha-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Rupayanamaha (2026)",
+    "file": "templates/per-film/tfbz-kalki-rupayanamaha-2026.html",
+    "sha1": "c86f27d22eddd0db1cc803622cf3a14cdda743d5"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-panchali-panchabhartruka-2026",
+    "slug": "tfbz-kalki-panchali-panchabhartruka-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Panchali Panchabhartruka (2026)",
+    "file": "templates/per-film/tfbz-kalki-panchali-panchabhartruka-2026.html",
+    "sha1": "7cd995f187e948a18fb5b51a56210fa3971fd588"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-mister-middle-class-2026",
+    "slug": "tfbz-kalki-mister-middle-class-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Mister Middle Class (2026)",
+    "file": "templates/per-film/tfbz-kalki-mister-middle-class-2026.html",
+    "sha1": "87fec9d84da4381df425880f466f7d9090bed428"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-dark-chocolate-2026",
+    "slug": "tfbz-kalki-dark-chocolate-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Dark Chocolate (2026)",
+    "file": "templates/per-film/tfbz-kalki-dark-chocolate-2026.html",
+    "sha1": "0b9a9703f3f8bfdff2b7fb363c7558be59073b0b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-don-t-trouble-the-trouble-2026",
+    "slug": "tfbz-kalki-don-t-trouble-the-trouble-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Don't Trouble the Trouble (2026)",
+    "file": "templates/per-film/tfbz-kalki-don-t-trouble-the-trouble-2026.html",
+    "sha1": "57d7d1d4f2736914a1b72dfdfce191372fca5ffe"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-pallaburusu-2026",
+    "slug": "tfbz-kalki-pallaburusu-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Pallaburusu (2026)",
+    "file": "templates/per-film/tfbz-kalki-pallaburusu-2026.html",
+    "sha1": "bce9b4554113a5357903dd6ac2abf1e15c095de6"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-mrp-neekentha-naakentha-2026",
+    "slug": "tfbz-kalki-mrp-neekentha-naakentha-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · MRP (Neekentha Naakentha) (2026)",
+    "file": "templates/per-film/tfbz-kalki-mrp-neekentha-naakentha-2026.html",
+    "sha1": "ec84efcc39ffbf4194c61433942dc0960ead7a59"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-dnk-2026",
+    "slug": "tfbz-kalki-dnk-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · DNK (2026)",
+    "file": "templates/per-film/tfbz-kalki-dnk-2026.html",
+    "sha1": "8c1c7a0ff48133195520e448411155fd8593cd30"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-anakapalli-2026",
+    "slug": "tfbz-kalki-anakapalli-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Anakapalli (2026)",
+    "file": "templates/per-film/tfbz-kalki-anakapalli-2026.html",
+    "sha1": "98f5460769f37fc5b142086a363bf10beba46a10"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-agadha-2026",
+    "slug": "tfbz-kalki-agadha-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Agadha (2026)",
+    "file": "templates/per-film/tfbz-kalki-agadha-2026.html",
+    "sha1": "f6da19936586460be27ed4d746925e8c6951ffdb"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-vasudheva-sutham-2026",
+    "slug": "tfbz-kalki-vasudheva-sutham-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Vasudheva Sutham (2026)",
+    "file": "templates/per-film/tfbz-kalki-vasudheva-sutham-2026.html",
+    "sha1": "1852a4d6c11aabba21c85d56303cf08e8481c6d7"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-chandrayan-2026",
+    "slug": "tfbz-kalki-chandrayan-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Chandrayan (2026)",
+    "file": "templates/per-film/tfbz-kalki-chandrayan-2026.html",
+    "sha1": "20c87f25e262fc16091c503863f881d4c833533f"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-the-paradise-2026",
+    "slug": "tfbz-kalki-the-paradise-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · The Paradise (2026)",
+    "file": "templates/per-film/tfbz-kalki-the-paradise-2026.html",
+    "sha1": "136abca646d9014e2b13533c4a40be7a834b14bc"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-korean-kanakaraju-2026",
+    "slug": "tfbz-kalki-korean-kanakaraju-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Korean Kanakaraju (2026)",
+    "file": "templates/per-film/tfbz-kalki-korean-kanakaraju-2026.html",
+    "sha1": "fba98975f5dfa834f7b00ef4b70e2a15d50a31e9"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-daksha-the-deadly-conspiracy-2025",
+    "slug": "tfbz-kalki-daksha-the-deadly-conspiracy-2025",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Daksha: The Deadly Conspiracy (2025)",
+    "file": "templates/per-film/tfbz-kalki-daksha-the-deadly-conspiracy-2025.html",
+    "sha1": "e5b3bd18eabf8df9d21d2c6c6b5d1bb4d8a1607b"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-g-o-a-t-2026",
+    "slug": "tfbz-kalki-g-o-a-t-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · G.O.A.T (2026)",
+    "file": "templates/per-film/tfbz-kalki-g-o-a-t-2026.html",
+    "sha1": "a5d2fcea264f170ed2020c676b622e168207a999"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-missing-meghana-2026",
+    "slug": "tfbz-kalki-missing-meghana-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Missing Meghana (2026)",
+    "file": "templates/per-film/tfbz-kalki-missing-meghana-2026.html",
+    "sha1": "a1370b1202cae6c1b24b4c3700e786d780af1672"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-kjq-king-jackie-queen-2026",
+    "slug": "tfbz-kalki-kjq-king-jackie-queen-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · KJQ: King Jackie Queen (2026)",
+    "file": "templates/per-film/tfbz-kalki-kjq-king-jackie-queen-2026.html",
+    "sha1": "44df3148c741cece5f68dc6f438ec756ebe20827"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-swag-2024",
+    "slug": "tfbz-kalki-swag-2024",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Swag (2024)",
+    "file": "templates/per-film/tfbz-kalki-swag-2024.html",
+    "sha1": "78ca79613f50bf3aebfe436403d6688815da664e"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-killer-2026",
+    "slug": "tfbz-kalki-killer-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Killer (2026)",
+    "file": "templates/per-film/tfbz-kalki-killer-2026.html",
+    "sha1": "36eec82e278c5264123e1a29e0d7b8ec471b0776"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-happy-journey-2026",
+    "slug": "tfbz-kalki-happy-journey-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Happy Journey (2026)",
+    "file": "templates/per-film/tfbz-kalki-happy-journey-2026.html",
+    "sha1": "f32ba695e7cf540b13e2195674a0905ce46222a2"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-amma-naaku-aa-abbayi-kaavali-2026",
+    "slug": "tfbz-kalki-amma-naaku-aa-abbayi-kaavali-2026",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Amma Naaku Aa Abbayi Kaavali (2026)",
+    "file": "templates/per-film/tfbz-kalki-amma-naaku-aa-abbayi-kaavali-2026.html",
+    "sha1": "5ef96490765989d19a74fa9dfb0b8fa37af54a3f"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//tfbz-kalki-ramnagar-bunny-2024",
+    "slug": "tfbz-kalki-ramnagar-bunny-2024",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki layout · Ramnagar Bunny (2024)",
+    "file": "templates/per-film/tfbz-kalki-ramnagar-bunny-2024.html",
+    "sha1": "3cc6afa536bb91aeaf452752dc4f5372141b071c"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//homepage-films-movie-detail",
+    "slug": "homepage-films-movie-detail",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Homepage Films — Movie Detail",
+    "file": "templates/homepage-films-movie-detail.html",
+    "sha1": "3d1378ecb10261e20763b4655ef08ea35d098674"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//in-cinemas-movie-detail",
+    "slug": "in-cinemas-movie-detail",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "In Cinemas — Movie Detail",
+    "file": "templates/in-cinemas-movie-detail.html",
+    "sha1": "446ef94e1b33abce4046ce3a60c646d6a5e8affe"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//kalki-2898-ad-movie-detail",
+    "slug": "kalki-2898-ad-movie-detail",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "Kalki 2898 AD — Movie Detail",
+    "file": "templates/kalki-2898-ad-movie-detail.html",
+    "sha1": "2cf48b55f8b093445b4e15ceb7f205a5782ed058"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//archive-tfbz_movie",
+    "slug": "archive-tfbz_movie",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Movie Catalog Archive — Cinema Grid",
+    "file": "templates/archive-tfbz_movie.html",
+    "sha1": "a0e8262af5aa0a74e0a34b930c34d3dd51e9c5e8"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_director",
+    "slug": "taxonomy-tfbz_film_director",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Director Filmography — Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_director.html",
+    "sha1": "4acb28be3c9a2d948e3c94ecef2cadb4b6e254aa"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_actor",
+    "slug": "taxonomy-tfbz_film_actor",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Actor Filmography — Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_actor.html",
+    "sha1": "4acb28be3c9a2d948e3c94ecef2cadb4b6e254aa"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_year",
+    "slug": "taxonomy-tfbz_film_year",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Movie Year — Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_year.html",
+    "sha1": "4acb28be3c9a2d948e3c94ecef2cadb4b6e254aa"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_language",
+    "slug": "taxonomy-tfbz_film_language",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Movie Language — Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_language.html",
+    "sha1": "4acb28be3c9a2d948e3c94ecef2cadb4b6e254aa"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_genre",
+    "slug": "taxonomy-tfbz_film_genre",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Movie-only inherited archive: 30 films, responsive 3/4/6 grid and homepage trailer player.",
+    "title": "Movie Genre — Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_genre.html",
+    "sha1": "4acb28be3c9a2d948e3c94ecef2cadb4b6e254aa"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//taxonomy-tfbz_film_language-telugu",
+    "slug": "taxonomy-tfbz_film_language-telugu",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Dedicated Telugu film taxonomy template: 30 films, 3-column mobile grid, homepage dark cards and existing watchlist/trailer controls.",
+    "title": "Telugu Movies — Homepage Cinema Grid",
+    "file": "templates/taxonomy-tfbz_film_language-telugu.html",
+    "sha1": "f875f16abf0847f61b88bf6c58837318de1313b0"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//page-no-title",
+    "slug": "page-no-title",
+    "source": "custom",
+    "has_theme_file": true,
+    "description": "",
+    "title": "Page without title",
+    "file": "templates/page-no-title.html",
+    "sha1": "b47f66ab1a44732aff378cc9c5017bd2af90784a"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//search",
+    "slug": "search",
+    "source": "custom",
+    "has_theme_file": true,
+    "description": "Displays when a visitor performs a search on your website.",
+    "title": "Search Results",
+    "file": "templates/search.html",
+    "sha1": "ffac3d90caeea279f8f796a96df74a3302a0f792"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//archive",
+    "slug": "archive",
+    "source": "custom",
+    "has_theme_file": true,
+    "description": "Displays any archive, including posts by a single author, category, tag, taxonomy, custom post type, and date. This template will serve as a fallback when more specific templates (e.g. Category or Tag) cannot be found.",
+    "title": "All Archives",
+    "file": "templates/archive.html",
+    "sha1": "c0d887381ddccc659556b1b3d13241b277ecd1f7"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//home",
+    "slug": "home",
+    "source": "custom",
+    "has_theme_file": true,
+    "description": "Displays the latest posts as either the site homepage or as the \"Posts page\" as defined under reading settings. If it exists, the Front Page template overrides this template when posts are shown on the homepage.",
+    "title": "Blog Home",
+    "file": "templates/home.html",
+    "sha1": "fc1d8dca407f4e03a7b84bd3ccf21b4d2ab32ae5"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single",
+    "slug": "single",
+    "source": "custom",
+    "has_theme_file": true,
+    "description": "Displays a single post on your website unless a custom template has been applied to that post or a dedicated template exists.",
+    "title": "Single Posts",
+    "file": "templates/single.html",
+    "sha1": "64766857247c135c8157e7d230fa0e7402a84072"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single-tfbz_person",
+    "slug": "single-tfbz_person",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Cinematic people profiles with responsive typography, accessible navigation and film discovery links.",
+    "title": "Person — Film Universe",
+    "file": "templates/single-tfbz_person.html",
+    "sha1": "80d107a722d4ebb3150c0a0a64e7d042780c5b70"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//single-tfbz_movie",
+    "slug": "single-tfbz_movie",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "Cinematic film profiles with responsive sourced box-office tables, accessible navigation and discovery links.",
+    "title": "Movie — Film Universe",
+    "file": "templates/single-tfbz_movie.html",
+    "sha1": "48f371ab0a0acc3c3b2a75cf69771ab7e0f6c415"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//the-cinema-immersive",
+    "slug": "the-cinema-immersive",
+    "source": "custom",
+    "has_theme_file": false,
+    "description": "",
+    "title": "THE CINEMA — Immersive",
+    "file": "templates/the-cinema-immersive.html",
+    "sha1": "7cbafb96602283c6b23bbe99aef0b7b083e8b484"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//page",
+    "slug": "page",
+    "source": "theme",
+    "has_theme_file": true,
+    "description": "Displays a static page unless a custom template has been applied to that page or a dedicated template exists.",
+    "title": "Pages",
+    "file": "templates/page.html",
+    "sha1": "b329ddcfca51015ca80b65fd9a5780bb36fca99c"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//404",
+    "slug": "404",
+    "source": "theme",
+    "has_theme_file": true,
+    "description": "Displays when a visitor views a non-existent page, such as a dead link or a mistyped URL.",
+    "title": "Page: 404",
+    "file": "templates/404.html",
+    "sha1": "eeabe5d4492c429fcaa268263c4036c15db58bf4"
+  },
+  {
+    "id": "179a477a-813d-4255-8c88-1838549fff48//index",
+    "slug": "index",
+    "source": "theme",
+    "has_theme_file": true,
+    "description": "Used as a fallback template for all pages when a more specific template is not defined.",
+    "title": "Index",
+    "file": "templates/index.html",
+    "sha1": "5ca4389654454089568398acc995194ef34a82f1"
+  }
+]

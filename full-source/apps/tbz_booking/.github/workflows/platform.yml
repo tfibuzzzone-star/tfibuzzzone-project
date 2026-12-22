@@ -1,0 +1,163 @@
+name: Platform
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['platform/**', '.github/workflows/platform.yml']
+  workflow_call:
+  workflow_dispatch:
+    inputs:
+      inject_hold_delay_ms:
+        description: 'TEST ONLY (B-018 proof): delay every POST /v1/holds in the steady-load API by this many ms; the perf job must then fail'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: tbz_test
+          POSTGRES_USER: tbz
+          POSTGRES_PASSWORD: tbz-local-dev
+        ports: ['55432:5432']
+        options: >-
+          --health-cmd "pg_isready -U tbz -d tbz_test" --health-interval 2s --health-timeout 3s --health-retries 30
+    defaults:
+      run:
+        working-directory: platform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: platform/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  # Browser (E2E + accessibility) and load tests. Playwright seeds its own database (tbz_e2e),
+  # builds the web export and starts the API and web server itself (platform/playwright.config.ts).
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: tbz_test
+          POSTGRES_USER: tbz
+          POSTGRES_PASSWORD: tbz-local-dev
+        ports: ['55432:5432']
+        options: >-
+          --health-cmd "pg_isready -U tbz -d tbz_test" --health-interval 2s --health-timeout 3s --health-retries 30
+    defaults:
+      run:
+        working-directory: platform
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: platform/package-lock.json
+      - run: npm ci
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+      - name: Seed check (fails fast if the seed is broken)
+        run: npm run seed
+        env:
+          DATABASE_URL: postgres://tbz:tbz-local-dev@127.0.0.1:55432/tbz_test
+      - name: E2E and accessibility tests (Playwright + axe)
+        run: npm run test:browser
+      - name: Load test (500 simultaneous holds, zero double bookings)
+        run: npm run test:load
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            platform/playwright-report/
+            platform/test-results/
+          retention-days: 14
+
+  # G-03 speed, G-04 scale and G-11 real-time measurements (docs/TESTING.md → "Measurement suites").
+  # Shared runners vary, so speed numbers are reported in the job summary and only fail on a regression beyond
+  # platform/perf/baseline.json; the absolute GOAL budgets are checked on a reference machine (evidence files).
+  perf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_DB: tbz_test
+          POSTGRES_USER: tbz
+          POSTGRES_PASSWORD: tbz-local-dev
+        ports: ['55432:5432']
+        options: >-
+          --health-cmd "pg_isready -U tbz -d tbz_test" --health-interval 2s --health-timeout 3s --health-retries 30
+    defaults:
+      run:
+        working-directory: platform
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: platform/package-lock.json
+      - run: npm ci
+      - name: Install Chromium for Playwright and Lighthouse
+        run: npx playwright install --with-deps chromium
+      - name: Speed (Lighthouse + seat map interactive + INP, Moto G Power on 4G, p75 of 5 runs)
+        run: npm run test:perf
+      - name: Real-time (two devices, SSE p95 and WordPress poll mode)
+        run: npm run test:realtime
+        env:
+          PERF_SKIP_BUILD: '1'
+      # RH-06: Real Hall View (platform/docs/REAL-HALL-VIEW.md section 7). Skips with "viewer not present" until the
+      # viewer merges. Timing gates are scaled by a CPU calibration (B-018 method); fps is a SwiftShader proxy (reported).
+      - name: Real Hall View (splat sizes, load times at 20 Mbit/s + 4x CPU, seat switch, fps, spatial audio, eye height, gyro, dark room, memory)
+        run: npm run test:realhall
+      # B-018: steady state runs before the rush so the database is not still flushing or vacuuming the rush's
+      # writes, and only after every browser process is gone (the snapshot shows what else uses the CPU).
+      - name: Runner snapshot before steady load (nothing else may be running)
+        run: |
+          pkill -f 'chrom(e|ium)' || true
+          ps -eo pid,pcpu,pmem,etime,comm --sort=-pcpu | head -12
+          uptime
+      - name: Hold API steady state (calibrated; 200 holds/s, 5 s warm-up + 3 × 10 s, median p95 ≤ 300 ms × runner factor)
+        run: |
+          (vmstat 1 > load/vmstat-steady.txt 2>&1 &)
+          npm run test:load:steady
+          status=$?
+          pkill vmstat || true
+          echo 'vmstat during the run (r b … us sy id wa st):'; awk 'NR<=2 || NR%5==0' load/vmstat-steady.txt
+          exit $status
+        shell: bash {0}
+        env:
+          STEADY_INJECT_HOLD_DELAY_MS: ${{ inputs.inject_hold_delay_ms }}
+      - name: Rush (2,000 simultaneous holds on one show × 3 waves, zero double bookings)
+        run: ulimit -n 65536 || true; npm run test:load:rush-ci
+      - name: Graceful degradation (25 SSE viewers, saturated pool, database refusing connections → 503 within 5 s, no crash)
+        run: npm run test:load:degrade
+      - name: Upload measurement reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: perf-reports
+          path: |
+            platform/perf/results/
+            platform/load/results/
+            platform/playwright-report/realtime/
+            platform/test-results/realtime/
+          retention-days: 30

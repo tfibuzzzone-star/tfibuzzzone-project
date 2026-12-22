@@ -1,0 +1,22 @@
+{
+  "name": "@tbz/seatview",
+  "private": true,
+  "version": "0.1.0",
+  "description": "3D view from a seat: auditorium geometry, three.js scene and generated demo trailer",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./viewer": "./src/viewer.ts"
+  },
+  "scripts": {
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@tbz/shared": "*",
+    "hls.js": "1.6.15",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0"
+  }
+}
