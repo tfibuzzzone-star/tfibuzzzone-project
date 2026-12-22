@@ -8447,3 +8447,36 @@ window.addEventListener('load',function(){schedule();setTimeout(schedule,1500);s
 })();
 </script>
 <!-- /wp:html -->
+
+<!-- wp:html -->
+<style id="tbz-phone-hero">
+/* 22 Dec 2026: brighter phone hero and tighter poster rows. Uses the Obsidian plugin's own layer because its !important rules beat unlayered CSS. Remove this block to roll back. */
+@layer tfbz-obsidian-presentation {
+@media (max-width: 767px) {
+html body.tfbz-obsidian #tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh#tfbzdh {
+  padding-top: 0 !important;
+  &:has(> .rx-section), & :has(> .rx-section) { row-gap: 26px !important; }
+  & :is(.dh-carw, .dh-track, .dh-hero, .dh-imax-frame, .dh-imax-art) { height: clamp(560px, 82svh, 720px) !important; min-height: 0 !important; max-height: none !important; border-radius: 0 !important; background: #06070a !important; }
+  & .dh-carw::before, & .dh-carw::after { display: none !important; }
+  & .dh-imax .tfbz-hero-picture { background: none !important; }
+  & .dh-imax .dh-imax-art img { transform: translateY(40px) !important; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 56px) !important; mask-image: linear-gradient(to bottom, transparent 0, #000 56px) !important; }
+  & .dh-imax .dh-imax-art::before { border-radius: 0 !important; }
+  & .dh-imax .dh-imax-art::after { border-radius: 0 !important; background: linear-gradient(to top, #06070a 0%, #06070a 13%, rgba(6,7,10,.8) 21%, rgba(6,7,10,.56) 31%, rgba(6,7,10,.2) 42%, transparent 52%) !important; }
+  & .dh-imax .dh-imax-info { inset: auto 20px 54px !important; width: auto !important; max-width: none !important; max-inline-size: none !important; margin: 0 !important; display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; transform: none !important; }
+  & .dh-imax .dh-acts { justify-content: center !important; }
+  & .dh-imax .dh-acts > .tfbz-hero-play { min-width: 148px !important; }
+  & .dh-imax .dh-acts > .dh-hwl { position: relative !important; display: grid !important; place-items: center !important; padding: 0 !important; }
+  & .dh-imax .dh-acts > .dh-hwl::before { position: absolute !important; inset: 0 !important; inline-size: 100% !important; block-size: 100% !important; margin: 0 !important; transform: none !important; display: grid !important; place-items: center !important; line-height: 1 !important; }
+  & .dh-carousel-tools { background: none !important; border-color: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  & .rx-section .tfbz-poster-shelf { gap: 11px !important; grid-auto-columns: calc((100vw - 53px) / 3.45) !important; grid-template-columns: none !important; padding-inline: 20px !important; scroll-padding-inline: 20px !important; margin-top: 0 !important; }
+  & .rx-section .tfbz-poster-shelf > .tfbz-poster-card { flex: 0 0 calc((100vw - 53px) / 3.45) !important; width: calc((100vw - 53px) / 3.45) !important; min-width: 0 !important; border-radius: 10px !important; }
+  & .rx-section h2:is(.dh-sh, #tfbz-stories-heading) { font-size: 19px !important; }
+}
+html body.tfbz-obsidian header#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav#tfbz-premium-nav {
+  background: linear-gradient(to bottom, rgba(6,7,10,.72), rgba(6,7,10,.34) 60%, transparent) !important; border: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  &::before, &::after { display: none !important; }
+}
+}
+}
+</style>
+<!-- /wp:html -->
