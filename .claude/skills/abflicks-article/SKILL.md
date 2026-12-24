@@ -1,0 +1,44 @@
+---
+name: abflicks-article
+description: The owner's standing rules for designing, building or reviewing any ABFlicks news article page. Read before any article, article design or reading-experience work.
+---
+
+# ABFlicks article rules
+
+The owner has given these rules many times. Do not ask for them again. Read `docs/ai/ARTICLE-TECHNOLOGIES.md` before building.
+
+## The feeling
+- Other entertainment sites are the normal world. An ABFlicks article is Pandora: the reader crosses into another world and thinks "how did anyone imagine this?"
+- Aim to be 10 times better than any top 10 entertainment website. Never claim that it is without evidence.
+- Think differently. Do not restyle an ordinary article and do not copy another site.
+
+## Look
+- White page, black letters, everywhere. The page never changes into other colours.
+- Slick, calm and uncluttered. Nothing clumsy.
+- Reading must never strain the eyes.
+
+## Smart options
+- At least 100 working options for each article.
+- Never show them all. Show one row of 6 small circles, then more reading, then another row of 6.
+- Tapping a circle opens its options as a menu.
+- One big article, not a set of separate pages.
+
+## Hands-free
+- The reader can move the page with their eyes, without a finger.
+- Use the device's sensors: camera, motion, microphone, touch and vibration.
+- Every sensor is optional, starts only after a tap, and has a normal control beside it. Camera video stays on the device.
+
+## Speed
+- It must be very quick. Do not answer that advanced features make it slow. Find the way: prepare before publishing, load on tap, adapt to the device, then measure.
+
+## News
+- First-hand sources first: producers, directors, music directors, cast and crew.
+- Otherwise use international or India-wide outlets. Do not use South India regional news websites.
+- Show the team's own post or statement inside the article.
+- Never invent facts, quotes, numbers or dates.
+
+## Way of working
+1. Collect the technologies and save them in this repository first. Build second.
+2. Say what will be done before doing it. Do not repeat questions that these rules answer.
+3. Have 10 reviewer agents check the page: originality, reading comfort, 3D graphics, speed, accessibility, facts, Telugu, usability, sensors, storytelling.
+4. Show a private sample. Change the live site only after the owner says yes.
