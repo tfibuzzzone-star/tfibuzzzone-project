@@ -16,6 +16,10 @@ The owner has given these rules many times. Do not ask for them again. Read `doc
 - White page, black letters, everywhere. The page never changes into other colours.
 - This applies to the page and its text only. Posters, photos and videos always keep their full original colours. Never turn them black and white.
 - Slick, calm and uncluttered. Nothing clumsy.
+- Keep it close to Apple TV: one thing on screen at a time.
+- The film's official colour artwork is the world. Do not draw a world out of dots or particles. The owner scored that version 2 out of 10 and called it very clumsy.
+- Text sits on plain white. Nothing moves behind it. No boxes over pictures and no floating cards.
+- If a chapter has no official picture of its subject, use words only. Never use a picture of someone else.
 - Reading must never strain the eyes.
 
 ## Smart options

@@ -2,7 +2,7 @@
 
 100 advanced technologies for ABFlicks articles, collected on 24 December 2026 at the owner's request. This is a working selection, not an official ranking. Read it before building an article.
 
-- **In the sample:** planned for the first Dada sample article. Update this file if the finished sample differs.
+- **In the sample:** used in the current Dada sample article.
 - **Can be added later:** possible, but not built yet.
 - **Needs filmed material, rights or consent:** cannot be made honestly from a flat poster.
 
@@ -40,7 +40,7 @@
 
 | No. | Technology | Status |
 |---|---|---|
-| 21 | Gaussian point sprites | In the sample |
+| 21 | Gaussian point sprites | Can be added later |
 | 22 | WebGPU rendering | Can be added later |
 | 23 | WebGPU compute shaders | Can be added later |
 | 24 | Three.js shading language (TSL) | Can be added later |
@@ -55,15 +55,15 @@
 
 | No. | Technology | Status |
 |---|---|---|
-| 31 | GPU particles: the poster breaks apart and reforms | In the sample |
-| 32 | Procedural world generation | In the sample |
-| 33 | Shader ocean simulation | In the sample |
+| 31 | GPU particles: the poster breaks apart and reforms | Can be added later |
+| 32 | Procedural world generation | Can be added later |
+| 33 | Shader ocean simulation | Can be added later |
 | 34 | Cloth simulation | Can be added later |
 | 35 | Hair and fur rendering | Can be added later |
 | 36 | Physics-based destruction | Can be added later |
 | 37 | Real-time depth of field | Can be added later |
 | 38 | Real-time weather | In the sample |
-| 39 | Picture-to-world morphing | In the sample |
+| 39 | Picture-to-world morphing | Can be added later |
 | 40 | Film-grade tone mapping | Can be added later |
 
 ## AI video
@@ -146,7 +146,7 @@
 | No. | Technology | Status |
 |---|---|---|
 | 91 | Adaptive quality that follows the frame rate | In the sample |
-| 92 | Interleaved GPU buffers | In the sample |
+| 92 | Interleaved GPU buffers | Can be added later |
 | 93 | Load-on-demand sensor modules | In the sample |
 | 94 | WebAssembly SIMD | In the sample |
 | 95 | Compressed splats (SPZ) | Can be added later |
