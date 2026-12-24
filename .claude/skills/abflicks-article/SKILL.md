@@ -14,6 +14,7 @@ The owner has given these rules many times. Do not ask for them again. Read `doc
 
 ## Look
 - White page, black letters, everywhere. The page never changes into other colours.
+- This applies to the page and its text only. Posters, photos and videos always keep their full original colours. Never turn them black and white.
 - Slick, calm and uncluttered. Nothing clumsy.
 - Reading must never strain the eyes.
 
