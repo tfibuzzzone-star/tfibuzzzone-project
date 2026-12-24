@@ -16,3 +16,8 @@ A private sample for the owner's review. It is not connected to the live site.
 ## Not tested
 - A real person's eyes, a real phone, Safari, tilt, microphone, spoken commands and sound.
 - The Telugu text needs a native reader.
+
+## Current version
+- Familiar article format. The first row of circles sits under the headline and changes the story itself.
+- Free questions and extra languages use Claude inside the private sample. The live site would need its own AI service. Without it, questions fall back to matching lines in the story.
+- All 120 options were opened in a test, except that eye, sensor and picture options were tested separately or not at all. Tilt, microphone and spoken commands still need a real phone.

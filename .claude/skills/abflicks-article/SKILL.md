@@ -17,7 +17,8 @@ The owner has given these rules many times. Do not ask for them again. Read `doc
 - This applies to the page and its text only. Posters, photos and videos always keep their full original colours. Never turn them black and white.
 - Slick, calm and uncluttered. Nothing clumsy.
 - Keep it close to Apple TV: one thing on screen at a time.
-- The film's official colour artwork is the world. Do not draw a world out of dots or particles. The owner scored that version 2 out of 10 and called it very clumsy.
+- Keep the familiar article format of the top sites: label, headline, summary, writer and date, picture, short paragraphs, related stories. Do not invent a new format. The owner scored a version that hid the options below full-screen pictures 4 out of 10.
+- Use the film's official colour artwork. A picture opens full screen only when the reader taps it. Do not draw a world out of dots or particles. The owner scored that version 2 out of 10 and called it very clumsy.
 - Text sits on plain white. Nothing moves behind it. No boxes over pictures and no floating cards.
 - If a chapter has no official picture of its subject, use words only. Never use a picture of someone else.
 - Reading must never strain the eyes.
@@ -27,6 +28,9 @@ The owner has given these rules many times. Do not ask for them again. Read `doc
 - Never show them all. Show one row of 6 small circles, then more reading, then another row of 6.
 - Tapping a circle opens its options as a menu.
 - One big article, not a set of separate pages.
+- The first row sits directly under the headline, visible without scrolling on a phone.
+- The options must change the article itself: its length, storyteller, language, style and answers. Settings alone are not smart options.
+- Say in plain words what each option does.
 
 ## Hands-free
 - The reader can move the page with their eyes, without a finger.
@@ -44,6 +48,7 @@ The owner has given these rules many times. Do not ask for them again. Read `doc
 
 ## Way of working
 1. Collect the technologies and save them in this repository first. Build second.
-2. Say what will be done before doing it. Do not repeat questions that these rules answer.
-3. Have 10 reviewer agents check the page: originality, reading comfort, 3D graphics, speed, accessibility, facts, Telugu, usability, sensors, storytelling.
-4. Show a private sample. Change the live site only after the owner says yes.
+2. Compare with current articles on the top 10 entertainment sites before showing a page. Read `docs/ai/ARTICLE-COMPARISON.md`.
+3. Say what will be done before doing it. Do not repeat questions that these rules answer.
+4. Have 10 reviewer agents check the page: originality, reading comfort, 3D graphics, speed, accessibility, facts, Telugu, usability, sensors, storytelling.
+5. Show a private sample. Change the live site only after the owner says yes.

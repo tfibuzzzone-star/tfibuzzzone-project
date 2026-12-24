@@ -136,7 +136,7 @@
 | 84 | Spoken article with line highlighting | In the sample |
 | 85 | Neural stem separation | Needs filmed material, rights or consent |
 | 86 | Ray-traced acoustics | Can be added later |
-| 87 | Scroll-controlled camera | In the sample |
+| 87 | Scroll-controlled camera | Can be added later |
 | 88 | Proof behind every line | In the sample |
 | 89 | Branching story engine | Can be added later |
 | 90 | On-device language models | Can be added later |
